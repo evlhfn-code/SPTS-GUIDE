@@ -43,9 +43,12 @@ for every rank; alive time paused in the Safe Zone; ranks above X were reset to 
 
 - Attack an innocent/hero: −1; killing them costs more depending on their rank; killing
   villains raises reputation. A hero who kills a hero/innocent turns villain immediately.
-- Per-victim cooldown ≈ 30 s before another kill on the same player counts (estimate).
+- Per-victim cooldown **60 s**: you can kill the same player again, but you get no reputation for
+  it until the 60 s are over (C, 9 Dec; the wiki's earlier "≈30 s" was an estimate).
 - Setting: only damage villains. 1.21: mutual same-hit kills give the downed player no rep.
-- Name colours change with reputation (1.21 fix: Innocent names no longer see-through).
+- Name colours change with reputation (1.21 fix: Innocent names no longer see-through). Each
+  title colours the name tag and the chat name: Protector (+1) pale yellow tag (chat unknown);
+  Lightbringer (+200) blue tag, bright green chat (C, 9 Dec).
 - 22 hero titles (+1 Protector … +100,000 Savior of Worlds) and 22 villain titles (−1 Lawbreaker
   … −100,000 Harbinger of Doom); Innocent at 0. Full list → tables/requirements.md.
 - **Caution:** the title list is "Community info" adapted from the Classic Fandom page; not yet

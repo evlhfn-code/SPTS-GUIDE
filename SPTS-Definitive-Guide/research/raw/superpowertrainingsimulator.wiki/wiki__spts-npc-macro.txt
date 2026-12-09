@@ -1,0 +1,58 @@
+Home 
+ › Guides 
+ SPTS NPC Macro
+ A macro by LockedIn that attacks NPCs for you by their colour. Checked and allowed by the Wiki Owner. Download for Windows.
+ Contents
+ What it does 
+ How to use it 
+ Good to know 
+ Wiki Partner 
+ Made by LockedIn (Gothx_xFreak on Roblox), the maker of this macro. Found a bug or have an idea for it? Tell LockedIn on Discord. 
+ SPTS NPC Macro is a small helper made by LockedIn that attacks NPCs for you. It looks for the colour of an NPC on your screen and presses your skill key on it. It is allowed by the Wiki Owner , who also checked all of its code before putting it here.
+ Download
+ ⬇ Download SPTS NPC Macro (v1, Windows, 1.1 MB) 
+ SHA-256: 947152307344276c8ce4d33663c8b9c0d366043f10845177ff78249b46f07d43 
+ | | | 
+ | Made by | LockedIn 
+ | Version | v1 (9 December 2026) 
+ | Works on | Windows only (it's an AutoHotkey v2 program) 
+ | Checked by | The Wiki Owner : every line of code read before it was built 
+ | Allowed by | Wiki Owner 
+ | Permission granted by | SirZellek1994 
+ What it does
+ You pick the colour of the NPC you want to fight.
+ You drag a box over the part of the screen where those NPCs walk.
+ Press F8 : every 0.15 seconds it looks for that colour inside the box. When it finds it, it puts your mouse there and presses your key (default B ), then waits a moment (default 350 ms).
+ It does nothing else : no internet, no other programs, and it only writes its own settings file ( SPTS NPC Macro.ini , next to the program).
+ How to use it
+ Download the file above and start it. A small window opens.
+ Click Pick... , move your mouse over the NPC's skin and press F7 . The colour code fills in by itself.
+ Click Select Area and drag a box over the place where the NPCs are. Preview Area shows the box again.
+ Set the key of the skill you want to use and, if you like, the delay after each hit.
+ Press F8 (or Start ) to start and F8 again to stop. F9 closes the macro.
+ | | Key | What it does 
+ | F7 | Pick the colour under your mouse (while picking) 
+ | F8 | Start / stop 
+ | F9 | Close the macro 
+ | Esc | Cancel picking a colour or selecting the area 
+ Stop it before you tab out
+ F8 and F9 work everywhere, not only in Roblox. While it runs, it keeps moving your mouse and pressing your key whenever that colour shows up in the box , even in another window. Press F8 to stop it before you do something else.
+ Good to know
+ Tolerance (0-80) is how close a colour must be. Higher finds the NPC more easily, but can also hit other things with a similar colour.
+ If it does nothing, pick the colour again where the NPC is lit normally, or make the box a bit bigger.
+ Some antivirus programs warn about every program made with AutoHotkey, also safe ones. Check that your file has the SHA-256 above (in PowerShell: Get-FileHash "SPTS-NPC-Macro-v1.exe" ). If it matches, it is the exact file the Wiki Owner checked.
+ Only download it from this page . A copy from anywhere else was not checked by us.
+ Found a bug or have an idea? Tell LockedIn , or send it in .
+ Last updated 9 Dec 2026, 11:15 by DeGamingLionNL.
+ Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
+ More in Guides
+ Beginner's Guide 
+ Your first hours in SPTS: what to train, which quests to do and how to unlock Fly. 
+ FAQ 
+ Quick answers to the questions new players ask most. 
+ Number Abbreviations 
+ What K, M, B, T, Qa, Qi, Sx, Sp and Oc mean, from a thousand up to an octillion. 
+ Glossary 
+ Abbreviations and words players use in SPTS chat. 
+ Statuses 
+ What the info labels mean: Community info, Stage 1 (Wiki Tester), Stage 2 (Senior Wiki Te…

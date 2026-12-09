@@ -90,7 +90,9 @@ switching servers; ranks above X were reset to X in 1.21. [S16, S10]
 ## 3. Reputation titles
 
 22 hero and 22 villain titles, from **Protector (+1) / Lawbreaker (−1)** to **Savior of Worlds
-(+100,000) / Harbinger of Doom (−100,000)**; everyone starts as **Innocent**. Rules and caveats are
+(+100,000) / Harbinger of Doom (−100,000)**; everyone starts as **Innocent**. Each title also colours
+your name: only Protector (pale yellow name tag) and Lightbringer (blue tag, bright green in chat) are
+documented, and both have been seen in the new game (C). Rules and caveats are
 in [Chapter 8 §10](08-combat-and-pvp.md#10-reputation-hero-or-villain); the full list is in
 [tables/requirements.md](../tables/requirements.md#reputation-titles). (R — adapted from the
 Classic wiki.)

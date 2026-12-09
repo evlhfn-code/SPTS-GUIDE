@@ -23,7 +23,7 @@ devices since 1.22.
 | 11 | Conceal/Reveal Aura | T12 (1M FS/BT/PP) | — | – | Cosmetic toggle | C |
 | 12 | Dash | T14 (50M FS + 500K MS) | — | Q? (S20 community, unverified); controller B | Movement burst | C |
 | 13 | Hammer Strike | T24 (5Qa FS, 3Qa BT, 2Qa PP) | FS | H? (S20 community) | Targeted execute | C (unlock) / R (effect) |
-| 14 | Sword Array | T25 (100Qa PP) | PP | J? (S20 community) | Targeted psychic | C (unlock) / R (effect) |
+| 14 | Sword Array | T25 (100Qa PP) | PP | J? (S20 community) | Targeted psychic | C (unlock, 100× minimum) / U (damage above it) |
 | 15 | Killing Intent | T29 (250Qi BT + 1Sx PP) | PP | (Z in Classic) | Psychic aura | C (unlock) / R (effect) |
 
 Non-skill unlocks from main quests: Psychic Power tool (T2), key rebinding (T5), Speed while AFK (T7).

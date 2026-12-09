@@ -37,6 +37,8 @@ Primary source: S12 (fan-wiki training pages, "Tested in game" boxes), S10 patch
   small fence. [S12, R]
 - AFK safety varies 2×–4× of requirement with armor; ~7.87× with no armor (R). Example: Ice
   Bath + Chain I needed 90–100T (3.7–4× of 25T); Red Acid Pool without chain safe at 20T (2×). [S12]
+- Added to the wiki on 9 Dec: a video test of Chain I in the Ice Bath needed 185T (7.4×) without
+  armor and 120T (4.8×) with the Warrior set (R). [S12]
 - BT gains also happen when **flying over** a BT area. [S19 Places]
 - The BT area is the only case where an area changes tick speed (1.27 s vs 0.72 s push-ups). [C]
 
@@ -140,6 +142,10 @@ Chains **stack with BT areas** and restart the area ladder at the Ice Bath.
 | Chain multiplier | ~x300K | x80M | x20B | x5T | C / P / C / P |
 
 - With a chain, **each next area = 2× the previous** (tested), requirement ≈ 2.65× the previous. [C]
+- The chain multipliers are Ice Bath figures: the wiki's table has said "measured in the Ice Bath"
+  since 9 Dec, and notes that a chain's lead over the same area without one shrinks in later
+  areas (Chain I ≈300,000× the Ice Bath alone, ≈24,000× the Hell Fire Pit alone: 1.5M × 2⁵ = 48M
+  against x2,000). This matches the chained ladder below. [S12]
 - Explicit chained-area ladder (D from the 2× rule; stated as checked in two areas by S20):
   Ice Bath x5 · Fire Bath x10 · Iceberg x20 · **Tornado x40** (x50 without a chain) · Volcano x80 ·
   Hell Fire Pit x160 · Green Acid x320 · Red Acid x640 — then × the chain multiplier.

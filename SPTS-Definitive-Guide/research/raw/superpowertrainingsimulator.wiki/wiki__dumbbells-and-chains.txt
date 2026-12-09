@@ -63,19 +63,21 @@ Home
  AFK with a chain (tested in game)
  With 340Qa BT you can stand AFK in the Fire Bath with Chain II (159Qa) without dying: that is about 2.1× the number in the table. That tester had max armor . Without good armor you can need more than the usual ~4× from the Body Toughness Training Areas page.
  Not the same everywhere
- How much Body Toughness you need to AFK differs per area. Players found anywhere from about 2× to 4× the requirement, both with and without a chain. With max armor one tester got as low as 2.1× , but never a flat 2.0×. For example: AFK in the Ice Bath with Chain I needed about 90–100T (3.7–4× its 25T), but the Red Acid Pool without a chain was already safe at 20T (2× its 10T). A player with little armor still kept dying in the Ice Bath with Chain I at 104.8T (4.2×). We are going to test this again for every area. If you still take damage, train a bit more before going AFK. One tester expects about 3.8× without a chain, and thinks the different results come from armour : the extra HP from Armor lets you AFK with less BT. The 2.1× with max armor fits that. A player tested every chain without any armor : then you need about 7.87× the requirement Community info .
+ How much Body Toughness you need to AFK differs per area. Players found anywhere from about 2× to 4× the requirement, both with and without a chain. With max armor one tester got as low as 2.1× , but never a flat 2.0×. For example: AFK in the Ice Bath with Chain I needed about 90–100T (3.7–4× its 25T), but the Red Acid Pool without a chain was already safe at 20T (2× its 10T). A player with little armor still kept dying in the Ice Bath with Chain I at 104.8T (4.2×). We are going to test this again for every area. If you still take damage, train a bit more before going AFK. One tester expects about 3.8× without a chain, and thinks the different results come from armour : the extra HP from Armor lets you AFK with less BT. The 2.1× with max armor fits that. A player tested every chain without any armor : then you need about 7.87× the requirement Community info . Another player tested Chain I in the Ice Bath on video: 185T BT (7.4×) without armor, but only 120T (4.8×) with the Warrior armor set Community info .
  No death training with chains
  Without a chain you can death train : stand in the next area before you have its requirement, gain Body Toughness until you die, come back and repeat. This only works up to a point: you need at least about 1/20 of the requirement . If you are too far below it, you die almost instantly and gain nothing.
  With a chain this doesn't work. Below the area's requirement for your chain you only take damage until you die, and you gain nothing . So with a chain you need the requirement in the table before you can train in an area.
- Chain multipliers: 
+ Chain multipliers (measured in the Ice Bath ):
  | | Chain | Multiplier | Status 
  | Chain I | about x300K | Confirmed 
  | Chain II | x80M | Stage 1 · Wiki Tester 
  | Chain III | x20B | Confirmed 
  | Chain IV | x5T | Stage 1 · Wiki Tester 
+ Not the same in every area
+ These numbers compare a chain with the same area without a chain , in the Ice Bath . They don't stay the same in later areas: with a chain every next area only gives 2× , but without a chain the steps between areas are much bigger (up to 20×). Example: Chain I in the Ice Bath gives about 300,000× more than the Ice Bath alone, but in the Hell Fire Pit only about 24,000× more than the Hell Fire Pit alone (1.5M × 2⁵ = 48M against x2,000). So use this table for the Ice Bath only, and the SPTS Calculator for other areas.
  Chain III was checked with a real gain: a x65,536 multiplier in the Iceberg (x20) with Chain III and +1019% bonus gave exactly +293.3Qa per gain (65,536 × 20 × 20B = 26.2Qa, × 11.19). Chain II's x80M comes from the SPTS Calculator and is not tested yet. With these numbers a higher chain always beats a lower chain in a higher area: Chain III in the Ice Bath (x5) already gives more than Chain II in the Red Acid Pool (x640). The chains are the reward of main quest Tier 22 : Train 1T FS, 25T BT and 5T PP . Tier 21 (100B FS, 6T BT, 500B PP) comes right before it. Know them? Send it in .
  Don't mix these up with the Weights for Movement Speed and Jump Force (100 LB up to 10M TON).
- Last updated 7 Dec 2026, 19:07 by DeGamingLionNL.
+ Last updated 9 Dec 2026, 09:04 by DeGamingLionNL.
  Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
  More in Training Areas
  Training Areas 

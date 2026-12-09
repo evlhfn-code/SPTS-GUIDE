@@ -26,4 +26,6 @@ Home
  Number Abbreviations 
  What K, M, B, T, Qa, Qi, Sx, Sp and Oc mean, from a thousand up to an octillion. 
  Glossary 
- Abbreviations and words players use in SPTS chat.
+ Abbreviations and words players use in SPTS chat. 
+ SPTS NPC Macro 
+ A macro by LockedIn that attacks NPCs for you by their colour. Checked and allowed by the…

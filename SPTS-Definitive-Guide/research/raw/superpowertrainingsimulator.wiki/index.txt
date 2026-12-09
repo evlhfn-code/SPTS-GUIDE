@@ -75,4 +75,5 @@ Unofficial fan wiki
  FAQ 
  Number Abbreviations 
  Glossary 
- Statuses
+ Statuses 
+ SPTS NPC Macro

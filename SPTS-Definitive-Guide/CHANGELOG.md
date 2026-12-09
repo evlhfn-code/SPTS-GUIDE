@@ -9,6 +9,57 @@ The complete record, with a row for every game patch the guide covers, is in
 
 ---
 
+## Version 1.1 — 9 December 2026
+
+| Field | Value |
+|---|---|
+| Guide version | **1.1** |
+| Last research date | **9 December 2026**: the game's update record re-read at 14:15 UTC and every wiki page at 14:29–14:31 UTC |
+| Game version documented | **1.23** (8 December 2026). The place was published a fourth time on 9 December (09:21 UTC), again without patch notes. |
+| Scope | Unchanged. |
+
+### Changes to documented mechanics
+
+None from the game: no patch after 1.23 had notes by 14:31 UTC on 9 December.
+
+### Newly discovered information
+
+The wiki was edited on 9 December after research for 1.0 closed. Every page was compared with
+the 1.0 snapshot:
+
+- Reputation: each title colours your name tag and your chat name. Two titles are documented:
+  Protector (+1) and Lightbringer (+200).
+- Chains: the chain multipliers are Ice Bath figures, and a chain's lead over the same area
+  without one shrinks further up the ladder.
+- AFK: a video test of Chain I in the Ice Bath needed 7.4× the requirement without armor and
+  4.8× with the Warrior set (R).
+- Fly: on PC you steer with WASD only, and a heavier Jump Force weight makes you fly slower (R).
+- The wiki added a page for a Windows macro that attacks NPCs; it says the game group's admin
+  permitted it. [Ch 12 §13](chapters/12-advanced-strategies.md#13-bugs-exploits-and-unintended-behaviour)
+  records it; the guide does not recommend it or link to it.
+
+### Corrected inaccuracies
+
+- **Sword Array** does not one-shot at 100×: 100× the target's PP is the minimum for it to do any
+  damage, as the game's own text says (quoted on the wiki). Seven chapters, tables and notes changed.
+- **The reputation cooldown** per victim is 60 s, not "about 30 s".
+- The FAQ said macros "break Roblox's rules"; it now says they *can*, as Chapter 3 does.
+- The wiki's "updated" times are Central European Time, not UTC.
+
+### Information that remains unverified
+
+New open questions: C7 (Sword Array damage above 100×) and G6 (a first-party word on the macro).
+The full list is in [research/unresolved-questions.md](research/unresolved-questions.md).
+
+### Added in this release
+
+- [MAINTENANCE.md](MAINTENANCE.md): how to update the guide after a game patch.
+- `tools/check_updates.py`: says when the game has a patch the guide doesn't cover yet.
+- `tools/snapshot_wiki.py`: lists the wiki pages that changed and refreshes the raw snapshot.
+- The HTML edition can be published with GitHub Pages.
+
+---
+
 ## Version 1.0 — 9 December 2026
 
 | Field | Value |
@@ -123,7 +174,10 @@ All of these have a test any player can run, in
 
 ## How to record a new version
 
-1. Add a section above this one with the same fields.
+The full procedure, from checking for a patch to publishing, is in
+[MAINTENANCE.md](MAINTENANCE.md). In short:
+
+1. Add a section above the newest one with the same fields.
 2. Add the full entry to [Part XV — Changelog](chapters/15-sources-and-changelog.md#changelog).
 3. Update the version line in [README.md](README.md) and `GUIDE` in `tools/build_guide.py`.
 4. Run `python3 tools/build_guide.py` and `python3 tools/check_links.py`.

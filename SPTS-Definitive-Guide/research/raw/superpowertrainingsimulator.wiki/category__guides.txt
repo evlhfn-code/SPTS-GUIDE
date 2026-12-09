@@ -10,4 +10,6 @@ Home
  Glossary 
  Abbreviations and words players use in SPTS chat. 
  Statuses 
- What the info labels mean: Community info, Stage 1 (Wiki Tester), Stage 2 (Senior Wiki Tester) and Confirmed.
+ What the info labels mean: Community info, Stage 1 (Wiki Tester), Stage 2 (Senior Wiki Tester) and Confirmed. 
+ SPTS NPC Macro 
+ A macro by LockedIn that attacks NPCs for you by their colour. Checked and allowed by the Wiki Owner. Download for Windows.

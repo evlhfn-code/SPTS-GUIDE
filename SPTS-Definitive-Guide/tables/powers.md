@@ -55,10 +55,10 @@ Y = Teleport · click left stick = Walk/Run · D-pad left/right = choose skill �
 | Invisibility | Hides you from players with **less PP** | Silent footsteps (1.19); monsters with much less PP don't see you (1.19); stays on after auto rejoin (1.17); raising the Bloxy Trophy or attacking ends it | C / T1-mirror |
 | Damage Reflection | ~10 % reflected per 1× your BT exceeds their FS | 5× → 50 %, ≥10× → 100 % | R |
 | Teleport | — | Distance grows with MS; weights shorten it | R |
-| Fly | — | JF sets speed; meditating while flying = x10 PP | C |
+| Fly | — | JF sets speed; meditating while flying = x10 PP (C). A heavier JF weight slows flight; on PC you steer with WASD only (R) | C / R |
 | Soul Attack | Your PP ≥ **10×** the target's PP | Ignores BT; Wings DMG multiplies it and armor HP reduces it (1.21); zone signs show the PP needed (1.21) | C |
 | Hammer Strike | Your FS ≥ **100×** the target's **FS** | Otherwise: "Your Fist Strength must be at least 100 times greater than your target's Fist Strength." A very high-BT target can still reflect it | R |
-| Sword Array | One-shots players with ≥ **100×** less PP | — | R |
+| Sword Array | Your PP ≥ **100×** the target's PP; below that it does no damage at all | A minimum, not a one-shot: above it, damage grows with your PP (R); the game's own text, quoted on the wiki | C |
 | Killing Intent | Players with ≥ **1,000,000×** less PP | Explained by Sath in game (Classic used 1,000×) | R |
 
 ## Skill levels

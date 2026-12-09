@@ -5,9 +5,10 @@ Usage:
     python3 tools/build_guide.py             # write MASTER-TOC.md, MASTER-GUIDE.md, html/index.html
     python3 tools/build_guide.py --check     # exit 1 if a generated file is out of date
     python3 tools/build_guide.py --no-html   # Markdown outputs only (pandoc not needed)
-    python3 tools/build_guide.py --html-only --link-base URL --html-out PATH
-        # a copy of the HTML edition whose links to repository files that the
-        # page does not contain (scripts, licence, raw snapshots) go to URL+path
+    python3 tools/build_guide.py --html-only --link-base relative --html-out PATH
+        # a copy of the HTML edition for offline use: links to repository files
+        # that the page does not contain (scripts, licence, raw snapshots) become
+        # relative paths instead of GitHub URLs (REPO_URL, the default)
 
 Sources: README.md, the chapters, the reference tables, the research notes and
 CHANGELOG.md.  The three outputs are generated: edit the sources, not them.
@@ -45,10 +46,16 @@ from render_diagrams import DIAGRAMS  # noqa: E402  chapter -> diagram name
 GUIDE = {
     "title": "The Definitive Super Power Training Simulator Encyclopedia",
     "short": "The Definitive SPTS Encyclopedia",
-    "version": "1.0",
+    "version": "1.1",
     "research_closed": "9 December 2026",
     "game_version": "1.23",
+    # newest Roblox publish of the place that the guide has recorded (S01); read by
+    # tools/check_updates.py, not shown in the outputs
+    "place_updated": "2026-12-09T09:21:52Z",
 }
+# Where the HTML edition sends links to repository files it does not contain
+# (scripts, licence, raw snapshots). --link-base relative gives paths from html/.
+REPO_URL = "https://github.com/evlhfn-code/SPTS-GUIDE/blob/main/SPTS-Definitive-Guide/"
 
 TABLES = ["stats", "training", "locations", "powers", "quests", "items", "requirements"]
 # Research files that are part of the master guide, with the title they get there.
@@ -362,8 +369,12 @@ def build_html(docs: dict[str, list[Doc]], link_base: str | None) -> str:
         if f.exists():
             svgs[rel] = (name, re.sub(r"^<\?xml[^>]*>\s*", "", f.read_text(encoding="utf-8")))
 
+    home = docs["home"][0]
+
     def outside(dest: str, frag: str | None) -> str:
         suffix = f"#{frag}" if frag is not None else ""
+        if dest == "html/index.html":  # this page itself: its top (xref: keeps pandoc's prefix off)
+            return f"xref:{home.html_id(home.h1.local)}"
         if link_base:
             return urljoin(link_base, dest) + suffix
         return posixpath.relpath(dest, "html") + suffix
@@ -409,8 +420,7 @@ def build_html(docs: dict[str, list[Doc]], link_base: str | None) -> str:
 
     template = (TOOLS / "html-template" / "template.html").read_text(encoding="utf-8")
     g = GUIDE
-    home = docs["home"][0]
-    footer = (f"<p>{html.escape(g['title'])} · guide v{g['version']} · research closed "
+    footer =(f"<p>{html.escape(g['title'])} · guide v{g['version']} · research closed "
               f"{g['research_closed']} · documents game version {g['game_version']}. Generated from the "
               "Markdown sources by <code>tools/build_guide.py</code>.</p>\n<p>Text: CC BY-SA 4.0, much of it "
               "adapted from the Super Power Training Simulator Wiki. Unofficial fan guide, not affiliated with "
@@ -554,10 +564,14 @@ def main() -> int:
     ap.add_argument("--check", action="store_true", help="only report outputs that are out of date")
     ap.add_argument("--no-html", action="store_true", help="skip the HTML edition")
     ap.add_argument("--html-only", action="store_true", help="build only the HTML edition")
-    ap.add_argument("--link-base", help="URL of the guide folder for links the HTML page cannot contain")
+    ap.add_argument("--link-base", default=REPO_URL,
+                    help="URL of the guide folder for links the HTML page cannot contain, or "
+                         "'relative' for paths from html/ (default: the GitHub repository)")
     ap.add_argument("--html-out", help="where to write the HTML edition (default html/index.html)")
     args = ap.parse_args()
-    if args.link_base and not args.link_base.endswith("/"):
+    if args.link_base == "relative":
+        args.link_base = None
+    elif not args.link_base.endswith("/"):
         args.link_base += "/"
 
     docs = collect()

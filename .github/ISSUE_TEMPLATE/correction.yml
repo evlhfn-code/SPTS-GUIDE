@@ -1,0 +1,41 @@
+name: Correction or new information
+description: Something in the guide is wrong, out of date or missing.
+title: "Correction: "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping. This guide covers only the **rebuilt** Super Power Training Simulator
+        (place 2202352383, relaunched 25 November 2026), not SPTS Classic or the spin-offs.
+        Please don't send scripts, exploits or macros: the guide does not cover them.
+  - type: input
+    id: where
+    attributes:
+      label: Where in the guide
+      description: Chapter or table and section, or a link to it.
+      placeholder: "Part V — Powers, Sword Array"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What it says, and what is right
+      description: Quote the guide's text and give the correct value or behaviour.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: >-
+        A screenshot or video is best, ideally showing the game's version label (bottom-left of the
+        screen). A link to a patch note or a wiki page also helps. Say whether you tested it yourself.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Game version
+      description: The version label in the bottom-left corner of the game screen.
+      placeholder: "1.23"

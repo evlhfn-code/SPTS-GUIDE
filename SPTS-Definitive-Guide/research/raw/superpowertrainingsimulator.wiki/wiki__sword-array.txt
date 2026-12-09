@@ -1,15 +1,16 @@
 Home 
  › Skills 
  Sword Array
- A skill from main quest Tier 25; its damage is based on your Psychic Power, and it one-shots players with 100× less PP.
+ A skill from main quest Tier 25. Its damage is based on your Psychic Power, and you need at least 100× your target's PP to use it on them.
  Sword Array
  | Unlocked by | Main quest Tier 25 (100Qa PP) 
  | Damage based on | Psychic Power 
  | Cooldown | 2 seconds 
- Sword Array is unlocked by main quest Tier 25 . Its damage is based on your Psychic Power : the more PP you have, the harder it hits. If you have 100× more Psychic Power than your opponent, Sword Array kills them in one hit .
+ Sword Array is unlocked by main quest Tier 25 . Its damage is based on your Psychic Power : the more PP you have, the harder it hits. Your Psychic Power must be at least 100× your target's Psychic Power . If it is, the swords can damage them; if it isn't, they deal no damage at all Confirmed . That is the minimum to hurt someone, not a one-shot: above it, the damage depends on your PP.
+ The game says: "Your Psychic Power must be at least 100 times greater than your target's Psychic Power. If it is, the swords can damage them. If it isn't, they won't deal any damage at all." 
  On phones and tablets this skill only works since update 1.19: tap the skill, then tap the player. With a controller, choose it with the D-pad and press LT to use it at the dot in the middle of the screen.
  It has a 2 second cooldown. Know more about it? Send it in .
- Last updated 6 Dec 2026, 18:44 by DeGamingLionNL.
+ Last updated 9 Dec 2026, 10:13 by DeGamingLionNL.
  Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
  More in Skills
  Skills 

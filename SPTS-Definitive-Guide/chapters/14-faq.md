@@ -100,7 +100,9 @@ the message shows both numbers. → [tables/training.md](../tables/training.md#l
 
 ### Is AFK training allowed?
 **Yes.** "Auto Train" and "Auto Rejoin" are official features. Third-party auto-clickers, macros
-and scripts are not — they break Roblox's rules and the game added anti-cheat tools in 1.21.
+and scripts are not game features: they can break Roblox's rules, and the game added anti-cheat
+tools in 1.21. The wiki's *SPTS NPC Macro* is said to have the game group admin's permission,
+which this guide could not confirm ([Chapter 12 §13](12-advanced-strategies.md#13-bugs-exploits-and-unintended-behaviour)).
 → [Chapter 3 §7](03-training-encyclopedia.md#7-afk-and-passive-training)
 
 ### Why did my AFK training stop?

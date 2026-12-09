@@ -68,7 +68,7 @@ Full table: [tables/stats.md](../tables/stats.md).
 | FS area | FS | x10 (Rock) → x800,000 (Red God Star) | Stand at / punch the spot | [training.md](../tables/training.md#fist-strength-spots) |
 | BT pool | BT | x5 (Ice Bath) → x800,000 (Red Acid Pool) | Stand in or fly over | [training.md](../tables/training.md#body-toughness-pools) |
 | Chained pool | BT | x5 → x640 (pool) × chain | Wear a chain in a pool | [training.md](../tables/training.md#chains-bt) |
-| Chain | BT | ~x300K → x5T | Main Quest Tier 22+ | same |
+| Chain | BT | ~x300K → x5T (Ice Bath figures) | Main Quest Tier 22+ | same |
 | Flying meditation | PP | x10 | Meditate in the air (Fly) | [training.md](../tables/training.md#psychic-power-spots) |
 | Zen Temple spot | PP | x100 (First Lawn) → x400Qa (Crescent Moon) | Meditate on the spot | same |
 | Leg weight | MS, JF | x2 (100 LB) → x1,000 (10M TON) | Wear it (needs MS **and** JF) | [training.md](../tables/training.md#leg-weights-ms-and-jf) |

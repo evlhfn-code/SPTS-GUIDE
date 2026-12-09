@@ -144,7 +144,7 @@ Sources: S11, S12, S13.
 | **Locations** | The Floating Zen Temple (sky island; Fly required): First Lawn, Second Lawn, Bridge, Waterfall, Spirit Lantern, Yin Yang Lawn, Life Tree, Mind Moai, Spirit Gate, Crescent Moon. |
 | **Requirements** | 1M · 1B · 1T · 1Qa · 100Qa · 10Qi · 1Sx · 250Sx · 60Sp · 15Oc. Below a requirement you take damage and gain nothing. [S12] |
 | **Multipliers & bonuses** | Spot × PP token multiplier × (1 + bonus). Flying x10 does **not** stack with Zen Temple spots. Magic presence +250 % PP. [S12, S16] |
-| **Combat applications** | Soul Attack ignores BT; Sword Array one-shots at 100× PP; Killing Intent at 1,000,000× PP; seeing through invisibility. [S14] |
+| **Combat applications** | Soul Attack ignores BT; Sword Array needs 100× the target's PP to do any damage (not a one-shot); Killing Intent at 1,000,000× PP; seeing through invisibility. [S14] |
 | **Relationships** | Defends only against psychic attacks; BT doesn't help there. Paired with JF for Fly; with MS for Water Run; with FS/BT for many tiers. |
 | **Progression importance** | ★★★★★ — Invisibility (100), Fly (10K), Soul Attack (100K), presence auras (1B), the longest quest requirements (24.99Sx PP in Tier 30). |
 | **Efficient strategies** | PP is the slowest stat early (1.5 s ticks and no area until 1M) — start it early, buy PP multipliers early, and meditate **in the air** as soon as you can fly. Some players buy multipliers in the order PP → BT → FS (hardest stat first). [S13] |

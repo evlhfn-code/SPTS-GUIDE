@@ -17,7 +17,7 @@
 | Group owner | **Sathopian** (display name "Sath", user ID 107288341, account created 2016-02-01) | `groups.roblox.com/v1/groups/4347428`, `users.roblox.com/v1/users/107288341` |
 | Group members | 422,106 (2026-12-09) | Groups API |
 | First created | 2018-08-10 | Games API `created` |
-| Last updated | 2026-12-09T06:17Z at the last check (06:19 UTC); 03:52Z at the first reading | Games API `updated` |
+| Last updated | 2026-12-09T09:21Z at the last check (14:15 UTC); 03:52Z at the first reading, then 05:09Z and 06:17Z | Games API `updated` |
 | Genre (Roblox) | Fighting · Simulation › Incremental Simulator | Games API |
 | Server size | 30 players; busy public servers are filled to **~20** by matchmaking (139 of the 800 busiest servers had exactly 20, none more than 24) | Games API `maxPlayers`; public-server list sampled 2026-12-09 ~04:35 UTC [S09] |
 | Private servers | **Not allowed** (`createVipServersAllowed: false`) | Games API |

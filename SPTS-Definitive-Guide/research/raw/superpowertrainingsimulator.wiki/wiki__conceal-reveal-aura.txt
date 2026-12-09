@@ -36,6 +36,6 @@ Home
  Hammer Strike 
  A skill from main quest Tier 24; its damage is based on your Fist Strength. 
  Sword Array 
- A skill from main quest Tier 25; its damage is based on your Psychic Power, and it one-sh… 
+ A skill from main quest Tier 25. Its damage is based on your Psychic Power, and you need … 
  Killing Intent 
  A psychic aura that kills or slows players with far less Psychic Power.
