@@ -274,7 +274,7 @@ without bonus (D, [Chapter 3 §10.2](03-training-encyclopedia.md#102-how-long-ea
   itself — use 1M TON until then) and AFK in the Gym.
 - **Rogue** (Tier 7 gang) is at **Fire and Ice**, a camp at the edge of the sandbank;
   recommended TP **21.5Qi**, Soul Attack from **100Qi PP**; 4 per group; 1,000 Shards per drop. [S17]
-- Only **472 players** had the Tier-30 badge on 9 Dec 2026 (131 of them earned it in the
+- Only **473 players** had the Tier-30 badge on 9 Dec 2026 at 04:49 UTC (131 of them earned it in the
   previous 24 hours; Roblox shows a 0.001 % win rate). [S04]
 
 **Open-ended goals after Tier 30**

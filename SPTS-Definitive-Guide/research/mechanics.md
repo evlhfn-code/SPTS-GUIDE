@@ -86,6 +86,10 @@ rate tied to 10×) is not independently confirmed → treat as **R**.
   applies VIP **only** to daily and weekly quests and keeps the base rate at 500/min. Guide
   position: VIP certainly doubles quest rewards and purchased tokens; whether it doubles the
   500/min drip is **not confirmed**.
+  Further conflict (2026-12-09 community audit): spts.run (7 Dec) says 500/min "doubled by VIP";
+  superpowertrainingsimulator.com marks "500 tokens every minute … VIP does not change it" as
+  *checked in game*. Official product names ("Buy 24,000 Tokens (x2 for VIP)") prove only the
+  purchase doubling [S08]. Test: see unresolved-questions.md A1.
 
 ### Derived token arithmetic (D)
 

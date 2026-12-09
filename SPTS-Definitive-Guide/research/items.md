@@ -127,7 +127,7 @@ pants/shoes/waist.
 ## 7. Training equipment
 Leg Weights (9), Dumbbells Weight I–VII, Chains I–IV — see training.md.
 
-## 8. Robux shop (Menu → Special) [S18 C unless noted]
+## 8. Robux shop (Menu → Special) [S18 C; product names/prices T1 via S08]
 
 | Token pack | Tokens | With VIP |
 |---|---|---|
@@ -140,7 +140,15 @@ Leg Weights (9), Dumbbells Weight I–VII, Chains I–IV — see training.md.
 
 Tokens can be gifted at the same prices. Derived tokens per Robux: 240, 330, 390, 450, 525, 720 (D).
 
-VIP: 1 week 400 R$ · 1 month 800 R$ · 3 months 1,500 R$ — double tokens from rewards and
+**Official confirmation (T1, S08 — Roblox developer-products API, read 2026-12-09):** the six
+packs exist as developer products "Buy 24,000 Tokens (x2 for VIP)" … "Buy 3,600,000 Tokens (x2
+for VIP)" (created 2026-11-15) plus VIP-side twins "Buy 48,000 Tokens" … "Buy 7,200,000 Tokens",
+and "Gift …" versions of each. The prices match the wiki table exactly. The new packs are
+**120×** the 2018 packs (200 … 30,000 tokens), which are still on sale — presumably for Classic.
+The product names prove that **VIP doubles purchased tokens**; they say nothing about passive
+income (see mechanics.md, A1).
+
+VIP (T1 prices via S08): 1 week 400 R$ · 1 month 800 R$ · 3 months 1,500 R$ — double tokens from rewards and
 purchases, VIP cape, VIP name & chat tag. Launch gift: 1 day VIP in Classic for playing the new
 game in its first 14 days. [S18, S10]
 
@@ -165,7 +173,26 @@ Game passes (Roblox API, 2026-12-09) [T1]:
   same 3). Patch 1.14 mentions an "Aura Selector pass" — no such game pass exists on the
   experience → probably the free in-menu aura selector; **U**.
 - In-game Game Pass shop and gifting since 1.21; Premium users may see lower prices.
-- **Starter Packs** added 1.18 — "each pack can only be received once". Contents/prices **U**.
+- **Starter Packs** added 1.18 — "each pack can only be received once" (T1-mirror). Official
+  products (T1, S08, created 2026-12-01): **Starter Pack 1 (+24K Tokens) — 9 R$**, **Starter
+  Pack 2 (+4 Days VIP) — 19 R$**, **Starter Pack 3 (+1 Week VIP and +48K Tokens) — 49 R$**.
+  Value check (D): Pack 1 gives the 100 R$ pack's 24K tokens for 9 R$ (≈ 2,667 tokens/R$ vs 240).
+  Whether all three can be bought by everyone, or only new accounts, is **U**.
+- **Gift a pass** (T1, S08, created 2026-12-06): Gift X2 Shard Drop Pass 1,599 R$, Gift X2 Armor
+  Drop Chance Pass 799 R$, Gift Half Skill Cooldown Pass 799 R$ ("A gift for another player in
+  your server: they get X2 Shard Drop … for good").
+- **"Exclusive Item Tier 1–5"** developer products (T1, S08, created 2026-11-05): **399 / 799 /
+  1,499 / 2,999 / 4,999 R$**. The product text does not say what they sell. They very likely
+  back the Exclusive Shop's Robux prices. *Observation (D):* the wiki's community-reported shop
+  prices — Undead armor 320 R$, Frost Wraith/Infernal armor 640 R$, Hellfire 1,200 R$, Mythic
+  presence 2,400 R$ — are each **≈ 80 % of Tiers 1–4** (399×0.8 = 319.2, 799×0.8 = 639.2,
+  1,499×0.8 = 1,199.2, 2,999×0.8 = 2,399.2). That pattern fits a 20 % discount (the wiki notes
+  Premium players "may see a lower price") at the time of reporting. The mapping and the reason
+  are **U**; the guide quotes both numbers.
+- **"Demon Pact Contract"** developer product created 2026-12-08, **not for sale**, no
+  description (T1). Purpose unknown — the guide does not speculate.
+- Six **"(Classic)" VIP subscription** products (buy/gift, 400/800/1,500 R$) were created on
+  launch day, 2026-11-25 (T1) — Classic VIP is sold separately.
 - Save is written right after every purchase (1.18). Missing purchase → report in Discord with
   username and time; devs can refund tokens (1.18 tool).
 

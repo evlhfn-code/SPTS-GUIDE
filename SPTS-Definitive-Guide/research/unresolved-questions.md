@@ -10,16 +10,18 @@ Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for histor
 
 | # | Question | Status | What we have | How to test |
 |---|---|---|---|---|
-| A1 | Does **VIP** double the passive 500 tokens/min? | 🔴 | Wiki Tokens/Robux pages: "double tokens from all rewards"; wiki calculator applies VIP only to daily/weekly quests | With VIP, stand outside the Safe Zone with no quests completing for 10 min; note token delta (expect 5,000 or 10,000) |
+| A1 | Does **VIP** double the passive 500 tokens/min? | 🔴 | Wiki Tokens/Robux pages: "double tokens from all rewards"; wiki calculator applies VIP only to daily/weekly quests; spts.run says "doubled by VIP"; superpowertrainingsimulator.com says "VIP does not change it" (marked checked in game); official product names prove only that purchases double [S08] | With VIP, stand outside the Safe Zone with no quests completing for 10 min; note token delta (expect 5,000 or 10,000) |
 | A2 | Token-multiplier prices after x1,099,511,627,776 | 🟡 | Pattern 1-2-5 suggests 1Qa, 2Qa, 5Qa… | Read the next price in the menu at that level |
-| A3 | **Starter Pack** contents and prices (added 1.18) | 🔴 | "Each pack can only be received once" | Screenshot Menu → Special |
-| A4 | Prices of shop-only presence auras **Singularity** and **Frost Wraith** | 🔴 | — | Visit the Exclusive Shop |
+| A3 | **Starter Pack** contents and prices (added 1.18) | 🟡 | **Resolved by T1 product data [S08]:** Pack 1 +24K Tokens 9 R$; Pack 2 +4 Days VIP 19 R$; Pack 3 +1 Week VIP and +48K Tokens 49 R$. Still open: who can buy them (new players only?) | Check Menu → Special on an old and a new account |
+| A4 | Prices of shop-only presence auras **Singularity** and **Frost Wraith** | 🔴 | Wiki: "Coming soon". Developer products "Exclusive Item Tier 1–5" (399/799/1,499/2,999/4,999 R$) exist [S08]; the wiki's reported Robux prices are each ≈ 80 % of Tiers 1–4 | Visit the Exclusive Shop with and without Roblox Premium; note both prices |
 | A5 | Wing tier odds (T1–T4) when rolling a pack | 🔴 | Tiers exist; odds unknown | Record ≥100 rolls of one pack, tally tiers |
 | A6 | Wing damage at Tier 2 and Tier 3 | 🔴 | T1/T4 known; Collection page shows all tiers since 1.04 | Read the Collection page |
 | A7 | Beginner Wings damage bonus | 🔴 | Reward of T17 | Inventory/Collection tooltip |
 | A8 | "Aura Selector pass" named in patch 1.14 | 🔴 | No such Roblox game pass exists (API lists 3 passes) | Check Menu → Special and the aura menu |
 | A9 | Overlord (T10) armor set name & Shard drop (50,000?) | 🟡 | Hunt Index shows "Unknown" | Defeat Overlords; read Hunt Index |
 | A10 | Whether gang-kill Shards scale with anything besides tier/pass | 🔴 | — | Compare drops with/without VIP, squads |
+| A11 | What the unreleased developer product **"Demon Pact Contract"** (created 2026-12-08, not for sale) will be | 🔴 | Name only [S08] | Watch patch notes after 1.23 |
+| A12 | Why community-reported Exclusive Shop Robux prices are 80 % of the official "Exclusive Item Tier" prices | 🔴 | Ratio 0.80 at all four price points (D) | Compare prices on a Premium and a non-Premium account |
 
 ## B. Training
 
@@ -56,6 +58,7 @@ Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for histor
 | D2 | What "NPC Island" is | 🔴 | Patch 1.16/1.18 mentions | Visit and screenshot |
 | D3 | Exact map coordinates / a reliable full map | 🔴 | Only relative descriptions | Community map project |
 | D4 | Whether the "space" area contains anything beyond the God Stars | 🔴 | "clouds and space" mention | Fly up past the Red God Star |
+| D5 | Why busy public servers stop at ~20 of 30 players | 🟡 | Observed in 800 servers (max 24) [S09]; matchmaking reserve for friends is an inference | Join via a friend into a 20-player server and see if it goes above 20 |
 
 ## E. Systems
 
@@ -68,7 +71,7 @@ Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for histor
 | E5 | Launch post "31 quests" vs 60 quests in 30 tiers | 🔴 | — | Count Sath's dialogue steps |
 | E6 | Content of the T16 "Collection Reward" | 🔴 | — | Check Collection after T16 |
 | E7 | Squad rules carried from Classic V1.80 (Leader succession) | 🟡 | Not re-tested in new game | Test with a squad |
-| E8 | Official Discord invite / announcement texts | 🔴 | Patch notes mirrored by fan wiki | Join the Discord linked on the Roblox page (social links need login) |
+| E8 | Official Discord invite / announcement texts | 🟡 | **Invite found:** `discord.gg/spts` (server "SPTS", ~43K members) [S40]. Channels (patch notes, bug reports) need membership and were **not read** | Join the server and read #announcements / patch-note channels |
 
 ## F. Resolved conflicts (kept for transparency)
 
@@ -79,3 +82,16 @@ Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for histor
 | F3 | "Places" page: Zen Temple has 4 PP spots; Exclusive Shop sells wings | 🟢 Stale; specific pages list 10 PP spots and "no wings in the shop" |
 | F4 | Weekly quests "eleven… 432.5K" subtitle vs table of 8 (425K) | 🟢 1.21 removed three 2.5K quests; 8 quests / 425K is current |
 | F5 | Aura history "V1.82 community poll" | 🟢 Classic version history; excluded |
+| F6 | spts.run (7 Dec): "no Discord invite for the main game" | 🟢 Wrong: `discord.gg/spts` is the official server (Discord invite API) [S40] |
+| F7 | Blogs/NamuWiki: "SPTS abandoned", "SPTS 2 coming", place 2202352383 = "SPTS Classic" | 🟢 Outdated: true before the 25 Nov 2026 relaunch only |
+| F8 | Events API lists a Halloween event (Grim Reaper, Ghost Rider) for the experience | 🟢 Pre-rework Classic content (24 Oct–15 Nov 2026); "active" flag is stale |
+
+## G. Research access gaps (not game questions)
+
+| # | Gap | Why | What would close it |
+|---|---|---|---|
+| G1 | **Reddit** | Blocked from the research network (HTTP 403); not indexed by the search tool | Search r/roblox for "SPTS" from 2026-11-20 with normal access |
+| G2 | **Discord channels** | Membership/login required | Read announcements, patch notes, bug-report FAQ |
+| G3 | Roblox group forums & social links | Roblox login required | Logged-in check |
+| G4 | X/Twitter @sathopian after 2018 | Login required for the timeline | Logged-in check |
+| G5 | In-game verification | The author had no Roblox client access | Run the tests in this file |

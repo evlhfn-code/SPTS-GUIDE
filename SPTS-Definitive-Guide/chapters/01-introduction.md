@@ -38,7 +38,7 @@ monster NPCs — as a hero or a villain. [S01]
 | First released | 10 August 2018 [S01] |
 | Relaunched ("the new SPTS") | **25 November 2026** — "rebuilt from the ground up. Same game, a lot more to do." [S10] |
 | Roblox genre | Fighting · Simulation › Incremental Simulator [S01] |
-| Server size | 30 players [S01] |
+| Server size | 30 players; busy public servers fill to about 20 [S01, S09] |
 | Price | Free (optional Robux purchases) [S01, S05] |
 | Private servers | Not available in the new game [S01, S19] |
 | Visits / players (9 Dec 2026) | 262.9 million visits · ~17,000 concurrent players · 74 % like ratio [S01, S07] |
@@ -107,7 +107,7 @@ SPTS has no final boss or credits. Players set their own goals; the game rewards
 
 | Goal | What it gives |
 |---|---|
-| Finish **Sath's 60 main quests** (30 tiers) | Every skill, Fly, weights, chains, dumbbells, ~6.06M Tokens, and the badge **"Completed All Sath's Quests"** (472 players had it on 9 Dec 2026) [S15, S04] |
+| Finish **Sath's 60 main quests** (30 tiers) | Every skill, Fly, weights, chains, dumbbells, ~6.06M Tokens, and the badge **"Completed All Sath's Quests"** (473 players had it on 9 Dec 2026) [S15, S04] |
 | Reach the top **training areas** | Red God Star (10T FS), Red Acid Pool (10T BT), Crescent Moon (15Oc PP) [S12] |
 | Climb the **22 ranks** (F → ΩΩΩΩ) | Cosmetic emblem; needs Total Power *and* alive time [S16] |
 | Earn a **reputation title** | 22 hero and 22 villain titles [S16] |
