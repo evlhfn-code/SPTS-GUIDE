@@ -127,7 +127,9 @@ So a stat with **100× more work** should get about **9× more multiplier** (~3 
 
 **Rules of thumb (D):** keep **PP about one doubling ahead of FS and BT** in the endgame, and
 **MS/JF about seven doublings behind** FS. The common "keep everything even" approach is 81 %
-slower, because tokens spent on MS/JF save almost no time.
+slower, because tokens spent on MS/JF save almost no time. The wiki's own advice points the
+same way: buy "Psychic Power, then Body Toughness, then Fist Strength … from the hardest one to
+train to the easiest" [S13].
 
 ### 3.3 MS and JF: buy cheap doublings, then stop
 
@@ -436,7 +438,7 @@ toward several rank-ups is not confirmed (Ch11 §2).
 | Leg weights locked your speed at the minimum | Fixed 1.17 | Bug — patched | S10 |
 | Soul Attack stopped just before the kill | Fixed 1.21 (casts now last 12 s) | Bug — patched | S10 |
 | Zen spot edges paid only base gain | Fixed 1.08 | Bug — patched | S10 |
-| Singularity aura gives ×2.42 instead of ×2.5 | Open, unexplained | Possible bug (**R**) | S11 |
+| Singularity aura gives ×2.42 instead of ×2.5 | Open, unexplained | Possible bug (**R**) | S16 |
 | **Dumbbell in a BT pool trains FS and BT** | Listed as "unchanged" in 1.21 | **Intended** — not a bug | S10 |
 | **Air punching works everywhere** | Listed as "unchanged" in 1.21 | **Intended** | S10 |
 | **Death training** | Slowed on purpose in 1.16 | **Legitimate**, nerfed by design | S10 |
