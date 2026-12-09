@@ -118,12 +118,13 @@ together.
 
 - **Pull request:** put the update on its own branch and open a pull request; don't push straight
   to `main`.
-- **GitHub Pages:** the repository root has a `.nojekyll` file and an `index.html` that opens the
-  HTML edition, so Pages can serve the repository as it is. To switch it on: *Settings → Pages →
-  Build and deployment → Source: Deploy from a branch → Branch: `main`, folder `/ (root)` →
-  Save*. The guide is then at <https://evlhfn-code.github.io/SPTS-GUIDE/>, and every merge to
-  `main` updates it. The edition's links to files it does not contain (scripts, the licence, the
-  raw snapshot) point to GitHub; `--link-base relative` builds a copy for offline use instead.
+- **GitHub Pages:** switched on since 9 December 2026, so every merge to `main` republishes the
+  guide at <https://evlhfn-code.github.io/SPTS-GUIDE/>. The repository root has a `.nojekyll`
+  file and an `index.html` that opens the HTML edition, so Pages serves the repository as it is.
+  If Pages is ever switched off, these settings switch it back on: *Settings → Pages → Build and
+  deployment → Source: Deploy from a branch → Branch: `main`, folder `/ (root)` → Save*. The
+  edition's links to files it does not contain (scripts, the licence, the raw snapshot) point to
+  GitHub; `--link-base relative` builds a copy for offline use instead.
 
 ## Weekly check
 
