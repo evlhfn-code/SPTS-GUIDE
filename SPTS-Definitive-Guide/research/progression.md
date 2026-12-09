@@ -34,7 +34,8 @@ for every rank; alive time paused in the Safe Zone; ranks above X were reset to 
 | ΩΩΩΩ | 1No | 5 days | R |
 
 - Patch notes call the 2 d 6 h rank "X - Class"; in game it is the rank after X (X+). [S16]
-- Rank Y+ emblem shine (1.22); always on since 1.23. New pictures for ranks 17 & 22 (1.18).
+- Rank Y+ emblem shine (1.22); always on since 1.23; since 1.24 also shown in Menu > Info (on the
+  emblem and through the rank's name). New pictures for ranks 17 & 22 (1.18).
 - Alive time survives leaving/switching servers; resets on death. Whether the timer keeps
   running past a rank-up (so 5 days unbroken reaches ΩΩΩΩ) is **U**.
 - Wiki tip about "empty private server" is invalid (no private servers) → excluded.
@@ -53,6 +54,19 @@ for every rank; alive time paused in the Safe Zone; ranks above X were reset to 
   … −100,000 Harbinger of Doom); Innocent at 0. Full list → tables/requirements.md.
 - **Caution:** the title list is "Community info" adapted from the Classic Fandom page; not yet
   independently confirmed for the new game.
+- **Defeat Log and revenge (1.24, T1-mirror; prices C):** Menu > Defeat Log lists who defeated you
+  (up to 100; an entry leaves after 30 days without a new defeat). A defeat gives a free revenge
+  on that player for 24 h (up to 3 on one player); a revenge never costs reputation and the win
+  pays reputation for their rank, on your own side. They are told and can defend without penalty.
+  Bought revenges: 5,000 / 20,000 / 80,000 / 320,000 Tokens (×4 on the same player; resets when
+  they defeat you again or after 7 days without buying; a bought one stays until used). Warp: each
+  revenge allows one jump to that player's server; you still have to find them, they are told you
+  came, and a failed warp costs nothing. SHOW TAG puts a REVENGE tag above that player in your
+  server; small tags also mark SQUAD REVENGE and BLACK LIST targets; only you see them. Black
+  List: up to 100 players, never drop off, alert when one is in your server. Squad alert: a
+  squadmate defeated by an outsider lets the squad in that server take revenge. The warp and tag
+  rules are the wiki's revision of 21:53 CET (20:53 UTC) on 9 Dec; the first text said "warp to
+  that player once, while they are in your server". [S10, S16]
 
 ## 3. Squads [S16]
 
@@ -65,17 +79,22 @@ for every rank; alive time paused in the Safe Zone; ranks above X were reset to 
 | Invite | same server only | C |
 | Kick / promote / demote | from any server | C |
 | Activity log delay | up to 10 min (usually ~1) | C |
-| Friendly fire | Settings → Prevent Damage to Squad Members | C |
+| Friendly fire | Settings → Prevent Damage to Squad Members; Prevent Damage to Ally Squads (1.24, off by default) | C / T1-mirror |
+| Allies & Enemies (1.24) | Menu > Squad > Allies & Enemies; Leader, Vices and Officers manage, all read. Allies up to 3 (ask by name, starts on accept, either side ends); Enemies up to 5 (not asked). REQUESTS: ON / OFF blocks alliance requests. ALLY/ENEMY tags and an enemy-in-server chat line, seen by your squad only | C / T1-mirror |
 | Leader leaves | sole member → squad deleted; else highest rank takes over (random between two Vices) | U (from Classic V1.80 log) |
 
 **Squad Points (1.22):** 1 per minute alive outside Safe Zone (max 240/day), 15 per daily
-quest, 60 per weekly quest; max 400/day/member; reset Saturday 11:00 UTC. To wear a place you
-need 300+ own points and 48 h+ membership before reset.
+quest, 60 per weekly quest; max 400/day/member; reset Saturday 11:00 UTC. To wear last week's
+Most Active place you need 300+ own points for that squad (the 48 h membership rule was dropped
+in 1.24).
 
 **Top Squads (1.23):** Most Active (weekly points) and Strongest (sum of the squad's 10
 strongest members). Top 100 of each board wear their place on the squad line (#1–3 shine,
-#4–10 coloured, #11–100 plain); Strongest place worn after 48 h in squad; first Most-Active top-100
-worn after the 12 Dec 2026 reset. Settings can hide your own squad's places.
+#4–10 coloured, #11–100 plain); Strongest place worn right after joining (1.24; was after 48 h in
+the squad); first Most-Active top-100 worn after the 12 Dec 2026 reset. Settings can hide your own
+squad's places. Since 1.24 the Top Squads page lists the top 100 of both boards (was 20; lower rows
+fill in during a server's first minutes), and the member list shows each member's points this week
+and Total Power.
 
 Derived (D): max Squad Points per member per week = 7 × 400 = 2,800; a full 100-member squad
 caps at 280,000/week. Reaching 300 points needs e.g. 240 alive-minutes + 4 dailies.

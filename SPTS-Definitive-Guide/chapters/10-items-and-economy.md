@@ -37,6 +37,7 @@ flowchart LR
   Q["Main / daily / weekly quests"] --> T
   R["Robux: token packs, Starter Packs"] --> T
   T --> M["Token multipliers<br/>(per stat, ×2 each)"]
+  T --> RV["Bought revenges (1.24)"]
   G["Gang kills (90 % Shards)"] --> S((Shards))
   Q15["Main Quest Tier 15: 150 Shards"] --> S
   S --> MM["Mystery Merchant packs<br/>→ Wings, Presence auras"]
@@ -51,7 +52,7 @@ flowchart LR
 
 | Currency | Earned from | Spent on | Tradeable | Conf. |
 |---|---|---|---|---|
-| **Tokens** | 500/min outside the Safe Zone; quests; Robux | **Token multipliers** | Gift (Robux only) | C / T1 |
+| **Tokens** | 500/min outside the Safe Zone; quests; Robux | **Token multipliers**; bought revenges (1.24) | Gift (Robux only) | C / T1 |
 | **Shards** | Gang drops (90 %); Main Quest Tier 15 (150); ground Shards | Mystery Merchant packs; Exclusive Shop | No | C |
 | **Robux** | Real money | Tokens, VIP, Starter Packs, game passes, shop items | — | T1 |
 | Squad Points | Alive time, dailies, weeklies | Squad ranking only (not spendable) | No | T1-mirror |
@@ -107,6 +108,23 @@ so each doubling costs about 2.2× the last. Passive income alone reaches about 
 stat after ~2.6 days of play; beyond that, quest tokens and Robux matter more. Allocation
 strategy is in [Chapter 12](12-advanced-strategies.md).
 
+### 2.3 Bought revenges (1.24)
+
+Since 1.24 Tokens also buy revenges. A player who defeats you gives you a free revenge on them for
+24 hours, up to 3 on one player; with none left you can buy one. [S10, S16]
+
+| Revenge bought on the same player | Tokens | At 500/min (D) | Conf. |
+|---|---|---|---|
+| 1st | 5,000 | 10 min | C |
+| 2nd | 20,000 | 40 min | C |
+| 3rd | 80,000 | 2 h 40 min | C |
+| 4th | 320,000 | 10 h 40 min | C |
+
+Each costs 4× the one before. The price starts over when that player defeats you again, or after
+7 days without buying one on them, and a bought revenge stays until you use it (T1-mirror). The
+first four together cost 425,000 Tokens, about 14 hours of passive income (D). A revenge gives no
+stats. What it does: [Chapter 8 §10.1](08-combat-and-pvp.md#101-defeat-log-and-revenge-124).
+
 ---
 
 ## 3. Shards
@@ -130,14 +148,14 @@ Menu → **Special** (buttons: Token, VIP, Game Passes). Game passes can be boug
 
 ### 4.1 Token packs (T1 — Roblox developer-products API)
 
-| Price | Tokens | With VIP | Tokens per R$ (D) | = minutes of passive income (D) |
+| Price | Tokens | With VIP | Tokens per R\$ (D) | = minutes of passive income (D) |
 |---|---|---|---|---|
-| 100 R$ | 24,000 | 48,000 | 240 | 48 |
-| 400 R$ | 132,000 | 264,000 | 330 | 264 |
-| 800 R$ | 312,000 | 624,000 | 390 | 624 |
-| 1,600 R$ | 720,000 | 1,440,000 | 450 | 1,440 (= 24 h) |
-| 3,200 R$ | 1,680,000 | 3,360,000 | 525 | 3,360 |
-| 5,000 R$ | 3,600,000 | 7,200,000 | 720 | 7,200 (= 5 days) |
+| 100 R\$ | 24,000 | 48,000 | 240 | 48 |
+| 400 R\$ | 132,000 | 264,000 | 330 | 264 |
+| 800 R\$ | 312,000 | 624,000 | 390 | 624 |
+| 1,600 R\$ | 720,000 | 1,440,000 | 450 | 1,440 (= 24 h) |
+| 3,200 R\$ | 1,680,000 | 3,360,000 | 525 | 3,360 |
+| 5,000 R\$ | 3,600,000 | 7,200,000 | 720 | 7,200 (= 5 days) |
 
 Each pack has a **"Gift …"** twin at the same price. The new packs are **120×** the 2018 packs,
 which are still sold (for Classic). [S08, S18]
@@ -146,9 +164,9 @@ which are still sold (for Classic). [S08, S18]
 
 | Length | Price |
 |---|---|
-| 1 week | 400 R$ |
-| 1 month | 800 R$ |
-| 3 months | 1,500 R$ |
+| 1 week | 400 R\$ |
+| 1 month | 800 R\$ |
+| 3 months | 1,500 R\$ |
 
 **VIP gives:** double tokens from **quest rewards** and **token purchases**; a VIP cape; a VIP
 name and chat tag. [S18] Separate **"(Classic)"** VIP products exist for SPTS Classic (created on
@@ -159,23 +177,23 @@ launch day). Launch gift: 1 day of VIP in Classic for playing the new game in it
 
 | Pack | Contents (official product name) | Price | Conf. |
 |---|---|---|---|
-| Starter Pack 1 | +24K Tokens | **9 R$** | T1 |
-| Starter Pack 2 | +4 Days VIP | **19 R$** | T1 |
-| Starter Pack 3 | +1 Week VIP and +48K Tokens | **49 R$** | T1 |
+| Starter Pack 1 | +24K Tokens | **9 R\$** | T1 |
+| Starter Pack 2 | +4 Days VIP | **19 R\$** | T1 |
+| Starter Pack 3 | +1 Week VIP and +48K Tokens | **49 R\$** | T1 |
 
 Each pack can be received **only once** (T1-mirror). They unlock **in order**: the shop window
 reads "Step 2 of 3" and "Unlocks after Pack 2", and shows Pack 3's 48K as "24,000 Tokens x2 from
 VIP" (C, legible in a v1.18 recording [S30 #23]; a second site said the same [S20]). Pack 2's card
-lists the VIP perks: VIP Tag & Cape, x2 token buys, x2 quest rewards. All three: **77 R$
+lists the VIP perks: VIP Tag & Cape, x2 token buys, x2 quest rewards. All three: **77 R\$
 for 72K tokens and 11 days of VIP** (D). [S08, S10, S20]
 
 ### 4.4 Game passes (T1 — Roblox game-pass API)
 
 | Pass | Price | Official description (excerpt) | Effect |
 |---|---|---|---|
-| **X2 Shard Drop** | 1,599 R$ | "Get double the Shards from every NPC you defeat!" | Every Shard drop ×2 |
-| **X2 Armor Drop Chance** | 799 R$ | "Double your chance of armor drops from every monster you defeat!" | Armor 10 % → 20 % (Shards 90 % → **80 %**) |
-| **Half Skill Cooldown** | 799 R$ | "launch your skills 2X Faster … IT MAKES YOU ATTACK FASTER NOT MAKE YOU TRAIN FASTER" | Punch 1 s → 0.5 s |
+| **X2 Shard Drop** | 1,599 R\$ | "Get double the Shards from every NPC you defeat!" | Every Shard drop ×2 |
+| **X2 Armor Drop Chance** | 799 R\$ | "Double your chance of armor drops from every monster you defeat!" | Armor 10 % → 20 % (Shards 90 % → **80 %**) |
+| **Half Skill Cooldown** | 799 R\$ | "launch your skills 2X Faster … IT MAKES YOU ATTACK FASTER NOT MAKE YOU TRAIN FASTER" | Punch 1 s → 0.5 s |
 
 - Exactly **three** passes exist (an "Aura Selector pass" named in patch 1.14 is not a Roblox
   game pass — **U**). [S05]
@@ -188,7 +206,7 @@ for 72K tokens and 11 days of VIP** (D). [S08, S10, S20]
 
 | Product | Price | What it is |
 |---|---|---|
-| Exclusive Item Tier 1–5 | 399 / 799 / 1,499 / 2,999 / 4,999 R$ | Very likely the Exclusive Shop's Robux prices (not stated) — see §8.2 |
+| Exclusive Item Tier 1–5 | 399 / 799 / 1,499 / 2,999 / 4,999 R\$ | Very likely the Exclusive Shop's Robux prices (not stated) — see §8.2 |
 | "Demon Pact Contract" | not for sale | Created 2026-12-08, no description. **Purpose unknown** — not speculated on here |
 
 ---
@@ -305,10 +323,10 @@ by a second site. [S16, S20]
 | Aura | Rarity | Bonus | Price (R) |
 |---|---|---|---|
 | Singularity | Mythic | +150 % FS, BT, PP | "Coming soon" |
-| Storm King | Mythic | **+250 % FS** | 5M Shards or 2,400 R$ |
-| Magic | Mythic | **+250 % PP** | 5M Shards or 2,400 R$ |
-| Angel Light | Mythic | **+250 % BT** | 5M Shards or 2,400 R$ |
-| Hellfire | Legendary | +50 % FS, BT, PP | 400K Shards or 1,200 R$ |
+| Storm King | Mythic | **+250 % FS** | 5M Shards or 2,400 R\$ |
+| Magic | Mythic | **+250 % PP** | 5M Shards or 2,400 R\$ |
+| Angel Light | Mythic | **+250 % BT** | 5M Shards or 2,400 R\$ |
+| Hellfire | Legendary | +50 % FS, BT, PP | 400K Shards or 1,200 R\$ |
 | Frost Wraith | Legendary | +50 % **BT, MS and JF** — the only aura reported to boost MS/JF (R; the wiki also says every aura boosts FS/BT/PP only, open question A13) | "Coming soon" |
 
 ### 7.3 From a quest
@@ -337,30 +355,39 @@ set, with Hunt Index set bonuses. Full tables and drop maths: [Chapter 9 §5](09
 
 | Piece | Set | Slot | Rarity | HP | Price (R) |
 |---|---|---|---|---|---|
-| Undead Lanterns | Undead | Glove | Epic | +30 % | 15K Shards or 320 R$ |
-| Undead Charms | Undead | Leg | Epic | +35 % | 18K Shards or 320 R$ |
-| Undead Pauldrons | Undead | Shoulder | Epic | +45 % | 20K Shards or 320 R$ |
-| Undead Helm | Undead | Helmet | Epic | +65 % | 35K Shards or 320 R$ |
-| Frost Wraith Shields | Frost Wraith | Glove | Legendary | +45 % | 45K Shards or 640 R$ |
-| Frost Wraith Charms | Frost Wraith | Leg | Legendary | +55 % | 50K Shards or 640 R$ |
-| Frost Wraith Crown | Frost Wraith | Helmet | Legendary | +100 % | 65K Shards or 640 R$ |
-| Infernal Rings | Infernal | Glove | Legendary | +45 % | 50K Shards or 640 R$ |
-| Infernal Magma | Infernal | Leg | Legendary | +55 % | 55K Shards or 640 R$ |
-| Infernal Pauldrons | Infernal | Shoulder | Legendary | +70 % | 60K Shards or 640 R$ |
-| Infernal Core | Infernal | Chest | Legendary | +90 % | 75K Shards or 640 R$ |
-| Infernal Helm | Infernal | Helmet | Legendary | +100 % | 85K Shards or 640 R$ |
+| Undead Lanterns | Undead | Glove | Epic | +30 % | 15K Shards or 320 R\$ |
+| Undead Charms | Undead | Leg | Epic | +35 % | 18K Shards or 320 R\$ |
+| Undead Pauldrons | Undead | Shoulder | Epic | +45 % | 20K Shards or 320 R\$ |
+| Undead Helm | Undead | Helmet | Epic | +65 % | 35K Shards or 320 R\$ |
+| Frost Wraith Shields | Frost Wraith | Glove | Legendary | +45 % | 45K Shards or 640 R\$ |
+| Frost Wraith Charms | Frost Wraith | Leg | Legendary | +55 % | 50K Shards or 640 R\$ |
+| Frost Wraith Crown | Frost Wraith | Helmet | Legendary | +100 % | 65K Shards or 640 R\$ |
+| Infernal Rings | Infernal | Glove | Legendary | +45 % | 50K Shards or 640 R\$ |
+| Infernal Magma | Infernal | Leg | Legendary | +55 % | 55K Shards or 640 R\$ |
+| Infernal Pauldrons | Infernal | Shoulder | Legendary | +70 % | 60K Shards or 640 R\$ |
+| Infernal Core | Infernal | Chest | Legendary | +90 % | 75K Shards or 640 R\$ |
+| Infernal Helm | Infernal | Helmet | Legendary | +100 % | 85K Shards or 640 R\$ |
 
 Full Infernal set: **+360 % HP for 325K Shards** (D). [S16]
 
 > [!NOTE]
 > **Two price sets.** Roblox lists developer products "Exclusive Item Tier 1–5" at **399 / 799 /
-> 1,499 / 2,999 / 4,999 R$** (T1). The community prices above (320, 640, 1,200, 2,400 R$) are each
+> 1,499 / 2,999 / 4,999 R\$** (T1). The community prices above (320, 640, 1,200, 2,400 R\$) are each
 > almost exactly **80 %** of Tiers 1–4 (399 × 0.8 = 319.2, 799 × 0.8 = 639.2, 1,499 × 0.8 = 1,199.2,
 > 2,999 × 0.8 = 2,399.2). That pattern fits a 20 % discount when they were recorded (Premium or a
 > sale). Which price you see is **U** — check in game. [S08, S16]
 
 Armor visuals: each piece hides only the avatar items on its body part (helmet hides hats, not
 hair or face). *Hide Equipment* (Tier 16) hides gear. [S10]
+
+### 8.3 Skin slots (1.24)
+
+Every equipment slot in the Inventory has a skin slot next to it: keep the stats of one item and
+wear the look of another. Pick an item you own and press **Use as Skin**. A skin gives **no
+stats**, and it needs the same requirement as equipping the item. *Hide Equipment*, *Hide Wings*
+and *Hide Presence* hide the look whichever slot it comes from. On phones and tablets the
+Inventory has a layout of its own: a bigger item list, and a tap on an item opens it as a card
+with large buttons. [S10, S16]
 
 ---
 
@@ -412,15 +439,34 @@ Classic **stats do not carry over**; the trophy and title are the migration rewa
 | Size | Up to 100 | C |
 | Ranks | Leader (1), Vice (2), Officer (3), Recruiter (4), Member (unlimited). What each rank can do was checked in game; the limits come from the SPTS Classic V1.80 squad log | C (permissions) / U (limits) |
 | Invite | Same server only; kick/promote/demote from any server | C |
-| Friendly fire | Settings → Prevent Damage to Squad Members | C |
+| Friendly fire | Settings → Prevent Damage to Squad Members; since 1.24 also Prevent Damage to Ally Squads (off by default) | C / T1-mirror |
 | Leader leaves | Highest rank takes over (SPTS Classic V1.80 rules, not checked in the new game) | U |
 
 **Squad Points (1.22):** 1 per minute alive outside the Safe Zone (max 240/day), **15 per daily**,
-**60 per weekly**; max 400/day per member; reset **Saturday 11:00 UTC**. To wear a place you need
-300+ own points and 48 h+ membership. [S16, S10]
+**60 per weekly**; max 400/day per member; reset **Saturday 11:00 UTC**. To wear last week's Most
+Active place you need 300+ own points for that squad; the 48-hour wait was dropped in 1.24.
+[S16, S10]
 
 **Top Squads (1.23):** *Most Active* (weekly points) and *Strongest* (sum of the 10 strongest
-members). The top 100 of each board wear their place (#1–3 shine, #4–10 coloured). [S16, S10]
+members). The top 100 of each board wear their place (#1–3 shine, #4–10 coloured); since 1.24 you
+wear the Strongest place right after you join the squad. The Top Squads page lists the top 100 of
+both boards (20 before 1.24); the lower rows fill in during a server's first minutes. The member
+list shows each member's points this week and Total Power (1.24). [S16, S10]
+
+**Allies & Enemies (1.24):** Menu → Squad → Allies & Enemies. The leader, vice leaders and officers
+manage the lists; every member can read them. A **REQUESTS: ON / OFF** switch on that page stops
+other squads asking yours for an alliance. [S10, S16]
+
+| List | How many | How it works | Conf. |
+|---|---|---|---|
+| Allies | Up to 3 squads | Ask a squad by name; it starts when they accept, and either side can end it | C |
+| Enemies | Up to 5 squads | Your squad's own list; the other squad is not asked | C |
+
+Members of those squads near you get a small ALLY or ENEMY tag, and you get a chat line when you
+join a server with players from your enemy list; only your squad sees them (T1-mirror). With
+*Prevent Damage to Ally Squads* on (Settings, off by default) your attacks no longer hurt members
+of allied squads. When a squadmate is defeated by a player outside your squad, your squad in that
+server is told and can take revenge for them ([Chapter 8 §10.1](08-combat-and-pvp.md#101-defeat-log-and-revenge-124)).
 
 Derived (D): a member can add at most 7 × 400 = **2,800 points/week**; a full squad at most 280,000.
 
@@ -440,13 +486,13 @@ All **D** from the tables above; prices T1.
 
 | Purchase | What you get | Notes |
 |---|---|---|
-| Starter Pack 1 (9 R$) | 24K tokens = **2,667 tokens/R$** | 11× better than the 100 R$ pack |
-| Largest token pack (5,000 R$) | 3.6M tokens = 720 tokens/R$ = **5 days** of passive income | Buys x1 → x16,384 in one stat (1.9M) plus change |
-| VIP week (400 R$) | Doubles quest tokens: if you finish every daily and weekly, **+722,500 tokens/week ≈ 1,806 tokens/R$** | Only pays if you actually complete the quests; plus doubles purchases |
-| X2 Shard Drop (1,599 R$) | **2×** Shards forever | Best for Shard farming |
-| X2 Armor Drop Chance (799 R$) | Armor 2× (≈72 vs ≈144 kills per full set) | **Costs 11 % of your Shards** (90 % → 80 %) |
+| Starter Pack 1 (9 R\$) | 24K tokens = **2,667 tokens/R\$** | 11× better than the 100 R\$ pack |
+| Largest token pack (5,000 R\$) | 3.6M tokens = 720 tokens/R\$ = **5 days** of passive income | Buys x1 → x16,384 in one stat (1.9M) plus change |
+| VIP week (400 R\$) | Doubles quest tokens: if you finish every daily and weekly, **+722,500 tokens/week ≈ 1,806 tokens/R\$** | Only pays if you actually complete the quests; plus doubles purchases |
+| X2 Shard Drop (1,599 R\$) | **2×** Shards forever | Best for Shard farming |
+| X2 Armor Drop Chance (799 R\$) | Armor 2× (≈72 vs ≈144 kills per full set) | **Costs 11 % of your Shards** (90 % → 80 %) |
 | Both passes | Shards **≈1.78×**, armor 2× | 0.8 × 2 ÷ 0.9 ≈ 1.78: double Shards on 80 % of kills, against single Shards on 90 % without passes |
-| Half Skill Cooldown (799 R$) | 2× attack speed | **No training benefit** (official text) |
+| Half Skill Cooldown (799 R\$) | 2× attack speed | **No training benefit** (official text) |
 
 ---
 

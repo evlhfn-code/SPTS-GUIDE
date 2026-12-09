@@ -1,6 +1,7 @@
 Home 
  Game Updates
  Every Super Power Training Simulator update we know about, newest first: what was added, changed and fixed.
+ 1.24 Dec 2026 
  1.23 Dec 2026 
  1.22 Dec 2026 
  1.21 Dec 2026 
@@ -25,8 +26,45 @@ Home
  1.02 Nov 2026 
  1.01 Nov 2026 
  Launch Nov 2026 
+ 1.24 Defeat Log, revenge, squad allies and skin slots
+ Latest 9 December 2026 
+ See who defeated you and take your revenge, pick your squad's allies and enemies, bigger squad boards, and fixes.
+ Defeat Log (new)
+ Added: Menu > Defeat Log: the players who defeated you (up to 100), how often and when. An entry leaves after 30 days without a new defeat (see Defeat Log and revenge ).
+ Added: Revenge. A player who defeats you gives you a free revenge on them for 24 hours (up to 3 on one player). Hitting that player with a revenge never costs you reputation, and the win always pays you reputation for their rank, on your own side. They are told, and they can defend themselves without a penalty.
+ Added: no free revenge left? Buy one with Tokens: 5,000 for the first, and 4 times more each time you buy another on the same player. The price starts over when that player defeats you again, or after 7 days without buying one on them. A bought revenge stays until you use it.
+ Added: Black List. Save up to 100 players from your Defeat Log: they never drop off, and you are told when one of them is in your server.
+ Added: Squad alert. When a squadmate is defeated by a player outside your squad, your squad in that server is told and can take revenge for them.
+ Added: Warp. Each revenge lets you jump once to that player's server . Find them yourself; they are told you came. A failed warp costs nothing.
+ Added: SHOW TAG puts a REVENGE tag above that player in your server. Small tags also mark your SQUAD REVENGE and BLACK LIST targets. Only you see them.
+ Skin slots (new)
+ Added: every equipment slot in the Inventory now has a skin slot next to it. Keep the stats of one item and wear the look of another (see Skin slots ).
+ Added: pick an item you own and press Use as Skin . A skin gives no stats, and it needs the same requirement as equipping the item.
+ Changed: Hide Equipment / Wings / Presence hide the look, whichever slot it comes from.
+ Squad Allies & Enemies (new)
+ Added: Menu > Squad > Allies & Enemies. The leader, vice leaders and officers manage the lists; every member can read them (see Allies & Enemies ).
+ Added: Allies (up to 3): ask a squad by name, it starts when they accept, and either side can end it.
+ Added: Enemies (up to 5): your squad's own list. The other squad is not asked.
+ Added: REQUESTS: ON / OFF on that page. Turn it off and no squad can ask yours for an alliance.
+ Added: small ALLY / ENEMY tags above those squads' members near you, and a chat line when you join a server with players from your enemy list. Only your squad sees them.
+ Added: Settings: Prevent Damage to Ally Squads . Off by default. Turn it on and your attacks no longer hurt members of allied squads.
+ Top Squads
+ Added: the squad member list shows each member's points this week and Total Power.
+ Changed: the Top Squads page now lists the top 100 squads on both boards (it was 20). The lower rows fill in during a server's first minutes.
+ Changed: no more 48-hour wait. You wear your squad's Strongest place right after you join it, and last week's Most Active place only needs your own 300+ points for that squad.
+ Fixes and small things
+ Changed (phones and tablets): the menu is larger, and the Inventory has a layout of its own: a bigger item list, and a tap on an item opens it as a card with large buttons.
+ Added: tap a small rule text on the Top Squads, Defeat Log or Allies & Enemies page (or the ? next to it) to read it in large letters. Made for phones.
+ Changed: on phones and tablets the Defeat Log rows are larger and its messages show in a large box.
+ Added: from Y - Class up, the light of your rank emblem also shows in Menu > Info: on the emblem and through your rank's name (see Ranks ).
+ Fixed: players who join or rejoin a server no longer see invisible players for a moment.
+ Fixed: an invisible player's aura no longer stays visible for a few seconds after they vanish.
+ Changed: an invisible player with over 1,000 times your Psychic Power is now completely hidden from you. Closer in power, nothing changes (see Invisibility ).
+ Fixed: the quest and training guide arrows no longer disappear in first person.
+ Fixed: the menu's X is easier to hit on the Top Squads page. The Back button moved away from it.
+ Changed: a Body Lock Chain is now worn from the Body Toughness at which it trains: Chains I 25T, II 60Qa, III 150Qi, IV 400Sx. Before, it could be worn from half of that and trained nothing (see Chains ).
  1.23 Top Squads, hide other auras and fixes
- Latest 8 December 2026 
+ 8 December 2026 
  Two squad boards with places for the top 100, a switch to hide other players' auras, and a batch of fixes.
  Top Squads
  Added: a second squad board, Strongest : Menu > Squad > Top Squads. A squad's strength counts only its 10 strongest members (see Top Squads ).

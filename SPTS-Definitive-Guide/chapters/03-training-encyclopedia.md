@@ -284,7 +284,7 @@ even the Ice Bath beats the Red Acid Pool without one. [S12]
 
 | Area | Chain I | Chain II | Chain III | Chain IV |
 |---|---|---|---|---|
-| *Can equip at* | 25T (Tier 22) | 30Qa | 75Qi | 200Sx |
+| *Can equip at* (since 1.24) | 25T (Tier 22) | 60Qa | 150Qi | 400Sx |
 | Ice Bath | 25T | 60Qa | 150Qi | 399.9Sx |
 | Fire Bath | 66.25T | 159Qa | 397.5Qi | 1.059Sp |
 | Iceberg | 175.5T | 421.3Qa | 1.053Sx | 2.808Sp |
@@ -296,8 +296,11 @@ even the Ice Bath beats the Red Acid Pool without one. [S12]
 | **Chain multiplier** | ≈x300K (C) | x80M (P → R+) | x20B (C) | x5T (P → R+) |
 
 Rules (C): with a chain **each next area gives 2× the previous** (instead of up to 20×) and
-needs ≈2.65× more BT; Chains II–IV can be *worn* at half of their Ice Bath requirement but give
-nothing until you reach it; **no death-training with chains**.
+needs ≈2.65× more BT; **no death-training with chains**. Since **1.24** a chain can only be worn
+from the BT at which it trains, its Ice Bath requirement: Chain I 25T, II 60Qa, III 150Qi,
+IV 400Sx (T1-mirror, C). Before 1.24, Chains II–IV could be worn from half of that (30Qa, 75Qi,
+200Sx) but trained nothing until you reached it. For Chain IV the wiki gives 400Sx to wear it and
+399.9Sx for the Ice Bath; both are kept as given. [S10, S12]
 
 Verification (C): x65,536 multiplier × Iceberg x20 × Chain III x20B × (1 + 10.19 bonus) =
 **293.3Qa per gain**, matching the game.
@@ -318,8 +321,11 @@ only about **24,000×** the Hell Fire Pit alone (160 × 300K = 48M against x2,00
 areas use the ladder above or the wiki's SPTS Calculator. [S12]
 
 Worked example (D): Chain I in the Fire Bath at token x8,192 → 10 × 8,192 × 300,000 =
-**24.58B per gain** before bonus. Chain II is called the **"Body Lock Chain"** in game (R, single
-source); P → R+ for Chains II and IV means a second site reports checking them in game. [S20]
+**24.58B per gain** before bonus. P → R+ for Chains II and IV means a second site reports
+checking them in game. [S20]
+
+**"Body Lock Chain":** a second site reported this in-game name for Chain II (R) [S20]; the 1.24
+patch notes use it for all four chains (T1-mirror) [S10].
 
 ---
 

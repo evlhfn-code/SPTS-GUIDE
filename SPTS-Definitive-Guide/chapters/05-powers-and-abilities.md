@@ -72,7 +72,7 @@ information (R, unverified — open question [B13](../research/unresolved-questi
 | Left stick (flying) | Steer |
 | D-pad up/down (flying) | Up / down |
 
-- **Half Skill Cooldown** game pass (799 R$): "launch your skills 2X Faster … 0.5 second between
+- **Half Skill Cooldown** game pass (799 R\$): "launch your skills 2X Faster … 0.5 second between
   each punch instead of 1 second … IT MAKES YOU ATTACK FASTER NOT MAKE YOU TRAIN FASTER." [S05]
 
 ---
@@ -107,8 +107,8 @@ information (R, unverified — open question [B13](../research/unresolved-questi
 |---|---|
 | Description | Makes you invisible to players with **less Psychic Power** than you. [S14] |
 | Unlock | **Tier 3** (100 PP). Key **T**. |
-| Effects | Hidden body, equipment (weights, chains, dumbbells, armor, wings, hair — fixes 1.10/1.17/1.20/1.21); silent footsteps (1.19); monsters ignore you if your PP is much higher (1.19). |
-| Limitations | Players with more PP see you. Attacking or raising the Bloxy Trophy ends it (1.01). |
+| Effects | Hidden body, equipment (weights, chains, dumbbells, armor, wings, hair — fixes 1.10/1.17/1.20/1.21); silent footsteps (1.19); monsters ignore you if your PP is much higher (1.19). Since 1.24 you are **completely hidden** from players with under 1/1,000 of your PP; closer in power, nothing changes. [S10] |
+| Limitations | Players with more PP see you. Attacking or raising the Bloxy Trophy ends it (1.01). Before 1.24, players joining the server saw you for a moment and your aura stayed visible for a few seconds after you vanished; 1.24 fixed both. |
 | Advantages | Escape gankers; train undisturbed; approach targets. |
 | PvP | Strong defensive tool vs lower-PP players. |
 | PvE | Lets you move past monsters when your PP is far higher. |
@@ -244,7 +244,7 @@ information (R, unverified — open question [B13](../research/unresolved-questi
 | Key rebinding | 5 | Change skill keys |
 | Leg Weights | 6 | MS/JF training gear |
 | Speed while AFK | 7 | AFK-related unlock (effect undocumented, **U**) |
-| Settings: Hide Equipment / Hide Wings / Hide Presence | 16 / 18 / 20 | Cosmetic toggles |
+| Settings: Hide Equipment / Hide Wings / Hide Presence | 16 / 18 / 20 | Cosmetic toggles; since 1.24 they also hide skins |
 | Chains / Dumbbells | 22 / 23 | Endgame training gear |
 
 ## Skills that are NOT in the new game

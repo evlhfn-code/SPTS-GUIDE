@@ -26,7 +26,7 @@
 |---|---|---|---|
 | **Tokens** | 500 per minute outside the Safe Zone; main, daily and weekly quests; Robux packs; gifts | Token multipliers ([prices](requirements.md#token-multiplier-prices)) | C |
 | **Shards** | Gang drops; "dismantled" Shard ground items (2× a normal drop); Main Quest Tier 15 (150) | Mystery Merchant packs; Exclusive Shop items | C |
-| **Robux (R$)** | Real money | Token packs, VIP, game passes, Exclusive Shop items | T1 |
+| **Robux (R\$)** | Real money | Token packs, VIP, game passes, Exclusive Shop items | T1 |
 
 No player-to-player trading is documented; Robux items can be **gifted** to a player in your
 server (Send Gifts). [S16, S17, S18]
@@ -118,10 +118,10 @@ FS/BT/PP (Collection). Expected Shards = Shards per roll ÷ chance (D). [S16, S1
 | Abyssal Tide | Pack 9 | +770 % | 5,000,000 | C |
 | Void | Pack 10 | +1,000 % | 53,333,333 | R+ |
 | Singularity | Exclusive Shop (Mythic) | +150 % FS/BT/PP | "Coming soon" | R |
-| Storm King | Exclusive Shop (Mythic) | +250 % **FS** | 5M Shards or 2,400 R$ | R |
-| Magic | Exclusive Shop (Mythic) | +250 % **PP** | 5M Shards or 2,400 R$ | R |
-| Angel Light | Exclusive Shop (Mythic) | +250 % **BT** | 5M Shards or 2,400 R$ | R |
-| Hellfire | Exclusive Shop (Legendary) | +50 % FS/BT/PP | 400K Shards or 1,200 R$ | R |
+| Storm King | Exclusive Shop (Mythic) | +250 % **FS** | 5M Shards or 2,400 R\$ | R |
+| Magic | Exclusive Shop (Mythic) | +250 % **PP** | 5M Shards or 2,400 R\$ | R |
+| Angel Light | Exclusive Shop (Mythic) | +250 % **BT** | 5M Shards or 2,400 R\$ | R |
+| Hellfire | Exclusive Shop (Legendary) | +50 % FS/BT/PP | 400K Shards or 1,200 R\$ | R |
 | Frost Wraith | Exclusive Shop (Legendary) | +50 % **BT, MS, JF** (only MS/JF aura) | "Coming soon" | R |
 | Disciple Presence | Main Quest Tier 19 | Collection item | — | C |
 
@@ -154,18 +154,18 @@ official "Exclusive Item Tier" products — see [Chapter 10 §8.2](../chapters/1
 
 | Piece | Slot | Rarity | HP | Price |
 |---|---|---|---|---|
-| Undead Lanterns | Glove | Epic | +30 % | 15K Shards or 320 R$ |
-| Undead Charms | Leg | Epic | +35 % | 18K Shards or 320 R$ |
-| Undead Pauldrons | Shoulder | Epic | +45 % | 20K Shards or 320 R$ |
-| Undead Helm | Helmet | Epic | +65 % | 35K Shards or 320 R$ |
-| Frost Wraith Shields | Glove | Legendary | +45 % | 45K Shards or 640 R$ |
-| Frost Wraith Charms | Leg | Legendary | +55 % | 50K Shards or 640 R$ |
-| Frost Wraith Crown | Helmet | Legendary | +100 % | 65K Shards or 640 R$ |
-| Infernal Rings | Glove | Legendary | +45 % | 50K Shards or 640 R$ |
-| Infernal Magma | Leg | Legendary | +55 % | 55K Shards or 640 R$ |
-| Infernal Pauldrons | Shoulder | Legendary | +70 % | 60K Shards or 640 R$ |
-| Infernal Core | Chest | Legendary | +90 % | 75K Shards or 640 R$ |
-| Infernal Helm | Helmet | Legendary | +100 % | 85K Shards or 640 R$ |
+| Undead Lanterns | Glove | Epic | +30 % | 15K Shards or 320 R\$ |
+| Undead Charms | Leg | Epic | +35 % | 18K Shards or 320 R\$ |
+| Undead Pauldrons | Shoulder | Epic | +45 % | 20K Shards or 320 R\$ |
+| Undead Helm | Helmet | Epic | +65 % | 35K Shards or 320 R\$ |
+| Frost Wraith Shields | Glove | Legendary | +45 % | 45K Shards or 640 R\$ |
+| Frost Wraith Charms | Leg | Legendary | +55 % | 50K Shards or 640 R\$ |
+| Frost Wraith Crown | Helmet | Legendary | +100 % | 65K Shards or 640 R\$ |
+| Infernal Rings | Glove | Legendary | +45 % | 50K Shards or 640 R\$ |
+| Infernal Magma | Leg | Legendary | +55 % | 55K Shards or 640 R\$ |
+| Infernal Pauldrons | Shoulder | Legendary | +70 % | 60K Shards or 640 R\$ |
+| Infernal Core | Chest | Legendary | +90 % | 75K Shards or 640 R\$ |
+| Infernal Helm | Helmet | Legendary | +100 % | 85K Shards or 640 R\$ |
 
 ## Training equipment
 
@@ -182,24 +182,24 @@ All prices **T1** (Roblox APIs, read 2026-12-09) unless marked. [S05, S08]
 
 | Product | Price | What you get |
 |---|---|---|
-| Token pack | 100 R$ | 24,000 tokens (48,000 with VIP) |
-| Token pack | 400 R$ | 132,000 (264,000) |
-| Token pack | 800 R$ | 312,000 (624,000) |
-| Token pack | 1,600 R$ | 720,000 (1,440,000) |
-| Token pack | 3,200 R$ | 1,680,000 (3,360,000) |
-| Token pack | 5,000 R$ | 3,600,000 (7,200,000) |
-| VIP | 400 / 800 / 1,500 R$ | 1 week / 1 month / 3 months: double quest and purchased tokens, cape, name and chat tag |
-| Starter Pack 1 | 9 R$ | +24K tokens, 48K with VIP (once per account) |
-| Starter Pack 2 | 19 R$ | +4 days VIP with VIP Tag & Cape, x2 token buys, x2 quest rewards (once) |
-| Starter Pack 3 | 49 R$ | +1 week VIP and +48K tokens (24K doubled by the included VIP) (once) |
+| Token pack | 100 R\$ | 24,000 tokens (48,000 with VIP) |
+| Token pack | 400 R\$ | 132,000 (264,000) |
+| Token pack | 800 R\$ | 312,000 (624,000) |
+| Token pack | 1,600 R\$ | 720,000 (1,440,000) |
+| Token pack | 3,200 R\$ | 1,680,000 (3,360,000) |
+| Token pack | 5,000 R\$ | 3,600,000 (7,200,000) |
+| VIP | 400 / 800 / 1,500 R\$ | 1 week / 1 month / 3 months: double quest and purchased tokens, cape, name and chat tag |
+| Starter Pack 1 | 9 R\$ | +24K tokens, 48K with VIP (once per account) |
+| Starter Pack 2 | 19 R\$ | +4 days VIP with VIP Tag & Cape, x2 token buys, x2 quest rewards (once) |
+| Starter Pack 3 | 49 R\$ | +1 week VIP and +48K tokens (24K doubled by the included VIP) (once) |
 | | | The shop shows them as steps ("Step 1 of 3", "Step 2 of 3"); each unlocks after the previous one (C, on screen [S30 #33, #23]) |
-| X2 Shard Drop (game pass) | 1,599 R$ | Every Shard drop ×2 |
-| X2 Armor Drop Chance (game pass) | 799 R$ | Armor 10 % → 20 % per kill (Shards 90 % → 80 %) |
-| Half Skill Cooldown (game pass) | 799 R$ | Skills 2× faster (punch 0.5 s); **no training effect** |
+| X2 Shard Drop (game pass) | 1,599 R\$ | Every Shard drop ×2 |
+| X2 Armor Drop Chance (game pass) | 799 R\$ | Armor 10 % → 20 % per kill (Shards 90 % → 80 %) |
+| Half Skill Cooldown (game pass) | 799 R\$ | Skills 2× faster (punch 0.5 s); **no training effect** |
 | Gift versions | same prices | Every token pack and (since 6 Dec 2026) every game pass |
-| Exclusive Item Tier 1–5 | 399 / 799 / 1,499 / 2,999 / 4,999 R$ | Very likely the Exclusive Shop's Robux prices (U) |
+| Exclusive Item Tier 1–5 | 399 / 799 / 1,499 / 2,999 / 4,999 R\$ | Very likely the Exclusive Shop's Robux prices (U) |
 | "Demon Pact Contract" | not for sale | Created 8 Dec 2026; purpose unknown |
-| (Classic) VIP | 400 / 800 / 1,500 R$ | VIP for SPTS Classic only |
+| (Classic) VIP | 400 / 800 / 1,500 R\$ | VIP for SPTS Classic only |
 
 Value comparison: [Chapter 10 §14](../chapters/10-items-and-economy.md#14-value-analysis) and
 [Chapter 12 §8](../chapters/12-advanced-strategies.md#8-quest-efficiency).

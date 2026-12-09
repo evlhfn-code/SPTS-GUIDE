@@ -138,7 +138,7 @@ Sources: S11, S12, S13.
 | **Official name** | Psychic Power |
 | **Description** | "Powers psychic skills, invisibility and your defence against psychic attacks." [S11] |
 | **Purpose** | Psychic offence, stealth, defence against psychic attacks, and the gate for presence auras. |
-| **What it affects** | **Invisibility** (you're hidden from players with less PP; you see invisible players with less PP), **Soul Attack** (needs 10× target PP), **Sword Array**, **Killing Intent**, psychic damage reduction, wearing a **presence aura (1B PP)**, monsters ignoring you while invisible (much higher PP). [S11, S14, S16] |
+| **What it affects** | **Invisibility** (you're hidden from players with less PP, and since 1.24 completely hidden from those with under 1/1,000 of yours; you see invisible players with less PP), **Soul Attack** (needs 10× target PP), **Sword Array**, **Killing Intent**, psychic damage reduction, wearing a **presence aura (1B PP)**, monsters ignoring you while invisible (much higher PP). [S11, S14, S16] |
 | **How to increase it** | Meditate with the **Psychic Power tool** (from Main Quest Tier 2). Meditating sits you down. |
 | **Training methods** | Meditate x1 · **meditate while flying x10** · Floating Zen Temple spots x100 → x400Qa (10 spots). [S12] |
 | **Locations** | The Floating Zen Temple (sky island; Fly required): First Lawn, Second Lawn, Bridge, Waterfall, Spirit Lantern, Yin Yang Lawn, Life Tree, Mind Moai, Spirit Gate, Crescent Moon. |

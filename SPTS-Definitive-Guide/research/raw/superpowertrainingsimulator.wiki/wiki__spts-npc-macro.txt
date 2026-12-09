@@ -10,11 +10,11 @@ Home
  Made by LockedIn (Gothx_xFreak on Roblox), the maker of this macro. Found a bug or have an idea for it? Tell LockedIn on Discord. 
  SPTS NPC Macro is a small helper made by LockedIn that attacks NPCs for you. It looks for the colour of an NPC on your screen and presses your skill key on it. It is allowed by the Wiki Owner , who also checked all of its code before putting it here.
  Download
- ⬇ Download SPTS NPC Macro (v1, Windows, 1.1 MB) 
- SHA-256: 947152307344276c8ce4d33663c8b9c0d366043f10845177ff78249b46f07d43 
+ ⬇ Download SPTS NPC Macro (v2, Windows, 1.1 MB) 
+ SHA-256: 123093db2fab2b50933aab401d6c00c18fbc1cd561782b89758a6c66b26266e7 
  | | | 
  | Made by | LockedIn 
- | Version | v1 (9 December 2026) 
+ | Version | v2 (9 December 2026) 
  | Works on | Windows only (it's an AutoHotkey v2 program) 
  | Checked by | The Wiki Owner : every line of code read before it was built 
  | Allowed by | Wiki Owner 
@@ -25,14 +25,15 @@ Home
  Press F8 : every 0.15 seconds it looks for that colour inside the box. When it finds it, it puts your mouse there and presses your key (default B ), then waits a moment (default 350 ms).
  It does nothing else : no internet, no other programs, and it only writes its own settings file ( SPTS NPC Macro.ini , next to the program).
  How to use it
- Download the file above and start it. A small window opens.
- Click Pick... , move your mouse over the NPC's skin and press F7 . The colour code fills in by itself.
- Click Select Area and drag a box over the place where the NPCs are. Preview Area shows the box again.
- Set the key of the skill you want to use and, if you like, the delay after each hit.
- Press F8 (or Start ) to start and F8 again to stop. F9 closes the macro.
+ Download the file above and start it. The control panel opens.
+ Targeting: click Pick colour , hover over the NPC's skin and press F7 . Set the colour tolerance and the scan interval if you like.
+ Scan area: click Select area and drag a box over the place where the NPCs are. Preview area shows it, Reset area puts it back.
+ Attack behaviour: set the skill key , the cooldown between hits, and whether the mouse should move to the NPC.
+ Press F8 (or Start ) to start. F6 pauses, F8 stops, F9 closes the macro. The Dashboard shows your detections, run time and last target, and the Session activity log shows every hit.
  | | Key | What it does 
  | F7 | Pick the colour under your mouse (while picking) 
  | F8 | Start / stop 
+ | F6 | Pause / resume 
  | F9 | Close the macro 
  | Esc | Cancel picking a colour or selecting the area 
  Stop it before you tab out
@@ -40,10 +41,10 @@ Home
  Good to know
  Tolerance (0-80) is how close a colour must be. Higher finds the NPC more easily, but can also hit other things with a similar colour.
  If it does nothing, pick the colour again where the NPC is lit normally, or make the box a bit bigger.
- Some antivirus programs warn about every program made with AutoHotkey, also safe ones. Check that your file has the SHA-256 above (in PowerShell: Get-FileHash "SPTS-NPC-Macro-v1.exe" ). If it matches, it is the exact file the Wiki Owner checked.
+ Some antivirus programs warn about every program made with AutoHotkey, also safe ones. Check that your file has the SHA-256 above (in PowerShell: Get-FileHash "SPTS-NPC-Macro-v2.exe" ). If it matches, it is the exact file the Wiki Owner checked.
  Only download it from this page . A copy from anywhere else was not checked by us.
  Found a bug or have an idea? Tell LockedIn , or send it in .
- Last updated 9 Dec 2026, 11:15 by DeGamingLionNL.
+ Last updated 9 Dec 2026, 18:11 by DeGamingLionNL.
  Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
  More in Guides
  Beginner's Guide 

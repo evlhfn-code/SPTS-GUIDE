@@ -52,7 +52,7 @@ Y = Teleport · click left stick = Walk/Run · D-pad left/right = choose skill �
 | Skill | Works when | Notes | Conf. |
 |---|---|---|---|
 | Punch | Always; one-hit kill if your FS ≥ 10× their BT | Reduced by the target's BT | R / C |
-| Invisibility | Hides you from players with **less PP** | Silent footsteps (1.19); monsters with much less PP don't see you (1.19); stays on after auto rejoin (1.17); raising the Bloxy Trophy or attacking ends it | C / T1-mirror |
+| Invisibility | Hides you from players with **less PP** | Completely hidden from players with under 1/1,000 of your PP (1.24); silent footsteps (1.19); monsters with much less PP don't see you (1.19); stays on after auto rejoin (1.17); raising the Bloxy Trophy or attacking ends it | C / T1-mirror |
 | Damage Reflection | ~10 % reflected per 1× your BT exceeds their FS | 5× → 50 %, ≥10× → 100 % | R |
 | Teleport | — | Distance grows with MS; weights shorten it | R |
 | Fly | — | JF sets speed; meditating while flying = x10 PP (C). A heavier JF weight slows flight; on PC you steer with WASD only (R) | C / R |

@@ -2,7 +2,8 @@
 
 Plain-text snapshots of the unofficial **Super Power Training Simulator Wiki**
 (<https://superpowertrainingsimulator.wiki/>), captured **2026-12-09** for research
-and later diffing, and captured again the same day at **14:29–14:31 UTC** (60 pages) with
+and later diffing, and captured again the same day at **14:29–14:31 UTC** and, after game patch
+1.24, at **20:56–20:58 UTC** (60 pages each time) with
 [`tools/snapshot_wiki.py`](../../../tools/snapshot_wiki.py), which fetches every page and lists what
 changed. The wiki's "Last updated" times run on Central European Time (UTC+1). Navigation menus and footers were stripped; page text is
 otherwise unchanged.

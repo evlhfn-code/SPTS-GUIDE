@@ -136,7 +136,9 @@ PP gains. → [Chapter 10 §7](10-items-and-economy.md#7-presence-auras)
 
 ### 💬 Why can someone see me while I'm invisible?
 *Wiki FAQ. [S19]*
-Players with **more PP** than you see through Invisibility. [S14]
+Players with **more PP** than you see through Invisibility. [S14] Before 1.24, players who joined
+or rejoined a server also saw invisible players for a moment, and an invisible player's aura stayed
+visible for a few seconds after they vanished; 1.24 fixed both. [S10]
 
 ### What is Total Power?
 The sum of all five stats. It sets your rank and squad access; fights compare individual stats.
@@ -203,12 +205,19 @@ Reported: your **FS ≥ 10× their BT** (R). → [Chapter 8 §3](08-combat-and-p
 Keep **BT ≥ 10× their FS** (full reflection, R), keep **PP above 1/10 of theirs** (blocks Soul
 Attack), and use Invisibility against lower-PP players. → [Chapter 12 §5.3](12-advanced-strategies.md#53-staying-alive-while-afk)
 
+### Someone defeated me. Can I get back at them?
+Since 1.24, yes. The **Defeat Log** (Menu) lists who defeated you, and each defeat gives you a free
+**revenge** on that player for 24 hours (up to 3 on one player). A revenge never costs reputation
+and lets you jump once to their server (you still have to find them); when the free ones run out you can
+buy one with Tokens (5,000, then ×4 each). [S10] → [Chapter 8 §10.1](08-combat-and-pvp.md#101-defeat-log-and-revenge-124)
+
 ### How does reputation work?
 Attacking innocents or heroes lowers it; killing villains raises it; titles go from ±1 to ±100,000.
 → [Chapter 8 §10](08-combat-and-pvp.md#10-reputation-hero-or-villain)
 
 ### Can I stop hurting my squad mates?
-Yes: Settings → **Prevent Damage to Squad Members**. [S16]
+Yes: Settings → **Prevent Damage to Squad Members**. [S16] Since 1.24, **Prevent Damage to Ally
+Squads** does the same for the squads yours is allied with. [S10]
 
 ### Why does a monster show "Too weak!"?
 Your hit did less than 1 % of its HP (1.22). Farm zones whose sign says **Easy**. [S10]
@@ -247,7 +256,8 @@ At **1B Psychic Power**. You can collect them earlier and they still count in th
 Join at **1T** Total Power, create at **1Qa**. → [Chapter 10 §12](10-items-and-economy.md#12-squads-and-squad-points)
 
 ### When do I get chains and dumbbells?
-Chains at Main Quest **Tier 22**, dumbbells at **Tier 23**. → [Chapter 3 §6](03-training-encyclopedia.md#6-endgame-equipment-dumbbells-and-chains)
+Chains at Main Quest **Tier 22**, dumbbells at **Tier 23**. Since 1.24 each chain can only be worn
+from the BT at which it trains in the Ice Bath: Chain I 25T, II 60Qa, III 150Qi, IV 400Sx. [S10] → [Chapter 3 §6](03-training-encyclopedia.md#6-endgame-equipment-dumbbells-and-chains)
 
 ### How do I get into the Devil's Secret Training Area?
 Through a green door under a wooden porch in a house with a small fence; one site places it

@@ -34,13 +34,13 @@ Home
  Ranks above X were reset to X , so everyone earns them again under the new rule. Your power is not touched.
  Most of the list was sent in by players after update 1.21 and fits the patch notes (11 steps of 6 hours from X+ to 5 days). Checked with screenshots: X+ (100B, 2 d 6 h), X++ (1T), YYY (100Qa), Z (10Qi) and ZZ (1Sx). The icons: X has the crossed swords, X+ the blue crown (checked by the wiki team). Have a screenshot of another rank? Send it in .
  Tips
- Since update 1.22 rank Y and above gets a shine that runs over your emblem every few seconds. Since update 1.23 the shine is always shown : the Hide Rank Effects switch is gone for now.
+ Since update 1.22 rank Y and above gets a shine that runs over your emblem every few seconds. Since update 1.23 the shine is always shown : the Hide Rank Effects switch is gone for now. Since update 1.24 the light also shows in Menu > Info , on the emblem and through your rank's name.
  Get the Total Power first and the alive time last: dying resets your alive time.
  Alive time is not lost when you leave or switch servers.
  Alive time does not count in the Safe Zone (since update 1.21). An empty private server is now the easiest place to build it.
  With the alive times from X+ on, your timer most likely keeps running: if you never die, you reach every rank up to ΩΩΩΩ in one run of 5 days. This is not confirmed yet.
  Ranks don't show real power: many strong players show a lower rank.
- Last updated 8 Dec 2026, 20:22 by DeGamingLionNL.
+ Last updated 9 Dec 2026, 20:30 by DeGamingLionNL.
  Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
  Parts of this page are adapted from Ranks (Roblox Super Power Training Simulator Wiki, authors ) on Fandom, licensed CC BY-SA 3.0 . We rewrote and updated it for the new SPTS (numbers checked in game where marked) and share it under CC BY-SA 4.0 .
  More in Progression

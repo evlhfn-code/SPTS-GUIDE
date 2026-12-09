@@ -2,7 +2,7 @@
 
 # The Definitive Super Power Training Simulator Encyclopedia — Master Guide
 
-**Guide v1.1** · research closed **9 December 2026** · documents game version **1.23** ·
+**Guide v1.2** · research closed **9 December 2026** · documents game version **1.24** ·
 unofficial fan guide
 
 A complete, sourced guide to the **rebuilt** *Super Power Training Simulator* on Roblox
@@ -467,10 +467,14 @@ The following elements are documented in patch notes and the fan wiki. [S10, S13
 | **Menu** (yellow button, bottom right) | bottom right | Your current multipliers are shown under it. Opens the tabs below. |
 | Menu → **Quests** | tab, 3 pages | Page 1 main quests, page 2 daily, page 3 weekly. |
 | Menu → **Skills** | tab | Skill list, levels (LVL), key bindings (rebind after Tier 5), controller buttons. |
+| Menu → **Inventory** | tab | Your equipment. Since 1.24 each equipment slot has a skin slot next to it ([Chapter 10 §8.3](#83-skin-slots-124)). |
 | Menu → **Inventory → Bonus Detail** | tab | Your total bonus % (presence + Hunt Index + Collection). |
 | Menu → **Collection** | tab | Every wing and presence aura you've ever obtained (+1 % each). |
 | Menu → **Hunt Index** | tab | Gang drop tables; full armor sets show "Activated". |
-| Menu → **Squad → Top Squads** | tab | Squad management, Most Active and Strongest boards. |
+| Menu → **Squad → Top Squads** | tab | Squad management, Most Active and Strongest boards (the top 100 of each since 1.24). |
+| Menu → **Squad → Allies & Enemies** | tab (1.24) | Your squad's allied and enemy squads ([Chapter 10 §12](#12-squads-and-squad-points)). |
+| Menu → **Defeat Log** | tab (1.24) | The players who defeated you, your revenges and your Black List ([Chapter 8 §10.1](#101-defeat-log-and-revenge-124)). |
+| Menu → **Info** | tab | Shows your rank emblem and rank name; from Y - Class up with the rank's light (1.24). |
 | Menu → **Special** | tab | Robux shop: Token, VIP and Game Passes buttons; Starter Packs. |
 | Menu → **Settings** | tab | Number format, hide options, PvP options (full list in [Chapter 13](#part-xiii--complete-reference-database)). |
 | **Send Gifts** | window | Gift tokens or game passes to a player in your server. |
@@ -478,7 +482,12 @@ The following elements are documented in patch notes and the fan wiki. [S10, S13
 | **SPTS CLASSIC** button | top of screen | Teleports you to SPTS Classic. |
 | **+Xp text** | above you while training | e.g. `+464.5Qa (52.42Qa+412.0Qa)`: total (base + bonus part). |
 | **World signs** | at areas and gangs | Area requirements; gang tier, difficulty, recommended TP, Soul Attack PP, drop rates. |
-| **Training guide lines / tutorial arrows** | in the world | Point to the next training spot; can be hidden with *Hide Tutorial*. |
+| **Training guide lines / tutorial arrows** | in the world | Point to the next training spot; can be hidden with *Hide Tutorial*. Since 1.24 they no longer disappear in first person. |
+
+On phones and tablets the menu is larger since 1.24, and the Inventory has a layout of its own
+there: a bigger item list, and a tap on an item opens it as a card with large buttons. Small rule
+text on the Top Squads, Defeat Log and Allies & Enemies pages, or the **?** next to it, can be
+tapped to read it in large letters. [S10]
 
 ## 8. The five stats and how they relate
 
@@ -775,7 +784,7 @@ Sources: S11, S12, S13.
 | **Official name** | Psychic Power |
 | **Description** | "Powers psychic skills, invisibility and your defence against psychic attacks." [S11] |
 | **Purpose** | Psychic offence, stealth, defence against psychic attacks, and the gate for presence auras. |
-| **What it affects** | **Invisibility** (you're hidden from players with less PP; you see invisible players with less PP), **Soul Attack** (needs 10× target PP), **Sword Array**, **Killing Intent**, psychic damage reduction, wearing a **presence aura (1B PP)**, monsters ignoring you while invisible (much higher PP). [S11, S14, S16] |
+| **What it affects** | **Invisibility** (you're hidden from players with less PP, and since 1.24 completely hidden from those with under 1/1,000 of yours; you see invisible players with less PP), **Soul Attack** (needs 10× target PP), **Sword Array**, **Killing Intent**, psychic damage reduction, wearing a **presence aura (1B PP)**, monsters ignoring you while invisible (much higher PP). [S11, S14, S16] |
 | **How to increase it** | Meditate with the **Psychic Power tool** (from Main Quest Tier 2). Meditating sits you down. |
 | **Training methods** | Meditate x1 · **meditate while flying x10** · Floating Zen Temple spots x100 → x400Qa (10 spots). [S12] |
 | **Locations** | The Floating Zen Temple (sky island; Fly required): First Lawn, Second Lawn, Bridge, Waterfall, Spirit Lantern, Yin Yang Lawn, Life Tree, Mind Moai, Spirit Gate, Crescent Moon. |
@@ -1139,7 +1148,7 @@ even the Ice Bath beats the Red Acid Pool without one. [S12]
 
 | Area | Chain I | Chain II | Chain III | Chain IV |
 |---|---|---|---|---|
-| *Can equip at* | 25T (Tier 22) | 30Qa | 75Qi | 200Sx |
+| *Can equip at* (since 1.24) | 25T (Tier 22) | 60Qa | 150Qi | 400Sx |
 | Ice Bath | 25T | 60Qa | 150Qi | 399.9Sx |
 | Fire Bath | 66.25T | 159Qa | 397.5Qi | 1.059Sp |
 | Iceberg | 175.5T | 421.3Qa | 1.053Sx | 2.808Sp |
@@ -1151,8 +1160,11 @@ even the Ice Bath beats the Red Acid Pool without one. [S12]
 | **Chain multiplier** | ≈x300K (C) | x80M (P → R+) | x20B (C) | x5T (P → R+) |
 
 Rules (C): with a chain **each next area gives 2× the previous** (instead of up to 20×) and
-needs ≈2.65× more BT; Chains II–IV can be *worn* at half of their Ice Bath requirement but give
-nothing until you reach it; **no death-training with chains**.
+needs ≈2.65× more BT; **no death-training with chains**. Since **1.24** a chain can only be worn
+from the BT at which it trains, its Ice Bath requirement: Chain I 25T, II 60Qa, III 150Qi,
+IV 400Sx (T1-mirror, C). Before 1.24, Chains II–IV could be worn from half of that (30Qa, 75Qi,
+200Sx) but trained nothing until you reached it. For Chain IV the wiki gives 400Sx to wear it and
+399.9Sx for the Ice Bath; both are kept as given. [S10, S12]
 
 Verification (C): x65,536 multiplier × Iceberg x20 × Chain III x20B × (1 + 10.19 bonus) =
 **293.3Qa per gain**, matching the game.
@@ -1173,8 +1185,11 @@ only about **24,000×** the Hell Fire Pit alone (160 × 300K = 48M against x2,00
 areas use the ladder above or the wiki's SPTS Calculator. [S12]
 
 Worked example (D): Chain I in the Fire Bath at token x8,192 → 10 × 8,192 × 300,000 =
-**24.58B per gain** before bonus. Chain II is called the **"Body Lock Chain"** in game (R, single
-source); P → R+ for Chains II and IV means a second site reports checking them in game. [S20]
+**24.58B per gain** before bonus. P → R+ for Chains II and IV means a second site reports
+checking them in game. [S20]
+
+**"Body Lock Chain":** a second site reported this in-game name for Chain II (R) [S20]; the 1.24
+patch notes use it for all four chains (T1-mirror) [S10].
 
 ---
 
@@ -1627,9 +1642,9 @@ Red Acid Pool right at 10T (AFK needs ~2–4×).
 
 **Gangs:** The Bolt (Old Runic, 420T TP) → Primal (Sky Hideout, 41.5Qa TP). Shard drops jump to
 125 and 350 per kill. [S17]
-**Strategies:** equip Chain II as soon as you can wear it (30Qa BT) — but remember it gives
-nothing until 60Qa (Ice Bath with Chain II). Don't swap chain ↔ dumbbell rapidly (patched;
-wait 2 s).
+**Strategies:** equip Chain II as soon as you can wear it: at **60Qa BT** since 1.24, the BT at
+which it starts training in the Ice Bath (before 1.24 it could be worn from 30Qa but trained
+nothing until 60Qa). Don't swap chain ↔ dumbbell rapidly (patched; wait 2 s).
 **Common mistakes:** trying to death-train with a chain (no gain below requirement); expecting
 Hammer Strike to work on strong players (needs 100× their FS).
 **Bottleneck:** **100Qa PP** for Sword Array — Waterfall → Spirit Lantern takes about **25 h** at
@@ -1777,7 +1792,7 @@ information (R, unverified — open question [B13](#appendix-j--unresolved-quest
 | Left stick (flying) | Steer |
 | D-pad up/down (flying) | Up / down |
 
-- **Half Skill Cooldown** game pass (799 R$): "launch your skills 2X Faster … 0.5 second between
+- **Half Skill Cooldown** game pass (799 R\$): "launch your skills 2X Faster … 0.5 second between
   each punch instead of 1 second … IT MAKES YOU ATTACK FASTER NOT MAKE YOU TRAIN FASTER." [S05]
 
 ---
@@ -1812,8 +1827,8 @@ information (R, unverified — open question [B13](#appendix-j--unresolved-quest
 |---|---|
 | Description | Makes you invisible to players with **less Psychic Power** than you. [S14] |
 | Unlock | **Tier 3** (100 PP). Key **T**. |
-| Effects | Hidden body, equipment (weights, chains, dumbbells, armor, wings, hair — fixes 1.10/1.17/1.20/1.21); silent footsteps (1.19); monsters ignore you if your PP is much higher (1.19). |
-| Limitations | Players with more PP see you. Attacking or raising the Bloxy Trophy ends it (1.01). |
+| Effects | Hidden body, equipment (weights, chains, dumbbells, armor, wings, hair — fixes 1.10/1.17/1.20/1.21); silent footsteps (1.19); monsters ignore you if your PP is much higher (1.19). Since 1.24 you are **completely hidden** from players with under 1/1,000 of your PP; closer in power, nothing changes. [S10] |
+| Limitations | Players with more PP see you. Attacking or raising the Bloxy Trophy ends it (1.01). Before 1.24, players joining the server saw you for a moment and your aura stayed visible for a few seconds after you vanished; 1.24 fixed both. |
 | Advantages | Escape gankers; train undisturbed; approach targets. |
 | PvP | Strong defensive tool vs lower-PP players. |
 | PvE | Lets you move past monsters when your PP is far higher. |
@@ -1949,7 +1964,7 @@ information (R, unverified — open question [B13](#appendix-j--unresolved-quest
 | Key rebinding | 5 | Change skill keys |
 | Leg Weights | 6 | MS/JF training gear |
 | Speed while AFK | 7 | AFK-related unlock (effect undocumented, **U**) |
-| Settings: Hide Equipment / Hide Wings / Hide Presence | 16 / 18 / 20 | Cosmetic toggles |
+| Settings: Hide Equipment / Hide Wings / Hide Presence | 16 / 18 / 20 | Cosmetic toggles; since 1.24 they also hide skins |
 | Chains / Dumbbells | 22 / 23 | Endgame training gear |
 
 ## Skills that are NOT in the new game
@@ -2947,6 +2962,9 @@ falling far behind in PP is the most dangerous gap in PvP.
 6. **The Rock** next to spawn is the classic hunting ground for beginners — leave it once you fly.
 7. **Hide your strength:** *Conceal Aura* (Tier 12) hides your aura; others can hide yours on
    their own screen (1.23).
+8. **Take your revenge (1.24):** a player who defeats you gives you a free revenge on them for
+   24 hours, and each revenge lets you jump once to their server (you still have to find them).
+   A revenge never costs reputation, but they are told and can defend without a penalty (§10.1).
 
 ---
 
@@ -2961,6 +2979,7 @@ falling far behind in PP is the most dangerous gap in PvP.
 | Hero kills hero/innocent | Turns **villain immediately** | R |
 | Same victim again | **60 s** per victim: you can kill them again, but the kill gives no reputation until the 60 s are over (the wiki's earlier "~30 s" was an estimate) | C |
 | Mutual kill (same hit) | The player already down gets no reputation (1.21) | T1-mirror |
+| Revenge (1.24) | A revenge hit never costs reputation, and the win pays reputation for the other player's rank, on your own side (§10.1) | T1-mirror |
 | Protection setting | Only be able to damage villains | R |
 | Names | Name colour changes with reputation (T1-mirror). Each title colours your name tag and your chat name: **Protector (+1)** pale yellow tag; **Lightbringer (+200)** blue tag, bright green in chat (C). The other titles' colours are not documented yet | T1-mirror / C |
 
@@ -2973,12 +2992,42 @@ titles from **Lawbreaker (−1)** to **Harbinger of Doom (−100,000)**. Full li
 > not yet independently confirmed for the new game (R). Dying does **not** cost reputation
 > (a claim on one fan site is unsupported); dying resets alive time.
 
+### 10.1 Defeat Log and revenge (1.24)
+
+Update 1.24 added a way to answer a defeat. The rules come from the patch notes (T1-mirror), the
+token prices from the wiki's confirmed table (C). [S10, S16]
+
+| Feature | How it works | Conf. |
+|---|---|---|
+| **Defeat Log** | Menu → Defeat Log lists the players who defeated you (up to 100), how often and when. An entry leaves after 30 days without a new defeat | T1-mirror |
+| **Free revenge** | A player who defeats you gives you a free revenge on them for 24 hours, up to 3 on one player | T1-mirror |
+| **Reputation** | Hitting that player with a revenge never costs you reputation, and the win always pays you reputation for their rank, on your own side | T1-mirror |
+| **The other player** | Is told, and can defend themselves without a penalty | T1-mirror |
+| **Bought revenge** | With no free revenge left, buy one with Tokens: 5,000 for the first on a player, then 20,000, 80,000 and 320,000 (×4 each time). The price starts over when that player defeats you again, or after 7 days without buying one on them. A bought revenge stays until you use it | C (prices) / T1-mirror |
+| **Warp** | Each revenge lets you jump once to that player's server. You still have to find them yourself, and they are told you came. A failed warp costs nothing | T1-mirror |
+| **Black List** | Save up to 100 players from your Defeat Log. They never drop off, and you are told when one of them is in your server | T1-mirror |
+| **Squad alert** | When a squadmate is defeated by a player outside your squad, your squad in that server is told and can take revenge for them | T1-mirror |
+| **Tags** | **SHOW TAG** puts a REVENGE tag above that player in your server. Small tags also mark your SQUAD REVENGE and BLACK LIST targets. Only you see them | T1-mirror |
+
+The wiki revised the warp and tag rules at 21:53 CET (20:53 UTC) on 9 Dec, a few hours after it
+first posted the 1.24 notes; this table follows the revised text.
+
+On phones and tablets the Defeat Log rows are larger and its messages show in a large box. By the
+×4 rule a fifth bought revenge would cost 1,280,000 Tokens (D; the wiki's table stops at the
+fourth). What revenges cost in playing time: [Chapter 10 §2.3](#23-bought-revenges-124).
+How much reputation a revenge win pays for each rank is not documented (open question C6).
+
 ---
 
 ## 11. Squads and friendly fire
 
 - **Prevent Damage to Squad Members** (Settings; renamed from "Gang Members" in 1.22; a leftover old label was fixed in 1.23)
   stops you hurting squadmates. [S10]
+- **Prevent Damage to Ally Squads** (Settings, 1.24, off by default): turn it on and your attacks
+  no longer hurt members of allied squads. [S10]
+- **Allies & Enemies** (1.24): a squad can have up to 3 allied and 5 enemy squads. Their members
+  near you get a small ALLY or ENEMY tag that only your squad sees. Rules in
+  [Chapter 10 §12](#12-squads-and-squad-points). [S10, S16]
 - Squads need **1T TP to join, 1Qa TP to create**, hold up to 100 members. Full squad rules are
   in [Chapter 10](#part-x--currencies-items-equipment-and-economy). [S16]
 
@@ -3208,8 +3257,8 @@ Sources: S17 (gangs, shard collector), S16 (armor).
 - A **dismantled Shard** is always **2× a normal drop**. [S17] On screen with the X2 Shard Drop
   pass, a Primal drop reads "Shard x700" (350 doubled) and an auto-dismantled one "Shard x1400"
   [S30 #31]; a Scarface drop reads "Shard x40" [S30 #24].
-- **X2 Shard Drop** (1,599 R$) doubles every Shard drop. [S05]
-- **X2 Armor Drop Chance** (799 R$) raises armor from 10 % to 20 % — and so **lowers Shard drops
+- **X2 Shard Drop** (1,599 R\$) doubles every Shard drop. [S05]
+- **X2 Armor Drop Chance** (799 R\$) raises armor from 10 % to 20 % — and so **lowers Shard drops
   from 90 % to 80 %** (−11 % Shards, D). [S17, S05]
 - Since 1.16 the Shards you got show on screen after every kill. [S10]
 
@@ -3391,6 +3440,7 @@ flowchart LR
   Q["Main / daily / weekly quests"] --> T
   R["Robux: token packs, Starter Packs"] --> T
   T --> M["Token multipliers<br/>(per stat, ×2 each)"]
+  T --> RV["Bought revenges (1.24)"]
   G["Gang kills (90 % Shards)"] --> S((Shards))
   Q15["Main Quest Tier 15: 150 Shards"] --> S
   S --> MM["Mystery Merchant packs<br/>→ Wings, Presence auras"]
@@ -3405,7 +3455,7 @@ flowchart LR
 
 | Currency | Earned from | Spent on | Tradeable | Conf. |
 |---|---|---|---|---|
-| **Tokens** | 500/min outside the Safe Zone; quests; Robux | **Token multipliers** | Gift (Robux only) | C / T1 |
+| **Tokens** | 500/min outside the Safe Zone; quests; Robux | **Token multipliers**; bought revenges (1.24) | Gift (Robux only) | C / T1 |
 | **Shards** | Gang drops (90 %); Main Quest Tier 15 (150); ground Shards | Mystery Merchant packs; Exclusive Shop | No | C |
 | **Robux** | Real money | Tokens, VIP, Starter Packs, game passes, shop items | — | T1 |
 | Squad Points | Alive time, dailies, weeklies | Squad ranking only (not spendable) | No | T1-mirror |
@@ -3461,6 +3511,23 @@ so each doubling costs about 2.2× the last. Passive income alone reaches about 
 stat after ~2.6 days of play; beyond that, quest tokens and Robux matter more. Allocation
 strategy is in [Chapter 12](#part-xii--optimization-and-advanced-strategies).
 
+### 2.3 Bought revenges (1.24)
+
+Since 1.24 Tokens also buy revenges. A player who defeats you gives you a free revenge on them for
+24 hours, up to 3 on one player; with none left you can buy one. [S10, S16]
+
+| Revenge bought on the same player | Tokens | At 500/min (D) | Conf. |
+|---|---|---|---|
+| 1st | 5,000 | 10 min | C |
+| 2nd | 20,000 | 40 min | C |
+| 3rd | 80,000 | 2 h 40 min | C |
+| 4th | 320,000 | 10 h 40 min | C |
+
+Each costs 4× the one before. The price starts over when that player defeats you again, or after
+7 days without buying one on them, and a bought revenge stays until you use it (T1-mirror). The
+first four together cost 425,000 Tokens, about 14 hours of passive income (D). A revenge gives no
+stats. What it does: [Chapter 8 §10.1](#101-defeat-log-and-revenge-124).
+
 ---
 
 ## 3. Shards
@@ -3484,14 +3551,14 @@ Menu → **Special** (buttons: Token, VIP, Game Passes). Game passes can be boug
 
 ### 4.1 Token packs (T1 — Roblox developer-products API)
 
-| Price | Tokens | With VIP | Tokens per R$ (D) | = minutes of passive income (D) |
+| Price | Tokens | With VIP | Tokens per R\$ (D) | = minutes of passive income (D) |
 |---|---|---|---|---|
-| 100 R$ | 24,000 | 48,000 | 240 | 48 |
-| 400 R$ | 132,000 | 264,000 | 330 | 264 |
-| 800 R$ | 312,000 | 624,000 | 390 | 624 |
-| 1,600 R$ | 720,000 | 1,440,000 | 450 | 1,440 (= 24 h) |
-| 3,200 R$ | 1,680,000 | 3,360,000 | 525 | 3,360 |
-| 5,000 R$ | 3,600,000 | 7,200,000 | 720 | 7,200 (= 5 days) |
+| 100 R\$ | 24,000 | 48,000 | 240 | 48 |
+| 400 R\$ | 132,000 | 264,000 | 330 | 264 |
+| 800 R\$ | 312,000 | 624,000 | 390 | 624 |
+| 1,600 R\$ | 720,000 | 1,440,000 | 450 | 1,440 (= 24 h) |
+| 3,200 R\$ | 1,680,000 | 3,360,000 | 525 | 3,360 |
+| 5,000 R\$ | 3,600,000 | 7,200,000 | 720 | 7,200 (= 5 days) |
 
 Each pack has a **"Gift …"** twin at the same price. The new packs are **120×** the 2018 packs,
 which are still sold (for Classic). [S08, S18]
@@ -3500,9 +3567,9 @@ which are still sold (for Classic). [S08, S18]
 
 | Length | Price |
 |---|---|
-| 1 week | 400 R$ |
-| 1 month | 800 R$ |
-| 3 months | 1,500 R$ |
+| 1 week | 400 R\$ |
+| 1 month | 800 R\$ |
+| 3 months | 1,500 R\$ |
 
 **VIP gives:** double tokens from **quest rewards** and **token purchases**; a VIP cape; a VIP
 name and chat tag. [S18] Separate **"(Classic)"** VIP products exist for SPTS Classic (created on
@@ -3513,23 +3580,23 @@ launch day). Launch gift: 1 day of VIP in Classic for playing the new game in it
 
 | Pack | Contents (official product name) | Price | Conf. |
 |---|---|---|---|
-| Starter Pack 1 | +24K Tokens | **9 R$** | T1 |
-| Starter Pack 2 | +4 Days VIP | **19 R$** | T1 |
-| Starter Pack 3 | +1 Week VIP and +48K Tokens | **49 R$** | T1 |
+| Starter Pack 1 | +24K Tokens | **9 R\$** | T1 |
+| Starter Pack 2 | +4 Days VIP | **19 R\$** | T1 |
+| Starter Pack 3 | +1 Week VIP and +48K Tokens | **49 R\$** | T1 |
 
 Each pack can be received **only once** (T1-mirror). They unlock **in order**: the shop window
 reads "Step 2 of 3" and "Unlocks after Pack 2", and shows Pack 3's 48K as "24,000 Tokens x2 from
 VIP" (C, legible in a v1.18 recording [S30 #23]; a second site said the same [S20]). Pack 2's card
-lists the VIP perks: VIP Tag & Cape, x2 token buys, x2 quest rewards. All three: **77 R$
+lists the VIP perks: VIP Tag & Cape, x2 token buys, x2 quest rewards. All three: **77 R\$
 for 72K tokens and 11 days of VIP** (D). [S08, S10, S20]
 
 ### 4.4 Game passes (T1 — Roblox game-pass API)
 
 | Pass | Price | Official description (excerpt) | Effect |
 |---|---|---|---|
-| **X2 Shard Drop** | 1,599 R$ | "Get double the Shards from every NPC you defeat!" | Every Shard drop ×2 |
-| **X2 Armor Drop Chance** | 799 R$ | "Double your chance of armor drops from every monster you defeat!" | Armor 10 % → 20 % (Shards 90 % → **80 %**) |
-| **Half Skill Cooldown** | 799 R$ | "launch your skills 2X Faster … IT MAKES YOU ATTACK FASTER NOT MAKE YOU TRAIN FASTER" | Punch 1 s → 0.5 s |
+| **X2 Shard Drop** | 1,599 R\$ | "Get double the Shards from every NPC you defeat!" | Every Shard drop ×2 |
+| **X2 Armor Drop Chance** | 799 R\$ | "Double your chance of armor drops from every monster you defeat!" | Armor 10 % → 20 % (Shards 90 % → **80 %**) |
+| **Half Skill Cooldown** | 799 R\$ | "launch your skills 2X Faster … IT MAKES YOU ATTACK FASTER NOT MAKE YOU TRAIN FASTER" | Punch 1 s → 0.5 s |
 
 - Exactly **three** passes exist (an "Aura Selector pass" named in patch 1.14 is not a Roblox
   game pass — **U**). [S05]
@@ -3542,7 +3609,7 @@ for 72K tokens and 11 days of VIP** (D). [S08, S10, S20]
 
 | Product | Price | What it is |
 |---|---|---|
-| Exclusive Item Tier 1–5 | 399 / 799 / 1,499 / 2,999 / 4,999 R$ | Very likely the Exclusive Shop's Robux prices (not stated) — see §8.2 |
+| Exclusive Item Tier 1–5 | 399 / 799 / 1,499 / 2,999 / 4,999 R\$ | Very likely the Exclusive Shop's Robux prices (not stated) — see §8.2 |
 | "Demon Pact Contract" | not for sale | Created 2026-12-08, no description. **Purpose unknown** — not speculated on here |
 
 ---
@@ -3659,10 +3726,10 @@ by a second site. [S16, S20]
 | Aura | Rarity | Bonus | Price (R) |
 |---|---|---|---|
 | Singularity | Mythic | +150 % FS, BT, PP | "Coming soon" |
-| Storm King | Mythic | **+250 % FS** | 5M Shards or 2,400 R$ |
-| Magic | Mythic | **+250 % PP** | 5M Shards or 2,400 R$ |
-| Angel Light | Mythic | **+250 % BT** | 5M Shards or 2,400 R$ |
-| Hellfire | Legendary | +50 % FS, BT, PP | 400K Shards or 1,200 R$ |
+| Storm King | Mythic | **+250 % FS** | 5M Shards or 2,400 R\$ |
+| Magic | Mythic | **+250 % PP** | 5M Shards or 2,400 R\$ |
+| Angel Light | Mythic | **+250 % BT** | 5M Shards or 2,400 R\$ |
+| Hellfire | Legendary | +50 % FS, BT, PP | 400K Shards or 1,200 R\$ |
 | Frost Wraith | Legendary | +50 % **BT, MS and JF** — the only aura reported to boost MS/JF (R; the wiki also says every aura boosts FS/BT/PP only, open question A13) | "Coming soon" |
 
 ### 7.3 From a quest
@@ -3691,30 +3758,39 @@ set, with Hunt Index set bonuses. Full tables and drop maths: [Chapter 9 §5](#5
 
 | Piece | Set | Slot | Rarity | HP | Price (R) |
 |---|---|---|---|---|---|
-| Undead Lanterns | Undead | Glove | Epic | +30 % | 15K Shards or 320 R$ |
-| Undead Charms | Undead | Leg | Epic | +35 % | 18K Shards or 320 R$ |
-| Undead Pauldrons | Undead | Shoulder | Epic | +45 % | 20K Shards or 320 R$ |
-| Undead Helm | Undead | Helmet | Epic | +65 % | 35K Shards or 320 R$ |
-| Frost Wraith Shields | Frost Wraith | Glove | Legendary | +45 % | 45K Shards or 640 R$ |
-| Frost Wraith Charms | Frost Wraith | Leg | Legendary | +55 % | 50K Shards or 640 R$ |
-| Frost Wraith Crown | Frost Wraith | Helmet | Legendary | +100 % | 65K Shards or 640 R$ |
-| Infernal Rings | Infernal | Glove | Legendary | +45 % | 50K Shards or 640 R$ |
-| Infernal Magma | Infernal | Leg | Legendary | +55 % | 55K Shards or 640 R$ |
-| Infernal Pauldrons | Infernal | Shoulder | Legendary | +70 % | 60K Shards or 640 R$ |
-| Infernal Core | Infernal | Chest | Legendary | +90 % | 75K Shards or 640 R$ |
-| Infernal Helm | Infernal | Helmet | Legendary | +100 % | 85K Shards or 640 R$ |
+| Undead Lanterns | Undead | Glove | Epic | +30 % | 15K Shards or 320 R\$ |
+| Undead Charms | Undead | Leg | Epic | +35 % | 18K Shards or 320 R\$ |
+| Undead Pauldrons | Undead | Shoulder | Epic | +45 % | 20K Shards or 320 R\$ |
+| Undead Helm | Undead | Helmet | Epic | +65 % | 35K Shards or 320 R\$ |
+| Frost Wraith Shields | Frost Wraith | Glove | Legendary | +45 % | 45K Shards or 640 R\$ |
+| Frost Wraith Charms | Frost Wraith | Leg | Legendary | +55 % | 50K Shards or 640 R\$ |
+| Frost Wraith Crown | Frost Wraith | Helmet | Legendary | +100 % | 65K Shards or 640 R\$ |
+| Infernal Rings | Infernal | Glove | Legendary | +45 % | 50K Shards or 640 R\$ |
+| Infernal Magma | Infernal | Leg | Legendary | +55 % | 55K Shards or 640 R\$ |
+| Infernal Pauldrons | Infernal | Shoulder | Legendary | +70 % | 60K Shards or 640 R\$ |
+| Infernal Core | Infernal | Chest | Legendary | +90 % | 75K Shards or 640 R\$ |
+| Infernal Helm | Infernal | Helmet | Legendary | +100 % | 85K Shards or 640 R\$ |
 
 Full Infernal set: **+360 % HP for 325K Shards** (D). [S16]
 
 > [!NOTE]
 > **Two price sets.** Roblox lists developer products "Exclusive Item Tier 1–5" at **399 / 799 /
-> 1,499 / 2,999 / 4,999 R$** (T1). The community prices above (320, 640, 1,200, 2,400 R$) are each
+> 1,499 / 2,999 / 4,999 R\$** (T1). The community prices above (320, 640, 1,200, 2,400 R\$) are each
 > almost exactly **80 %** of Tiers 1–4 (399 × 0.8 = 319.2, 799 × 0.8 = 639.2, 1,499 × 0.8 = 1,199.2,
 > 2,999 × 0.8 = 2,399.2). That pattern fits a 20 % discount when they were recorded (Premium or a
 > sale). Which price you see is **U** — check in game. [S08, S16]
 
 Armor visuals: each piece hides only the avatar items on its body part (helmet hides hats, not
 hair or face). *Hide Equipment* (Tier 16) hides gear. [S10]
+
+### 8.3 Skin slots (1.24)
+
+Every equipment slot in the Inventory has a skin slot next to it: keep the stats of one item and
+wear the look of another. Pick an item you own and press **Use as Skin**. A skin gives **no
+stats**, and it needs the same requirement as equipping the item. *Hide Equipment*, *Hide Wings*
+and *Hide Presence* hide the look whichever slot it comes from. On phones and tablets the
+Inventory has a layout of its own: a bigger item list, and a tap on an item opens it as a card
+with large buttons. [S10, S16]
 
 ---
 
@@ -3766,15 +3842,34 @@ Classic **stats do not carry over**; the trophy and title are the migration rewa
 | Size | Up to 100 | C |
 | Ranks | Leader (1), Vice (2), Officer (3), Recruiter (4), Member (unlimited). What each rank can do was checked in game; the limits come from the SPTS Classic V1.80 squad log | C (permissions) / U (limits) |
 | Invite | Same server only; kick/promote/demote from any server | C |
-| Friendly fire | Settings → Prevent Damage to Squad Members | C |
+| Friendly fire | Settings → Prevent Damage to Squad Members; since 1.24 also Prevent Damage to Ally Squads (off by default) | C / T1-mirror |
 | Leader leaves | Highest rank takes over (SPTS Classic V1.80 rules, not checked in the new game) | U |
 
 **Squad Points (1.22):** 1 per minute alive outside the Safe Zone (max 240/day), **15 per daily**,
-**60 per weekly**; max 400/day per member; reset **Saturday 11:00 UTC**. To wear a place you need
-300+ own points and 48 h+ membership. [S16, S10]
+**60 per weekly**; max 400/day per member; reset **Saturday 11:00 UTC**. To wear last week's Most
+Active place you need 300+ own points for that squad; the 48-hour wait was dropped in 1.24.
+[S16, S10]
 
 **Top Squads (1.23):** *Most Active* (weekly points) and *Strongest* (sum of the 10 strongest
-members). The top 100 of each board wear their place (#1–3 shine, #4–10 coloured). [S16, S10]
+members). The top 100 of each board wear their place (#1–3 shine, #4–10 coloured); since 1.24 you
+wear the Strongest place right after you join the squad. The Top Squads page lists the top 100 of
+both boards (20 before 1.24); the lower rows fill in during a server's first minutes. The member
+list shows each member's points this week and Total Power (1.24). [S16, S10]
+
+**Allies & Enemies (1.24):** Menu → Squad → Allies & Enemies. The leader, vice leaders and officers
+manage the lists; every member can read them. A **REQUESTS: ON / OFF** switch on that page stops
+other squads asking yours for an alliance. [S10, S16]
+
+| List | How many | How it works | Conf. |
+|---|---|---|---|
+| Allies | Up to 3 squads | Ask a squad by name; it starts when they accept, and either side can end it | C |
+| Enemies | Up to 5 squads | Your squad's own list; the other squad is not asked | C |
+
+Members of those squads near you get a small ALLY or ENEMY tag, and you get a chat line when you
+join a server with players from your enemy list; only your squad sees them (T1-mirror). With
+*Prevent Damage to Ally Squads* on (Settings, off by default) your attacks no longer hurt members
+of allied squads. When a squadmate is defeated by a player outside your squad, your squad in that
+server is told and can take revenge for them ([Chapter 8 §10.1](#101-defeat-log-and-revenge-124)).
 
 Derived (D): a member can add at most 7 × 400 = **2,800 points/week**; a full squad at most 280,000.
 
@@ -3794,13 +3889,13 @@ All **D** from the tables above; prices T1.
 
 | Purchase | What you get | Notes |
 |---|---|---|
-| Starter Pack 1 (9 R$) | 24K tokens = **2,667 tokens/R$** | 11× better than the 100 R$ pack |
-| Largest token pack (5,000 R$) | 3.6M tokens = 720 tokens/R$ = **5 days** of passive income | Buys x1 → x16,384 in one stat (1.9M) plus change |
-| VIP week (400 R$) | Doubles quest tokens: if you finish every daily and weekly, **+722,500 tokens/week ≈ 1,806 tokens/R$** | Only pays if you actually complete the quests; plus doubles purchases |
-| X2 Shard Drop (1,599 R$) | **2×** Shards forever | Best for Shard farming |
-| X2 Armor Drop Chance (799 R$) | Armor 2× (≈72 vs ≈144 kills per full set) | **Costs 11 % of your Shards** (90 % → 80 %) |
+| Starter Pack 1 (9 R\$) | 24K tokens = **2,667 tokens/R\$** | 11× better than the 100 R\$ pack |
+| Largest token pack (5,000 R\$) | 3.6M tokens = 720 tokens/R\$ = **5 days** of passive income | Buys x1 → x16,384 in one stat (1.9M) plus change |
+| VIP week (400 R\$) | Doubles quest tokens: if you finish every daily and weekly, **+722,500 tokens/week ≈ 1,806 tokens/R\$** | Only pays if you actually complete the quests; plus doubles purchases |
+| X2 Shard Drop (1,599 R\$) | **2×** Shards forever | Best for Shard farming |
+| X2 Armor Drop Chance (799 R\$) | Armor 2× (≈72 vs ≈144 kills per full set) | **Costs 11 % of your Shards** (90 % → 80 %) |
 | Both passes | Shards **≈1.78×**, armor 2× | 0.8 × 2 ÷ 0.9 ≈ 1.78: double Shards on 80 % of kills, against single Shards on 90 % without passes |
-| Half Skill Cooldown (799 R$) | 2× attack speed | **No training benefit** (official text) |
+| Half Skill Cooldown (799 R\$) | 2× attack speed | **No training benefit** (official text) |
 
 ---
 
@@ -3933,6 +4028,7 @@ switching servers; ranks above X were reset to X in 1.21. [S16, S10]
 - In game, ranks read "&lt;letter&gt; - Class" ("E-Class Rank Emblem", "A - Class", "S - Class") [S30].
 - The patch notes call the 2 d 6 h rank "X - Class"; a 1.21 screenshot shows it is X+. [S16]
 - Rank Y+ emblems shine (1.22); the shine is **always on** since 1.23 (*Hide Rank Effects* removed).
+  Since 1.24 the light also shows in Menu → Info, on the emblem and through your rank's name.
 - **Strategy (C):** get the Total Power first and the alive time last — dying resets the timer.
   Train somewhere you won't be killed (AFK-safe BT area, high PP against psychic attackers).
 - **Open (U):** whether the alive timer keeps running across rank-ups, so that 5 unbroken days
@@ -4289,7 +4385,7 @@ scripts are **not** part of this guide (§13).
 
 ### 5.3 Staying alive while AFK
 
-- **Invisibility** hides you from players with less PP, and it stays on after an auto rejoin (1.17) [S10]. High PP makes you invisible to most of a server.
+- **Invisibility** hides you from players with less PP, and it stays on after an auto rejoin (1.17) [S10]. High PP makes you invisible to most of a server. Since 1.24 you are completely hidden from players with under 1/1,000 of your PP, and players who join or rejoin the server no longer see you for a moment [S10].
 - The **10× rules** (§9): BT ≥ 10× an attacker's FS reflects all their damage (R), and a Soul Attack needs 10× **your** PP (C).
 - Monsters don't see invisible players with much more PP (1.19) [S10].
 - If you're **nudged** off your spot you are put back (1.18, 1.23); **auto rejoin** after 15 minutes idle (1.22) keeps you in the server; if you leave alive you return to the same spot (1.04, 1.22) [S10].
@@ -4390,13 +4486,13 @@ Hours of training for each wall (D). Late walls show **no bonus / +560 % bonus**
 |---|---|
 | **Early main quests are for unlocks, not tokens** | Tiers 1–14 pay 26,840 tokens in total — under 1 h of passive income (Ch6 §10) |
 | **Main-quest tokens are back-loaded** | Tiers 21–30 pay **5,539,750** of the 6,056,590 total |
-| **Time VIP to big payouts** | VIP doubles quest tokens [S18]. One VIP month (800 R$) that covers Tiers 21–30 adds +5.54M tokens ≈ **6,900 tokens per R$** — about 10× the best token pack (720/R$; Ch10 §4.1). It only pays if you actually finish those tiers while VIP is on |
+| **Time VIP to big payouts** | VIP doubles quest tokens [S18]. One VIP month (800 R\$) that covers Tiers 21–30 adds +5.54M tokens ≈ **6,900 tokens per R\$** — about 10× the best token pack (720/R\$; Ch10 §4.1). It only pays if you actually finish those tiers while VIP is on |
 | **Dailies and weeklies overlap your training** | 42,500/day + 425,000/week [S15]; "Train X" counts gains, so train the stat your main quest needs and they finish themselves |
 | **Don't lose a nearly finished daily** | Unfinished progress is lost at the 12:00 UTC reset [S15] |
-| **Squad Points come free** | 1/min alive (max 240/day), 15 per daily, 60 per weekly; 400/day cap; 300+ points and 48 h in the squad to wear a place [S16, T1-mirror] |
+| **Squad Points come free** | 1/min alive (max 240/day), 15 per daily, 60 per weekly; 400/day cap; 300+ own points to wear last week's Most Active place, with no 48-hour wait since 1.24 [S16, T1-mirror] |
 
 > [!NOTE]
-> Starter Packs 2 and 3 include 4 days and 1 week of VIP (19 R$ and 49 R$) [S08]. Timing
+> Starter Packs 2 and 3 include 4 days and 1 week of VIP (19 R\$ and 49 R\$) [S08]. Timing
 > them with a burst of big quest completions doubles those rewards too (D). They unlock in
 > order (C, on screen in a v1.18 recording [S30 #23]).
 
@@ -4428,7 +4524,7 @@ and a stronger gang farmer — all at once.
   (10× the enemies' PP) [S10, S17]. That is the only exact kill threshold the game publishes —
   the punching route depends on enemy BT, which is not published.
 - **Wings DMG bonus multiplies Soul Attack** (1.21) and punches [S10].
-- **Half Skill Cooldown** (799 R$) doubles attack speed — faster kills, **no training benefit**
+- **Half Skill Cooldown** (799 R\$) doubles attack speed — faster kills, **no training benefit**
   (official text) [S05].
 - Only farm zones labelled **Easy**; a hit under 1 % of a monster's HP shows "Too weak!" (1.22) [S10].
 - Expected kills for a full armor set: ≈ 144, or ≈ 72 with X2 Armor Drop Chance (Ch9 §6.2, D).
@@ -4437,7 +4533,7 @@ and a stronger gang farmer — all at once.
 
 | Ability | Advanced use | Source |
 |---|---|---|
-| Invisibility | AFK shield against lower-PP players; stays on after auto rejoin | S10 (1.17, 1.21) |
+| Invisibility | AFK shield against lower-PP players; stays on after auto rejoin; completely hidden from players with under 1/1,000 of your PP | S10 (1.17, 1.21, 1.24) |
 | Conceal Aura | Hides your aura so others can't judge your strength | S14 |
 | Teleport / Dash / Fly | Short walk-back after a death (death training, §6.2) | S14 |
 | Soul Attack | Kills BT tanks — psychic attacks ignore BT | S11, S14 |
@@ -4454,6 +4550,11 @@ and a stronger gang farmer — all at once.
 | **Robux** (optional) | VIP timed with Tiers 21–30 → token packs bought **with** VIP (2×) → X2 Shard Drop for heavy farmers | Packs without VIP; Half Skill Cooldown for training |
 | **Alive time** | AFK in a safe spot; rank-ups need unbroken streaks (up to 5 days) | Death training while chasing a rank |
 | **Squad Points** | Come free from alive minutes and quests | — |
+
+Since 1.24 Tokens also buy revenges ([Chapter 10 §2.3](#23-bought-revenges-124)).
+A revenge gives no stats: the first one on a player costs as much as token multiplier #6
+(5,000), and the fourth (320,000) more than multiplier #12 (200,000), so each one bought delays
+your next doubling (D).
 
 ---
 
@@ -4760,7 +4861,7 @@ The significant milestones in order, with the gate for each. "T" = main-quest ti
 | 20 | **Badge** | T30 (400Qi FS, 2Sx BT, 24.99Sx PP) | All main quests done |
 | 21 | Mind Moai | 250Sx PP | PP x60T |
 | 22 | Spirit Gate · Crescent Moon | 60Sp / 15Oc PP | Last PP spots |
-| 23 | Weight VII · Chain IV | 400Sp FS / 200Sx BT | Last equipment |
+| 23 | Weight VII · Chain IV | 400Sp FS / 400Sx BT | Last equipment |
 | 24 | Rank ΩΩΩΩ | 1No TP + 5 days alive | Last rank |
 
 Stage-by-stage route: [Chapter 4](#part-iv--complete-progression-walkthrough).
@@ -4775,9 +4876,9 @@ Menu → **Settings**. The full list with unlocks is in
 | Group | Settings |
 |---|---|
 | Display | Short +Xp Text · Scientific Numbers · Hide Tutorial |
-| Hide your gear | Hide Equipment (T16) · Hide Wings (T18) · Hide Presence (T20) · Disable Presence (after T19, **U**) |
+| Hide your gear | Hide Equipment (T16) · Hide Wings (T18) · Hide Presence (T20) · Disable Presence (after T19, **U**). Since 1.24 they also hide skins |
 | Others' visuals | Hide Other Players' Auras (1.23) |
-| Combat | Prevent Damage to Squad Members · damage only villains |
+| Combat | Prevent Damage to Squad Members · Prevent Damage to Ally Squads (1.24, off by default) · damage only villains |
 | Squads and trophy | Hide My Most Active / Strongest Squad Rank (1.23) · Show Classic Rank Under Name |
 | Controls | Hide Touch Buttons (1.21); key rebinding in Menu → Skills (T5) |
 | Removed | Hide Rank Effects (added 1.22, removed 1.23) |
@@ -4794,8 +4895,10 @@ Terms as players use them in SPTS. Adapted in part from the fan wiki's glossary 
 | **AFK** | Away from keyboard — training while you don't play. Official "Auto Train" / "Auto Rejoin" features support it |
 | **AFK requirement** | The BT at which a pool stops hurting you: ~2–4× its requirement with armor, ~7.87× without (R) |
 | **Alive time** | Time since your last death, counted only outside the Safe Zone. Needed for ranks |
+| **Allies & Enemies** | A squad's lists (1.24): up to 3 allied squads, which must accept, and up to 5 enemy squads, which are not asked |
 | **Area** | A training spot with a multiplier (pool, star, lawn …). No area = x1 |
 | **Aura** | Cosmetic glow that shows a stat's tier (12 tiers). Not the same as a presence aura |
+| **Black List** | Up to 100 players saved from your Defeat Log; you are told when one is in your server (1.24) |
 | **Bloxy Trophy** | Cosmetic trophy for players with an SPTS Classic save; ranks Veteran → Strongest |
 | **Bonus %** | Extra FS/BT/PP gain from your presence aura, Hunt Index sets and Collection; shown in Inventory → Bonus Detail |
 | **BT** | Body Toughness |
@@ -4804,6 +4907,7 @@ Terms as players use them in SPTS. Adapted in part from the fan wiki's glossary 
 | **Collection** | Menu tab listing every wing family and presence aura you've owned; +1 % each |
 | **Conf. / labels** | T1 official · C confirmed · P partly tested · R reported · R+ reported and checked by a second site · D derived · U unverified |
 | **Death training** ("suicide farming") | Training in a pool that kills you, then going back. Slowed by 1.16 |
+| **Defeat Log** | Menu tab listing the players who defeated you (up to 100), how often and when (1.24) |
 | **Dismantled Shards** | Ground Shard item worth 2× a normal drop |
 | **DST** | Devil's Secret Training Area — the three strongest BT pools |
 | **Dumbbell** | FS equipment (Weight I–VII), from Tier 23 |
@@ -4827,9 +4931,11 @@ Terms as players use them in SPTS. Adapted in part from the fan wiki's glossary 
 | **Recommended TP** | The Total Power a gang sign suggests |
 | **Reputation** | Hero/villain score from PvP; gives titles |
 | **Requirement** | The stat a spot or item needs before it works |
+| **Revenge** | A hit on a player who defeated you that never costs reputation: free for 24 h (up to 3 on one player) or bought with Tokens (1.24) |
 | **Safe Zone** | Starter street at spawn; no damage, but no tokens, alive time or Squad Points |
 | **Sath** | The quest NPC, named after the creator Sathopian |
 | **Shards** | Currency from gang drops; spent at the Mystery Merchant and Exclusive Shop |
+| **Skin slot** | Inventory slot next to each equipment slot: wear the look of an item you own, with no stats (1.24) |
 | **Soul Attack PP** | The PP a zone sign says you need for Soul Attack there (10× the enemies' PP) |
 | **Squad** | Player group of up to 100; join at 1T TP, create at 1Qa TP |
 | **Squad Points** | Weekly squad score from alive minutes and quests |
@@ -4991,7 +5097,9 @@ PP gains. → [Chapter 10 §7](#7-presence-auras)
 
 ### 💬 Why can someone see me while I'm invisible?
 *Wiki FAQ. [S19]*
-Players with **more PP** than you see through Invisibility. [S14]
+Players with **more PP** than you see through Invisibility. [S14] Before 1.24, players who joined
+or rejoined a server also saw invisible players for a moment, and an invisible player's aura stayed
+visible for a few seconds after they vanished; 1.24 fixed both. [S10]
 
 ### What is Total Power?
 The sum of all five stats. It sets your rank and squad access; fights compare individual stats.
@@ -5058,12 +5166,19 @@ Reported: your **FS ≥ 10× their BT** (R). → [Chapter 8 §3](#3-the-damage-r
 Keep **BT ≥ 10× their FS** (full reflection, R), keep **PP above 1/10 of theirs** (blocks Soul
 Attack), and use Invisibility against lower-PP players. → [Chapter 12 §5.3](#53-staying-alive-while-afk)
 
+### Someone defeated me. Can I get back at them?
+Since 1.24, yes. The **Defeat Log** (Menu) lists who defeated you, and each defeat gives you a free
+**revenge** on that player for 24 hours (up to 3 on one player). A revenge never costs reputation
+and lets you jump once to their server (you still have to find them); when the free ones run out you can
+buy one with Tokens (5,000, then ×4 each). [S10] → [Chapter 8 §10.1](#101-defeat-log-and-revenge-124)
+
 ### How does reputation work?
 Attacking innocents or heroes lowers it; killing villains raises it; titles go from ±1 to ±100,000.
 → [Chapter 8 §10](#10-reputation-hero-or-villain)
 
 ### Can I stop hurting my squad mates?
-Yes: Settings → **Prevent Damage to Squad Members**. [S16]
+Yes: Settings → **Prevent Damage to Squad Members**. [S16] Since 1.24, **Prevent Damage to Ally
+Squads** does the same for the squads yours is allied with. [S10]
 
 ### Why does a monster show "Too weak!"?
 Your hit did less than 1 % of its HP (1.22). Farm zones whose sign says **Easy**. [S10]
@@ -5102,7 +5217,8 @@ At **1B Psychic Power**. You can collect them earlier and they still count in th
 Join at **1T** Total Power, create at **1Qa**. → [Chapter 10 §12](#12-squads-and-squad-points)
 
 ### When do I get chains and dumbbells?
-Chains at Main Quest **Tier 22**, dumbbells at **Tier 23**. → [Chapter 3 §6](#6-endgame-equipment-dumbbells-and-chains)
+Chains at Main Quest **Tier 22**, dumbbells at **Tier 23**. Since 1.24 each chain can only be worn
+from the BT at which it trains in the Ice Bath: Chain I 25T, II 60Qa, III 150Qi, IV 400Sx. [S10] → [Chapter 3 §6](#6-endgame-equipment-dumbbells-and-chains)
 
 ### How do I get into the Devil's Secret Training Area?
 Through a green door under a wooden porch in a house with a small fence; one site places it
@@ -5226,7 +5342,7 @@ The Fandom wikis describe **Classic**. For the new game use this guide or the ne
 
 # Part XV — Source Directory, Limitations and Changelog
 
-> **Guide version 1.0** · research closed **9 December 2026** · game version documented: **1.23**
+> **Guide version 1.2** · research closed **9 December 2026** · game version documented: **1.24**
 > (8 Dec 2026) of *Super Power Training Simulator*, place 2202352383.
 
 Every source tag in this guide, such as **[S10]**, points to an entry in this chapter. Each entry
@@ -5291,7 +5407,7 @@ were read on **9 December 2026** unless a different date is shown. Times are UTC
 
 | ID | Source | Type | Tier | Published / updated | Cited in |
 |---|---|---|---|---|---|
-| [S01](#s01--roblox-experience-record) | Roblox experience record (Games API, store page) | Official platform data | 1 | place updated 9 Dec 09:21 | Ch 1, 3, 7, 10, 12, 14 |
+| [S01](#s01--roblox-experience-record) | Roblox experience record (Games API, store page) | Official platform data | 1 | place updated 9 Dec 20:50 | Ch 1, 3, 7, 10, 12, 14 |
 | [S02](#s02--roblox-develop-api-places-in-the-universe) | Roblox Develop API: places in the universe | Official platform data | 1 | — | Ch 7 |
 | [S03](#s03--roblox-asset-details-api) | Roblox asset details API | Official platform data | 1 | Classic sub-place created 4 Nov | research only |
 | [S04](#s04--roblox-badges-api) | Roblox Badges API | Official platform data | 1 | badge created 6 Nov | Ch 1, 4, 6, 11, 14; T quests |
@@ -5300,7 +5416,7 @@ were read on **9 December 2026** unless a different date is shown. Times are UTC
 | [S07](#s07--roblox-votes-api) | Roblox Votes API | Official platform data | 1 | — | Ch 1 |
 | [S08](#s08--roblox-developer-products-api) | Roblox developer-products API | Official platform data | 1 | products created 5 Nov – 8 Dec | Ch 10, 12; T items |
 | [S09](#s09--roblox-events-and-public-server-apis) | Roblox virtual-events and public-server APIs | Official platform data | 1 | event 24 Oct – 15 Nov | Ch 1, 9, 14 |
-| [S10](#s10--wiki-game-updates-patch-notes) | Wiki: Game Updates (patch notes Launch – 1.23) | Community mirror of official notes | 3 (T1 content) | 25 Nov – 8 Dec | Ch 1–12, 14; all tables except items |
+| [S10](#s10--wiki-game-updates-patch-notes) | Wiki: Game Updates (patch notes Launch – 1.24) | Community mirror of official notes | 3 (T1 content) | 25 Nov – 9 Dec | Ch 1–12, 14; all tables except items |
 | [S11](#s11--wiki-stats-pages) | Wiki: Stats pages | Community wiki | 3 | 4–8 Dec | Ch 1–4, 8, 12, 14; T stats, training |
 | [S12](#s12--wiki-training-area-pages) | Wiki: Training-area pages | Community wiki | 3 | 28 Nov – 9 Dec | Ch 1–5, 7, 11, 12, 14; T locations, requirements, training |
 | [S13](#s13--wiki-multipliers-and-tokens) | Wiki: Multipliers, Tokens | Community wiki | 3 | 6–8 Dec | Ch 1–4, 10, 12–14; T requirements, stats, training |
@@ -5338,14 +5454,16 @@ about how the game plays.
 
 - **URL:** <https://www.roblox.com/games/2202352383/Super-Power-Training-Simulator> · API
   <https://games.roblox.com/v1/games?universeIds=767752328>
-- **Type:** official platform data and store text · **Tier 1** · read 9 Dec 2026, 04:49, 05:31, 06:19 and 14:15
+- **Type:** official platform data and store text · **Tier 1** · read 9 Dec 2026, 04:49, 05:31, 06:19, 14:15,
+  18:47, 20:44 and 20:52
 - **Information:** name "💥Super Power Training Simulator"; universe 767752328; owner group
   The State of Mind; created 2018-08-10; 30-player servers; private servers not allowed
   (`createVipServersAllowed: false`); 262,988,808 visits and 16,714 players at 05:31;
   1,387,064 favourites. The store description names the official AFK features ("Auto Train",
-  "Auto Rejoin"). The place was **republished at 03:52, 05:09, 06:17 and 09:21 on 9 Dec**,
-  after patch 1.23. No notes for those publishes were public at the last check (14:15 UTC), and
-  the wiki's update log [S10] still ended at 1.23.
+  "Auto Rejoin"). On 9 Dec the record showed the place **republished at 03:52, 05:09, 06:17,
+  09:21, 15:18, 20:41 and 20:50 UTC**. It keeps only the latest publish, so any between two
+  readings would not show. Patch 1.24 is dated 9 Dec in the wiki's update log [S10]; which of
+  these publishes it was, no public source says.
 - **Supports:** Ch 1 §1–2 (identity, figures), Ch 3 (AFK features), Ch 7 (server size), Ch 10,
   Ch 12 §5, Ch 14 (private servers, "is SPTS dead?", server size).
 
@@ -5382,8 +5500,8 @@ about how the game plays.
 - **URL:** <https://apis.roblox.com/game-passes/v1/universes/767752328/game-passes?passView=Full&pageSize=100>
   · single pass: <https://apis.roblox.com/game-passes/v1/game-passes/5145588/product-info>
 - **Type:** official platform data and store text · **Tier 1** · read 9 Dec 2026
-- **Information:** three passes on sale — **X2 Shard Drop** (1,599 R$), **X2 Armor Drop Chance**
-  (799 R$), **Half Skill Cooldown** (799 R$) — with their official descriptions. The first two
+- **Information:** three passes on sale — **X2 Shard Drop** (1,599 R\$), **X2 Armor Drop Chance**
+  (799 R\$), **Half Skill Cooldown** (799 R\$) — with their official descriptions. The first two
   were created 2026-11-05. No "Aura Selector" pass exists, although patch 1.14 names one.
 - **Supports:** Ch 1, Ch 5 (cooldowns), Ch 8, Ch 9 (drop chances), Ch 10 §4.4, Ch 12 §9.2 and §12,
   Ch 14, `tables/items.md`, `tables/powers.md`.
@@ -5414,8 +5532,8 @@ about how the game plays.
 - **URL:** <https://apis.roblox.com/developer-products/v2/universes/767752328/developerproducts?limit=50>
 - **Type:** official platform data · **Tier 1** · read 9 Dec 2026
 - **Information:** 73 products with names, prices and creation dates: the new token packs
-  (24,000 to 3,600,000 Tokens, created 15 Nov), Starter Packs 1–3 (9 / 19 / 49 R$, created 1 Dec),
-  VIP products, "Exclusive Item Tier 1–5" (399–4,999 R$, created 5 Nov), gift products for the
+  (24,000 to 3,600,000 Tokens, created 15 Nov), Starter Packs 1–3 (9 / 19 / 49 R\$, created 1 Dec),
+  VIP products, "Exclusive Item Tier 1–5" (399–4,999 R\$, created 5 Nov), gift products for the
   three passes (6 Dec), and **"Demon Pact Contract"** (created 8 Dec, not for sale, purpose unknown).
 - **Supports:** Ch 1 §2 (timeline), Ch 10 §4 (Robux shop), §8.2 and §13, Ch 12 §8, `tables/items.md`.
 
@@ -5450,8 +5568,8 @@ this guide, so it is rated carefully:
   re-tested, which is one more reason this guide rates community info only **R**.
 - **Snapshot:** all 59 pages, the update log and the calculator were saved as text on
   9 Dec 2026 in [`research/raw/superpowertrainingsimulator.wiki/`](research/raw/superpowertrainingsimulator.wiki/README.md),
-  and saved again at 14:29–14:31 UTC the same day (60 pages) with `tools/snapshot_wiki.py`.
-  The "updated" dates below are the wiki's own. Its clock runs on Central European Time, an hour
+  and saved again with `tools/snapshot_wiki.py` the same day, at 14:29–14:31 UTC and, after
+  patch 1.24, at 20:56–20:58 UTC (60 pages each time). The "updated" dates below are the wiki's own. Its clock runs on Central European Time, an hour
   ahead of UTC: a page fetched at 14:30 UTC said it was last updated at 15:29 (D).
 - **Licence:** CC BY-SA 4.0. This guide adapts its content under the same licence
   (see [Licence and attribution](#licence-and-attribution)).
@@ -5460,10 +5578,12 @@ this guide, so it is rated carefully:
 
 - **URL:** <https://superpowertrainingsimulator.wiki/updates>
 - **Type:** community mirror of the developers' patch notes · **Tier 3** (the content is
-  first-party, labelled **T1** in the chapters) · entries dated 25 Nov – 8 Dec 2026; re-checked
-  9 Dec 05:31 and 14:15, still ending at 1.23
-- **Information:** launch notes and patches 1.01–1.23 with dates; see the
-  [patch table](#changes-to-documented-mechanics-game-patches-101123) below.
+  first-party, labelled **T1** in the chapters) · entries dated 25 Nov – 9 Dec 2026; re-checked
+  9 Dec 05:31, 14:15 and 18:47 (ending at 1.23), then 20:40, 20:49 and 20:57 (ending at 1.24;
+  the 1.24 entry's warp and tag rules were revised between the last two readings)
+- **Information:** launch notes and patches 1.01–1.24 with dates; see the patch tables for
+  [1.01–1.23](#changes-to-documented-mechanics-game-patches-101123) and
+  [1.24](#changes-to-documented-mechanics-game-patch-124) below.
 - **Supports:** almost every chapter (133 tags), above all Ch 1, Ch 3, Ch 12 and Ch 14.
 
 ### S11 — Wiki: Stats pages
@@ -5484,7 +5604,8 @@ this guide, so it is rated carefully:
   `/wiki/weights`, `/wiki/dumbbells-and-chains`, `/wiki/floating-zen-temple`,
   `/wiki/devils-secret-training-area`
 - **Type:** community wiki · **Tier 3** · updated 28 Nov (Zen Temple, Devil's Secret) to 9 Dec
-  (Dumbbells and Chains: the chain table "measured in the Ice Bath" and a new AFK test)
+  (Dumbbells and Chains: the chain table "measured in the Ice Bath", a new AFK test and, in the
+  evening, the 1.24 rule for wearing chains)
 - **Information:** every training spot, its requirement and multiplier; the 1/20 rule; leg
   weights; dumbbells and chains and their requirement grid.
 - **Supports:** Ch 2, Ch 3 (87 tags in all), Ch 4, Ch 7, Ch 12, `tables/training.md`,
@@ -5507,8 +5628,8 @@ this guide, so it is rated carefully:
   `/wiki/invisibility`, `/wiki/energy-sphere-punch`, `/wiki/damage-reflection`,
   `/wiki/bullet-punch`, `/wiki/soul-attack`, `/wiki/conceal-reveal-aura`, `/wiki/dash`,
   `/wiki/hammer-strike`, `/wiki/sword-array`, `/wiki/killing-intent`
-- **Type:** community wiki · **Tier 3** · updated 29 Nov – 9 Dec (Sword Array's 100× rule corrected
-  and Fly steering added on 9 Dec)
+- **Type:** community wiki · **Tier 3** · updated 29 Nov – 9 Dec (on 9 Dec: Sword Array's 100× rule
+  corrected, Fly steering added, and Invisibility's 1.24 changes)
 - **Information:** unlock tier, stat condition, keys, levels and behaviour of every skill.
 - **Supports:** Ch 5 (main source), Ch 2, Ch 4, Ch 6–8, Ch 10–12, Ch 14, `tables/powers.md`.
 
@@ -5527,10 +5648,12 @@ this guide, so it is rated carefully:
 - **URL:** `/wiki/ranks`, `/wiki/reputation`, `/wiki/auras`, `/wiki/presence-auras`,
   `/wiki/wings`, `/wiki/armor`, `/wiki/squads`, `/wiki/bloxy-trophy`, all on
   <https://superpowertrainingsimulator.wiki>
-- **Type:** community wiki · **Tier 3** · updated 6–9 Dec (Reputation on 9 Dec: the 60 s cooldown
-  and name colours)
-- **Information:** the 22 ranks and their alive-time rule; reputation titles; aura tiers;
-  presence auras and their bonuses; wings; gang armor and the Hunt Index; squads; Bloxy Trophy.
+- **Type:** community wiki · **Tier 3** · updated 6–9 Dec (on 9 Dec: Reputation's 60 s cooldown and
+  name colours; in the evening, for 1.24, the Defeat Log and revenge on Reputation, skin slots on
+  Armor, Allies & Enemies on Squads, and the Menu > Info light on Ranks)
+- **Information:** the 22 ranks and their alive-time rule; reputation titles, the Defeat Log and
+  revenge; aura tiers; presence auras and their bonuses; wings; gang armor, the Hunt Index and
+  skin slots; squads, their allies and enemies; Bloxy Trophy.
 - **Supports:** Ch 10 (main source for items), Ch 11, Ch 1, Ch 2, Ch 4–6, Ch 8, Ch 9, Ch 12,
   Ch 14, `tables/items.md`, `tables/requirements.md`, `tables/stats.md`, `tables/quests.md`.
 
@@ -5556,7 +5679,8 @@ this guide, so it is rated carefully:
 - **URL:** `/wiki/faq`, `/wiki/places`, `/wiki/glossary`, `/wiki/beginners-guide`,
   `/wiki/number-abbreviations`, `/wiki/statuses`, `/wiki/main-page`, `/wiki/spts-npc-macro`
   (from 9 Dec) and the calculator `/tools/calculator`, all on <https://superpowertrainingsimulator.wiki>
-- **Type:** community wiki · **Tier 3** · updated 27 Nov (Main Page) to 9 Dec (SPTS NPC Macro)
+- **Type:** community wiki · **Tier 3** · updated 27 Nov (Main Page) to 9 Dec (SPTS NPC Macro; a
+  second version of the macro was posted the same day)
 - **Information:** answers to common questions, the list of places, terms, number suffixes; since
   9 Dec, a page for a third-party macro (the guide's view is in Ch 12 §13; the download is not
   linked).
@@ -5766,8 +5890,8 @@ the x524,288 multiplier. **No video contradicts** any training-area value in thi
 sampled frame shows an area's multiplier itself.
 
 **Not used:** aura or place names that appear only in creators' titles or descriptions
-("Toxic Gas", "Snowballs", "Sky Orbs"); a thumbnail pricing the X2 Shard Drop pass at 1,280 R$
-(the Roblox listing says 1,599 R$, S05); and the macro or auto-clicker farming some videos show,
+("Toxic Gas", "Snowballs", "Sky Orbs"); a thumbnail pricing the X2 Shard Drop pass at 1,280 R\$
+(the Roblox listing says 1,599 R\$, S05); and the macro or auto-clicker farming some videos show,
 which is recorded only as unauthorized automation in
 [Ch 12 §13](#13-bugs-exploits-and-unintended-behaviour).
 
@@ -5857,11 +5981,11 @@ Read this before relying on any number in the guide.
    unavailable, so only titles, descriptions, thumbnails and the three automatic stills of each
    video were examined. Anything only *said* in a video is not reflected. See
    [Video sources](#video-sources).
-8. **The game changes quickly.** 24 releases in 14 days (launch plus 1.01–1.23). The Roblox
-   record shows four more publishes on 9 Dec 2026 (03:52, 05:09, 06:17 and 09:21 UTC), with no
-   public notes at the last check (14:15 UTC). Anything after 1.23 is not covered, and the wiki
-   was still being edited when version 1.1 closed. `tools/check_updates.py` says when a new
-   patch appears; [MAINTENANCE.md](MAINTENANCE.md) says how to update the guide.
+8. **The game changes quickly.** 25 releases in 15 days (launch plus 1.01–1.24). On 9 Dec 2026
+   alone the Roblox record showed seven publishes, from 03:52 to 20:50 UTC; the wiki dates 1.24
+   to that day without saying which publish it was. Anything after 1.24 is not covered.
+   `tools/check_updates.py` says when a new patch appears; [MAINTENANCE.md](MAINTENANCE.md)
+   says how to update the guide.
 9. **Snapshot numbers drift.** Player counts, visits, badge holders and Discord members are
    dated readings; the badge count rose from 473 to 477 within an hour of research.
 10. **Calculated values carry assumptions.** Derived numbers (label **D**) assume continuous
@@ -5876,6 +6000,73 @@ Read this before relying on any number in the guide.
 ---
 
 ## Changelog
+
+### Version 1.2 — 9 December 2026
+
+| Field | Value |
+|---|---|
+| Guide version | **1.2** |
+| Last research date | **9 December 2026**: the Roblox record re-read at 20:52 UTC, every wiki page at 20:56–20:58 UTC |
+| Game version documented | **1.24** (9 Dec 2026). After the 09:21 publish recorded in version 1.1, the record showed publishes at 15:18, 20:41 and 20:50 UTC; the last two came after the 1.24 notes were on the wiki. Which publish is 1.24, no public source says |
+| Scope | Unchanged |
+
+#### Changes to documented mechanics (game patch 1.24)
+
+From the patch notes mirrored by the wiki [S10]; the wiki's pages add the confirmed tables
+[S12, S14, S16]. Fixes with no effect on play are left out.
+
+| Version | Date | Changes that affect play | Covered in |
+|---|---|---|---|
+| **1.24** | 9 Dec | **Defeat Log and revenge:** see who defeated you; a free revenge for 24 h (up to 3 on one player) that never costs reputation; bought revenges from 5,000 Tokens (×4 each); warp, Black List, squad alerts and tags. **Skin slots** next to every equipment slot. **Squad Allies & Enemies** and *Prevent Damage to Ally Squads*. Top Squads lists the top 100 (was 20), and the **48-hour wait to wear a place is gone**. **Chains are worn only from the BT at which they train** (II 60Qa, III 150Qi, IV 400Sx; was half). An invisible player with over 1,000× your PP is completely hidden from you; joining players no longer see invisible players for a moment. Larger menus on phones and tablets; the rank light also shows in Menu → Info. | Ch 1, 2, 3, 4, 5, 8, 10, 11, 12, 13, 14 |
+
+#### Changes to what the guide said
+
+- **Chains:** Chapters 3, 4 and 13, `tables/training.md` and `tables/requirements.md` said Chains
+  II–IV could be worn from half of their Ice Bath requirement (30Qa, 75Qi, 200Sx). That held
+  until 1.23; since 1.24 the chains are worn from 25T, 60Qa, 150Qi and 400Sx.
+- **Top Squads:** "300+ points and 48 h in the squad" to wear a place is now 300+ own points for
+  last week's Most Active place, and the Strongest place right after joining (Ch 10 §12, Ch 12,
+  `tables/requirements.md`).
+- **"Body Lock Chain":** the guide gave it as Chain II's name (R, one fan site). The 1.24 notes use
+  it for all four chains (resolved conflict **F11**).
+- **The 1.24 notes changed the same evening.** At 21:53 CET (20:53 UTC) the wiki revised them: a
+  warp jumps once to the player's *server* (the first text said you warp to them "while they are
+  in your server"), the REVENGE tag comes from a SHOW TAG button, and a squad can switch alliance
+  requests off. The guide follows the revised text.
+- **Version lines:** this part, `research/research-index.md` and `research/source-directory.md`
+  still said guide version 1.0; they now say 1.2.
+
+#### New in version 1.2
+
+- [Ch 8 §10.1](#101-defeat-log-and-revenge-124): the Defeat Log and revenge.
+- [Ch 10 §2.3](#23-bought-revenges-124): revenge prices in Tokens and in
+  playing time; [§8.3](#83-skin-slots-124): skin slots;
+  [§12](#12-squads-and-squad-points): allies and enemies.
+- Five glossary terms (Ch 13), a new FAQ answer on revenge and three updated ones (Ch 14), the
+  new setting in the settings tables, and the menu's new tabs in Ch 1 §7.
+- The wiki's macro page now offers a second version of the macro. The guide's view in
+  [Ch 12 §13](#13-bugs-exploits-and-unintended-behaviour) is unchanged:
+  it neither recommends nor links the macro.
+- `tools/check_updates.py` also compares the wiki's page index with the snapshot, so the weekly
+  check notices wiki edits that come without a patch. [MAINTENANCE.md](MAINTENANCE.md) step 2
+  says when such edits need a release.
+- Shared links to the HTML edition show a preview card (`assets/social-card.png`).
+
+#### Fixes to the HTML edition
+
+- **Robux prices shown as a formula.** Since version 1.0, 20 passages with two dollar signs in one
+  paragraph (Robux prices such as "400 R\$ … 800 R\$") were typeset as a maths formula: italic
+  letters, no spaces. Pandoc's dollar maths is now off, and the Markdown writes the sign as `\$`,
+  so Obsidian and other viewers cannot misread it either. GitHub showed these passages correctly.
+- **Pages scrolled sideways on phones.** Long web addresses, file paths and headings did not wrap,
+  so a 390-pixel-wide phone got a 590-pixel-wide page. They wrap now; checked on four phone and
+  tablet sizes with every section open.
+
+#### Still open after version 1.2
+
+New: **C8**, what "completely hidden" hides that invisibility does not. **C6** now also asks what
+a revenge win pays. Resolved: **F11** ("Body Lock Chain"). The rest is as listed under version 1.1
+and 1.0 below.
 
 ### Version 1.1 — 9 December 2026
 
@@ -6375,13 +6566,15 @@ R+ = community value backed by an independent in-game check on a second site
 
 From Main Quest Tier 22. A chain **multiplies on top of a BT pool** and restarts the area ladder:
 with a chain each next pool gives **2×** the previous. Chains give **no gain below the
-requirement**. Chain II is called "Body Lock Chain" in game (R). [S12, S20]
+requirement**, and since 1.24 a chain can only be worn from its Ice Bath requirement (before,
+Chains II–IV could be worn at half of it). The 1.24 patch notes call the chains "Body Lock
+Chain"; a second site had reported that name for Chain II (R). [S10, S12, S20]
 
 **Requirement in each pool (BT needed)**
 
 | Pool (chained mult.) | Chain I | Chain II | Chain III | Chain IV |
 |---|---|---|---|---|
-| Can equip at | 25T | 30Qa | 75Qi | 200Sx |
+| Can equip at (since 1.24) | 25T | 60Qa | 150Qi | 400Sx |
 | Ice Bath (x5) | 25T | 60Qa | 150Qi | 399.9Sx |
 | Fire Bath (x10) | 66.25T | 159Qa | 397.5Qi | 1.059Sp |
 | Iceberg (x20) | 175.5T | 421.3Qa | 1.053Sx | 2.808Sp |
@@ -6600,7 +6793,7 @@ Y = Teleport · click left stick = Walk/Run · D-pad left/right = choose skill �
 | Skill | Works when | Notes | Conf. |
 |---|---|---|---|
 | Punch | Always; one-hit kill if your FS ≥ 10× their BT | Reduced by the target's BT | R / C |
-| Invisibility | Hides you from players with **less PP** | Silent footsteps (1.19); monsters with much less PP don't see you (1.19); stays on after auto rejoin (1.17); raising the Bloxy Trophy or attacking ends it | C / T1-mirror |
+| Invisibility | Hides you from players with **less PP** | Completely hidden from players with under 1/1,000 of your PP (1.24); silent footsteps (1.19); monsters with much less PP don't see you (1.19); stays on after auto rejoin (1.17); raising the Bloxy Trophy or attacking ends it | C / T1-mirror |
 | Damage Reflection | ~10 % reflected per 1× your BT exceeds their FS | 5× → 50 %, ≥10× → 100 % | R |
 | Teleport | — | Distance grows with MS; weights shorten it | R |
 | Fly | — | JF sets speed; meditating while flying = x10 PP (C). A heavier JF weight slows flight; on PC you steer with WASD only (R) | C / R |
@@ -6808,7 +7001,7 @@ Daily and weekly quests have no giver: they live in the menu. [S17]
 |---|---|---|---|
 | **Tokens** | 500 per minute outside the Safe Zone; main, daily and weekly quests; Robux packs; gifts | Token multipliers ([prices](#token-multiplier-prices)) | C |
 | **Shards** | Gang drops; "dismantled" Shard ground items (2× a normal drop); Main Quest Tier 15 (150) | Mystery Merchant packs; Exclusive Shop items | C |
-| **Robux (R$)** | Real money | Token packs, VIP, game passes, Exclusive Shop items | T1 |
+| **Robux (R\$)** | Real money | Token packs, VIP, game passes, Exclusive Shop items | T1 |
 
 No player-to-player trading is documented; Robux items can be **gifted** to a player in your
 server (Send Gifts). [S16, S17, S18]
@@ -6900,10 +7093,10 @@ FS/BT/PP (Collection). Expected Shards = Shards per roll ÷ chance (D). [S16, S1
 | Abyssal Tide | Pack 9 | +770 % | 5,000,000 | C |
 | Void | Pack 10 | +1,000 % | 53,333,333 | R+ |
 | Singularity | Exclusive Shop (Mythic) | +150 % FS/BT/PP | "Coming soon" | R |
-| Storm King | Exclusive Shop (Mythic) | +250 % **FS** | 5M Shards or 2,400 R$ | R |
-| Magic | Exclusive Shop (Mythic) | +250 % **PP** | 5M Shards or 2,400 R$ | R |
-| Angel Light | Exclusive Shop (Mythic) | +250 % **BT** | 5M Shards or 2,400 R$ | R |
-| Hellfire | Exclusive Shop (Legendary) | +50 % FS/BT/PP | 400K Shards or 1,200 R$ | R |
+| Storm King | Exclusive Shop (Mythic) | +250 % **FS** | 5M Shards or 2,400 R\$ | R |
+| Magic | Exclusive Shop (Mythic) | +250 % **PP** | 5M Shards or 2,400 R\$ | R |
+| Angel Light | Exclusive Shop (Mythic) | +250 % **BT** | 5M Shards or 2,400 R\$ | R |
+| Hellfire | Exclusive Shop (Legendary) | +50 % FS/BT/PP | 400K Shards or 1,200 R\$ | R |
 | Frost Wraith | Exclusive Shop (Legendary) | +50 % **BT, MS, JF** (only MS/JF aura) | "Coming soon" | R |
 | Disciple Presence | Main Quest Tier 19 | Collection item | — | C |
 
@@ -6936,18 +7129,18 @@ official "Exclusive Item Tier" products — see [Chapter 10 §8.2](#82-shop-armo
 
 | Piece | Slot | Rarity | HP | Price |
 |---|---|---|---|---|
-| Undead Lanterns | Glove | Epic | +30 % | 15K Shards or 320 R$ |
-| Undead Charms | Leg | Epic | +35 % | 18K Shards or 320 R$ |
-| Undead Pauldrons | Shoulder | Epic | +45 % | 20K Shards or 320 R$ |
-| Undead Helm | Helmet | Epic | +65 % | 35K Shards or 320 R$ |
-| Frost Wraith Shields | Glove | Legendary | +45 % | 45K Shards or 640 R$ |
-| Frost Wraith Charms | Leg | Legendary | +55 % | 50K Shards or 640 R$ |
-| Frost Wraith Crown | Helmet | Legendary | +100 % | 65K Shards or 640 R$ |
-| Infernal Rings | Glove | Legendary | +45 % | 50K Shards or 640 R$ |
-| Infernal Magma | Leg | Legendary | +55 % | 55K Shards or 640 R$ |
-| Infernal Pauldrons | Shoulder | Legendary | +70 % | 60K Shards or 640 R$ |
-| Infernal Core | Chest | Legendary | +90 % | 75K Shards or 640 R$ |
-| Infernal Helm | Helmet | Legendary | +100 % | 85K Shards or 640 R$ |
+| Undead Lanterns | Glove | Epic | +30 % | 15K Shards or 320 R\$ |
+| Undead Charms | Leg | Epic | +35 % | 18K Shards or 320 R\$ |
+| Undead Pauldrons | Shoulder | Epic | +45 % | 20K Shards or 320 R\$ |
+| Undead Helm | Helmet | Epic | +65 % | 35K Shards or 320 R\$ |
+| Frost Wraith Shields | Glove | Legendary | +45 % | 45K Shards or 640 R\$ |
+| Frost Wraith Charms | Leg | Legendary | +55 % | 50K Shards or 640 R\$ |
+| Frost Wraith Crown | Helmet | Legendary | +100 % | 65K Shards or 640 R\$ |
+| Infernal Rings | Glove | Legendary | +45 % | 50K Shards or 640 R\$ |
+| Infernal Magma | Leg | Legendary | +55 % | 55K Shards or 640 R\$ |
+| Infernal Pauldrons | Shoulder | Legendary | +70 % | 60K Shards or 640 R\$ |
+| Infernal Core | Chest | Legendary | +90 % | 75K Shards or 640 R\$ |
+| Infernal Helm | Helmet | Legendary | +100 % | 85K Shards or 640 R\$ |
 
 ## Training equipment
 
@@ -6964,24 +7157,24 @@ All prices **T1** (Roblox APIs, read 2026-12-09) unless marked. [S05, S08]
 
 | Product | Price | What you get |
 |---|---|---|
-| Token pack | 100 R$ | 24,000 tokens (48,000 with VIP) |
-| Token pack | 400 R$ | 132,000 (264,000) |
-| Token pack | 800 R$ | 312,000 (624,000) |
-| Token pack | 1,600 R$ | 720,000 (1,440,000) |
-| Token pack | 3,200 R$ | 1,680,000 (3,360,000) |
-| Token pack | 5,000 R$ | 3,600,000 (7,200,000) |
-| VIP | 400 / 800 / 1,500 R$ | 1 week / 1 month / 3 months: double quest and purchased tokens, cape, name and chat tag |
-| Starter Pack 1 | 9 R$ | +24K tokens, 48K with VIP (once per account) |
-| Starter Pack 2 | 19 R$ | +4 days VIP with VIP Tag & Cape, x2 token buys, x2 quest rewards (once) |
-| Starter Pack 3 | 49 R$ | +1 week VIP and +48K tokens (24K doubled by the included VIP) (once) |
+| Token pack | 100 R\$ | 24,000 tokens (48,000 with VIP) |
+| Token pack | 400 R\$ | 132,000 (264,000) |
+| Token pack | 800 R\$ | 312,000 (624,000) |
+| Token pack | 1,600 R\$ | 720,000 (1,440,000) |
+| Token pack | 3,200 R\$ | 1,680,000 (3,360,000) |
+| Token pack | 5,000 R\$ | 3,600,000 (7,200,000) |
+| VIP | 400 / 800 / 1,500 R\$ | 1 week / 1 month / 3 months: double quest and purchased tokens, cape, name and chat tag |
+| Starter Pack 1 | 9 R\$ | +24K tokens, 48K with VIP (once per account) |
+| Starter Pack 2 | 19 R\$ | +4 days VIP with VIP Tag & Cape, x2 token buys, x2 quest rewards (once) |
+| Starter Pack 3 | 49 R\$ | +1 week VIP and +48K tokens (24K doubled by the included VIP) (once) |
 | | | The shop shows them as steps ("Step 1 of 3", "Step 2 of 3"); each unlocks after the previous one (C, on screen [S30 #33, #23]) |
-| X2 Shard Drop (game pass) | 1,599 R$ | Every Shard drop ×2 |
-| X2 Armor Drop Chance (game pass) | 799 R$ | Armor 10 % → 20 % per kill (Shards 90 % → 80 %) |
-| Half Skill Cooldown (game pass) | 799 R$ | Skills 2× faster (punch 0.5 s); **no training effect** |
+| X2 Shard Drop (game pass) | 1,599 R\$ | Every Shard drop ×2 |
+| X2 Armor Drop Chance (game pass) | 799 R\$ | Armor 10 % → 20 % per kill (Shards 90 % → 80 %) |
+| Half Skill Cooldown (game pass) | 799 R\$ | Skills 2× faster (punch 0.5 s); **no training effect** |
 | Gift versions | same prices | Every token pack and (since 6 Dec 2026) every game pass |
-| Exclusive Item Tier 1–5 | 399 / 799 / 1,499 / 2,999 / 4,999 R$ | Very likely the Exclusive Shop's Robux prices (U) |
+| Exclusive Item Tier 1–5 | 399 / 799 / 1,499 / 2,999 / 4,999 R\$ | Very likely the Exclusive Shop's Robux prices (U) |
 | "Demon Pact Contract" | not for sale | Created 8 Dec 2026; purpose unknown |
-| (Classic) VIP | 400 / 800 / 1,500 R$ | VIP for SPTS Classic only |
+| (Classic) VIP | 400 / 800 / 1,500 R\$ | VIP for SPTS Classic only |
 
 Value comparison: [Chapter 10 §14](#14-value-analysis) and
 [Chapter 12 §8](#8-quest-efficiency).
@@ -7106,7 +7299,7 @@ Spots marked † need **Fly** (Tier 9). Full details: [tables/training.md](#appe
 |---|---|---|---|
 | Leg weights 100 LB → 10M TON | MS **and** JF: 100/500 … 100M/100M | x2 → x1,000 | C / P |
 | Dumbbells Weight I → VII | FS 250T, 30Qa, 3Qi, 300Qi, 35Sx, 3.5Sp, 400Sp | x35M → x1.8Qa | C / R+ |
-| Chains I → IV (equip) | BT 25T, 30Qa, 75Qi, 200Sx | x300K, x80M, x20B, x5T (Ice Bath) | C / P / R+ |
+| Chains I → IV (equip) | BT 25T, 60Qa, 150Qi, 400Sx since 1.24 (before: II–IV at half) | x300K, x80M, x20B, x5T (Ice Bath) | C / P / R+ |
 | Chains in an area | Each area has its own chain requirement (Chain I: Ice Bath 25T … Red Acid 22.94Qa) | area x5 → x640 × chain | C |
 
 ---
@@ -7119,12 +7312,16 @@ Spots marked † need **Fly** (Tier 9). Full details: [tables/training.md](#appe
 | Wear a presence aura | **1B PP** | C | [Ch10 §7](#7-presence-auras) |
 | Join a squad | **1T Total Power**; invite in the same server | C | [Ch10 §12](#12-squads-and-squad-points) |
 | Create a squad | **1Qa Total Power** | C | same |
-| Wear your squad's Top Squads place | 300+ own Squad Points and 48 h in the squad before reset | T1-mirror | same |
+| Wear your squad's Top Squads place | Strongest: right after you join. Last week's Most Active: 300+ own Squad Points for that squad. No 48-hour wait since 1.24 | T1-mirror / C | same |
+| Manage squad allies and enemies | Leader, Vice or Officer; up to 3 allies (they must accept) and 5 enemies; REQUESTS: OFF blocks alliance requests (1.24) | C / T1-mirror | same |
+| Take revenge on a player | They defeated you: free for 24 h, up to 3 on one player; or buy one with Tokens (5,000, then ×4 on the same player) (1.24) | T1-mirror / C | [Ch8 §10.1](#101-defeat-log-and-revenge-124) |
+| Wear an item as a skin | Own the item and meet its equip requirement; a skin gives no stats (1.24) | T1-mirror | [Ch10 §8.3](#83-skin-slots-124) |
 | Soul Attack works | Your PP ≥ **10×** the target's PP | C | [Ch8 §3](#3-the-damage-rules) |
 | Hammer Strike works | Your FS ≥ **100×** the target's **FS** | R | same |
 | Sword Array does any damage | Your PP ≥ **100×** the target's PP (a minimum, not a one-shot) | C | same |
 | Killing Intent works | Target's PP ≤ your PP ÷ **1,000,000** | R | same |
 | Invisibility hides you | From players with **less PP** than you | C | [Ch5](#invisibility) |
+| Invisibility hides you completely | From players with under 1/1,000 of your PP (1.24) | T1-mirror | same |
 | One-hit kill with punches | Your FS ≥ **10×** the target's BT | R | [Ch8](#part-viii--combat-and-pvp) |
 | Full Damage Reflection | Your BT ≥ **10×** the attacker's FS | R | same |
 | Bloxy Trophy | An SPTS Classic save | C | [Ch10 §11](#11-bloxy-trophy-and-og-status) |
@@ -7307,12 +7504,13 @@ Menu → **Settings**. [S10, S15, S16]
 | Short +Xp Text | 1.09 | Shows only the total gain |
 | Scientific Numbers | 1.05 | 1.25e15 style from 1e15; saved with your data |
 | Hide Tutorial | 1.05 | Hides tutorial tips and arrows |
-| Hide Equipment | Main Quest Tier 16 | — |
-| Hide Wings | Main Quest Tier 18 | Checked in game (not Tier 16/17) |
+| Hide Equipment | Main Quest Tier 16 | Also hides skins (1.24) |
+| Hide Wings | Main Quest Tier 18 | Checked in game (not Tier 16/17); also hides skins (1.24) |
 | Disable Presence | After Tier 19 (Presence Auras page) | Conflicts with the Main Quests page ("Tier 19 gives no setting") — **U** |
-| Hide Presence | Main Quest Tier 20 | — |
+| Hide Presence | Main Quest Tier 20 | Also hides skins (1.24) |
 | Show Classic Rank Under Name | Bloxy Trophy holders | Hides/shows your trophy rank |
 | Prevent Damage to Squad Members | Squads | Renamed in 1.22 (was "…Gang Members") |
+| Prevent Damage to Ally Squads | 1.24 | Off by default; your attacks no longer hurt members of allied squads |
 | Damage only villains | — | Avoids losing reputation by accident (Reputation page) |
 | Hide Touch Buttons | 1.21 | For touch-screen PCs played with a keyboard |
 | Hide Other Players' Auras | 1.23 | Your screen only |
@@ -7543,7 +7741,7 @@ disables the bonus) — **unresolved**.
 
 # Appendix I — Research Index
 
-Research closed **2026-12-09** · game version 1.23 · guide version 1.0
+Research closed **2026-12-09** · game version 1.24 · guide version 1.2
 
 This index tracks what was researched, which sources support each mechanic, what is still
 uncertain, and which chapters need more research. Source IDs are explained in
@@ -7648,7 +7846,7 @@ consequential:
 
 # Appendix J — Unresolved Questions, Conflicts and Research Gaps
 
-Research cut-off 2026-12-09 (game v1.23). Each item lists what is known, what conflicts, and a
+Research cut-off 2026-12-09 (game v1.24). Each item lists what is known, what conflicts, and a
 **reproducible test** a player could run to settle it. Nothing here has been tested in game by
 the author of this guide — the author had no in-game access (see Chapter 15 §Limitations).
 
@@ -7660,8 +7858,8 @@ Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for histor
 |---|---|---|---|---|
 | A1 | Does **VIP** double the passive 500 tokens/min? | 🟡 leaning **no** | The only source claiming an in-game check (S20) says "VIP does not change it"; the wiki's own calculator agrees; spts.run's "doubled by VIP" derives from the wiki's ambiguous prose ("double tokens from all rewards"). Product names prove only purchase doubling [S08] | With VIP, stand outside the Safe Zone with no quests completing for 10 min; note token delta (5,000 = not doubled; 10,000 = doubled) |
 | A2 | Token-multiplier prices after x1,099,511,627,776 | 🟡 | Pattern 1-2-5 suggests 1Qa, 2Qa, 5Qa… | Read the next price in the menu at that level |
-| A3 | **Starter Pack** contents and prices (added 1.18) | 🟡 | **Resolved by T1 product data [S08]:** Pack 1 +24K Tokens 9 R$; Pack 2 +4 Days VIP 19 R$; Pack 3 +1 Week VIP and +48K Tokens 49 R$. **Order confirmed on screen:** "Step 2 of 3", Pack 3 "Unlocks after Pack 2" [S30 #23]. Still open: who can buy them (new players only?) | Check Menu → Special on an old and a new account |
-| A4 | Prices of shop-only presence auras **Singularity** and **Frost Wraith** | 🔴 | Wiki: "Coming soon". Developer products "Exclusive Item Tier 1–5" (399/799/1,499/2,999/4,999 R$) exist [S08]; the wiki's reported Robux prices are each ≈ 80 % of Tiers 1–4 | Visit the Exclusive Shop with and without Roblox Premium; note both prices |
+| A3 | **Starter Pack** contents and prices (added 1.18) | 🟡 | **Resolved by T1 product data [S08]:** Pack 1 +24K Tokens 9 R\$; Pack 2 +4 Days VIP 19 R\$; Pack 3 +1 Week VIP and +48K Tokens 49 R\$. **Order confirmed on screen:** "Step 2 of 3", Pack 3 "Unlocks after Pack 2" [S30 #23]. Still open: who can buy them (new players only?) | Check Menu → Special on an old and a new account |
+| A4 | Prices of shop-only presence auras **Singularity** and **Frost Wraith** | 🔴 | Wiki: "Coming soon". Developer products "Exclusive Item Tier 1–5" (399/799/1,499/2,999/4,999 R\$) exist [S08]; the wiki's reported Robux prices are each ≈ 80 % of Tiers 1–4 | Visit the Exclusive Shop with and without Roblox Premium; note both prices |
 | A5 | Wing tier odds (T1–T4) when rolling a pack | 🟡 | S20 ("checked in game", single source): Rare 20 %, Epic 10 %, Legendary 4 % per roll; Uncommon = rest of the wing chance | Record ≥100 rolls of one pack, tally tiers |
 | A6 | Wing damage at Tier 2 and Tier 3 | 🟡 | Full T1–T4 table from S20; its T1/T4 values match the wiki exactly. **Frost Feather's T2 confirmed** by a Collection tooltip ("I +120% / II +160% / III +2..% / IV +270%"; tier III cut off) in a recording [S30 #27]; other families still S20 only | Read the Collection tooltip of each family |
 | A7 | Beginner Wings damage bonus | 🔴 | Reward of T17 | Inventory/Collection tooltip |
@@ -7699,8 +7897,9 @@ Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for histor
 | C3 | Killing Intent behaviour (range, slow effect) | 🔴 | Sath: works at ≥1,000,000× PP gap | Observe use on weaker players |
 | C4 | Cooldowns of Energy Sphere, Bullet Punch, Soul Attack, Teleport, Dash | 🔴 | Punch 1 s (T1), Hammer 1 s, Sword Array 2 s (R) | Time repeated casts |
 | C5 | Reputation titles in the new game (list adapted from Classic) | 🟡 | 44 titles "Community info"; Protector (+1) and Lightbringer (+200) seen in the new game with their name colours (C, 9 Dec) | Screenshot titles as reputation changes |
-| C6 | Reputation cost per kill by rank | 🔴 | "costs more depending on rank" | Track reputation before/after kills |
+| C6 | Reputation cost per kill by rank, and what a revenge win pays (1.24: "reputation for their rank, on your own side") | 🔴 | "costs more depending on rank"; no amounts published | Track reputation before and after kills, revenge wins included |
 | C7 | How much damage **Sword Array** does above the 100× PP minimum | 🔴 | The game's text (quoted on the wiki): below 100× it does no damage at all; the wiki: "above it, the damage depends on your PP" | Hit a willing player at known PP ratios (100×, 1,000×, 10,000×) and record the HP lost |
+| C8 | What **"completely hidden"** hides that ordinary invisibility does not (1.24: an invisible player with over 1,000× your PP) | 🔴 | The 1.24 notes say only "completely hidden" and "closer in power, nothing changes" | Two players at about 999× and 1,001× PP: note what the weaker one still sees (name tag, aura, effects, chat) |
 
 ## D. World
 
@@ -7741,6 +7940,7 @@ Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for histor
 | F8 | Events API lists a Halloween event (Grim Reaper, Ghost Rider) for the experience | 🟢 Pre-rework Classic content (24 Oct–15 Nov 2026); "active" flag is stale |
 | F9 | Sword Array "one-shots players with 100× less PP" (wiki until 9 Dec; guide v1.0, R) vs the game's own text, quoted on the wiki since 9 Dec | 🟢 The game's text: 100× is the minimum to do any damage, not a one-shot (guide v1.1) |
 | F10 | Reputation cooldown per victim "about 30 seconds (not measured exactly)" (wiki until 9 Dec) vs "60 second cooldown" (Confirmed, 9 Dec) | 🟢 60 s (guide v1.1) |
+| F11 | "Body Lock Chain": the name of Chain II only (S20, R) or of every chain? | 🟢 The 1.24 patch notes use it for Chains I–IV [S10] (guide v1.2) |
 
 ## G. Research access gaps (not game questions)
 
@@ -7757,7 +7957,7 @@ Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for histor
 
 # Appendix K — Source Register
 
-Research closed **2026-12-09** · game version 1.23 · guide version 1.0
+Research closed **2026-12-09** · game version 1.24 · guide version 1.2
 
 This is the master list of source IDs used in the research notes and the chapters. The full
 entry for each source (what it says, why it has its tier, which guide sections use it) is in

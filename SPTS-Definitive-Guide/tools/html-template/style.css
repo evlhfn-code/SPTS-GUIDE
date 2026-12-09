@@ -157,6 +157,9 @@ code { font: .86em/1.4 var(--mono); background: var(--code-bg); padding: .12em .
 pre { background: var(--code-bg); padding: .85rem 1rem; border-radius: 8px; overflow-x: auto; font-size: .85rem; line-height: 1.5; }
 pre code { background: none; padding: 0; font-size: inherit; }
 img { max-width: 100%; height: auto; }
+/* Bare web addresses and file paths wrap on narrow screens instead of widening the page */
+main a, main code { overflow-wrap: anywhere; }
+main h1, main h2, main h3, main h4 { overflow-wrap: break-word; }
 
 /* Collapsible sections */
 .sec > h2 { display: flex; align-items: baseline; gap: .35rem; }

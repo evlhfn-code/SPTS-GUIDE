@@ -2,6 +2,10 @@ Home
  › Progression 
  Reputation
  How killing players makes you a hero or a villain, and all 44 reputation titles from Protector to Savior of Worlds and Lawbreaker to Harbinger of Doom.
+ Contents
+ Defeat Log and revenge 
+ Titles 
+ Name colour 
  Reputation tracks who you fight. Kill villains and you become a hero; attack innocent players or heroes and you become a villain. The higher (or lower) your reputation, the bigger your title.
  Attacking an innocent player or a hero costs 1 reputation.
  Killing one costs more, depending on their rank.
@@ -10,6 +14,19 @@ Home
  A hero who kills a hero or an innocent player is turned into a villain right away.
  In the settings you can choose to only be able to damage villains, so you don't lose reputation by accident.
  Since update 1.21, when two players defeat each other with the same hit, the one who is already down gets no reputation from it.
+ Defeat Log and revenge
+ Since update 1.24 : Menu > Defeat Log shows the players who defeated you (up to 100), how often and when. An entry leaves after 30 days without a new defeat.
+ Free revenge: a player who defeats you gives you a free revenge on them for 24 hours (up to 3 on one player). Hitting that player with a revenge never costs you reputation , and the win always pays you reputation for their rank, on your own side. They are told, and can defend themselves without a penalty.
+ Warp: each revenge lets you jump once to that player's server . You still have to find them yourself, and they are told you came. A failed warp costs nothing.
+ SHOW TAG: puts a REVENGE tag above that player in your server. Small tags also mark your SQUAD REVENGE and BLACK LIST targets. Only you see them.
+ Black List: save up to 100 players from your Defeat Log. They never drop off, and you are told when one of them is in your server.
+ Squad revenge: when a squadmate is defeated by someone outside your squad, your squad in that server can take revenge for them.
+ No free revenge left? Buy one with Tokens. The price goes ×4 each time you buy another on the same player, and starts over when that player defeats you again or after 7 days without buying one on them. A bought revenge stays until you use it.
+ | | Bought revenge on the same player | Tokens | Status 
+ | 1st | 5,000 | Confirmed 
+ | 2nd | 20,000 | Confirmed 
+ | 3rd | 80,000 | Confirmed 
+ | 4th | 320,000 | Confirmed 
  Titles
  Everyone starts as Innocent (0). There are 22 hero titles (🌟 +REP) and 22 villain titles (💀 −REP). You get a title as soon as your reputation reaches its number.
  | | # | 🌟 Hero title | Reputation | 💀 Villain title | Reputation | Status 
@@ -44,7 +61,7 @@ Home
  | Protector (+1) | Pale yellow | Unknown | Confirmed 
  | Lightbringer (+200) | Blue | Bright green | Confirmed 
  The colours of the other titles are not known yet. Know one? Send it in with a screenshot.
- Last updated 9 Dec 2026, 15:29 by DeGamingLionNL.
+ Last updated 9 Dec 2026, 21:53 by DeGamingLionNL.
  Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
  Parts of this page are adapted from Reputation (Roblox Super Power Training Simulator Wiki, authors ) on Fandom, licensed CC BY-SA 3.0 . We rewrote and updated it for the new SPTS (numbers checked in game where marked) and share it under CC BY-SA 4.0 .
  More in Progression
