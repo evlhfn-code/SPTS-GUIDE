@@ -91,7 +91,7 @@ The remastered city with a day/night cycle. You spawn on the **starter street**,
 | **Exclusive Shop** | Brick building with a big **green-lit window** | Walk; across the street from the park | — | — | **Shop Keeper** | Shop-only armor and presence auras for Shards or Robux. | Mid+ | C |
 | **City park** | Trees in the middle of the city | Walk | — | — | **Shard Collector** | Mystery Merchant packs (Shards → Wings, Presence). | Mid+ | C |
 | **Diamond Motor** | Car-dealer landmark on the city island | Walk | — | — | **Tier 1 Bully** gang (10 per group) | Main Quest Tier 15 kills. Rec. 65M TP; Soul Attack 50M PP. | Mid | C (loc.) / R (numbers) |
-| **Construction Site** | Far end of the city island | Walk | — | — | **Tier 2 Gangster** gang (8) | Rec. 12B TP; Soul Attack 40B PP. | Mid | R |
+| **Construction Site** | Far end of the city island | Walk | — | — | **Tier 2 Gangster** gang (8) | Rec. 12B TP; Soul Attack 40B PP. | Late | R |
 | **Devil's Secret Training Area (DST)** — entrance | A **house with a small fence**; **green door** under a wooden porch with a lamp, in a brick wall. One fan site places the door **behind the global leaderboards at spawn** (single source, R) | Walk/fly to the door | — (areas have requirements) | **Hell Fire Pit x2,000** (1B), **Green Acid x40,000** (100B), **Red Acid x800,000** (10T) | — | The 1.06 patch mentions "lava, acid and green fire pools **in town**" — most likely these pools, which would put the DST on the city island (D). | Mid–Late | C (pools) / R (entrance) |
 | **Leaderboards** | Five boards in town (redesigned 1.16) | Walk | — | — | — | What each board ranks is **U** (E4). Signs switch to scientific numbers if you choose that setting. | All | T1-mirror |
 
@@ -121,11 +121,11 @@ Reachable by **Water Run** (Tier 6) before Fly; Fly (Tier 9) makes it quick. [S1
 
 | Location | Look | How to reach | Req. | Training | Enemies | Notes | Stage | Conf. |
 |---|---|---|---|---|---|---|---|---|
-| **Campfire** | Small island **just past the city** | Water Run / Fly | — | — | **Tier 3 Crusher** (6) | Rec. 1.03T TP; Soul Attack 300B PP. | Mid–Late | R |
+| **Campfire** | Small island **just past the city** | Water Run / Fly | — | — | **Tier 3 Crusher** (6) | Rec. 1.03T TP; Soul Attack 300B PP. | Late | R |
 | **Iceberg** | Pointed iceberg in the sea; **opening at the bottom** | Water Run / Fly | — | **BT x20** (100K; from 5K) | — | The Green God Star floats high above it. | Developing | C |
 | **Tornado** | Huge tornado on a **tall rock pillar** under a dark cloud | Water Run / Fly | — | **BT x50** (1M; from 50K) | — | The **Crystal** sits on the cloud above. | Developing | C |
 | **Storm Island** | Small island **near the Tornado** | Water Run / Fly | — | — | **Tier 4 Scarface** (5) | Rec. 7.8T TP; Soul Attack 8T PP. | Late | R |
-| **Old Runic** | Island **past the Tornado** | Water Run / Fly | — | — | **Tier 5 The Bolt** (5) | Rec. 420T TP; Soul Attack 500T PP. | Late | R |
+| **Old Runic** | Island **past the Tornado** | Water Run / Fly | — | — | **Tier 5 The Bolt** (5) | Rec. 420T TP; Soul Attack 500T PP. | Advanced | R |
 | **Volcano** | Dark volcano with red lava; enter through a **gap in the rocks** | Water Run / Fly | — | **BT x100** (10M; from 500K) | **Tier 9 Champion** (2), **Tier 10 Overlord** (2) "at the Volcano" — their zone sign reads **"Volcano Cave"** (R) | Champion rec. 60Sx TP; Overlord rec. 204Sp TP. | Mid (BT) / Endgame (gangs) | C (BT) / R (gangs) |
 | **Fire and Ice** | Camp at the **edge of the sandbank**: a fire side and an ice side | Fly | — | — | **Tier 7 Rogue** (fire side, 4), **Tier 8 Slayer** (ice side, 3) | Main Quest Tier 28 Rogue kills. Rogue Soul Attack 100Qi PP. | Endgame | C |
 | **NPC Island** | Snowy island (matte snow since 1.18); trees you can fly through (1.16) | Fly (probably) | — | — | U | Named only in patch notes; role **U** (D2). | — | T1-mirror |
@@ -141,7 +141,7 @@ navigate than the ground suggests. [S10]
 | Location | Look / position | Req. | Training | Enemies | Notes | Stage | Conf. |
 |---|---|---|---|---|---|---|---|
 | **Crystal** | Glowing blue crystal on the cloud **above the Tornado** | None (only Fly) | **FS x100** | — | The FS area from Tier 10 to 1B FS. | Developing–Mid | C |
-| **Sky Hideout** | A cloud **high in the sky** | — | — | **Tier 6 Primal** (5) | Rec. 41.5Qa TP; Soul Attack 15Qa PP. | Late–Advanced | R |
+| **Sky Hideout** | A cloud **high in the sky** | — | — | **Tier 6 Primal** (5) | Rec. 41.5Qa TP; Soul Attack 15Qa PP. | Advanced | R |
 | **Floating Zen Temple** | Tall floating island: trees, **red gate**, **red bridge**, **waterfall** | 1M PP for the first spot | **10 PP spots**, x100 → x400Qa | — | See the spot list below. | Developing → Endgame | C |
 | **Blue God Star** | About as high as the Zen Temple, in a **map corner**; sky-coloured by day, **glows blue at night** | **1B FS** | **FS x2,000** | — | Hitting it below 1B costs HP and gives nothing. | Mid | C |
 | **Green God Star** | High **above the Iceberg**; has **rings** | **100B FS** | **FS x40,000** | — | — | Late | C |
@@ -189,7 +189,7 @@ Sources: S01, S02.
 | **Teleport** | Tier 8 | Short hop where you look; **longer with more MS**, **shorter with weights** (R) |
 | **Fly** | Tier 9 | Everything; speed from **Jump Force** (capped). Double-jump to start |
 | **Dash** | Tier 14 | Quick burst for combat or escapes |
-| **Training location guide** | Start | Guide lines/arrows point to training spots; the "three training guide buttons" also work with a controller (1.21). Visible to you even while invisible (1.11) |
+| **Training location guide** | Start | Guide lines/arrows point to training spots; the "three training guide buttons" also work with a controller (1.21). Visible to you even while invisible (1.08) |
 
 Practical tips (sources S10, S12, S19):
 
@@ -254,8 +254,7 @@ back). Since 1.23 a respawned player **must walk before attacking** players. [S1
 | 1.04 | Flickering ground fixed on Coral Harbour, Stormwatch, Sunspire and Blighted Grove |
 | 1.05 | Fog thins with height; optional scientific numbers also change world signs |
 | 1.06 | Glow of the lava/acid/green-fire pools in town no longer shines through walls at night |
-| 1.08 | Zen spots 100Qa/10Qi/1Sx/250Sx cover their whole platform |
-| 1.11 | Training location guide stays visible while you're invisible |
+| 1.08 | Zen spots 100Qa/10Qi/1Sx/250Sx cover their whole platform; the training location guide stays visible to you while you're invisible |
 | 1.16 | Gym rebuilt; all five leaderboards redesigned; NPC Island trees fly-through |
 | 1.18 | NPC Island ground changed to matte snow |
 | 1.19 | Waterfall requirement sign centred; monsters attack players flying just above them |

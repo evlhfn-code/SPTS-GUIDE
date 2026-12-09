@@ -215,6 +215,10 @@ this guide, so it is rated carefully:
   keeps that distinction: two testers → **C**, one → **P**, community info → **R**.
 - **Why not Tier 2:** the wiki publishes results, not the recordings behind them, so the tests
   cannot be re-checked from the outside.
+- **Pages adapted from the Classic wikis:** 32 of the 59 pages say that parts were adapted from
+  the two Classic-era Fandom wikis, then rewritten for the new game with numbers "checked in game
+  where marked". A "Community info" value on such a page may be a Classic number that nobody has
+  re-tested, which is one more reason this guide rates community info only **R**.
 - **Snapshot:** all 59 pages, the update log and the calculator were saved as text on
   9 Dec 2026 in [`research/raw/superpowertrainingsimulator.wiki/`](../research/raw/superpowertrainingsimulator.wiki/README.md).
   The "updated" times below are the wiki's own (UTC).
@@ -511,7 +515,7 @@ about one request per second, TLS on, nothing executed. The full audit is in
 | Main Quest **Tier 1 pays 10 tokens per task** | Quest panel in two videos (v1.17, v1.18) | Totals corrected to 6,056,590 (VIP 12,113,180); Ch 6, `tables/quests.md` |
 | **Sword Array is on J** and works on monsters | The game's unlock tip (v1.22) | Ch 5, Ch 14, `tables/powers.md`; open question B13 partly answered |
 | **Starter Packs unlock in order**; Pack 2 lists the VIP perks | Shop window "Step 2 of 3", "Unlocks after Pack 2" (v1.18) | Upgraded from R to C; Ch 10 §4.3, `tables/items.md` |
-| **Frost Feather wing ladder** +120 / +160 / +210 / +270 % | Collection tooltip (v1.18) | T2/T3 for that family upgraded to C; open question A6 partly answered |
+| **Frost Feather wing Tier 2** +160 % (tiers I and IV match the wiki; tier III is cut off) | Collection tooltip in a recording uploaded 3 Dec | T2 for that family upgraded to C; T3 stays R; open question A6 partly answered |
 | The three removed 2.5K weeklies were **1B FS, 500M BT, 100M PP** | Weekly panel (v1.17) | Ch 6 §6 |
 | Rank B asked **10 min** alive in v1.17 (wiki: 30 min) | "Next Rank Req." box | Flagged as a conflict; new open question E9 |
 | "OG Elite" and "OG Veteran" titles; ranks shown as "&lt;letter&gt; - Class" | Name tags and rank cards | Ch 11 §2 and §6 |
@@ -519,7 +523,7 @@ about one request per second, TLS on, nothing executed. The full audit is in
 **What the videos confirmed** (no change needed): Ice Bath "Require: 100+ Body Toughness",
 Red God Star "10T+ Fist Strength", Life Tree "1Sx+ Psychic Power"; chain minimums 25T, 20.77Qi
 and 55.06Qi and the Ice Bath chain selector; quest panels for Tiers 15, 22–24 and 26–30 and daily
-Tier 1; Mystery Merchant odds of packs 1, 2, 6 and 7 and prices of packs 1, 2, 5 and 6; Shard
+Tier 1; Mystery Merchant odds of packs 1, 2 and 6 and prices of packs 1, 2, 5 and 6; Shard
 drops ("Shard x40" from Scarface; "Shard x700" and an auto-dismantled "Shard x1400" from Primal
 with the X2 Shard Drop pass); the Safe Zone banner "Step outside to earn tokens" and a token
 counter moving in steps of 500; Sath's "x2 → x4, x4 → x8 … and so on" and a 50M-token price for
@@ -694,7 +698,7 @@ Findings this research established that no single source stated:
   product prices** at all four price points (D; open question A12).
 - **From recordings of the game** (S30, on-screen text): Main Quest Tier 1 pays 10 tokens per
   task; Sword Array is on J and is aimed at monsters as well as players; Starter Packs unlock in
-  order; Frost Feather's full damage ladder; the tasks of the three weekly quests removed in 1.21.
+  order; Frost Feather's Tier 2 wing damage; the tasks of the three weekly quests removed in 1.21.
 - **Strategy mathematics** (Ch 12, all **D**): token prices grow roughly as M^1.107; the
   time-optimal split of multipliers between stats; the greedy "half of remaining hours" buying
   rule; when death training can pay; the token-equivalent value of bonus %; the free-to-play
@@ -769,7 +773,9 @@ date, game version, mechanics changes, new information, corrections, and what is
 
 - **Guide text:** CC BY-SA 4.0. Much of it is adapted from the Super Power Training Simulator
   Wiki (<https://superpowertrainingsimulator.wiki>, © its authors, CC BY-SA 4.0); this
-  adaptation is shared under the same licence.
+  adaptation is shared under the same licence. Parts of that wiki are in turn adapted from the
+  *Roblox Super Power Training Simulator Wiki* and *The Super Power Training Simulator Wiki* on
+  Fandom (© their authors, CC BY-SA 3.0); each wiki page names its Fandom sources at the foot.
 - **Code** in `tools/`: covered by the repository's MIT licence.
 - *Super Power Training Simulator* and its names belong to their owners. This guide is
   unofficial and not affiliated with the developers or with Roblox.

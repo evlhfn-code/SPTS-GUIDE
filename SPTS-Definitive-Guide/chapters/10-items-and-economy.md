@@ -69,7 +69,7 @@ flowchart LR
 | Daily quests (8) | 42,500 / day | ×2 | C |
 | Weekly quests (8) | 425,000 / week | ×2 | C |
 | Robux token packs | 24,000 – 3,600,000 per pack | ×2 | **T1** |
-| Starter Packs | 24K (Pack 1), 48K (Pack 3) | — | **T1** |
+| Starter Packs | 24K (Pack 1), 48K (Pack 3) | ×2 for Pack 1 (C, on screen); Pack 3's 48K already includes its own VIP week | **T1** |
 | Launch gift | 60,000 tokens for buyers of a private server in the 30 days before launch | — | T1-mirror |
 
 > [!NOTE]
@@ -263,8 +263,9 @@ from the Mystery Merchant; the shop does **not** sell wings. **Wings add damage*
 | Archdemon | 10 | +550 % | +650 % | +775 % | +900 % |
 
 T1 and T4 values **C** (wiki); T2/T3 **R** (second site, "checked in game", whose T1/T4 match the
-wiki exactly). Frost Feather's T2/T3 are **C**: the Collection tooltip "DMG by tier: I +120% /
-II +160% / III +210% / IV +270%" is legible in a recording [S30 #27]. Wings do **not** affect training. *Hide Wings* setting from Tier 18. [S16, S20]
+wiki exactly). Frost Feather's T2 is **C**: a Collection tooltip in a recording reads "DMG by tier: I +120% /
+II +160% / III +2..% / IV +270%" [S30 #27]. The item name is off screen, but tiers I and IV match
+Frost Feather; tier III is cut off, so its +210 % stays **R**. Wings do **not** affect training. *Hide Wings* setting from Tier 18. [S16, S20]
 
 ---
 
@@ -409,10 +410,10 @@ Classic **stats do not carry over**; the trophy and title are the migration rewa
 | Join | **1T Total Power** | C |
 | Create | **1Qa Total Power** | C |
 | Size | Up to 100 | C |
-| Ranks | Leader (1), Vice (2), Officer (3), Recruiter (4), Member (unlimited) | C |
+| Ranks | Leader (1), Vice (2), Officer (3), Recruiter (4), Member (unlimited). What each rank can do was checked in game; the limits come from the SPTS Classic V1.80 squad log | C (permissions) / U (limits) |
 | Invite | Same server only; kick/promote/demote from any server | C |
 | Friendly fire | Settings → Prevent Damage to Squad Members | C |
-| Leader leaves | Highest rank takes over (from Classic rules — R) | R |
+| Leader leaves | Highest rank takes over (SPTS Classic V1.80 rules, not checked in the new game) | U |
 
 **Squad Points (1.22):** 1 per minute alive outside the Safe Zone (max 240/day), **15 per daily**,
 **60 per weekly**; max 400/day per member; reset **Saturday 11:00 UTC**. To wear a place you need
@@ -444,7 +445,7 @@ All **D** from the tables above; prices T1.
 | VIP week (400 R$) | Doubles quest tokens: if you finish every daily and weekly, **+722,500 tokens/week ≈ 1,806 tokens/R$** | Only pays if you actually complete the quests; plus doubles purchases |
 | X2 Shard Drop (1,599 R$) | **2×** Shards forever | Best for Shard farming |
 | X2 Armor Drop Chance (799 R$) | Armor 2× (≈72 vs ≈144 kills per full set) | **Costs 11 % of your Shards** (90 % → 80 %) |
-| Both passes | Shards **1.6×** base, armor 2× | 0.8 × 2 = 1.6 |
+| Both passes | Shards **≈1.78×**, armor 2× | 0.8 × 2 ÷ 0.9 ≈ 1.78: double Shards on 80 % of kills, against single Shards on 90 % without passes |
 | Half Skill Cooldown (799 R$) | 2× attack speed | **No training benefit** (official text) |
 
 ---

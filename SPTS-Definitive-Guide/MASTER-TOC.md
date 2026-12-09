@@ -373,7 +373,7 @@ Every section of every chapter and reference table, linked. To read the whole gu
   - [Are there bosses, raids or events?](chapters/14-faq.md#are-there-bosses-raids-or-events)
 - [11. Account, Robux and technical questions](chapters/14-faq.md#11-account-robux-and-technical-questions)
   - [💬 I bought tokens and didn't get them.](chapters/14-faq.md#-i-bought-tokens-and-didnt-get-them)
-  - [💬 Why are servers only about 20 players if the maximum is 30?](chapters/14-faq.md#-why-are-servers-only-about-20-players-if-the-maximum-is-30)
+  - [Why are servers only about 20 players if the maximum is 30?](chapters/14-faq.md#why-are-servers-only-about-20-players-if-the-maximum-is-30)
   - [💬 I keep getting kicked for being idle (Error 278).](chapters/14-faq.md#-i-keep-getting-kicked-for-being-idle-error-278)
   - [💬 The wiki I found is outdated. Where is the current information?](chapters/14-faq.md#-the-wiki-i-found-is-outdated-where-is-the-current-information)
 - [12. Common misconceptions](chapters/14-faq.md#12-common-misconceptions)

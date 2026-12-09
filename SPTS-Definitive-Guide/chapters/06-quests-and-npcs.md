@@ -384,7 +384,7 @@ The order of tiers is fixed, so "optimal" means **never waiting on one stat**:
 |---|---|---|
 | Tier 9 (Fly) | 10K JF needs weights; weights need MS **and** JF | Alternate MS/JF; Gym AFK |
 | Tier 12 (1M PP) | Only x10 flying meditation before 1M | Buy PP multipliers; AFK flying meditation is not documented as AFK-safe — test it |
-| Tier 15 (Bullies) | Can't kill them | Get 50M PP for Soul Attack, or 65M TP |
+| Tier 15 (Bullies) | Can't kill them | Get 50M PP for Soul Attack, or FS above their BT (the label turns "Easy"); the sign's 65M TP is only a guide |
 | Tier 25 (100Qa PP) | Long Waterfall stretch | AFK PP overnight; token PP multipliers |
 | Tier 30 (24.99Sx PP) | Longest wall: the Life Tree (x800B, 1Sx) is the last PP spot below 24.99Sx (Mind Moai needs 250Sx) | PP token multipliers and bonus % — see [Chapter 12 §7](12-advanced-strategies.md#7-progression-bottlenecks-in-numbers) |
 

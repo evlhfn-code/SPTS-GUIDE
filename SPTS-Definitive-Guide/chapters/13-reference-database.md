@@ -195,7 +195,7 @@ The significant milestones in order, with the gate for each. "T" = main-quest ti
 | 6 | Soul Attack | T11 (100K PP) | First psychic attack |
 | 7 | First Lawn | 1M PP | PP x100 |
 | 8 | Volcano | 10M BT | BT x100 |
-| 9 | First gang (Bully) | 65M TP or 50M PP | Shards begin; T15 |
+| 9 | First gang (Bully) | 50M PP (Soul Attack), or FS above a Bully's BT; the sign's 65M TP is only a guide | Shards begin; T15 |
 | 10 | Presence auras wearable | 1B PP | Training bonus % |
 | 11 | Blue God Star · Hell Fire Pit · Second Lawn | 1B FS / BT / PP | x2,000 / x2,000 / x10,000 |
 | 12 | Squad join | 1T TP | Squad Points, Top Squads |

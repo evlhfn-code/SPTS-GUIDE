@@ -308,8 +308,7 @@ old game. → [Chapter 9 §8](09-bosses-and-enemies.md#8-bosses-raids-and-events
 Report it in the official Discord with your username and the time of purchase; the developers
 have a refund tool, and saves are now written right after each purchase (1.18). [S10, S40]
 
-### 💬 Why are servers only about 20 players if the maximum is 30?
-*Our own server sampling, 9 Dec 2026. [S09]*
+### Why are servers only about 20 players if the maximum is 30?
 Busy public servers fill to about 20 (observation). Joining a friend can use the remaining slots
 (inference). [S01, S09]
 

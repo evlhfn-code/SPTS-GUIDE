@@ -47,7 +47,7 @@ Every release from launch to 1.23 is listed in
   - Main Quest Tier 1 pays 10 tokens per task.
   - Sword Array is on **J** and hits monsters as well as players.
   - Starter Packs unlock in order.
-  - Frost Feather's full damage ladder.
+  - Frost Feather's Tier 2 wing damage (+160 %).
   - The tasks of the three weekly quests removed in 1.21.
 - Strategy maths, all **D**: how token prices grow; the best split of multipliers between stats;
   a buying rule; when death training pays; the free-to-play ceiling.

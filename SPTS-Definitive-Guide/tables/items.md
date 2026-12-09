@@ -55,7 +55,7 @@ Tiers 1–9 C (Overlord R). "≥" because the dismantled-drop rate is unknown.
 ## Mystery Merchant packs
 
 At the **Shard Collector** in the city park. Each roll gives **one** item. Open ×1, ×3 or ×9
-(exactly 3× / 9× the price). All odds **C**; the odds of packs 1, 2, 6 and 7 and the prices of
+(exactly 3× / 9× the price). All odds **C**; the odds of packs 1, 2 (partly legible) and 6 and the prices of
 packs 1, 2, 5 and 6 also match the shop window legible in recordings [S30 #44, #74]. [S17]
 
 | Pack | Shards per roll | Wings (chance) | Presence auras (chance) |
@@ -77,9 +77,8 @@ Wing rarity inside a roll (R, one site): Rare 20 %, Epic 10 %, Legendary 4 %, Un
 
 **Damage** bonus for punches and (since 1.21) Soul Attack — no training effect. Each family ever
 obtained adds +1 % damage (Collection). Beginner Wings come from Main Quest Tier 17 (bonus
-undocumented). T1/T4 **C**; T2/T3 **R**, except Frost Feather: its whole ladder
-(+120 / +160 / +210 / +270 %) is legible in the Collection tooltip in a v1.18 recording (**C**)
-[S30 #27]. [S16, S20]
+undocumented). T1/T4 **C**; T2/T3 **R**, except Frost Feather's T2 (+160 %), which a Collection
+tooltip in a recording shows (**C**; its tier III value is cut off) [S30 #27]. [S16, S20]
 
 | Wings | Pack | Uncommon | Rare | Epic | Legendary |
 |---|---|---|---|---|---|
@@ -134,15 +133,15 @@ doubled with the pass (R). A full set shows "Activated" in the Hunt Index and gi
 
 | Tier | Gang | Set | Helm / Paul / Chest / Glove / Leg (HP) | Full set HP | Set bonus | Conf. |
 |---|---|---|---|---|---|---|
-| 1 | Bully | Iron | 7 / 5 / 6 / 3 / 4 % | +25 % | +5 % HP | C |
-| 2 | Gangster | Dark | 11 / 8 / 10 / 5 / 6 % | +40 % | +5 % damage | C |
-| 3 | Crusher | Warrior | 18 / 13 / 16 / 8 / 10 % | +65 % | +1 % FS/BT/PP | C |
-| 4 | Scarface | Berserker | 28 / 20 / 25 / 12 / 15 % | +100 % | +1 % | C |
-| 5 | The Bolt | Volt | 42 / 30 / 37 / 18 / 23 % | +150 % | +1 % | C |
-| 6 | Primal | Lion | 63 / 45 / 56 / 27 / 34 % | +225 % | +1.5 % | C |
-| 7 | Rogue | Titan | 91 / 65 / 81 / 39 / 49 % | +325 % | +1.5 % | C |
-| 8 | Slayer | Demon | 126 / 90 / 112 / 54 / 68 % | +450 % | +2 % | C |
-| 9 | Champion | Crystal | 168 / 120 / 150 / 72 / 90 % | +600 % | +2 % | C |
+| 1 | Bully | Iron | 7 / 5 / 6 / 3 / 4 % | +25 % | +5 % HP | C (total, bonus) / R (pieces) |
+| 2 | Gangster | Dark | 11 / 8 / 10 / 5 / 6 % | +40 % | +5 % damage | R (set bonus C) |
+| 3 | Crusher | Warrior | 18 / 13 / 16 / 8 / 10 % | +65 % | +1 % FS/BT/PP | R (set bonus C) |
+| 4 | Scarface | Berserker | 28 / 20 / 25 / 12 / 15 % | +100 % | +1 % | R (set bonus C) |
+| 5 | The Bolt | Volt | 42 / 30 / 37 / 18 / 23 % | +150 % | +1 % | R (set bonus C) |
+| 6 | Primal | Lion | 63 / 45 / 56 / 27 / 34 % | +225 % | +1.5 % | R (set bonus C) |
+| 7 | Rogue | Titan | 91 / 65 / 81 / 39 / 49 % | +325 % | +1.5 % | R (set bonus C) |
+| 8 | Slayer | Demon | 126 / 90 / 112 / 54 / 68 % | +450 % | +2 % | R (set bonus C) |
+| 9 | Champion | Crystal | 168 / 120 / 150 / 72 / 90 % | +600 % | +2 % | R |
 | 10 | Overlord | Unknown | 224 / 160 / 200 / 96 / 120 % | +800 % | +3 % | R |
 
 All ten sets together: +13 % FS/BT/PP, +5 % HP, +5 % damage (D). Expected kills for one full
@@ -190,10 +189,10 @@ All prices **T1** (Roblox APIs, read 2026-12-09) unless marked. [S05, S08]
 | Token pack | 3,200 R$ | 1,680,000 (3,360,000) |
 | Token pack | 5,000 R$ | 3,600,000 (7,200,000) |
 | VIP | 400 / 800 / 1,500 R$ | 1 week / 1 month / 3 months: double quest and purchased tokens, cape, name and chat tag |
-| Starter Pack 1 | 9 R$ | +24K tokens (once per account) |
+| Starter Pack 1 | 9 R$ | +24K tokens, 48K with VIP (once per account) |
 | Starter Pack 2 | 19 R$ | +4 days VIP with VIP Tag & Cape, x2 token buys, x2 quest rewards (once) |
 | Starter Pack 3 | 49 R$ | +1 week VIP and +48K tokens (24K doubled by the included VIP) (once) |
-| | | The shop shows them as "Step 1 / 2 / 3 of 3"; each unlocks after the previous one (C, on screen [S30 #23]) |
+| | | The shop shows them as steps ("Step 1 of 3", "Step 2 of 3"); each unlocks after the previous one (C, on screen [S30 #33, #23]) |
 | X2 Shard Drop (game pass) | 1,599 R$ | Every Shard drop ×2 |
 | X2 Armor Drop Chance (game pass) | 799 R$ | Armor 10 % → 20 % per kill (Shards 90 % → 80 %) |
 | Half Skill Cooldown (game pass) | 799 R$ | Skills 2× faster (punch 0.5 s); **no training effect** |

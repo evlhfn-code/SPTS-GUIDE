@@ -392,7 +392,7 @@ and a stronger gang farmer — all at once.
 | Phase | Goal | Why (D) |
 |---|---|---|
 | First hours | Tiers 1–14; first ~7–10 doublings on each stat **as each tier needs it** | ≤ 103,800 tokens per stat removes the early walls (§7) |
-| Days 1–7 | Tiers 15–22; reach 1B PP and wear a presence aura | Bonus % starts; gang farming begins (Bully 65M TP) |
+| Days 1–7 | Tiers 15–22; reach 1B PP and wear a presence aura | Bonus % starts; gang farming begins (Bullies: Soul Attack from 50M PP) |
 | Weeks 2–4 | Tiers 23–25; dumbbell in the Red Acid Pool; Holy Beacon | Biggest jump in value per hour (§4, §6.1) |
 | Months | Tiers 26–30 (badge); PP ~1 doubling ahead | The PP stretch is ~70 % of endgame work |
 | Beyond | Ranks to ΩΩΩΩ (1No TP + 5 days alive), Crescent Moon (15Oc PP), Weight VII (400Sp FS), Chain IV | No quest rewards remain; ranks are cosmetic (Ch11 §2) |

@@ -65,7 +65,7 @@ Sources: S11, S14, S17.
 |---|---|---|
 | R1 | **BT reduces damage from FS attacks.** | C |
 | R2 | If the attacker's **FS ≥ 10× the defender's BT**, **one punch can kill**. | R (stated on several pages, untested numbers) |
-| R3 | **Damage Reflection** (passive from Tier 5): reflects about **10 % per 1×** that the defender's BT exceeds the attacker's FS; **5× → 50 %** (the defender takes the other half), **≥ 10× → 100 %**. | R |
+| R3 | **Damage Reflection** (passive from Tier 5): reflects about **10 % per 1×** that the defender's BT exceeds the attacker's FS; **5× → 50 %**, **≥ 10× → 100 %**. How much of the punch the defender still takes is not documented. | R |
 | R4 | **Psychic attacks ignore BT.** Only the defender's PP protects. | C |
 | R5 | **Soul Attack** works only if the attacker's **PP ≥ 10× the target's PP**. One cast lasts up to **12 s**. | C / T1-mirror |
 | R6 | **Hammer Strike** works only if the attacker's **FS ≥ 100× the target's FS** ("Your Fist Strength must be at least 100 times greater than your target's Fist Strength."). A very-high-BT target was unharmed and the attacker died to reflection. | R |
@@ -120,7 +120,7 @@ labels; the **arithmetic** is **D**.
 | # | Situation | Calculation | Outcome |
 |---|---|---|---|
 | E1 | Attacker 50K FS vs defender 4K BT (at the Rock) | 50,000 ÷ 4,000 = **12.5 ≥ 10** | One punch can kill (R2) |
-| E2 | Attacker 1B FS vs defender 5B BT | 5B ÷ 1B = **5** | Defender reflects ~**50 %** of each punch and takes the other half (R3) |
+| E2 | Attacker 1B FS vs defender 5B BT | 5B ÷ 1B = **5** | Defender reflects ~**50 %** of each punch back to the attacker (R3) |
 | E3 | Attacker 1B FS vs defender 20B BT | 20 ≥ 10 | **100 % reflected** — the attacker only hurts themself (R3) |
 | E4 | Attacker 2T PP; targets with 150B and 300B PP | 2T ÷ 150B = **13.3** ✓; 2T ÷ 300B = **6.7** ✗ | Soul Attack works on the first only — regardless of BT (R4, R5) |
 | E5 | Hammer Strike: attacker 5Qa FS; targets 40T and 60T FS | 5Qa ÷ 40T = **125** ✓; 5Qa ÷ 60T = **83** ✗ | Works on the first; "must be at least 100 times greater" on the second (R6) |
@@ -140,7 +140,7 @@ one-shot a defender. Whoever is further ahead in *their* ratio wins.
 |---|---|---|---|
 | **Wings** (worn) | +50 % … +900 % DMG (by family and tier) | Added to the other damage bonuses | C (T1/T4 values) / R (T2/T3) |
 | Wing **Collection** | +1 % DMG per wing family ever obtained | Added | C |
-| **Gangster (Dark) armor set** | +5 % damage | Added | R |
+| **Gangster (Dark) armor set** | +5 % damage | Added | C |
 | **Armor pieces** | +3 % … +224 % Max HP each; full gang sets +25 % … +800 % HP | Added; set bonus via Hunt Index | C / R |
 | Shop armor (Undead / Frost Wraith / Infernal) | +30 % … +100 % HP per piece | Added | R |
 
@@ -232,7 +232,7 @@ titles from **Lawbreaker (−1)** to **Harbinger of Doom (−100,000)**. Full li
 
 ## 11. Squads and friendly fire
 
-- **Prevent Damage to Squad Members** (Settings; renamed from "Gang Members" in 1.21/1.22)
+- **Prevent Damage to Squad Members** (Settings; renamed from "Gang Members" in 1.22; a leftover old label was fixed in 1.23)
   stops you hurting squadmates. [S10]
 - Squads need **1T TP to join, 1Qa TP to create**, hold up to 100 members. Full squad rules are
   in [Chapter 10](10-items-and-economy.md). [S16]

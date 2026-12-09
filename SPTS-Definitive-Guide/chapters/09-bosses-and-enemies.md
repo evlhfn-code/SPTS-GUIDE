@@ -295,7 +295,7 @@ requirements, not bosses.
 
 | Stage ([Ch. 4](04-progression-walkthrough.md)) | Gangs to farm | Why |
 |---|---|---|
-| 3 Mid | **Bully** (from ~50M PP), Gangster later | Tier 15 quest; first Shards; Iron/Dark sets |
+| 3 Mid | **Bully** (from ~50M PP) | Tier 15 quest; first Shards; Iron set |
 | 4 Late | Gangster → Crusher → Scarface | Dark (+5 % dmg); first training-bonus sets |
 | 5 Advanced | The Bolt → Primal | Big jump in Shards per drop |
 | 6 Endgame | **Rogue** (Tier 28 quest) → Slayer → Champion → Overlord | Pack-9/10 rolls; +2–3 % set bonuses |

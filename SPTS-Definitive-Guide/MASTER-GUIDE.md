@@ -2381,7 +2381,7 @@ The order of tiers is fixed, so "optimal" means **never waiting on one stat**:
 |---|---|---|
 | Tier 9 (Fly) | 10K JF needs weights; weights need MS **and** JF | Alternate MS/JF; Gym AFK |
 | Tier 12 (1M PP) | Only x10 flying meditation before 1M | Buy PP multipliers; AFK flying meditation is not documented as AFK-safe — test it |
-| Tier 15 (Bullies) | Can't kill them | Get 50M PP for Soul Attack, or 65M TP |
+| Tier 15 (Bullies) | Can't kill them | Get 50M PP for Soul Attack, or FS above their BT (the label turns "Easy"); the sign's 65M TP is only a guide |
 | Tier 25 (100Qa PP) | Long Waterfall stretch | AFK PP overnight; token PP multipliers |
 | Tier 30 (24.99Sx PP) | Longest wall: the Life Tree (x800B, 1Sx) is the last PP spot below 24.99Sx (Mind Moai needs 250Sx) | PP token multipliers and bonus % — see [Chapter 12 §7](#7-progression-bottlenecks-in-numbers) |
 
@@ -2540,7 +2540,7 @@ The remastered city with a day/night cycle. You spawn on the **starter street**,
 | **Exclusive Shop** | Brick building with a big **green-lit window** | Walk; across the street from the park | — | — | **Shop Keeper** | Shop-only armor and presence auras for Shards or Robux. | Mid+ | C |
 | **City park** | Trees in the middle of the city | Walk | — | — | **Shard Collector** | Mystery Merchant packs (Shards → Wings, Presence). | Mid+ | C |
 | **Diamond Motor** | Car-dealer landmark on the city island | Walk | — | — | **Tier 1 Bully** gang (10 per group) | Main Quest Tier 15 kills. Rec. 65M TP; Soul Attack 50M PP. | Mid | C (loc.) / R (numbers) |
-| **Construction Site** | Far end of the city island | Walk | — | — | **Tier 2 Gangster** gang (8) | Rec. 12B TP; Soul Attack 40B PP. | Mid | R |
+| **Construction Site** | Far end of the city island | Walk | — | — | **Tier 2 Gangster** gang (8) | Rec. 12B TP; Soul Attack 40B PP. | Late | R |
 | **Devil's Secret Training Area (DST)** — entrance | A **house with a small fence**; **green door** under a wooden porch with a lamp, in a brick wall. One fan site places the door **behind the global leaderboards at spawn** (single source, R) | Walk/fly to the door | — (areas have requirements) | **Hell Fire Pit x2,000** (1B), **Green Acid x40,000** (100B), **Red Acid x800,000** (10T) | — | The 1.06 patch mentions "lava, acid and green fire pools **in town**" — most likely these pools, which would put the DST on the city island (D). | Mid–Late | C (pools) / R (entrance) |
 | **Leaderboards** | Five boards in town (redesigned 1.16) | Walk | — | — | — | What each board ranks is **U** (E4). Signs switch to scientific numbers if you choose that setting. | All | T1-mirror |
 
@@ -2570,11 +2570,11 @@ Reachable by **Water Run** (Tier 6) before Fly; Fly (Tier 9) makes it quick. [S1
 
 | Location | Look | How to reach | Req. | Training | Enemies | Notes | Stage | Conf. |
 |---|---|---|---|---|---|---|---|---|
-| **Campfire** | Small island **just past the city** | Water Run / Fly | — | — | **Tier 3 Crusher** (6) | Rec. 1.03T TP; Soul Attack 300B PP. | Mid–Late | R |
+| **Campfire** | Small island **just past the city** | Water Run / Fly | — | — | **Tier 3 Crusher** (6) | Rec. 1.03T TP; Soul Attack 300B PP. | Late | R |
 | **Iceberg** | Pointed iceberg in the sea; **opening at the bottom** | Water Run / Fly | — | **BT x20** (100K; from 5K) | — | The Green God Star floats high above it. | Developing | C |
 | **Tornado** | Huge tornado on a **tall rock pillar** under a dark cloud | Water Run / Fly | — | **BT x50** (1M; from 50K) | — | The **Crystal** sits on the cloud above. | Developing | C |
 | **Storm Island** | Small island **near the Tornado** | Water Run / Fly | — | — | **Tier 4 Scarface** (5) | Rec. 7.8T TP; Soul Attack 8T PP. | Late | R |
-| **Old Runic** | Island **past the Tornado** | Water Run / Fly | — | — | **Tier 5 The Bolt** (5) | Rec. 420T TP; Soul Attack 500T PP. | Late | R |
+| **Old Runic** | Island **past the Tornado** | Water Run / Fly | — | — | **Tier 5 The Bolt** (5) | Rec. 420T TP; Soul Attack 500T PP. | Advanced | R |
 | **Volcano** | Dark volcano with red lava; enter through a **gap in the rocks** | Water Run / Fly | — | **BT x100** (10M; from 500K) | **Tier 9 Champion** (2), **Tier 10 Overlord** (2) "at the Volcano" — their zone sign reads **"Volcano Cave"** (R) | Champion rec. 60Sx TP; Overlord rec. 204Sp TP. | Mid (BT) / Endgame (gangs) | C (BT) / R (gangs) |
 | **Fire and Ice** | Camp at the **edge of the sandbank**: a fire side and an ice side | Fly | — | — | **Tier 7 Rogue** (fire side, 4), **Tier 8 Slayer** (ice side, 3) | Main Quest Tier 28 Rogue kills. Rogue Soul Attack 100Qi PP. | Endgame | C |
 | **NPC Island** | Snowy island (matte snow since 1.18); trees you can fly through (1.16) | Fly (probably) | — | — | U | Named only in patch notes; role **U** (D2). | — | T1-mirror |
@@ -2590,7 +2590,7 @@ navigate than the ground suggests. [S10]
 | Location | Look / position | Req. | Training | Enemies | Notes | Stage | Conf. |
 |---|---|---|---|---|---|---|---|
 | **Crystal** | Glowing blue crystal on the cloud **above the Tornado** | None (only Fly) | **FS x100** | — | The FS area from Tier 10 to 1B FS. | Developing–Mid | C |
-| **Sky Hideout** | A cloud **high in the sky** | — | — | **Tier 6 Primal** (5) | Rec. 41.5Qa TP; Soul Attack 15Qa PP. | Late–Advanced | R |
+| **Sky Hideout** | A cloud **high in the sky** | — | — | **Tier 6 Primal** (5) | Rec. 41.5Qa TP; Soul Attack 15Qa PP. | Advanced | R |
 | **Floating Zen Temple** | Tall floating island: trees, **red gate**, **red bridge**, **waterfall** | 1M PP for the first spot | **10 PP spots**, x100 → x400Qa | — | See the spot list below. | Developing → Endgame | C |
 | **Blue God Star** | About as high as the Zen Temple, in a **map corner**; sky-coloured by day, **glows blue at night** | **1B FS** | **FS x2,000** | — | Hitting it below 1B costs HP and gives nothing. | Mid | C |
 | **Green God Star** | High **above the Iceberg**; has **rings** | **100B FS** | **FS x40,000** | — | — | Late | C |
@@ -2638,7 +2638,7 @@ Sources: S01, S02.
 | **Teleport** | Tier 8 | Short hop where you look; **longer with more MS**, **shorter with weights** (R) |
 | **Fly** | Tier 9 | Everything; speed from **Jump Force** (capped). Double-jump to start |
 | **Dash** | Tier 14 | Quick burst for combat or escapes |
-| **Training location guide** | Start | Guide lines/arrows point to training spots; the "three training guide buttons" also work with a controller (1.21). Visible to you even while invisible (1.11) |
+| **Training location guide** | Start | Guide lines/arrows point to training spots; the "three training guide buttons" also work with a controller (1.21). Visible to you even while invisible (1.08) |
 
 Practical tips (sources S10, S12, S19):
 
@@ -2703,8 +2703,7 @@ back). Since 1.23 a respawned player **must walk before attacking** players. [S1
 | 1.04 | Flickering ground fixed on Coral Harbour, Stormwatch, Sunspire and Blighted Grove |
 | 1.05 | Fog thins with height; optional scientific numbers also change world signs |
 | 1.06 | Glow of the lava/acid/green-fire pools in town no longer shines through walls at night |
-| 1.08 | Zen spots 100Qa/10Qi/1Sx/250Sx cover their whole platform |
-| 1.11 | Training location guide stays visible while you're invisible |
+| 1.08 | Zen spots 100Qa/10Qi/1Sx/250Sx cover their whole platform; the training location guide stays visible to you while you're invisible |
 | 1.16 | Gym rebuilt; all five leaderboards redesigned; NPC Island trees fly-through |
 | 1.18 | NPC Island ground changed to matte snow |
 | 1.19 | Waterfall requirement sign centred; monsters attack players flying just above them |
@@ -2795,7 +2794,7 @@ Sources: S11, S14, S17.
 |---|---|---|
 | R1 | **BT reduces damage from FS attacks.** | C |
 | R2 | If the attacker's **FS ≥ 10× the defender's BT**, **one punch can kill**. | R (stated on several pages, untested numbers) |
-| R3 | **Damage Reflection** (passive from Tier 5): reflects about **10 % per 1×** that the defender's BT exceeds the attacker's FS; **5× → 50 %** (the defender takes the other half), **≥ 10× → 100 %**. | R |
+| R3 | **Damage Reflection** (passive from Tier 5): reflects about **10 % per 1×** that the defender's BT exceeds the attacker's FS; **5× → 50 %**, **≥ 10× → 100 %**. How much of the punch the defender still takes is not documented. | R |
 | R4 | **Psychic attacks ignore BT.** Only the defender's PP protects. | C |
 | R5 | **Soul Attack** works only if the attacker's **PP ≥ 10× the target's PP**. One cast lasts up to **12 s**. | C / T1-mirror |
 | R6 | **Hammer Strike** works only if the attacker's **FS ≥ 100× the target's FS** ("Your Fist Strength must be at least 100 times greater than your target's Fist Strength."). A very-high-BT target was unharmed and the attacker died to reflection. | R |
@@ -2850,7 +2849,7 @@ labels; the **arithmetic** is **D**.
 | # | Situation | Calculation | Outcome |
 |---|---|---|---|
 | E1 | Attacker 50K FS vs defender 4K BT (at the Rock) | 50,000 ÷ 4,000 = **12.5 ≥ 10** | One punch can kill (R2) |
-| E2 | Attacker 1B FS vs defender 5B BT | 5B ÷ 1B = **5** | Defender reflects ~**50 %** of each punch and takes the other half (R3) |
+| E2 | Attacker 1B FS vs defender 5B BT | 5B ÷ 1B = **5** | Defender reflects ~**50 %** of each punch back to the attacker (R3) |
 | E3 | Attacker 1B FS vs defender 20B BT | 20 ≥ 10 | **100 % reflected** — the attacker only hurts themself (R3) |
 | E4 | Attacker 2T PP; targets with 150B and 300B PP | 2T ÷ 150B = **13.3** ✓; 2T ÷ 300B = **6.7** ✗ | Soul Attack works on the first only — regardless of BT (R4, R5) |
 | E5 | Hammer Strike: attacker 5Qa FS; targets 40T and 60T FS | 5Qa ÷ 40T = **125** ✓; 5Qa ÷ 60T = **83** ✗ | Works on the first; "must be at least 100 times greater" on the second (R6) |
@@ -2870,7 +2869,7 @@ one-shot a defender. Whoever is further ahead in *their* ratio wins.
 |---|---|---|---|
 | **Wings** (worn) | +50 % … +900 % DMG (by family and tier) | Added to the other damage bonuses | C (T1/T4 values) / R (T2/T3) |
 | Wing **Collection** | +1 % DMG per wing family ever obtained | Added | C |
-| **Gangster (Dark) armor set** | +5 % damage | Added | R |
+| **Gangster (Dark) armor set** | +5 % damage | Added | C |
 | **Armor pieces** | +3 % … +224 % Max HP each; full gang sets +25 % … +800 % HP | Added; set bonus via Hunt Index | C / R |
 | Shop armor (Undead / Frost Wraith / Infernal) | +30 % … +100 % HP per piece | Added | R |
 
@@ -2962,7 +2961,7 @@ titles from **Lawbreaker (−1)** to **Harbinger of Doom (−100,000)**. Full li
 
 ## 11. Squads and friendly fire
 
-- **Prevent Damage to Squad Members** (Settings; renamed from "Gang Members" in 1.21/1.22)
+- **Prevent Damage to Squad Members** (Settings; renamed from "Gang Members" in 1.22; a leftover old label was fixed in 1.23)
   stops you hurting squadmates. [S10]
 - Squads need **1T TP to join, 1Qa TP to create**, hold up to 100 members. Full squad rules are
   in [Chapter 10](#part-x--currencies-items-equipment-and-economy). [S16]
@@ -3306,7 +3305,7 @@ requirements, not bosses.
 
 | Stage ([Ch. 4](#part-iv--complete-progression-walkthrough)) | Gangs to farm | Why |
 |---|---|---|
-| 3 Mid | **Bully** (from ~50M PP), Gangster later | Tier 15 quest; first Shards; Iron/Dark sets |
+| 3 Mid | **Bully** (from ~50M PP) | Tier 15 quest; first Shards; Iron set |
 | 4 Late | Gangster → Crusher → Scarface | Dark (+5 % dmg); first training-bonus sets |
 | 5 Advanced | The Bolt → Primal | Big jump in Shards per drop |
 | 6 Endgame | **Rogue** (Tier 28 quest) → Slayer → Champion → Overlord | Pack-9/10 rolls; +2–3 % set bonuses |
@@ -3408,7 +3407,7 @@ flowchart LR
 | Daily quests (8) | 42,500 / day | ×2 | C |
 | Weekly quests (8) | 425,000 / week | ×2 | C |
 | Robux token packs | 24,000 – 3,600,000 per pack | ×2 | **T1** |
-| Starter Packs | 24K (Pack 1), 48K (Pack 3) | — | **T1** |
+| Starter Packs | 24K (Pack 1), 48K (Pack 3) | ×2 for Pack 1 (C, on screen); Pack 3's 48K already includes its own VIP week | **T1** |
 | Launch gift | 60,000 tokens for buyers of a private server in the 30 days before launch | — | T1-mirror |
 
 > [!NOTE]
@@ -3602,8 +3601,9 @@ from the Mystery Merchant; the shop does **not** sell wings. **Wings add damage*
 | Archdemon | 10 | +550 % | +650 % | +775 % | +900 % |
 
 T1 and T4 values **C** (wiki); T2/T3 **R** (second site, "checked in game", whose T1/T4 match the
-wiki exactly). Frost Feather's T2/T3 are **C**: the Collection tooltip "DMG by tier: I +120% /
-II +160% / III +210% / IV +270%" is legible in a recording [S30 #27]. Wings do **not** affect training. *Hide Wings* setting from Tier 18. [S16, S20]
+wiki exactly). Frost Feather's T2 is **C**: a Collection tooltip in a recording reads "DMG by tier: I +120% /
+II +160% / III +2..% / IV +270%" [S30 #27]. The item name is off screen, but tiers I and IV match
+Frost Feather; tier III is cut off, so its +210 % stays **R**. Wings do **not** affect training. *Hide Wings* setting from Tier 18. [S16, S20]
 
 ---
 
@@ -3748,10 +3748,10 @@ Classic **stats do not carry over**; the trophy and title are the migration rewa
 | Join | **1T Total Power** | C |
 | Create | **1Qa Total Power** | C |
 | Size | Up to 100 | C |
-| Ranks | Leader (1), Vice (2), Officer (3), Recruiter (4), Member (unlimited) | C |
+| Ranks | Leader (1), Vice (2), Officer (3), Recruiter (4), Member (unlimited). What each rank can do was checked in game; the limits come from the SPTS Classic V1.80 squad log | C (permissions) / U (limits) |
 | Invite | Same server only; kick/promote/demote from any server | C |
 | Friendly fire | Settings → Prevent Damage to Squad Members | C |
-| Leader leaves | Highest rank takes over (from Classic rules — R) | R |
+| Leader leaves | Highest rank takes over (SPTS Classic V1.80 rules, not checked in the new game) | U |
 
 **Squad Points (1.22):** 1 per minute alive outside the Safe Zone (max 240/day), **15 per daily**,
 **60 per weekly**; max 400/day per member; reset **Saturday 11:00 UTC**. To wear a place you need
@@ -3783,7 +3783,7 @@ All **D** from the tables above; prices T1.
 | VIP week (400 R$) | Doubles quest tokens: if you finish every daily and weekly, **+722,500 tokens/week ≈ 1,806 tokens/R$** | Only pays if you actually complete the quests; plus doubles purchases |
 | X2 Shard Drop (1,599 R$) | **2×** Shards forever | Best for Shard farming |
 | X2 Armor Drop Chance (799 R$) | Armor 2× (≈72 vs ≈144 kills per full set) | **Costs 11 % of your Shards** (90 % → 80 %) |
-| Both passes | Shards **1.6×** base, armor 2× | 0.8 × 2 = 1.6 |
+| Both passes | Shards **≈1.78×**, armor 2× | 0.8 × 2 ÷ 0.9 ≈ 1.78: double Shards on 80 % of kills, against single Shards on 90 % without passes |
 | Half Skill Cooldown (799 R$) | 2× attack speed | **No training benefit** (official text) |
 
 ---
@@ -4441,7 +4441,7 @@ and a stronger gang farmer — all at once.
 | Phase | Goal | Why (D) |
 |---|---|---|
 | First hours | Tiers 1–14; first ~7–10 doublings on each stat **as each tier needs it** | ≤ 103,800 tokens per stat removes the early walls (§7) |
-| Days 1–7 | Tiers 15–22; reach 1B PP and wear a presence aura | Bonus % starts; gang farming begins (Bully 65M TP) |
+| Days 1–7 | Tiers 15–22; reach 1B PP and wear a presence aura | Bonus % starts; gang farming begins (Bullies: Soul Attack from 50M PP) |
 | Weeks 2–4 | Tiers 23–25; dumbbell in the Red Acid Pool; Holy Beacon | Biggest jump in value per hour (§4, §6.1) |
 | Months | Tiers 26–30 (badge); PP ~1 doubling ahead | The PP stretch is ~70 % of endgame work |
 | Beyond | Ranks to ΩΩΩΩ (1No TP + 5 days alive), Crescent Moon (15Oc PP), Weight VII (400Sp FS), Chain IV | No quest rewards remain; ranks are cosmetic (Ch11 §2) |
@@ -4724,7 +4724,7 @@ The significant milestones in order, with the gate for each. "T" = main-quest ti
 | 6 | Soul Attack | T11 (100K PP) | First psychic attack |
 | 7 | First Lawn | 1M PP | PP x100 |
 | 8 | Volcano | 10M BT | BT x100 |
-| 9 | First gang (Bully) | 65M TP or 50M PP | Shards begin; T15 |
+| 9 | First gang (Bully) | 50M PP (Soul Attack), or FS above a Bully's BT; the sign's 65M TP is only a guide | Shards begin; T15 |
 | 10 | Presence auras wearable | 1B PP | Training bonus % |
 | 11 | Blue God Star · Hell Fire Pit · Second Lawn | 1B FS / BT / PP | x2,000 / x2,000 / x10,000 |
 | 12 | Squad join | 1T TP | Squad Points, Top Squads |
@@ -5141,8 +5141,7 @@ old game. → [Chapter 9 §8](#8-bosses-raids-and-events)
 Report it in the official Discord with your username and the time of purchase; the developers
 have a refund tool, and saves are now written right after each purchase (1.18). [S10, S40]
 
-### 💬 Why are servers only about 20 players if the maximum is 30?
-*Our own server sampling, 9 Dec 2026. [S09]*
+### Why are servers only about 20 players if the maximum is 30?
 Busy public servers fill to about 20 (observation). Joining a friend can use the remaining slots
 (inference). [S01, S09]
 
@@ -5418,6 +5417,10 @@ this guide, so it is rated carefully:
   keeps that distinction: two testers → **C**, one → **P**, community info → **R**.
 - **Why not Tier 2:** the wiki publishes results, not the recordings behind them, so the tests
   cannot be re-checked from the outside.
+- **Pages adapted from the Classic wikis:** 32 of the 59 pages say that parts were adapted from
+  the two Classic-era Fandom wikis, then rewritten for the new game with numbers "checked in game
+  where marked". A "Community info" value on such a page may be a Classic number that nobody has
+  re-tested, which is one more reason this guide rates community info only **R**.
 - **Snapshot:** all 59 pages, the update log and the calculator were saved as text on
   9 Dec 2026 in [`research/raw/superpowertrainingsimulator.wiki/`](research/raw/superpowertrainingsimulator.wiki/README.md).
   The "updated" times below are the wiki's own (UTC).
@@ -5714,7 +5717,7 @@ about one request per second, TLS on, nothing executed. The full audit is in
 | Main Quest **Tier 1 pays 10 tokens per task** | Quest panel in two videos (v1.17, v1.18) | Totals corrected to 6,056,590 (VIP 12,113,180); Ch 6, `tables/quests.md` |
 | **Sword Array is on J** and works on monsters | The game's unlock tip (v1.22) | Ch 5, Ch 14, `tables/powers.md`; open question B13 partly answered |
 | **Starter Packs unlock in order**; Pack 2 lists the VIP perks | Shop window "Step 2 of 3", "Unlocks after Pack 2" (v1.18) | Upgraded from R to C; Ch 10 §4.3, `tables/items.md` |
-| **Frost Feather wing ladder** +120 / +160 / +210 / +270 % | Collection tooltip (v1.18) | T2/T3 for that family upgraded to C; open question A6 partly answered |
+| **Frost Feather wing Tier 2** +160 % (tiers I and IV match the wiki; tier III is cut off) | Collection tooltip in a recording uploaded 3 Dec | T2 for that family upgraded to C; T3 stays R; open question A6 partly answered |
 | The three removed 2.5K weeklies were **1B FS, 500M BT, 100M PP** | Weekly panel (v1.17) | Ch 6 §6 |
 | Rank B asked **10 min** alive in v1.17 (wiki: 30 min) | "Next Rank Req." box | Flagged as a conflict; new open question E9 |
 | "OG Elite" and "OG Veteran" titles; ranks shown as "&lt;letter&gt; - Class" | Name tags and rank cards | Ch 11 §2 and §6 |
@@ -5722,7 +5725,7 @@ about one request per second, TLS on, nothing executed. The full audit is in
 **What the videos confirmed** (no change needed): Ice Bath "Require: 100+ Body Toughness",
 Red God Star "10T+ Fist Strength", Life Tree "1Sx+ Psychic Power"; chain minimums 25T, 20.77Qi
 and 55.06Qi and the Ice Bath chain selector; quest panels for Tiers 15, 22–24 and 26–30 and daily
-Tier 1; Mystery Merchant odds of packs 1, 2, 6 and 7 and prices of packs 1, 2, 5 and 6; Shard
+Tier 1; Mystery Merchant odds of packs 1, 2 and 6 and prices of packs 1, 2, 5 and 6; Shard
 drops ("Shard x40" from Scarface; "Shard x700" and an auto-dismantled "Shard x1400" from Primal
 with the X2 Shard Drop pass); the Safe Zone banner "Step outside to earn tokens" and a token
 counter moving in steps of 500; Sath's "x2 → x4, x4 → x8 … and so on" and a 50M-token price for
@@ -5897,7 +5900,7 @@ Findings this research established that no single source stated:
   product prices** at all four price points (D; open question A12).
 - **From recordings of the game** (S30, on-screen text): Main Quest Tier 1 pays 10 tokens per
   task; Sword Array is on J and is aimed at monsters as well as players; Starter Packs unlock in
-  order; Frost Feather's full damage ladder; the tasks of the three weekly quests removed in 1.21.
+  order; Frost Feather's Tier 2 wing damage; the tasks of the three weekly quests removed in 1.21.
 - **Strategy mathematics** (Ch 12, all **D**): token prices grow roughly as M^1.107; the
   time-optimal split of multipliers between stats; the greedy "half of remaining hours" buying
   rule; when death training can pay; the token-equivalent value of bonus %; the free-to-play
@@ -5972,7 +5975,9 @@ date, game version, mechanics changes, new information, corrections, and what is
 
 - **Guide text:** CC BY-SA 4.0. Much of it is adapted from the Super Power Training Simulator
   Wiki (<https://superpowertrainingsimulator.wiki>, © its authors, CC BY-SA 4.0); this
-  adaptation is shared under the same licence.
+  adaptation is shared under the same licence. Parts of that wiki are in turn adapted from the
+  *Roblox Super Power Training Simulator Wiki* and *The Super Power Training Simulator Wiki* on
+  Fandom (© their authors, CC BY-SA 3.0); each wiki page names its Fandom sources at the foot.
 - **Code** in `tools/`: covered by the repository's MIT licence.
 - *Super Power Training Simulator* and its names belong to their owners. This guide is
   unofficial and not affiliated with the developers or with Roblox.
@@ -6706,7 +6711,7 @@ Tiers 1–9 C (Overlord R). "≥" because the dismantled-drop rate is unknown.
 ## Mystery Merchant packs
 
 At the **Shard Collector** in the city park. Each roll gives **one** item. Open ×1, ×3 or ×9
-(exactly 3× / 9× the price). All odds **C**; the odds of packs 1, 2, 6 and 7 and the prices of
+(exactly 3× / 9× the price). All odds **C**; the odds of packs 1, 2 (partly legible) and 6 and the prices of
 packs 1, 2, 5 and 6 also match the shop window legible in recordings [S30 #44, #74]. [S17]
 
 | Pack | Shards per roll | Wings (chance) | Presence auras (chance) |
@@ -6728,9 +6733,8 @@ Wing rarity inside a roll (R, one site): Rare 20 %, Epic 10 %, Legendary 4 %, Un
 
 **Damage** bonus for punches and (since 1.21) Soul Attack — no training effect. Each family ever
 obtained adds +1 % damage (Collection). Beginner Wings come from Main Quest Tier 17 (bonus
-undocumented). T1/T4 **C**; T2/T3 **R**, except Frost Feather: its whole ladder
-(+120 / +160 / +210 / +270 %) is legible in the Collection tooltip in a v1.18 recording (**C**)
-[S30 #27]. [S16, S20]
+undocumented). T1/T4 **C**; T2/T3 **R**, except Frost Feather's T2 (+160 %), which a Collection
+tooltip in a recording shows (**C**; its tier III value is cut off) [S30 #27]. [S16, S20]
 
 | Wings | Pack | Uncommon | Rare | Epic | Legendary |
 |---|---|---|---|---|---|
@@ -6785,15 +6789,15 @@ doubled with the pass (R). A full set shows "Activated" in the Hunt Index and gi
 
 | Tier | Gang | Set | Helm / Paul / Chest / Glove / Leg (HP) | Full set HP | Set bonus | Conf. |
 |---|---|---|---|---|---|---|
-| 1 | Bully | Iron | 7 / 5 / 6 / 3 / 4 % | +25 % | +5 % HP | C |
-| 2 | Gangster | Dark | 11 / 8 / 10 / 5 / 6 % | +40 % | +5 % damage | C |
-| 3 | Crusher | Warrior | 18 / 13 / 16 / 8 / 10 % | +65 % | +1 % FS/BT/PP | C |
-| 4 | Scarface | Berserker | 28 / 20 / 25 / 12 / 15 % | +100 % | +1 % | C |
-| 5 | The Bolt | Volt | 42 / 30 / 37 / 18 / 23 % | +150 % | +1 % | C |
-| 6 | Primal | Lion | 63 / 45 / 56 / 27 / 34 % | +225 % | +1.5 % | C |
-| 7 | Rogue | Titan | 91 / 65 / 81 / 39 / 49 % | +325 % | +1.5 % | C |
-| 8 | Slayer | Demon | 126 / 90 / 112 / 54 / 68 % | +450 % | +2 % | C |
-| 9 | Champion | Crystal | 168 / 120 / 150 / 72 / 90 % | +600 % | +2 % | C |
+| 1 | Bully | Iron | 7 / 5 / 6 / 3 / 4 % | +25 % | +5 % HP | C (total, bonus) / R (pieces) |
+| 2 | Gangster | Dark | 11 / 8 / 10 / 5 / 6 % | +40 % | +5 % damage | R (set bonus C) |
+| 3 | Crusher | Warrior | 18 / 13 / 16 / 8 / 10 % | +65 % | +1 % FS/BT/PP | R (set bonus C) |
+| 4 | Scarface | Berserker | 28 / 20 / 25 / 12 / 15 % | +100 % | +1 % | R (set bonus C) |
+| 5 | The Bolt | Volt | 42 / 30 / 37 / 18 / 23 % | +150 % | +1 % | R (set bonus C) |
+| 6 | Primal | Lion | 63 / 45 / 56 / 27 / 34 % | +225 % | +1.5 % | R (set bonus C) |
+| 7 | Rogue | Titan | 91 / 65 / 81 / 39 / 49 % | +325 % | +1.5 % | R (set bonus C) |
+| 8 | Slayer | Demon | 126 / 90 / 112 / 54 / 68 % | +450 % | +2 % | R (set bonus C) |
+| 9 | Champion | Crystal | 168 / 120 / 150 / 72 / 90 % | +600 % | +2 % | R |
 | 10 | Overlord | Unknown | 224 / 160 / 200 / 96 / 120 % | +800 % | +3 % | R |
 
 All ten sets together: +13 % FS/BT/PP, +5 % HP, +5 % damage (D). Expected kills for one full
@@ -6841,10 +6845,10 @@ All prices **T1** (Roblox APIs, read 2026-12-09) unless marked. [S05, S08]
 | Token pack | 3,200 R$ | 1,680,000 (3,360,000) |
 | Token pack | 5,000 R$ | 3,600,000 (7,200,000) |
 | VIP | 400 / 800 / 1,500 R$ | 1 week / 1 month / 3 months: double quest and purchased tokens, cape, name and chat tag |
-| Starter Pack 1 | 9 R$ | +24K tokens (once per account) |
+| Starter Pack 1 | 9 R$ | +24K tokens, 48K with VIP (once per account) |
 | Starter Pack 2 | 19 R$ | +4 days VIP with VIP Tag & Cape, x2 token buys, x2 quest rewards (once) |
 | Starter Pack 3 | 49 R$ | +1 week VIP and +48K tokens (24K doubled by the included VIP) (once) |
-| | | The shop shows them as "Step 1 / 2 / 3 of 3"; each unlocks after the previous one (C, on screen [S30 #23]) |
+| | | The shop shows them as steps ("Step 1 of 3", "Step 2 of 3"); each unlocks after the previous one (C, on screen [S30 #33, #23]) |
 | X2 Shard Drop (game pass) | 1,599 R$ | Every Shard drop ×2 |
 | X2 Armor Drop Chance (game pass) | 799 R$ | Armor 10 % → 20 % per kill (Shards 90 % → 80 %) |
 | Half Skill Cooldown (game pass) | 799 R$ | Skills 2× faster (punch 0.5 s); **no training effect** |
@@ -7530,7 +7534,7 @@ Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for histor
 | A3 | **Starter Pack** contents and prices (added 1.18) | 🟡 | **Resolved by T1 product data [S08]:** Pack 1 +24K Tokens 9 R$; Pack 2 +4 Days VIP 19 R$; Pack 3 +1 Week VIP and +48K Tokens 49 R$. **Order confirmed on screen:** "Step 2 of 3", Pack 3 "Unlocks after Pack 2" [S30 #23]. Still open: who can buy them (new players only?) | Check Menu → Special on an old and a new account |
 | A4 | Prices of shop-only presence auras **Singularity** and **Frost Wraith** | 🔴 | Wiki: "Coming soon". Developer products "Exclusive Item Tier 1–5" (399/799/1,499/2,999/4,999 R$) exist [S08]; the wiki's reported Robux prices are each ≈ 80 % of Tiers 1–4 | Visit the Exclusive Shop with and without Roblox Premium; note both prices |
 | A5 | Wing tier odds (T1–T4) when rolling a pack | 🟡 | S20 ("checked in game", single source): Rare 20 %, Epic 10 %, Legendary 4 % per roll; Uncommon = rest of the wing chance | Record ≥100 rolls of one pack, tally tiers |
-| A6 | Wing damage at Tier 2 and Tier 3 | 🟡 | Full T1–T4 table from S20; its T1/T4 values match the wiki exactly. **Frost Feather confirmed** by the Collection tooltip "I +120% / II +160% / III +210% / IV +270%" in a recording [S30 #27]; other families still S20 only | Read the Collection tooltip of each family |
+| A6 | Wing damage at Tier 2 and Tier 3 | 🟡 | Full T1–T4 table from S20; its T1/T4 values match the wiki exactly. **Frost Feather's T2 confirmed** by a Collection tooltip ("I +120% / II +160% / III +2..% / IV +270%"; tier III cut off) in a recording [S30 #27]; other families still S20 only | Read the Collection tooltip of each family |
 | A7 | Beginner Wings damage bonus | 🔴 | Reward of T17 | Inventory/Collection tooltip |
 | A8 | "Aura Selector pass" named in patch 1.14 | 🔴 | No such Roblox game pass exists (API lists 3 passes) | Check Menu → Special and the aura menu |
 | A9 | Overlord (T10) armor set name & Shard drop (50,000?) | 🟡 | Hunt Index shows "Unknown" (wiki); S20 says "Overlord set" (single source) | Defeat Overlords; read Hunt Index |

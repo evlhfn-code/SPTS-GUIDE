@@ -58,12 +58,12 @@ for every rank; alive time paused in the Safe Zone; ranks above X were reset to 
 | Join a squad | 1T Total Power | C |
 | Create a squad | 1Qa Total Power | C |
 | Size | up to 100 | C |
-| Ranks | Leader (1), Vice (2), Officer (3), Recruiter (4), Member (∞) | C (Leader R) |
+| Ranks | Leader (1), Vice (2), Officer (3), Recruiter (4), Member (∞) | Permissions C (Leader R); limits U (SPTS Classic V1.80 log) |
 | Invite | same server only | C |
 | Kick / promote / demote | from any server | C |
 | Activity log delay | up to 10 min (usually ~1) | C |
 | Friendly fire | Settings → Prevent Damage to Squad Members | C |
-| Leader leaves | sole member → squad deleted; else highest rank takes over (random between two Vices) | R (from Classic V1.80 log) |
+| Leader leaves | sole member → squad deleted; else highest rank takes over (random between two Vices) | U (from Classic V1.80 log) |
 
 **Squad Points (1.22):** 1 per minute alive outside Safe Zone (max 240/day), 15 per daily
 quest, 60 per weekly quest; max 400/day/member; reset Saturday 11:00 UTC. To wear a place you

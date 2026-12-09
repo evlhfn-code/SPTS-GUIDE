@@ -149,7 +149,8 @@ says what is needed and how to submit them.
 
 - **Text:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Much of it is adapted
   from the [Super Power Training Simulator Wiki](https://superpowertrainingsimulator.wiki)
-  (© its authors, CC BY-SA 4.0) and is shared under the same licence.
+  (© its authors, CC BY-SA 4.0) and is shared under the same licence. Parts of that wiki are in
+  turn adapted from two Fandom wikis about SPTS Classic (© their authors, CC BY-SA 3.0).
 - **Code** in `tools/`: MIT, see the repository's
   [LICENSE](https://github.com/evlhfn-code/SPTS-GUIDE/blob/main/LICENSE).
 - *Super Power Training Simulator* belongs to its developers. This guide is unofficial and is not
