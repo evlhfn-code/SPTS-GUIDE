@@ -169,7 +169,7 @@ def collect() -> dict[str, list[Doc]]:
     }
     listed = set(NOTES) | {p for p, _ in DELIVERABLES}
     extra = sorted(p.relative_to(ROOT).as_posix() for p in (ROOT / "research").glob("*.md")
-                   if p.relative_to(ROOT).as_posix() not in listed)
+                   if p.relative_to(ROOT).as_posix() not in listed and p.name != "README.md")
     docs["note"] = [load(p, "note", prefix="res-" + Path(p).stem) for p in NOTES + extra
                     if (ROOT / p).exists()]
     docs["about"] = [load("CHANGELOG.md", "about", prefix="changelog")]

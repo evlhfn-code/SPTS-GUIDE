@@ -28,7 +28,9 @@ confidence label on every number.
 | Check where a fact comes from | [Part XV — Sources, limitations and changelog](chapters/15-sources-and-changelog.md) |
 | Read everything on one page | [MASTER-GUIDE.md](MASTER-GUIDE.md) or the searchable [HTML edition](html/index.html) |
 
-The [master table of contents](MASTER-TOC.md) links every section of every chapter.
+The [master table of contents](MASTER-TOC.md) links every section of every chapter. The folder
+also works as an Obsidian vault: open `SPTS-Definitive-Guide` with *Open folder as vault*. Every
+link is a relative Markdown link, so it works in Obsidian, on GitHub and in a text editor alike.
 
 ---
 
@@ -72,7 +74,8 @@ The [research index](research/research-index.md) lists every research note, whic
 support each mechanic, what is still uncertain and which chapters need more work. Also see the
 [source register](research/source-directory.md), the list of
 [open questions with reproducible tests](research/unresolved-questions.md), and the
-[game identification](research/game-identification.md) record.
+[game identification](research/game-identification.md) record. The folder's own
+[README](research/README.md) lists every note with one line on when to read it.
 
 ---
 
@@ -139,12 +142,15 @@ SPTS-Definitive-Guide/
 Found a number that is wrong or out of date? Open an issue or pull request with your evidence —
 ideally a screenshot that shows the game's version label (bottom-left corner of the screen). The
 guide records the source and confidence of every change in the [changelog](CHANGELOG.md).
+Screenshots for the guide itself are welcome too: [assets/screenshots](assets/screenshots/README.md)
+says what is needed and how to submit them.
 
 ## Licence
 
 - **Text:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Much of it is adapted
   from the [Super Power Training Simulator Wiki](https://superpowertrainingsimulator.wiki)
   (© its authors, CC BY-SA 4.0) and is shared under the same licence.
-- **Code** in `tools/`: MIT, see the repository's [LICENSE](../LICENSE).
+- **Code** in `tools/`: MIT, see the repository's
+  [LICENSE](https://github.com/evlhfn-code/SPTS-GUIDE/blob/main/LICENSE).
 - *Super Power Training Simulator* belongs to its developers. This guide is unofficial and is not
   affiliated with them or with Roblox.

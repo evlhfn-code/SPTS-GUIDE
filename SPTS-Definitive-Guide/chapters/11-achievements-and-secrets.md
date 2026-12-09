@@ -35,7 +35,7 @@ Read from the Roblox Badges API on 2026-12-09. [S04]
 | Obtained Ghost Rider Head, Ghost Bike & Hellfire | Classic (Halloween 2018) | 2018-10-31 | 27,408 | **Not obtainable in the new game** | T1 |
 
 > [!TIP]
-> The new badge is rare: 473 players out of ~263 million visits. The route is
+> The new badge is rare: 473 holders on 9 Dec 2026, against ~263 million visits. The route is
 > [Chapter 6 §4](06-quests-and-npcs.md#4-main-quests--tier-by-tier-walkthrough); the two
 > longest walls are Tier 25 (100Qa PP) and Tier 30 (24.99Sx PP).
 
