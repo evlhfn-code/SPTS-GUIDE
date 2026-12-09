@@ -141,7 +141,7 @@ There are **no bosses, raids or NPC shops** beyond these (v1.23). [S17]
 
 | Type | Count | Giver / where | Tokens (VIP) | Reset |
 |---|---|---|---|---|
-| Main quests | 60 in 30 tiers | Sath | 6,056,570 (12,113,140) total | Never — once per account |
+| Main quests | 60 in 30 tiers | Sath | 6,056,590 (12,113,180) total | Never — once per account |
 | Daily quests | 8 | Menu → Quests page 2 | 42,500 (85,000) per day | 12:00 UTC daily |
 | Weekly quests | 8 | Menu → Quests page 3 | 425,000 (850,000) per week | Weekly, 12:00 UTC (day **U**) |
 | Special / hidden quests | 0 | — | — | — |

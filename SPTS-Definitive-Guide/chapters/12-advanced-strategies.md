@@ -318,8 +318,8 @@ Hours of training for each wall (D). Late walls show **no bonus / +560 % bonus**
 
 | Insight (D) | Numbers |
 |---|---|
-| **Early main quests are for unlocks, not tokens** | Tiers 1–14 pay 26,820 tokens in total — under 1 h of passive income (Ch6 §10) |
-| **Main-quest tokens are back-loaded** | Tiers 21–30 pay **5,539,750** of the 6,056,570 total |
+| **Early main quests are for unlocks, not tokens** | Tiers 1–14 pay 26,840 tokens in total — under 1 h of passive income (Ch6 §10) |
+| **Main-quest tokens are back-loaded** | Tiers 21–30 pay **5,539,750** of the 6,056,590 total |
 | **Time VIP to big payouts** | VIP doubles quest tokens [S18]. One VIP month (800 R$) that covers Tiers 21–30 adds +5.54M tokens ≈ **6,900 tokens per R$** — about 10× the best token pack (720/R$; Ch10 §4.1). It only pays if you actually finish those tiers while VIP is on |
 | **Dailies and weeklies overlap your training** | 42,500/day + 425,000/week [S15]; "Train X" counts gains, so train the stat your main quest needs and they finish themselves |
 | **Don't lose a nearly finished daily** | Unfinished progress is lost at the 12:00 UTC reset [S15] |
@@ -439,6 +439,7 @@ toward several rank-ups is not confirmed (Ch11 §2).
 | Soul Attack stopped just before the kill | Fixed 1.21 (casts now last 12 s) | Bug — patched | S10 |
 | Zen spot edges paid only base gain | Fixed 1.08 | Bug — patched | S10 |
 | Singularity aura gives ×2.42 instead of ×2.5 | Open, unexplained | Possible bug (**R**) | S16 |
+| Macro / auto-clicker shard farming (AutoHotkey or TinyTask scripts that keep attacking while you are away) | Shown in several creator videos | **Unauthorized automation** — third-party software, not the game's own Auto Train; may break Roblox's rules; not recommended and not described here | S30 #64, #72 |
 | **Dumbbell in a BT pool trains FS and BT** | Listed as "unchanged" in 1.21 | **Intended** — not a bug | S10 |
 | **Air punching works everywhere** | Listed as "unchanged" in 1.21 | **Intended** | S10 |
 | **Death training** | Slowed on purpose in 1.16 | **Legitimate**, nerfed by design | S10 |
@@ -473,3 +474,4 @@ toward several rank-ups is not confirmed (Ch11 §2).
 - **S18** SPTS Wiki: Robux Shop — <https://superpowertrainingsimulator.wiki/wiki/robux-shop>
 - **S19** SPTS Wiki: FAQ — <https://superpowertrainingsimulator.wiki/wiki/faq>
 - **S20** superpowertrainingsimulator.com — dumbbell and chain checks — <https://superpowertrainingsimulator.com>
+- **S30** Video review: 87 YouTube videos of the new game; "#n" is the number in its list — [research/sources-video.md](../research/sources-video.md)

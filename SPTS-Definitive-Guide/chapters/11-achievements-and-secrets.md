@@ -54,7 +54,7 @@ switching servers; ranks above X were reset to X in 1.21. [S16, S10]
 | 2 | E | 100 | 5 min | C |
 | 3 | D | 1K | 7 min | R |
 | 4 | C | 10K | 10 min | C |
-| 5 | B | 100K | 30 min | R |
+| 5 | B | 100K | 30 min ¹ | R |
 | 6 | A | 1M | 1 h | C |
 | 7 | S | 10M | 8 h | C |
 | 8 | SS | 100M | 16 h | C |
@@ -73,6 +73,10 @@ switching servers; ranks above X were reset to X in 1.21. [S16, S10]
 | 21 | ΩΩΩ | 10Oc | 4 d 18 h | R |
 | 22 | ΩΩΩΩ | **1No** (10³⁰) | **5 days** | R |
 
+¹ A v1.17 recording shows the box at rank C asking 100K Total Power and **10 min** alive for B
+[S30 #20]; the rules changed in 1.21, so this may be the old value (open question E9).
+
+- In game, ranks read "<letter> - Class" ("E-Class Rank Emblem", "A - Class", "S - Class") [S30].
 - The patch notes call the 2 d 6 h rank "X - Class"; a 1.21 screenshot shows it is X+. [S16]
 - Rank Y+ emblems shine (1.22); the shine is **always on** since 1.23 (*Hide Rank Effects* removed).
 - **Strategy (C):** get the Total Power first and the alive time last — dying resets the timer.
@@ -134,7 +138,8 @@ Combined** shows them together. [S16]
 Players with an SPTS Classic save get the **Bloxy Trophy** and a title: **OG <rank>** (played
 Classic before 25 Nov 2026, engraved name + "Since <year>", minimum Veteran) or **Classic
 <rank>**. Trophy ranks: Veteran, Elite, Finest, Apex, Strongest (by tokens spent on Classic
-multipliers). Details: [Chapter 10 §11](10-items-and-economy.md#11-bloxy-trophy-and-og-status). [S16]
+multipliers). Both "OG Veteran" and "OG Elite" are visible above players in recordings
+[S30 #26, #84]. Details: [Chapter 10 §11](10-items-and-economy.md#11-bloxy-trophy-and-og-status). [S16]
 
 ---
 
@@ -200,3 +205,4 @@ Clearly **not** verified; listed so you know what is open.
 - **S16** SPTS Wiki: Ranks, Auras, Wings, Presence Auras, Armor, Bloxy Trophy — `/wiki/ranks`, `/wiki/auras`, `/wiki/wings`, `/wiki/presence-auras`, `/wiki/armor`, `/wiki/bloxy-trophy`
 - **S19** SPTS Wiki: FAQ, Places — `/wiki/faq`, `/wiki/places`
 - **S20** superpowertrainingsimulator.com — FS aura list — <https://superpowertrainingsimulator.com/wiki/new/auras>
+- **S30** Video review: 87 YouTube videos of the new game; "#n" is the number in its list — [research/sources-video.md](../research/sources-video.md)

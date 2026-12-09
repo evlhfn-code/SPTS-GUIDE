@@ -133,7 +133,10 @@ requirement**. Chain II is called "Body Lock Chain" in game (R). [S12, S20]
 
 Total per gain = chained pool mult. × chain mult. × token mult. × (1 + bonus). The chained
 pool multipliers (x5 … x640) follow from the tested 2× rule (D) and were checked in two pools
-by a second site. Worked check: Chain I in the Fire Bath at token x8,192 = 10 × 8,192 × 300,000
+by a second site. Three cells are also legible on screen in recordings: Ice Bath Chain I "Min
+Req : 25T+ BT", and the Chain II minimums 20.77Qi (Green Acid) and 55.06Qi (Red Acid); the Ice
+Bath shows a chain selector "Unequip / Chains I–IV" [S30 #78, #45, #50, #68]. Worked check:
+Chain I in the Fire Bath at token x8,192 = 10 × 8,192 × 300,000
 = 24.58B per gain before bonus (D ✓). [S12, S20]
 
 ## Gain per minute by spot
@@ -175,3 +178,4 @@ Token multiplier x1, no bonus (D) = multiplier × gains per minute. [S12, S13]
 - **S13** SPTS Wiki: Multipliers — <https://superpowertrainingsimulator.wiki/wiki/multipliers>
 - **S19** SPTS Wiki: Places — <https://superpowertrainingsimulator.wiki/wiki/places>
 - **S20** superpowertrainingsimulator.com — dumbbell and chain checks — <https://superpowertrainingsimulator.com>
+- **S30** Video review: 87 YouTube videos of the new game; "#n" is the number in its list — [research/sources-video.md](../research/sources-video.md)

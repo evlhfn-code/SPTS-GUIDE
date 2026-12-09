@@ -67,7 +67,7 @@ The new game has **three named NPCs** plus **ten gangs** of enemy NPCs. [S17]
 | Interactions | Walk up and talk; click anywhere on screen to continue the dialogue (1.01). While you talk to any NPC you have a **force field**. [S10, S19] |
 | Quests | Main quests Tier 1 → Tier 30 (see [§3](#3-main-quests--the-full-list)). |
 | Unlock conditions | Available from your first join. |
-| Rewards | Tokens (6,056,570 total; 12,113,140 with VIP), 13 skills, Psychic Power tool, leg weights, chains, dumbbells, 150 Shards, Beginner Wings, Disciple Presence, three Hide settings, key rebinding, and the badge **"Completed All Sath's Quests"**. |
+| Rewards | Tokens (6,056,590 total; 12,113,180 with VIP), 13 skills, Psychic Power tool, leg weights, chains, dumbbells, 150 Shards, Beginner Wings, Disciple Presence, three Hide settings, key rebinding, and the badge **"Completed All Sath's Quests"**. |
 | Special mechanics | After Tier 30 the main quest list stays empty for good (tested on the wiki). [S15] |
 | Conf. | C |
 
@@ -133,7 +133,7 @@ quests require gang kills (Bully at Tier 15, Rogue at Tier 28). Full stats are i
 
 | Tier | Quest(s) — task | Tokens each (VIP) | Tier unlock |
 |---|---|---|---|
-| 1 | Train 20 FS · Train 20 BT | – | — |
+| 1 | Train 20 FS · Train 20 BT | 10 (20) ¹ | — |
 | 2 | Train 20 MS · Train 20 JF | 10 (20) | Psychic Power tool |
 | 3 | Train 100 PP | 50 (100) | **Invisibility** + the **Rock** works (FS x10) |
 | 4 | Train 1K FS | 100 (200) | **Energy Sphere Punch** |
@@ -163,9 +163,13 @@ quests require gang kills (Bully at Tier 15, Rogue at Tier 28). Full stats are i
 | 28 | Train 10Qi FS · 5Qi BT · **Defeat 10 Rogue** | 193.3K (386.6K) | — |
 | 29 | Train 250Qi BT · 1Sx PP | 500K (1M) | **Killing Intent** |
 | 30 | Train 400Qi FS · 2Sx BT · 24.99Sx PP | 433.3K (866.6K) | Badge **"Completed All Sath's Quests"** |
-| **Σ** | **60 quests** | **6,056,570 (12,113,140)** | totals re-computed here (D ✓ matches wiki) |
+| **Σ** | **60 quests** | **6,056,590 (12,113,180)** | totals re-computed here (D) |
 
-Sources: S15 (all rows), S04 (badge).
+¹ The wiki leaves Tier 1's reward blank; the quest panel shows "Reward: 10" for both tasks in two
+recordings (v1.17, v1.18) [S30 #20, #23], so the total here is 20 tokens above the wiki's 6,056.57K.
+
+Sources: S15 (all rows), S04 (badge), S30 (Tier 1 reward; panels for Tiers 15, 22–24 and 27–30
+seen on screen match this table).
 
 ---
 
@@ -279,7 +283,7 @@ complete themselves. Check page 2 before you log off: a quest 90 % done is lost 
 | Where | Menu → Quests tab, **page 3** |
 | Repeatable | **Weekly**, reset at 12:00 UTC (weekday **U**) |
 | Rewards | Tokens + **60 Squad Points** each |
-| Changed | 1.21 removed the three small 2.5K weeklies; the wiki subtitle "Eleven… 432.5K" is stale |
+| Changed | 1.21 removed the three small 2.5K weeklies — Train 1B FS, Train 500M BT, Train 100M PP, as legible in a v1.17 recording [S30 #26]; the wiki subtitle "Eleven… 432.5K" is stale |
 
 | # | Task | Tokens (VIP) |
 |---|---|---|
@@ -378,12 +382,12 @@ passive income (500 tokens/min outside the Safe Zone = **30,000/hour**):
 
 | After tier | Cumulative quest tokens | ≈ hours of passive income |
 |---|---|---|
-| 9 (Fly) | 1,320 | 0.04 |
-| 14 (Dash) | 26,820 | 0.9 |
-| 20 | 516,820 | 17 |
-| 22 (chains) | 1,146,820 | 38 |
-| 25 (Sword Array) | 2,296,770 | 77 |
-| 30 | 6,056,570 | 202 |
+| 9 (Fly) | 1,340 | 0.04 |
+| 14 (Dash) | 26,840 | 0.9 |
+| 20 | 516,840 | 17 |
+| 22 (chains) | 1,146,840 | 38 |
+| 25 (Sword Array) | 2,296,790 | 77 |
+| 30 | 6,056,590 | 202 |
 
 **Takeaway (D):** early main-quest tokens are tiny — passive income gives the same in minutes.
 From Tier 20 on, quest rewards are worth days of passive income. Daily + weekly quests add
@@ -419,7 +423,7 @@ See also [research/unresolved-questions.md](../research/unresolved-questions.md)
 
 ### Sources for this chapter
 
-- **S04** Roblox Badges API — "Completed All Sath's Quests" — <https://badges.roblox.com/v1/universes/1002412580/badges>
+- **S04** Roblox Badges API — "Completed All Sath's Quests" — <https://badges.roblox.com/v1/universes/767752328/badges>, <https://badges.roblox.com/v1/badges/568470027249151>
 - **S10** SPTS Wiki: Game Updates — <https://superpowertrainingsimulator.wiki/updates>
 - **S14** SPTS Wiki: Skills — <https://superpowertrainingsimulator.wiki/wiki/skills>
 - **S15** SPTS Wiki: Quests, Main Quests, Daily Quests, Weekly Quests, Special Quests — <https://superpowertrainingsimulator.wiki/wiki/quests>, `/wiki/main-quests`, `/wiki/daily-quests`, `/wiki/weekly-quests`, `/wiki/special-quests`
@@ -427,3 +431,4 @@ See also [research/unresolved-questions.md](../research/unresolved-questions.md)
 - **S17** SPTS Wiki: Sath, Shard Collector, Shop Keeper, Gangs — `/wiki/sath`, `/wiki/shard-collector`, `/wiki/shop-keeper`, `/wiki/gangs`
 - **S18** SPTS Wiki: Robux Shop — <https://superpowertrainingsimulator.wiki/wiki/robux-shop>
 - **S19** SPTS Wiki: Beginner's Guide, FAQ — `/wiki/beginners-guide`, `/wiki/faq`
+- **S30** Video review: 87 YouTube videos of the new game; "#n" is the number in its list — [research/sources-video.md](../research/sources-video.md)

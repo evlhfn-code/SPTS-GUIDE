@@ -179,7 +179,9 @@ Sources: S17 (gangs, shard collector), S16 (armor).
 | **Armor piece** | **10 %** | 20 % | C |
 | Shard item on the ground ("Auto Dismantle Shard") | "sometimes" — rate **U** | — | C (exists) |
 
-- A **dismantled Shard** is always **2× a normal drop**. [S17]
+- A **dismantled Shard** is always **2× a normal drop**. [S17] On screen with the X2 Shard Drop
+  pass, a Primal drop reads "Shard x700" (350 doubled) and an auto-dismantled one "Shard x1400"
+  [S30 #31]; a Scarface drop reads "Shard x40" [S30 #24].
 - **X2 Shard Drop** (1,599 R$) doubles every Shard drop. [S05]
 - **X2 Armor Drop Chance** (799 R$) raises armor from 10 % to 20 % — and so **lowers Shard drops
   from 90 % to 80 %** (−11 % Shards, D). [S17, S05]
@@ -320,3 +322,4 @@ requirements, not bosses.
 - **S16** SPTS Wiki: Armor — <https://superpowertrainingsimulator.wiki/wiki/armor>
 - **S17** SPTS Wiki: Gangs, Shard Collector — <https://superpowertrainingsimulator.wiki/wiki/gangs>, <https://superpowertrainingsimulator.wiki/wiki/shard-collector>
 - **S20** superpowertrainingsimulator.com — Hunt Index ("Volcano Cave", "Overlord set") — <https://superpowertrainingsimulator.com/wiki/new/hunt-index>
+- **S30** Video review: 87 YouTube videos of the new game; "#n" is the number in its list — [research/sources-video.md](../research/sources-video.md)

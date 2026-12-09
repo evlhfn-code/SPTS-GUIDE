@@ -23,7 +23,7 @@ Tokens are **per quest**; VIP doubles. Finishing every quest in a tier unlocks t
 
 | Tier | Quests (task) | Tokens each | Unlock / reward |
 |---|---|---|---|
-| 1 | Train 20 FS · Train 20 BT | – | — |
+| 1 | Train 20 FS · Train 20 BT | 10 (wiki "–"; on screen in two recordings [S30 #20, #23]) | — |
 | 2 | Train 20 MS · Train 20 JF | 10 | Psychic Power tool |
 | 3 | Train 100 PP | 50 | Invisibility + the Rock works (x10 FS) |
 | 4 | Train 1K FS | 100 | Energy Sphere Punch ("Fireball") |
@@ -54,7 +54,8 @@ Tokens are **per quest**; VIP doubles. Finishing every quest in a tier unlocks t
 | 29 | Train 250Qi BT · 1Sx PP | 500,000 | Killing Intent |
 | 30 | Train 400Qi FS · 2Sx BT · 24.99Sx PP | 433,300 | Badge "Completed All Sath's Quests"; quest list then stays empty |
 
-Totals: 60 quests, **6,056,570 tokens** (12,113,140 with VIP) — wiki figure re-computed (D ✓).
+Totals: 60 quests, **6,056,590 tokens** (12,113,180 with VIP) — re-computed (D). The wiki's
+6,056.57K leaves Tier 1 blank; two recordings show "Reward: 10" on both Tier 1 tasks [S30 #20, #23].
 All rows "Confirmed" on the wiki. Tier 22's position "comes from other players".
 
 **Interpretation of "Train X":** the wiki phrases tasks as "Train 20 FS"; whether progress

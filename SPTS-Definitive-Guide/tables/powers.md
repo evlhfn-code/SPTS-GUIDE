@@ -35,11 +35,13 @@ after Tier 5 (Menu → Skills). [S14, S15]
 | 11 | Conceal/Reveal Aura | T12 — 1M FS, BT, PP | — | — | Cosmetic toggle | — | C |
 | 12 | Dash | T14 — 50M FS + 500K MS | — | Q? (controller B) | Movement burst | U | C (key R) |
 | 13 | Hammer Strike | T24 — 5Qa FS, 3Qa BT, 2Qa PP | FS | H? | Targeted execute | 1 s | C / R |
-| 14 | Sword Array | T25 — 100Qa PP | PP | J? | Targeted psychic | 2 s | C / R |
+| 14 | Sword Array | T25 — 100Qa PP | PP | J | Targeted psychic (players and monsters) | 2 s | C / R |
 | 15 | Killing Intent | T29 — 250Qi BT + 1Sx PP | PP | — | Psychic aura | U | C / R |
 
-"Q? H? J?": the fan wiki leaves these keys blank; a second site lists Q, H and J as community
-information (R) — open question B13. [S14, S20]
+"Q? H?": the fan wiki leaves these keys blank; a second site lists Q, H and J as community
+information (R) — open question B13. Sword Array's **J** is confirmed by the game's own unlock
+tip, legible in a v1.22 recording: *"Aim at a monster and press J for Sword Array (target needs
+100x less Psychic Power)"* (C) [S30 #84]. [S14, S20]
 
 **Controller (since 1.19; touch devices 1.22):** A twice = Fly · X = Punch · B = Dash ·
 Y = Teleport · click left stick = Walk/Run · D-pad left/right = choose skill · LT = use it. [S14]
@@ -91,3 +93,4 @@ you can lower a level in the menu and it stays there (1.15). Thresholds:
 - **S14** SPTS Wiki: Skills and skill pages — <https://superpowertrainingsimulator.wiki/wiki/skills>
 - **S15** SPTS Wiki: Main Quests — <https://superpowertrainingsimulator.wiki/wiki/main-quests>
 - **S20** superpowertrainingsimulator.com — community key list — <https://superpowertrainingsimulator.com>
+- **S30** Video review: 87 YouTube videos of the new game; "#n" is the number in its list — [research/sources-video.md](../research/sources-video.md)

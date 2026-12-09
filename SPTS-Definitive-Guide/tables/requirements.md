@@ -160,7 +160,7 @@ Cosmetic. Every rank-up needs Total Power **and** unbroken alive time outside th
 | 2 | E | 100 | 5 min | C |
 | 3 | D | 1K | 7 min | R |
 | 4 | C | 10K | 10 min | C |
-| 5 | B | 100K | 30 min | R |
+| 5 | B | 100K | 30 min ¹ | R |
 | 6 | A | 1M | 1 h | C |
 | 7 | S | 10M | 8 h | C |
 | 8 | SS | 100M | 16 h | C |
@@ -178,6 +178,11 @@ Cosmetic. Every rank-up needs Total Power **and** unbroken alive time outside th
 | 20 | ΩΩ | 1Oc | 4 d 12 h | R |
 | 21 | ΩΩΩ | 10Oc | 4 d 18 h | R |
 | 22 | ΩΩΩΩ | 1No | 5 days | R |
+
+¹ A v1.17 recording shows the "Next Rank Req." box at rank C asking **100K Total Power and 10 min
+alive** [S30 #20]. Rank rules changed in 1.21, so both values may have been right at different
+times (open question E9). Ranks display as "<letter> - Class" in game ("E-Class Rank Emblem",
+"A - Class").
 
 ---
 
@@ -316,3 +321,4 @@ Menu → **Settings**. [S10, S15, S16]
 - **S15** SPTS Wiki: Main Quests — <https://superpowertrainingsimulator.wiki/wiki/main-quests>
 - **S16** SPTS Wiki: Ranks, Reputation, Presence Auras, Squads, Bloxy Trophy — `/wiki/ranks`, `/wiki/reputation`, `/wiki/presence-auras`, `/wiki/squads`, `/wiki/bloxy-trophy`
 - **S17** SPTS Wiki: Gangs — <https://superpowertrainingsimulator.wiki/wiki/gangs>
+- **S30** Video review: 87 YouTube videos of the new game; "#n" is the number in its list — [research/sources-video.md](../research/sources-video.md)

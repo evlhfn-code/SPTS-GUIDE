@@ -63,7 +63,7 @@ flowchart LR
 | Source | Amount | VIP | Conf. |
 |---|---|---|---|
 | **Playing** (online, outside the Safe Zone) | **500 / minute** = 30,000/h = 720,000/day | Probably **not** doubled (see note) | C |
-| Main quests (60) | 6,056,570 total | ×2 → 12,113,140 | C |
+| Main quests (60) | 6,056,590 total | ×2 → 12,113,180 | C |
 | Daily quests (8) | 42,500 / day | ×2 | C |
 | Weekly quests (8) | 425,000 / week | ×2 | C |
 | Robux token packs | 24,000 – 3,600,000 per pack | ×2 | **T1** |
@@ -161,8 +161,10 @@ launch day). Launch gift: 1 day of VIP in Classic for playing the new game in it
 | Starter Pack 2 | +4 Days VIP | **19 R$** | T1 |
 | Starter Pack 3 | +1 Week VIP and +48K Tokens | **49 R$** | T1 |
 
-Each pack can be received **only once** (T1-mirror). A second site reports they unlock **in
-order** (1 → 2 → 3) and that Pack 3's 48K is 24K doubled by its own VIP week (R). All three: **77 R$
+Each pack can be received **only once** (T1-mirror). They unlock **in order**: the shop window
+reads "Step 2 of 3" and "Unlocks after Pack 2", and shows Pack 3's 48K as "24,000 Tokens x2 from
+VIP" (C, legible in a v1.18 recording [S30 #23]; a second site said the same [S20]). Pack 2's card
+lists the VIP perks: VIP Tag & Cape, x2 token buys, x2 quest rewards. All three: **77 R$
 for 72K tokens and 11 days of VIP** (D). [S08, S10, S20]
 
 ### 4.4 Game passes (T1 — Roblox game-pass API)
@@ -259,7 +261,8 @@ from the Mystery Merchant; the shop does **not** sell wings. **Wings add damage*
 | Archdemon | 10 | +550 % | +650 % | +775 % | +900 % |
 
 T1 and T4 values **C** (wiki); T2/T3 **R** (second site, "checked in game", whose T1/T4 match the
-wiki exactly). Wings do **not** affect training. *Hide Wings* setting from Tier 18. [S16, S20]
+wiki exactly). Frost Feather's T2/T3 are **C**: the Collection tooltip "DMG by tier: I +120% /
+II +160% / III +210% / IV +270%" is legible in a recording [S30 #27]. Wings do **not** affect training. *Hide Wings* setting from Tier 18. [S16, S20]
 
 ---
 
@@ -488,3 +491,4 @@ Details and tests: [research/unresolved-questions.md](../research/unresolved-que
 - **S19** SPTS Wiki: FAQ — <https://superpowertrainingsimulator.wiki/wiki/faq>
 - **S20** superpowertrainingsimulator.com — tokens, wings, Mystery Merchant, presence pages — <https://superpowertrainingsimulator.com/wiki/new/tokens>, `/wiki/new/wings`, `/wiki/new/mystery-merchant`, `/wiki/new/presence-auras`
 - **S21** spts.run — <https://spts.run/updates/>
+- **S30** Video review: 87 YouTube videos of the new game; "#n" is the number in its list — [research/sources-video.md](../research/sources-video.md)

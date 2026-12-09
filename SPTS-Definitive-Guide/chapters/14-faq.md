@@ -44,7 +44,8 @@ Sathopian). Games called Origin, Legends, Reimagined and so on are separate game
 ### 💬 Can I get a private or VIP server?
 *Asked in Fandom threads 2020–2023. [S43]*
 **No.** Roblox reports private servers as disabled for this game. Players who bought a Classic
-private server in the 30 days before launch got 60,000 tokens instead (T1-mirror). [S01, S10]
+private server in the 30 days before launch got 60,000 tokens instead (T1-mirror). On 8 Dec a
+creator was still campaigning for VIP servers "to come back" [S30 #76]. [S01, S10]
 
 ### What should I do first?
 Leave the Safe Zone, talk to **Sath** by the Rock, and follow his quests. After Tier 3 the Rock
@@ -218,8 +219,9 @@ Since 1.23 you must **walk first** before attacking players (monsters are not af
 ## 7. Power questions
 
 ### What are the keys for Dash, Hammer Strike and Sword Array?
-The fan wiki leaves them blank; a second site reports **Q, H and J** (unverified). You can rebind
-keys in Menu → Skills after Tier 5. → [tables/powers.md](../tables/powers.md)
+**Sword Array is J**: the game's unlock tip says so, and it is legible in a recording [S30 #84].
+For Dash and Hammer Strike the fan wiki leaves the keys blank; a second site reports **Q** and
+**H** (unverified). You can rebind keys in Menu → Skills after Tier 5. → [tables/powers.md](../tables/powers.md)
 
 ### How does Soul Attack work?
 You need **10× the target's PP**. It ignores BT, a cast lasts up to 12 s, your Wings DMG bonus
@@ -357,6 +359,7 @@ The Fandom wikis describe **Classic**. For the new game use this guide or the ne
 - **S21** spts.run — <https://spts.run>
 - **S22** superpowertrainingsimulator.org — <https://superpowertrainingsimulator.org>
 - **S25** Pro Game Guides — codes page, <https://progameguides.com/roblox/super-power-training-simulator-codes/> (search snippet only; the page returned HTTP 403)
+- **S30** Video review: 87 YouTube videos of the new game; "#n" is the number in its list — [research/sources-video.md](../research/sources-video.md)
 - **S40** Official Discord invite — <https://discord.gg/spts>
 - **S43** Fandom discussion boards (mostly Classic-era threads; the Nov 2026 comments are about the new game) — <https://roblox-super-power-training-simulator.fandom.com/f> and <https://spts.fandom.com/f>
 - **S44** RoWatcher — player statistics, <https://rowatcher.com/games/767752328/super-power-training-simulator/dying>

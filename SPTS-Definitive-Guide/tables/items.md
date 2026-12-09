@@ -55,7 +55,8 @@ Tiers 1–9 C (Overlord R). "≥" because the dismantled-drop rate is unknown.
 ## Mystery Merchant packs
 
 At the **Shard Collector** in the city park. Each roll gives **one** item. Open ×1, ×3 or ×9
-(exactly 3× / 9× the price). All odds **C**. [S17]
+(exactly 3× / 9× the price). All odds **C**; the odds of packs 1, 2, 6 and 7 and the prices of
+packs 1, 2, 5 and 6 also match the shop window legible in recordings [S30 #44, #74]. [S17]
 
 | Pack | Shards per roll | Wings (chance) | Presence auras (chance) |
 |---|---|---|---|
@@ -76,7 +77,9 @@ Wing rarity inside a roll (R, one site): Rare 20 %, Epic 10 %, Legendary 4 %, Un
 
 **Damage** bonus for punches and (since 1.21) Soul Attack — no training effect. Each family ever
 obtained adds +1 % damage (Collection). Beginner Wings come from Main Quest Tier 17 (bonus
-undocumented). T1/T4 **C**; T2/T3 **R**. [S16, S20]
+undocumented). T1/T4 **C**; T2/T3 **R**, except Frost Feather: its whole ladder
+(+120 / +160 / +210 / +270 %) is legible in the Collection tooltip in a v1.18 recording (**C**)
+[S30 #27]. [S16, S20]
 
 | Wings | Pack | Uncommon | Rare | Epic | Legendary |
 |---|---|---|---|---|---|
@@ -188,8 +191,9 @@ All prices **T1** (Roblox APIs, read 2026-12-09) unless marked. [S05, S08]
 | Token pack | 5,000 R$ | 3,600,000 (7,200,000) |
 | VIP | 400 / 800 / 1,500 R$ | 1 week / 1 month / 3 months: double quest and purchased tokens, cape, name and chat tag |
 | Starter Pack 1 | 9 R$ | +24K tokens (once per account) |
-| Starter Pack 2 | 19 R$ | +4 days VIP (once) |
-| Starter Pack 3 | 49 R$ | +1 week VIP and +48K tokens (once) |
+| Starter Pack 2 | 19 R$ | +4 days VIP with VIP Tag & Cape, x2 token buys, x2 quest rewards (once) |
+| Starter Pack 3 | 49 R$ | +1 week VIP and +48K tokens (24K doubled by the included VIP) (once) |
+| | | The shop shows them as "Step 1 / 2 / 3 of 3"; each unlocks after the previous one (C, on screen [S30 #23]) |
 | X2 Shard Drop (game pass) | 1,599 R$ | Every Shard drop ×2 |
 | X2 Armor Drop Chance (game pass) | 799 R$ | Armor 10 % → 20 % per kill (Shards 90 % → 80 %) |
 | Half Skill Cooldown (game pass) | 799 R$ | Skills 2× faster (punch 0.5 s); **no training effect** |
@@ -217,3 +221,4 @@ See [Chapter 10 §15](../chapters/10-items-and-economy.md#15-items-that-are-not-
 - **S17** SPTS Wiki: Gangs, Shard Collector — `/wiki/gangs`, `/wiki/shard-collector`
 - **S18** SPTS Wiki: Robux Shop — <https://superpowertrainingsimulator.wiki/wiki/robux-shop>
 - **S20** superpowertrainingsimulator.com — wing tiers, rarity odds — <https://superpowertrainingsimulator.com>
+- **S30** Video review: 87 YouTube videos of the new game; "#n" is the number in its list — [research/sources-video.md](../research/sources-video.md)

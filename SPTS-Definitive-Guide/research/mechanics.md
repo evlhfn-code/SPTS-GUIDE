@@ -75,7 +75,7 @@ rate tied to 10×) is not independently confirmed → treat as **R**.
 | Source of tokens | Amount | Confidence |
 |---|---|---|
 | Being online **outside the Safe Zone** | **500 / minute** (flat; does not scale) | C [S13, S19, S10 launch post] |
-| Main quests (60 quests, Tiers 1–30) | 6,056,570 total (12,113,140 with VIP) | C [S15]; total re-computed **D** |
+| Main quests (60 quests, Tiers 1–30) | 6,056,590 total (12,113,180 with VIP) | C [S15, S30]; total re-computed **D** (includes Tier 1's 2 × 10 tokens seen on screen; the wiki's 6,056.57K leaves Tier 1 blank) |
 | Daily quests (8) | 42,500 / day (85,000 VIP) | C [S15] |
 | Weekly quests (8, since 1.21) | 425,000 / week (850,000 VIP) | C [S15] |
 | Robux token packs | 24K–3.6M per pack (double with VIP) | C [S18] |

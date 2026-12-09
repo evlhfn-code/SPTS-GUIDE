@@ -12,10 +12,10 @@ Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for histor
 |---|---|---|---|---|
 | A1 | Does **VIP** double the passive 500 tokens/min? | 🟡 leaning **no** | The only source claiming an in-game check (S20) says "VIP does not change it"; the wiki's own calculator agrees; spts.run's "doubled by VIP" derives from the wiki's ambiguous prose ("double tokens from all rewards"). Product names prove only purchase doubling [S08] | With VIP, stand outside the Safe Zone with no quests completing for 10 min; note token delta (5,000 = not doubled; 10,000 = doubled) |
 | A2 | Token-multiplier prices after x1,099,511,627,776 | 🟡 | Pattern 1-2-5 suggests 1Qa, 2Qa, 5Qa… | Read the next price in the menu at that level |
-| A3 | **Starter Pack** contents and prices (added 1.18) | 🟡 | **Resolved by T1 product data [S08]:** Pack 1 +24K Tokens 9 R$; Pack 2 +4 Days VIP 19 R$; Pack 3 +1 Week VIP and +48K Tokens 49 R$. Still open: who can buy them (new players only?) | Check Menu → Special on an old and a new account |
+| A3 | **Starter Pack** contents and prices (added 1.18) | 🟡 | **Resolved by T1 product data [S08]:** Pack 1 +24K Tokens 9 R$; Pack 2 +4 Days VIP 19 R$; Pack 3 +1 Week VIP and +48K Tokens 49 R$. **Order confirmed on screen:** "Step 2 of 3", Pack 3 "Unlocks after Pack 2" [S30 #23]. Still open: who can buy them (new players only?) | Check Menu → Special on an old and a new account |
 | A4 | Prices of shop-only presence auras **Singularity** and **Frost Wraith** | 🔴 | Wiki: "Coming soon". Developer products "Exclusive Item Tier 1–5" (399/799/1,499/2,999/4,999 R$) exist [S08]; the wiki's reported Robux prices are each ≈ 80 % of Tiers 1–4 | Visit the Exclusive Shop with and without Roblox Premium; note both prices |
 | A5 | Wing tier odds (T1–T4) when rolling a pack | 🟡 | S20 ("checked in game", single source): Rare 20 %, Epic 10 %, Legendary 4 % per roll; Uncommon = rest of the wing chance | Record ≥100 rolls of one pack, tally tiers |
-| A6 | Wing damage at Tier 2 and Tier 3 | 🟡 | Full T1–T4 table from S20; its T1/T4 values match the wiki exactly | Read the Collection page |
+| A6 | Wing damage at Tier 2 and Tier 3 | 🟡 | Full T1–T4 table from S20; its T1/T4 values match the wiki exactly. **Frost Feather confirmed** by the Collection tooltip "I +120% / II +160% / III +210% / IV +270%" in a recording [S30 #27]; other families still S20 only | Read the Collection tooltip of each family |
 | A7 | Beginner Wings damage bonus | 🔴 | Reward of T17 | Inventory/Collection tooltip |
 | A8 | "Aura Selector pass" named in patch 1.14 | 🔴 | No such Roblox game pass exists (API lists 3 passes) | Check Menu → Special and the aura menu |
 | A9 | Overlord (T10) armor set name & Shard drop (50,000?) | 🟡 | Hunt Index shows "Unknown" (wiki); S20 says "Overlord set" (single source) | Defeat Overlords; read Hunt Index |
@@ -39,7 +39,7 @@ Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for histor
 | B10 | Does main-quest "Train X" count stat *gained* or stat *total*? | 🔴 | Not stated | Accept a "Train 1K FS" quest when already above 1K FS |
 | B11 | Run-speed cap and flight-speed cap values | 🔴 | "stops growing at a cap"; the ".org" claim "flight speed caps at 1000 at 600K JF" is Classic-era and rejected | Time a fixed distance at increasing MS/JF |
 | B12 | **FS aura ladder**: extra tier at 2.5M? Yellow/orange tier at 100Qa (wiki) or 1Qi (S20)? | 🔴 | S20 may be recalling Classic | Watch the aura change at 2.5M and at 100Qa FS |
-| B13 | Default keys of Dash, Hammer Strike, Sword Array (S20 community: Q, H, J) | 🔴 | Wiki leaves them blank | Check Menu → Skills |
+| B13 | Default keys of Dash, Hammer Strike, Sword Array (S20 community: Q, H, J) | 🟡 | **Sword Array = J** confirmed by the in-game unlock tip in a v1.22 recording [S30 #84]; Dash and Hammer Strike still only S20 (Q, H) | Check Menu → Skills |
 
 ## C. Combat
 
@@ -74,6 +74,7 @@ Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for histor
 | E6 | Content of the T16 "Collection Reward" | 🔴 | — | Check Collection after T16 |
 | E7 | Squad rules carried from Classic V1.80 (Leader succession) | 🟡 | Not re-tested in new game | Test with a squad |
 | E8 | Official Discord invite / announcement texts | 🟡 | **Invite found:** `discord.gg/spts` (server "SPTS", ~43K members) [S40]. Channels (patch notes, bug reports) need membership and were **not read** | Join the server and read #announcements / patch-note channels |
+| E9 | Rank **B** alive time: 30 min (wiki, community info) or 10 min? | 🔴 | A v1.17 recording shows the "Next Rank Req." box at rank C asking 100K Total Power + **10 min** alive [S30 #20]; rank rules changed in 1.21 | Read the box at rank C on the current version |
 
 ## F. Resolved conflicts (kept for transparency)
 

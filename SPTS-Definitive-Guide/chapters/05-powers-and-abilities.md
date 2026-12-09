@@ -41,7 +41,7 @@ Tier 5**. [S14, S15]
 | 11 | Conceal/Reveal Aura | T12 — 1M FS/BT/PP | — | — | cosmetic toggle | — | C |
 | 12 | Dash | T14 — 50M FS + 500K MS | — | Q? (controller B) | movement burst | U | C |
 | 13 | Hammer Strike | T24 — 5Qa FS, 3Qa BT, 2Qa PP | FS | H? | targeted execute | 1 s | C / R |
-| 14 | Sword Array | T25 — 100Qa PP | PP | J? | targeted psychic | 2 s | C / R |
+| 14 | Sword Array | T25 — 100Qa PP | PP | J | targeted psychic | 2 s | C / R |
 | 15 | Killing Intent | T29 — 250Qi BT + 1Sx PP | PP | — | psychic aura | U | C / R |
 
 Sources: S14, S15, S05 (Punch cooldown from the official Half Skill Cooldown pass text).
@@ -221,8 +221,9 @@ information (R, unverified — open question [B13](../research/unresolved-questi
 |---|---|
 | Unlock | **Tier 25** (100Qa PP). |
 | Damage | Based on **PP**; **one-shots players with ≥ 100× less PP**. **Cooldown 2 s.** (R) |
+| Key | **J** — the unlock tip reads *"Aim at a monster and press J for Sword Array (target needs 100x less Psychic Power)"* (C, legible in a v1.22 recording [S30 #84]). |
 | Mobile / controller | As Hammer Strike. Sound fixes 1.17/1.21. |
-| Use | Late-game PvP finisher for PP builds; ignores BT (psychic). |
+| Use | Late-game finisher for PP builds, against players **and monsters** (the tip names monsters); ignores BT (psychic). |
 
 ## Killing Intent
 
@@ -297,3 +298,4 @@ information (R, unverified — open question [B13](../research/unresolved-questi
 - **S15** SPTS Wiki: Main Quests — <https://superpowertrainingsimulator.wiki/wiki/main-quests>
 - **S16** SPTS Wiki: Presence Auras — <https://superpowertrainingsimulator.wiki/wiki/presence-auras>
 - **S20** superpowertrainingsimulator.com ("SPTS Tools") — community key list — <https://superpowertrainingsimulator.com/wiki/new/skills>
+- **S30** Video review: 87 YouTube videos of the new game; "#n" is the number in its list — [research/sources-video.md](../research/sources-video.md)
