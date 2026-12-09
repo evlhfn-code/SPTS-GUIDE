@@ -77,7 +77,7 @@ Sources: S11, S12, S13.
 | **Combat applications** | Blocks FS attacks; **≥10× attacker's FS → 100 % reflected**, 5× → ~50 % reflected; an attacker with ≥10× your BT in FS can one-shot you. Armor HP stacks on top. [S11, S14] |
 | **Relationships** | Opposes FS. Paired with FS and PP in many quest tiers. BT alone is useless against Soul Attack / Sword Array / Killing Intent. |
 | **Progression importance** | ★★★★★ — survival everywhere outside the Safe Zone, AFK safety, chains (endgame), quest tiers 5, 12, 13, 15, 18, 20–24, 27–30. |
-| **Efficient strategies** | Skip push-ups as soon as you have 100 BT (Ice Bath is already ~2.8× faster per minute). Move up early: an area pays from 1/20 of its requirement. After update 1.16, death-training still works but you must walk back after each death (see [Chapter 3](03-training-encyclopedia.md#death-training-after-update-116)). Stack armor HP to AFK with less BT. |
+| **Efficient strategies** | Skip push-ups as soon as you have 100 BT (Ice Bath is already ~2.8× faster per minute). Move up early: an area pays from 1/20 of its requirement. After update 1.16, death-training still works but you must walk back after each death (see [Chapter 3](03-training-encyclopedia.md#82-death-training-after-update-116)). Stack armor HP to AFK with less BT. |
 | **Common mistakes** | AFKing at exactly the requirement (you'll die); expecting BT to stop Soul Attack; death-training with a chain (gives **nothing** below requirement); leaving the Safe Zone with low BT near the Rock. |
 | **Caps / limits** | No cap documented. In an area, ticks are slower (1.27 s vs 0.72 s) — BT is the only stat where the area changes tick speed. [S13] |
 
