@@ -114,6 +114,9 @@ trampolines**. x1 (only your weight counts). Rebuilt in 1.16. [S12, S10]
 | Weight VII | 400Sp | x1.8Qa | requirement C / mult R (18× VI) |
 
 - Weight I alone is 43.75× the Red God Star (D: 35M ÷ 800K).
+- Independent one-punch measurements by S20 support Weights V–VII, e.g. Weight VII gave 3.774Sx
+  at token x2,097,152 → 3.774Sx ÷ 2,097,152 = 1.80Qa (D ✓) → multipliers upgraded from R to
+  **R+ (independent check)**.
 - **Open question:** does a dumbbell stack with an FS area (e.g. Red God Star)? The wiki
   formula says "area *or* weight"; tests were done without an area. → **U**
 - Lifting a dumbbell **in a BT pool trains FS and BT at the same time** (confirmed unchanged
@@ -137,6 +140,15 @@ Chains **stack with BT areas** and restart the area ladder at the Ice Bath.
 | Chain multiplier | ~x300K | x80M | x20B | x5T | C / P / C / P |
 
 - With a chain, **each next area = 2× the previous** (tested), requirement ≈ 2.65× the previous. [C]
+- Explicit chained-area ladder (D from the 2× rule; stated as checked in two areas by S20):
+  Ice Bath x5 · Fire Bath x10 · Iceberg x20 · **Tornado x40** (x50 without a chain) · Volcano x80 ·
+  Hell Fire Pit x160 · Green Acid x320 · Red Acid x640 — then × the chain multiplier.
+  S20 worked check: Chain I in the Fire Bath at token x8,192 = 10 × 8,192 × 300,000 = 24.58B
+  per gain before bonus (D ✓).
+- Chain II is named **"Body Lock Chain"** in game; the in-game tip says to equip it "when you
+  reach the arrow, and check your health before you do" (S20, single source → R).
+- S20 reports in-game checks of all four chain multipliers (x300K, x80M, x20B, x5T) → Chain II
+  and IV upgraded from P to **R+ (independent check)**.
 - Chain II–IV can be worn at half their Ice Bath requirement; Chain I from 25T (quest). [C]
 - No death-training with chains (no gain below requirement). [C]
 - Chain III verified: x65,536 × Iceberg x20 × x20B × (1+10.19) = 293.3Qa per gain. [C]

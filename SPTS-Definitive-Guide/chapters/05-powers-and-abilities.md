@@ -39,12 +39,14 @@ Tier 5**. [S14, S15]
 | 9 | Bullet Punch | T10 — 100K FS | FS | F | aimed beam | U | C |
 | 10 | Soul Attack | T11 — 100K PP | PP | B | psychic beam (≤12 s) | U | C |
 | 11 | Conceal/Reveal Aura | T12 — 1M FS/BT/PP | — | — | cosmetic toggle | — | C |
-| 12 | Dash | T14 — 50M FS + 500K MS | — | — (controller B) | movement burst | U | C |
-| 13 | Hammer Strike | T24 — 5Qa FS, 3Qa BT, 2Qa PP | FS | — | targeted execute | 1 s | C / R |
-| 14 | Sword Array | T25 — 100Qa PP | PP | — | targeted psychic | 2 s | C / R |
+| 12 | Dash | T14 — 50M FS + 500K MS | — | Q? (controller B) | movement burst | U | C |
+| 13 | Hammer Strike | T24 — 5Qa FS, 3Qa BT, 2Qa PP | FS | H? | targeted execute | 1 s | C / R |
+| 14 | Sword Array | T25 — 100Qa PP | PP | J? | targeted psychic | 2 s | C / R |
 | 15 | Killing Intent | T29 — 250Qi BT + 1Sx PP | PP | — | psychic aura | U | C / R |
 
 Sources: S14, S15, S05 (Punch cooldown from the official Half Skill Cooldown pass text).
+"Q? H? J?" — the fan wiki leaves these keys blank; a second site lists Q / H / J as community
+information (R, unverified — open question [B13](../research/unresolved-questions.md)). [S20]
 
 ## How to equip and use skills
 
@@ -294,3 +296,4 @@ Sources: S14, S15, S05 (Punch cooldown from the official Half Skill Cooldown pas
 - **S14** SPTS Wiki: Skills (and individual skill pages `/wiki/punch`, `/wiki/invisibility`, `/wiki/energy-sphere-punch`, `/wiki/damage-reflection`, `/wiki/water-run`, `/wiki/teleport`, `/wiki/fly`, `/wiki/bullet-punch`, `/wiki/soul-attack`, `/wiki/conceal-reveal-aura`, `/wiki/dash`, `/wiki/hammer-strike`, `/wiki/sword-array`, `/wiki/killing-intent`, `/wiki/walk-run`) — <https://superpowertrainingsimulator.wiki/wiki/skills>
 - **S15** SPTS Wiki: Main Quests — <https://superpowertrainingsimulator.wiki/wiki/main-quests>
 - **S16** SPTS Wiki: Presence Auras — <https://superpowertrainingsimulator.wiki/wiki/presence-auras>
+- **S20** superpowertrainingsimulator.com ("SPTS Tools") — community key list — <https://superpowertrainingsimulator.com/wiki/new/skills>

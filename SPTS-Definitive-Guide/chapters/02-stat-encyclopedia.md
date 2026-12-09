@@ -127,7 +127,7 @@ Sources: S11, S12, S13.
 | **Common mistakes** | Training PP and forgetting JF (Fly needs both); expecting jump height to keep growing past ~2M. |
 | **Caps / limits** | Jump height ~2M JF (R); flight speed cap (value **U**). |
 
-**Tick:** 1.03 s recorded on a trampoline; ~1.15 s by manual count outdoors. [S11, S13]
+**Tick:** 1.03 s recorded on a trampoline; ~1.15 s by manual count outdoors (a second site also reports 1.15 s as checked). Treat JF-per-minute figures as a **range** until re-timed — open question [B8](../research/unresolved-questions.md). [S11, S13, S20]
 
 ---
 
@@ -173,7 +173,7 @@ Sources: S11, S12, S13.
 | **Reputation** | Hero/villain score from PvP; 44 titles. | R |
 | **Alive time** | Time since your last death, outside the Safe Zone; used by ranks. | C |
 | **Skill level (LVL)** | Tier of Energy Sphere / Bullet Punch / Soul Attack from your stat; can be lowered manually in the menu. | C |
-| **Aura tier** | 12 cosmetic tiers per stat (100 → 10Qi). | C |
+| **Aura tier** | 12 cosmetic tiers per stat (100 → 10Qi). A second site lists an extra FS tier at 2.5M and the yellow/orange FS tier at 1Qi instead of 100Qa — unresolved ([B12](../research/unresolved-questions.md)). | C / U |
 | **Squad Points** | Weekly squad score (1/min alive, 15/daily, 60/weekly). | T1-mirror |
 
 ## Similar-looking stats explained
@@ -210,5 +210,6 @@ Sources: S11, S12, S13.
 - **S14** SPTS Wiki: Skills — <https://superpowertrainingsimulator.wiki/wiki/skills>
 - **S15** SPTS Wiki: Main Quests — <https://superpowertrainingsimulator.wiki/wiki/main-quests>
 - **S16** SPTS Wiki: Ranks, Presence Auras, Armor, Wings — <https://superpowertrainingsimulator.wiki/wiki/presence-auras>
+- **S20** superpowertrainingsimulator.com — JF tick and FS-aura list (conflicting values) — <https://superpowertrainingsimulator.com/wiki/new/training-gains>, <https://superpowertrainingsimulator.com/wiki/new/auras>
 - **S17** SPTS Wiki: Gangs — <https://superpowertrainingsimulator.wiki/wiki/gangs>
 - **S19** SPTS Wiki: Places — <https://superpowertrainingsimulator.wiki/wiki/places>

@@ -34,7 +34,11 @@ Open ×1, ×3 or ×9 (exactly 3× / 9× price). Each roll gives one item.
 | 9 | 250K | Venom Fang Wings 95 % | Abyssal Tide 5 % |
 | 10 | 800K | Archdemon Wings 98.5 % | Void 1.5 % |
 
-Wings come in **Tier 1–4** (rolled tier odds per tier **not documented** → U). Presence auras have 1 tier.
+Wings come in **Tier 1–4** (Uncommon, Rare, Epic, Legendary). Presence auras have 1 tier.
+**Rarity odds within a roll (R, S20 "checked in game", single source):** every roll gives Rare
+**20 %**, Epic **10 %**, Legendary **4 %**; Uncommon takes the rest of the pack's wing chance
+(Pack 1: 78 − 34 = 44 %; Pack 10: 98.5 − 34 = 64.5 %). Wing size grows from 1 (Uncommon) to 4
+(Legendary). Baseline wiki: tier odds not documented.
 
 ### Derived: expected Shards per presence aura (D)
 Expected rolls = 1 / chance. Example Pack 1 Darkness: 1/0.092 ≈ 10.9 rolls ≈ 543 Shards;
@@ -60,7 +64,21 @@ Pack 10 Void: 1/0.015 ≈ 66.7 rolls ≈ 53.3M Shards. (Probability of at least 
   kills faster; they **don't** let you hit something you otherwise couldn't. [S10]
 - Collection: +1 % damage per wing family ever obtained (Beginner Wings included). 11 wings in
   Collection. Checked: Venom Fang T4 +820 % + collection 8 % + Gangster set 5 % = +833 %. [C]
-- Intermediate tier values (T2, T3) shown in the Collection page since 1.04; not listed by the wiki → U.
+- Intermediate tier values (T2, T3) shown in the Collection page since 1.04. Full table from S20
+  ("checked in game"; its 20 T1/T4 values match the wiki exactly → R, medium-high):
+
+| Wings | Uncommon (T1) | Rare (T2) | Epic (T3) | Legendary (T4) |
+|---|---|---|---|---|
+| Demon | +50 % | +75 % | +110 % | +150 % |
+| Obsidian | +80 % | +110 % | +150 % | +200 % |
+| Frost Feather | +120 % | +160 % | +210 % | +270 % |
+| Phantom | +170 % | +220 % | +280 % | +350 % |
+| Sunblades | +230 % | +290 % | +360 % | +440 % |
+| Loki | +300 % | +370 % | +450 % | +540 % |
+| Phoenix | +370 % | +450 % | +550 % | +650 % |
+| Valkyrie | +440 % | +530 % | +640 % | +740 % |
+| Venom Fang | +500 % | +600 % | +720 % | +820 % |
+| Archdemon | +550 % | +650 % | +775 % | +900 % |
 - "Hide Wings" setting from Main Quest T18.
 
 ## 4. Presence auras (training bonus) — wearing needs 1B PP [S16]
@@ -104,7 +122,7 @@ Shop-only (Exclusive Shop / Shop Keeper) [R]:
 | 7 | Rogue | Titan | 91/65/81/39/49 % | +325 % | +1.5 % FS/BT/PP |
 | 8 | Slayer | Demon | 126/90/112/54/68 % | +450 % | +2 % FS/BT/PP |
 | 9 | Champion | Crystal | 168/120/150/72/90 % | +600 % | +2 % FS/BT/PP |
-| 10 | Overlord | Unknown | 224/160/200/96/120 % | +800 % | +3 % FS/BT/PP |
+| 10 | Overlord | Unknown (S20 calls it "Overlord set" — single source) | 224/160/200/96/120 % | +800 % | +3 % FS/BT/PP |
 
 Exclusive-Shop armor (Shop Only) [R]: Undead (Epic, 320 R$ each): Lanterns glove +30 %
 (15K Sh), Charms leg +35 % (18K), Pauldrons shoulder +45 % (20K), Helm +65 % (35K). Frost
@@ -177,7 +195,10 @@ Game passes (Roblox API, 2026-12-09) [T1]:
   products (T1, S08, created 2026-12-01): **Starter Pack 1 (+24K Tokens) — 9 R$**, **Starter
   Pack 2 (+4 Days VIP) — 19 R$**, **Starter Pack 3 (+1 Week VIP and +48K Tokens) — 49 R$**.
   Value check (D): Pack 1 gives the 100 R$ pack's 24K tokens for 9 R$ (≈ 2,667 tokens/R$ vs 240).
-  Whether all three can be bought by everyone, or only new accounts, is **U**.
+  S20 ("checked in game"): the packs are **three steps bought in order** — each unlocks after the
+  previous; Pack 3 is 24K tokens doubled to 48K by its own VIP week, which explains the product
+  name. All three: **77 R$ for 72K tokens + 11 days of VIP** (D). Whether every account (not just
+  new players) sees them is **U**.
 - **Gift a pass** (T1, S08, created 2026-12-06): Gift X2 Shard Drop Pass 1,599 R$, Gift X2 Armor
   Drop Chance Pass 799 R$, Gift Half Skill Cooldown Pass 799 R$ ("A gift for another player in
   your server: they get X2 Shard Drop … for good").

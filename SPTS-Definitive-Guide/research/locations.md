@@ -53,7 +53,7 @@ This sketch is a **relationship diagram from text descriptions**, not a measured
 | Storm Island | Small island near the Tornado | Water Run / Fly | — | Tier 4 Scarface gang | C |
 | Old Runic | Island past the Tornado | Water Run / Fly | — | Tier 5 The Bolt gang | C |
 | Volcano | Dark volcano, red lava; enter via gap in rocks | Water Run / Fly | — | BT x100 (10M); Tier 9 Champion & Tier 10 Overlord gangs nearby | C |
-| Devil's Secret Training Area (DST) | House with small fence; green door under wooden porch with lamp in brick wall | walk/fly to entrance | — | Hell Fire Pit (1B, x2,000), Green Acid (100B, x40,000), Red Acid (10T, x800,000) | C (entrance R) |
+| Devil's Secret Training Area (DST) | House with small fence; green door under wooden porch with lamp in brick wall; spts.run places the door **behind the global leaderboards at spawn** (single source, low-medium) | walk/fly to entrance | — | Hell Fire Pit (1B, x2,000), Green Acid (100B, x40,000), Red Acid (10T, x800,000) | C (entrance R) |
 | Fire and Ice | Camp at the edge of the sandbank; fire side + ice side | Fly | — | Tier 7 Rogue, Tier 8 Slayer | C |
 | Sky Hideout | Cloud high in the sky | Fly | — | Tier 6 Primal | C |
 | Floating Zen Temple | Tall floating island; trees, red gate, red bridge, waterfall | Fly | 1M PP for first spot | 10 PP spots (x100 → x400Qa) | C |
@@ -63,6 +63,13 @@ This sketch is a **relationship diagram from text descriptions**, not a measured
 | Crescent Moon | Behind & above the Spirit Gate | Fly | 15Oc PP | PP x400Qa | P |
 | NPC Island | Mentioned in 1.16 and 1.18 patch notes | Fly? | — | Ground re-textured to matte snow (1.18) | T1-mirror (role U) |
 | Town pools | "lava, acid and green fire pools in town" (1.06 lighting fix) | — | — | Probably DST/BT pools | T1-mirror |
+
+## 2b. Fan-site location notes (S21 spts.run — derivative, single source, low-medium)
+- City Port is reached "across the bridge or through the tunnel"; in Classic the secret door was
+  upstairs at the City Port.
+- City island holds Diamond Motor, Construction Site, the Shard Collector's park, the Exclusive
+  Shop and the Gym (agrees with the wiki).
+- Champion/Overlord zone sign reads **"Volcano Cave"** (S20, "checked in game").
 
 ## 3. Travel tips (documented)
 - Water Run (T6) lets you cross water before Fly. [C]

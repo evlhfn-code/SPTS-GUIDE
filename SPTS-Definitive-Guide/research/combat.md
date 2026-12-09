@@ -53,8 +53,8 @@ Attack PP (since 1.21), drop rates (Armor %, Shard %).
 | 6 | Primal | Sky Hideout, cloud high in the sky | 41.5Qa | 15Qa | 5 | 350 | R |
 | 7 | Rogue | Fire and Ice (camp at sandbank edge, fire side) | 21.5Qi | 100Qi | 4 | 1,000 | C |
 | 8 | Slayer | Fire and Ice (ice side) | 490Qi | 1.7Sx | 3 | 2,500 | C |
-| 9 | Champion | At the Volcano | 60Sx | 30Sx | 2 | 7,500 | C |
-| 10 | Overlord | At the Volcano | 204Sp | 700Sx | 2 | 50,000 | R |
+| 9 | Champion | At the Volcano (zone sign "Volcano Cave", S20) | 60Sx | 30Sx | 2 | 7,500 | C |
+| 10 | Overlord | At the Volcano ("Volcano Cave") | 204Sp | 700Sx | 2 | 50,000 | R |
 
 - Soul Attack PP on signs = 10× the enemies' own PP. [C]
 - Difficulty labels: **Easy** (your FS > enemy BT, or PP ≥ 10× enemy PP) · **Hard** (10–100 % of
@@ -70,4 +70,10 @@ Attack PP (since 1.21), drop rates (Armor %, Shard %).
   Motor, Construction Site, Campfire, Storm Island, Old Runic, Sky Hideout, Fire and Ice,
   Volcano) is **U**. 1.21 fixed "a Tier 6 monster no longer falls off its island".
 
-## 4. Bloxy Trophy (social, non-damaging) — see items.md §9.
+## 4. Bonus Detail (fight stats)
+Menu → Bonus Detail shows separate **Max Health** and **Damage** lines, built from wings
+(+ wing Collection), armor (+ Hunt Index set bonuses). Example screen (S20, one player):
++576 % FS/BT/PP, +350 % Max Health, +665 % Damage. Checked on the wiki: Venom Fang T4 +820 %
++ wing Collection +8 % + Gangster set +5 % = **+833 % damage** (additive). [S16, S20]
+
+## 5. Bloxy Trophy (social, non-damaging) — see items.md §9.

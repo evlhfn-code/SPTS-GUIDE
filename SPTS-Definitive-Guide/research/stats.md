@@ -84,6 +84,12 @@ JF tiers 9–12 not yet documented. The "V1.82 community poll" history on the wi
 **Classic** version number → excluded as Classic history. "All Auras Combined" shows when
 every stat reaches the same tier.
 
+**FS aura conflict (fan-site audit):** S20 ("checked in game") lists FS auras at 1K, 1M,
+**2.5M ("Orange glow", keeps the F)**, 10M, 100M, 10B, 1T, 1Qa, **1Qi** (yellow/orange flames)
+and 10Qi, and says FS/BT auras are "the same as in SPTS Classic". The wiki (all Confirmed) has
+no 2.5M tier and puts the yellow/orange tier at **100Qa**. → **U**; the guide follows the wiki's
+complete ladder and flags the 2.5M and 100Qa/1Qi points for an in-game check.
+
 ## Notes & conflicts
 
 1. **100 LB weight MS requirement:** Weights page = 100 MS (Confirmed); MS/JF pages = "Unknown".

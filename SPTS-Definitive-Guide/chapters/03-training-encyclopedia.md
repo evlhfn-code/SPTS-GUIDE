@@ -264,12 +264,14 @@ When you reach the last FS and BT areas, Sath gives you equipment that keeps sca
 | Weight II | 30Qa | x700M | 20× | 58.3B | C |
 | Weight III | 3Qi | x13B | 18.6× | 1.08T | C |
 | Weight IV | 300Qi | x250B | 19.2× (tested 19.22×) | 20.8T | C |
-| Weight V | 35Sx | x5T | 20× | 417T | req C / mult R |
-| Weight VI | 3.5Sp | x100T | 20× | 8.33Qa | req C / mult R |
-| Weight VII | 400Sp | x1.8Qa | 18× | 150Qa | req C / mult R |
+| Weight V | 35Sx | x5T | 20× | 417T | req C / mult R+ |
+| Weight VI | 3.5Sp | x100T | 20× | 8.33Qa | req C / mult R+ |
+| Weight VII | 400Sp | x1.8Qa | 18× | 150Qa | req C / mult R+ |
 
 \*At token multiplier x1 (D). Tests: Weight I ×35M and II ×700M from plain-punch comparisons;
 Weight III 212.9T/punch at x16,384; Weight IV 7.548Qa → 145.1Qa when switching from III. [S12]
+**R+** = community value backed by an independent one-punch measurement on a second site, e.g.
+Weight VII gave 3.774Sx at token x2,097,152 → 3.774Sx ÷ 2,097,152 = **x1.80Qa** (D ✓). [S20]
 
 ### 6.2 Chains (BT) — Main Quest Tier 22 (1T FS, 25T BT, 5T PP)
 
@@ -289,7 +291,7 @@ even the Ice Bath beats the Red Acid Pool without one. [S12]
 | Hell Fire Pit | 3.267Qa | 7.841Qi | 19.60Sx | 52.27Sp |
 | Green Acid Pool | 8.657Qa | 20.77Qi | 51.94Sx | 138.5Sp |
 | Red Acid Pool | 22.94Qa | 55.06Qi | 137.6Sx | 367.0Sp |
-| **Chain multiplier** | ≈x300K (C) | x80M (P) | x20B (C) | x5T (P) |
+| **Chain multiplier** | ≈x300K (C) | x80M (P → R+) | x20B (C) | x5T (P → R+) |
 
 Rules (C): with a chain **each next area gives 2× the previous** (instead of up to 20×) and
 needs ≈2.65× more BT; Chains II–IV can be *worn* at half of their Ice Bath requirement but give
@@ -297,6 +299,18 @@ nothing until you reach it; **no death-training with chains**.
 
 Verification (C): x65,536 multiplier × Iceberg x20 × Chain III x20B × (1 + 10.19 bonus) =
 **293.3Qa per gain**, matching the game.
+
+**Area multipliers with a chain on** (D from the tested 2× rule; a second site states the same
+ladder as checked in two areas [S20]):
+
+| Area | Ice Bath | Fire Bath | Iceberg | Tornado | Volcano | Hell Fire Pit | Green Acid | Red Acid |
+|---|---|---|---|---|---|---|---|---|
+| Without a chain | x5 | x10 | x20 | x50 | x100 | x2,000 | x40,000 | x800,000 |
+| **With a chain** (then × chain mult.) | x5 | x10 | x20 | **x40** | x80 | x160 | x320 | x640 |
+
+Worked example (D): Chain I in the Fire Bath at token x8,192 → 10 × 8,192 × 300,000 =
+**24.58B per gain** before bonus. Chain II is called the **"Body Lock Chain"** in game (R, single
+source); P → R+ for Chains II and IV means a second site reports checking them in game. [S20]
 
 ---
 
@@ -490,3 +504,4 @@ Source: S10.
 - **S13** SPTS Wiki: Multipliers, Tokens — <https://superpowertrainingsimulator.wiki/wiki/multipliers>
 - **S15** SPTS Wiki: Main Quests — <https://superpowertrainingsimulator.wiki/wiki/main-quests>
 - **S19** SPTS Wiki: Places — <https://superpowertrainingsimulator.wiki/wiki/places>
+- **S20** superpowertrainingsimulator.com ("SPTS Tools") — chain ladder, chain/dumbbell checks — <https://superpowertrainingsimulator.com/wiki/new/stats/body-toughness>, <https://superpowertrainingsimulator.com/wiki/new/stats/fist-strength>

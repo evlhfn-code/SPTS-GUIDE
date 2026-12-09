@@ -10,15 +10,15 @@ Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for histor
 
 | # | Question | Status | What we have | How to test |
 |---|---|---|---|---|
-| A1 | Does **VIP** double the passive 500 tokens/min? | 🔴 | Wiki Tokens/Robux pages: "double tokens from all rewards"; wiki calculator applies VIP only to daily/weekly quests; spts.run says "doubled by VIP"; superpowertrainingsimulator.com says "VIP does not change it" (marked checked in game); official product names prove only that purchases double [S08] | With VIP, stand outside the Safe Zone with no quests completing for 10 min; note token delta (expect 5,000 or 10,000) |
+| A1 | Does **VIP** double the passive 500 tokens/min? | 🟡 leaning **no** | The only source claiming an in-game check (S20) says "VIP does not change it"; the wiki's own calculator agrees; spts.run's "doubled by VIP" derives from the wiki's ambiguous prose ("double tokens from all rewards"). Product names prove only purchase doubling [S08] | With VIP, stand outside the Safe Zone with no quests completing for 10 min; note token delta (5,000 = not doubled; 10,000 = doubled) |
 | A2 | Token-multiplier prices after x1,099,511,627,776 | 🟡 | Pattern 1-2-5 suggests 1Qa, 2Qa, 5Qa… | Read the next price in the menu at that level |
 | A3 | **Starter Pack** contents and prices (added 1.18) | 🟡 | **Resolved by T1 product data [S08]:** Pack 1 +24K Tokens 9 R$; Pack 2 +4 Days VIP 19 R$; Pack 3 +1 Week VIP and +48K Tokens 49 R$. Still open: who can buy them (new players only?) | Check Menu → Special on an old and a new account |
 | A4 | Prices of shop-only presence auras **Singularity** and **Frost Wraith** | 🔴 | Wiki: "Coming soon". Developer products "Exclusive Item Tier 1–5" (399/799/1,499/2,999/4,999 R$) exist [S08]; the wiki's reported Robux prices are each ≈ 80 % of Tiers 1–4 | Visit the Exclusive Shop with and without Roblox Premium; note both prices |
-| A5 | Wing tier odds (T1–T4) when rolling a pack | 🔴 | Tiers exist; odds unknown | Record ≥100 rolls of one pack, tally tiers |
-| A6 | Wing damage at Tier 2 and Tier 3 | 🔴 | T1/T4 known; Collection page shows all tiers since 1.04 | Read the Collection page |
+| A5 | Wing tier odds (T1–T4) when rolling a pack | 🟡 | S20 ("checked in game", single source): Rare 20 %, Epic 10 %, Legendary 4 % per roll; Uncommon = rest of the wing chance | Record ≥100 rolls of one pack, tally tiers |
+| A6 | Wing damage at Tier 2 and Tier 3 | 🟡 | Full T1–T4 table from S20; its T1/T4 values match the wiki exactly | Read the Collection page |
 | A7 | Beginner Wings damage bonus | 🔴 | Reward of T17 | Inventory/Collection tooltip |
 | A8 | "Aura Selector pass" named in patch 1.14 | 🔴 | No such Roblox game pass exists (API lists 3 passes) | Check Menu → Special and the aura menu |
-| A9 | Overlord (T10) armor set name & Shard drop (50,000?) | 🟡 | Hunt Index shows "Unknown" | Defeat Overlords; read Hunt Index |
+| A9 | Overlord (T10) armor set name & Shard drop (50,000?) | 🟡 | Hunt Index shows "Unknown" (wiki); S20 says "Overlord set" (single source) | Defeat Overlords; read Hunt Index |
 | A10 | Whether gang-kill Shards scale with anything besides tier/pass | 🔴 | — | Compare drops with/without VIP, squads |
 | A11 | What the unreleased developer product **"Demon Pact Contract"** (created 2026-12-08, not for sale) will be | 🔴 | Name only [S08] | Watch patch notes after 1.23 |
 | A12 | Why community-reported Exclusive Shop Robux prices are 80 % of the official "Exclusive Item Tier" prices | 🔴 | Ratio 0.80 at all four price points (D) | Compare prices on a Premium and a non-Premium account |
@@ -30,14 +30,16 @@ Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for histor
 | B1 | Does a **dumbbell stack with an FS area** (e.g. Red God Star)? | 🔴 | Wiki formula "area *or* weight"; tests done without area | Punch once with Weight I in open air and once on the Red God Star with the same multiplier; compare the +number |
 | B2 | Exact AFK-safe BT ratio per area (2×–4× with armor, ~7.87× without) | 🟡 | Several conflicting player tests | Stand in each area with known BT, Max HP %, and record whether HP falls |
 | B3 | Spirit Gate x5Qa and Crescent Moon x400Qa multipliers | 🟡 | Spirit Gate tested by one player; Crescent Moon untested | Meditate at each spot, compare +gain with a plain meditation at the same multiplier |
-| B4 | Weight V–VII dumbbell multipliers (x5T, x100T, x1.8Qa) | 🟡 | Community values | Same method as B1 |
-| B5 | Chain II (x80M) and Chain IV (x5T) multipliers | 🟡 | Calculator / Stage 1 | Ice Bath push-up comparison |
+| B4 | Weight V–VII dumbbell multipliers (x5T, x100T, x1.8Qa) | 🟡 | Community values; S20 one-punch measurements agree (e.g. Weight VII: 3.774Sx at x2,097,152 → x1.8Qa) | Same method as B1 |
+| B5 | Chain II (x80M) and Chain IV (x5T) multipliers | 🟡 | Calculator / Stage 1; S20 reports in-game checks of all four chain multipliers | Ice Bath push-up comparison |
 | B6 | What exactly **"Speed while AFK"** (Main Quest T7) does | 🔴 | Name only | Compare AFK MS/JF gains before/after T7 on a fresh account |
 | B7 | Can you **meditate while flying over a BT area** to train PP (x10) and BT at once? | 🔴 | Flying over BT areas trains BT; flying meditation is x10 | Try it; watch both stat counters |
-| B8 | Jump Force tick: 1.03 s vs 1.15 s | 🟡 | Trampoline (recorded) vs outdoors (manual) | Count gains for 5 min on a trampoline and outdoors |
+| B8 | Jump Force tick: 1.03 s vs 1.15 s | 🔴 | Wiki: 1.033 s screen-recorded on a Gym trampoline; 1.15 s on the wiki Multipliers page and on S20 ("checked in game"). 11 % gap; MS ≈ 1.5 s agreed | Record 60 s of jumping on a Gym trampoline and outdoors; count gains |
 | B9 | 100 LB weight MS requirement (100 vs "Unknown") | 🟡 | Weights page says 100 (Confirmed) | Equip 100 LB with 99 vs 100 MS |
 | B10 | Does main-quest "Train X" count stat *gained* or stat *total*? | 🔴 | Not stated | Accept a "Train 1K FS" quest when already above 1K FS |
-| B11 | Run-speed cap and flight-speed cap values | 🔴 | "stops growing at a cap" | Time a fixed distance at increasing MS/JF |
+| B11 | Run-speed cap and flight-speed cap values | 🔴 | "stops growing at a cap"; the ".org" claim "flight speed caps at 1000 at 600K JF" is Classic-era and rejected | Time a fixed distance at increasing MS/JF |
+| B12 | **FS aura ladder**: extra tier at 2.5M? Yellow/orange tier at 100Qa (wiki) or 1Qi (S20)? | 🔴 | S20 may be recalling Classic | Watch the aura change at 2.5M and at 100Qa FS |
+| B13 | Default keys of Dash, Hammer Strike, Sword Array (S20 community: Q, H, J) | 🔴 | Wiki leaves them blank | Check Menu → Skills |
 
 ## C. Combat
 

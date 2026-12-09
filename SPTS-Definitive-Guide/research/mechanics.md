@@ -48,6 +48,8 @@ gain = area_or_equipment_multiplier × token_multiplier(stat) × (1 + bonus%)
 - Equipment (weights, dumbbells, chains) makes each gain **bigger, not faster**. [S11, C]
 - Each tick is "about one frame" longer than a round number because the server waits for
   the next frame. [S11, R]
+- Fan-site audit: S20 also gives **1.15 s** ("checked in game") → the JF tick stays **conflicting**
+  (1.03 vs 1.15 s, an 11 % gap); per-hour JF figures in this guide carry that range.
 - Conflict noted: JF 1.03 s (Stats page, recorded) vs 1.15 s (Multipliers page, manual
   count). Guide uses **~1.03 s on a trampoline, ~1.15 s jumping outdoors**.
 
