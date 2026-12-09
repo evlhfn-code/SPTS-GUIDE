@@ -1,0 +1,80 @@
+Home 
+ › Skills 
+ Skills
+ All skills, how you unlock them and what they are based on. Every skill has its own page.
+ Contents
+ Controller 
+ Not in the game right now 
+ Soul Reap 
+ Hellfire 
+ Skills are unlocked by finishing the Main Quests from Sath . You find your skills in the Menu under the Skills tab. Every skill has its own page: click it in the table, or open Skills in the menu at the top.
+ The main quests also unlock a few things that are not skills: the Psychic Power tool (Tier 2), changing your keys (Tier 5) and Speed while AFK (Tier 7).
+ The keys in the table are the defaults from the Skill menu. After main quest Tier 5 you can change them there.
+ | | Skill | How to unlock | Based on | Key | Status 
+ | Walk/Run | unknown | Movement Speed | Left Ctrl | Confirmed 
+ | Punch | unknown | Fist Strength | C | Confirmed 
+ | Invisibility | Main quest Tier 3 (100 PP) | Psychic Power | T | Confirmed 
+ | Energy Sphere Punch | Main quest Tier 4 (1K FS) | Fist Strength | R | Confirmed 
+ | Damage Reflection | Main quest Tier 5 (1K BT) | Body Toughness | Passive | Confirmed 
+ | Water Run | Main quest Tier 6 (1K MS, 1K PP) | Movement Speed | Passive | Confirmed 
+ | Teleport | Main quest Tier 8 (10K MS) | Movement Speed | V | Confirmed 
+ | Fly | Main quest Tier 9 (10K JF, 10K PP) | Jump Force (speed) | Double jump | Confirmed 
+ | Bullet Punch | Main quest Tier 10 (100K FS) | Fist Strength | F | Confirmed 
+ | Soul Attack | Main quest Tier 11 (100K PP) | Psychic Power | B | Confirmed 
+ | Conceal/Reveal Aura | Main quest Tier 12 (1M FS, BT and PP) | – | – | Confirmed 
+ | Dash | Main quest Tier 14 (50M FS, 500K MS) | – | – | Confirmed 
+ | Hammer Strike | Main quest Tier 24 (5Qa FS, 3Qa BT, 2Qa PP) | Fist Strength | – | Confirmed 
+ | Sword Array | Main quest Tier 25 (100Qa PP) | Psychic Power | – | Confirmed 
+ | Killing Intent | main quest Tier 29 | Psychic Power | – | Confirmed 
+ Controller
+ Since update 1.19 you can play with an Xbox or PlayStation controller , also on PC. This is the first version, so not everything may work yet: tell the developers in bug-reports. Since update 1.22 a controller also works on phones, tablets and handheld PCs (touch the screen to go back to the touch buttons), and the button hints use your controller's own names (L2, Square, Circle …).
+ | | Button | What it does 
+ | A twice | Fly (A again to stop) 
+ | X | Punch 
+ | B | Dash 
+ | Y | Teleport 
+ | Click the left stick | Walk/Run 
+ | D-pad left / right | Choose a skill 
+ | LT | Use the chosen skill at the dot in the middle of the screen 
+ | Left stick (while flying) | Steer 
+ | D-pad up / down (while flying) | Go up / down 
+ Not in the game right now
+ Soul Reap and Hellfire were skills in the old game. You can't get them at the moment.
+ Soul Reap
+ Not obtainable right now: the Grim Reaper is not in the game. The reward of the Grim Reaper's special quest (10T FS, BT and PP).
+ Hellfire
+ Not obtainable right now: the Ghost Rider is not in the game. Sets the player you point at on fire, damaging them over time. Only works on players with 100× less Psychic Power than you. It came with the Ghost Rider contract.
+ Last updated 7 Dec 2026, 09:59 by DeGamingLionNL.
+ Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
+ Parts of this page are adapted from Skills (Roblox Super Power Training Simulator Wiki, authors ) , Hellfire (Roblox Super Power Training Simulator Wiki, authors ) , Ghost Rider (Roblox Super Power Training Simulator Wiki, authors ) on Fandom, licensed CC BY-SA 3.0 . We rewrote and updated it for the new SPTS (numbers checked in game where marked) and share it under CC BY-SA 4.0 .
+ More in Skills
+ Walk/Run 
+ Your normal walking and running; the speed comes from Movement Speed. 
+ Punch 
+ Hits other players with damage based on your Fist Strength. 
+ Invisibility 
+ Makes you invisible to players with less Psychic Power than you. 
+ Energy Sphere Punch 
+ The Fireball: a ball of energy that grows through 10 tiers with your Fist Strength. 
+ Damage Reflection 
+ A passive skill that sends part of the damage back to the attacker. 
+ Water Run 
+ Lets you run over water. 
+ Teleport 
+ Jumps you a short distance in the direction you look. 
+ Fly 
+ Lets you fly; flight speed comes from Jump Force. 
+ Bullet Punch 
+ The Beam: a long beam that gets wider through 6 tiers with your Fist Strength. 
+ Soul Attack 
+ A psychic attack that only Psychic Power can block. 
+ Conceal/Reveal Aura 
+ Hide or show your aura. 
+ Dash 
+ Dashes you forward in the direction you are moving. 
+ Hammer Strike 
+ A skill from main quest Tier 24; its damage is based on your Fist Strength. 
+ Sword Array 
+ A skill from main quest Tier 25; its damage is based on your Psychic Power, and it one-sh… 
+ Killing Intent 
+ A psychic aura that kills or slows players with far less Psychic Power.

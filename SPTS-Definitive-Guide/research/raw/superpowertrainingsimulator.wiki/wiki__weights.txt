@@ -1,0 +1,36 @@
+Home 
+ › Training Areas 
+ Weights
+ Weights multiply Movement Speed and Jump Force training.
+ Movement Speed and Jump Force have no training areas. Instead you wear weights , which you get when you accept main quest Tier 6 from Sath . Each weight needs both enough Movement Speed and enough Jump Force, whether you run or jump with it.
+ There are 9 weights . You pick one from the weight menu. If your stats are too low, you get the message "Too heavy! This weight needs … Take it off to move and train normally." Since update 1.23 this warning keeps showing how much Jump Force and Movement Speed the weight needs.
+ | | Weight | Colour | Multiplier | MS needed | JF needed | Image | Status 
+ | 100 LB | White | x2 | 100 | 500 | | Confirmed 
+ | 1 TON | Yellow | x5 | 5K | 10K | | Stage 2 · Senior Wiki Tester 
+ | 10 TON | Cyan | x10 | 10K | 20K | | Stage 2 · Senior Wiki Tester 
+ | 100 TON | Red | x20 | 50K | 50K | | Stage 2 · Senior Wiki Tester 
+ | 1K TON | Black/Purple | x50 | 250K | 250K | | Stage 2 · Senior Wiki Tester 
+ | 10K TON | Black/Red | x100 | 1M | 1M | | Stage 2 · Senior Wiki Tester 
+ | 100K TON | Black/Blue | x250 | 5M | 5M | | Stage 2 · Senior Wiki Tester 
+ | 1M TON | Black/Orange | x500 | 25M | 25M | | Stage 2 · Senior Wiki Tester 
+ | 10M TON | Black/White | x1,000 | 100M | 100M | | Stage 2 · Senior Wiki Tester 
+ Tested in game
+ The requirements come from the in-game "Too heavy!" message for each weight (sent in with a video). The game changed these numbers: the old list had only 4 weights with other requirements. All multipliers and the MS needed for 100 LB were sent in by the same player.
+ See Movement Speed and Jump Force .
+ Last updated 8 Dec 2026, 18:05 by DeGamingLionNL.
+ Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
+ More in Training Areas
+ Training Areas 
+ Overview of every place that multiplies your training, per stat. 
+ Fist Strength Areas 
+ Every Fist Strength area, from the Rock to the Red God Star: requirement, multiplier and … 
+ Body Toughness Areas 
+ Every Body Toughness area, from the Ice Bath to the Red Acid Pool: requirement, multiplie… 
+ Movement Speed Areas 
+ Movement Speed has no multiplier areas: train it with weights, AFK in the Gym if you like. 
+ Jump Force Areas 
+ Jump Force has no multiplier areas: train it with weights, AFK in the Gym if you like. 
+ Psychic Power Areas 
+ All 10 Psychic Power areas on the Floating Zen Temple, from the First Lawn to the Crescen… 
+ Dumbbells and Chains 
+ Endgame training: Dumbbells (Weight I–VII) for Fist Strength and Chains for Body Toughnes…

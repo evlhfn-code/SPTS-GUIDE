@@ -1,0 +1,15 @@
+Home 
+ Stats
+ The five stats you train and what each one does.
+ Stats 
+ The five stats you train in SPTS, what they do and how they work together. 
+ Fist Strength 
+ Fist Strength (FS) decides how much damage your punches and energy attacks do. 
+ Body Toughness 
+ Body Toughness (BT) gives you more health and protects you against punches. 
+ Movement Speed 
+ Movement Speed (MS) decides how fast you run and how far you can teleport. 
+ Jump Force 
+ Jump Force (JF) decides how high you jump and how fast you fly. 
+ Psychic Power 
+ Psychic Power (PP) powers psychic skills, invisibility and your defence against psychic attacks.

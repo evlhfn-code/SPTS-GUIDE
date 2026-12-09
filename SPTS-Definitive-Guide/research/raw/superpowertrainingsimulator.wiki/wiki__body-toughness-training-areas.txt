@@ -1,0 +1,104 @@
+Home 
+ › Training Areas 
+ Body Toughness Areas
+ Every Body Toughness area, from the Ice Bath to the Red Acid Pool: requirement, multiplier and pictures.
+ Contents
+ City Port 
+ Ice Bath 
+ Fire Bath 
+ Iceberg 
+ Tornado 
+ Volcano 
+ Devil's Secret Training Area 
+ Entrance 
+ Hell Fire Pit 
+ Green Acid Pool 
+ Red Acid Pool 
+ Stand in (or fly over) these dangerous places to train Body Toughness much faster than push-ups. They hurt you unless your BT is high enough.
+ Three numbers matter for each area: 
+ Minimum (1/20 of the requirement): you start gaining BT, but take heavy damage.
+ Requirement : the official level of the area.
+ AFK (about 4× the requirement): you no longer take damage and can stand there safely. With a chain and max armor , about 2.1× was already safe in game. With little armor even 4× can be too little: without any armor a player needed about 7.87× Community info .
+ Not the same everywhere
+ How much Body Toughness you need to AFK differs per area. Players found anywhere from about 2× to 4× the requirement, both with and without a chain. For example: AFK in the Ice Bath with Chain I needed about 90–100T (3.7–4× its 25T), but the Red Acid Pool without a chain was already safe at 20T (2× its 10T). A player with little armor still kept dying in the Ice Bath with Chain I at 104.8T (4.2×). We are going to test this again for every area. If you still take damage, train a bit more before going AFK. One tester expects about 3.8× without a chain, and thinks the different results come from armour : the extra HP from Armor lets you AFK with less BT. A player tested every chain without any armor : then you need about 7.87× the requirement Community info . At 10× one damage tick heals back in one second, and a BT tick takes 1.27 seconds, so 10 ÷ 1.27 = 7.87×.
+ | | Area | Where | Minimum | Requirement | AFK Stage 1 · Wiki Tester | Multiplier | Status 
+ | Ice Bath | City Port | 5 | 100 | ~400 | x5 | Confirmed 
+ | Fire Bath | City Port | 500 | 10K | ~40K | x10 | Confirmed 
+ | Iceberg | Iceberg | 5K | 100K | ~400K | x20 | Confirmed 
+ | Tornado | Tornado | 50K | 1M | ~4M | x50 | Confirmed 
+ | Volcano | Volcano | 500K | 10M | ~40M | x100 | Confirmed 
+ | Hell Fire Pit | Devil's Secret Training Area | 50M | 1B | ~4B | x2,000 | Confirmed 
+ | Green Acid Pool | Devil's Secret Training Area | 5B | 100B | ~300B | x40,000 | Confirmed 
+ | Red Acid Pool | Devil's Secret Training Area | 500B | 10T | ~23T–40T (lower with Max HP armor) | x800,000 | Community info 
+ Slower ticks, bigger gains
+ In a BT area you gain less often than with push-ups: about once every 1.27 seconds (about 47 times per minute) instead of every 0.72 seconds (84 per minute). The area multiplier more than makes up for it. Body Toughness is the only stat where an area changes the speed. See How fast you train .
+ City Port
+ The secret training port with the Ice Bath (100 BT) and the Fire Bath (10K BT): a long brick warehouse with garage doors and a staircase to the door in the middle. You get there during the first quests with Sath .
+ Ice Bath
+ A pool full of ice blocks inside the City Port. Needs 100+ BT .
+ Tested in game
+ If you gain 1 without an area, you gain 5 in the Ice Bath: exactly x5 .
+ Fire Bath
+ Also called the Fire Pit : a stone basin full of flames, next to the Ice Bath in the City Port. Needs 10K+ BT .
+ Fire Bath
+ 1 / 2 The Fire Bath 
+ 2 / 2 Up close, with its requirement 
+ ‹ › 
+ Tested in game
+ If you gain 1 without an area, you gain 10 in the Fire Bath: exactly x10 .
+ Iceberg
+ A pointed iceberg in the sea with an opening at the bottom: you train inside it. Needs 100K+ BT .
+ Tested in game
+ If you gain 1 without an area, you gain 20 in the Iceberg: exactly x20 .
+ Tornado
+ A huge tornado on a tall rock pillar out in the sea, under a dark cloud. Needs 1M+ BT . The Crystal floats on the cloud above it.
+ Tested in game
+ If you gain 1 without an area, you gain 50 in the Tornado: exactly x50 .
+ Volcano
+ A dark volcano with red lava at the top. Needs 10M+ BT . You train inside it: you can get in through a gap in the rocks.
+ Volcano
+ 1 / 2 The Volcano 
+ 2 / 2 Inside, with its requirement 
+ ‹ › 
+ Tested in game
+ If you gain 1 without an area, you gain 100 in the Volcano: exactly x100 .
+ Devil's Secret Training Area
+ The secret area (DST) with the three strongest Body Toughness pools: the Hell Fire Pit, the Green Acid Pool and the Red Acid Pool. Its entrance is a house with a small fence around it Community info .
+ Entrance
+ A green door under a wooden porch with a lamp, set in a brick wall.
+ Hell Fire Pit
+ A red room full of green smoke. Needs 1B+ BT .
+ Tested in game
+ If you gain 1 without an area, you gain 2,000 in the Hell Fire Pit: exactly x2,000 .
+ Green Acid Pool
+ A room with a glowing green acid floor. Needs 100B+ BT .
+ Tested in game
+ If you gain 1 without an area, you gain 40,000 in the Green Acid Pool: exactly x40,000 .
+ Red Acid Pool
+ A red room with a pool of glowing red acid. The strongest Body Toughness area in the game. Needs 10T+ BT .
+ Tested in game
+ If you gain 1 without an area, you gain 800,000 in the Red Acid Pool: exactly x800,000 .
+ From the Volcano to the pit
+ Start standing in the Hell Fire Pit at around 1/10 to 1/20 of its requirement and keep respawning. The jump from x100 (Volcano) to x2,000 makes it much faster than going AFK at the Volcano. The same trick works for the acid pools. Since update 1.16 you no longer respawn where you died : after every death you have to walk back to the area, so this is slower than it used to be.
+ Move up early
+ Because you gain BT from 1/20 of the requirement, it often pays to switch to the next area at around 1/10 of its requirement and keep respawning there, instead of staying safe in the old one. Since update 1.16 you no longer respawn where you died : after every death you have to walk back to the area, so this is slower than it used to be.
+ After the Red Acid Pool
+ Reached the Red Acid Pool? Keep training Body Toughness with Chains .
+ Last updated 7 Dec 2026, 19:07 by DeGamingLionNL.
+ Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
+ Parts of this page are adapted from Body Toughness Training Areas (Roblox Super Power Training Simulator Wiki, authors ) , Devil's Secret Training Area (Roblox Super Power Training Simulator Wiki, authors ) , City Port (The Super Power Training Simulator Wiki, authors ) on Fandom, licensed CC BY-SA 3.0 . We rewrote and updated it for the new SPTS (numbers checked in game where marked) and share it under CC BY-SA 4.0 .
+ More in Training Areas
+ Training Areas 
+ Overview of every place that multiplies your training, per stat. 
+ Fist Strength Areas 
+ Every Fist Strength area, from the Rock to the Red God Star: requirement, multiplier and … 
+ Movement Speed Areas 
+ Movement Speed has no multiplier areas: train it with weights, AFK in the Gym if you like. 
+ Jump Force Areas 
+ Jump Force has no multiplier areas: train it with weights, AFK in the Gym if you like. 
+ Psychic Power Areas 
+ All 10 Psychic Power areas on the Floating Zen Temple, from the First Lawn to the Crescen… 
+ Weights 
+ Weights multiply Movement Speed and Jump Force training. 
+ Dumbbells and Chains 
+ Endgame training: Dumbbells (Weight I–VII) for Fist Strength and Chains for Body Toughnes…

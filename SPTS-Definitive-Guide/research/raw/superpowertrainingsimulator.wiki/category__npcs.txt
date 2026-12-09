@@ -1,0 +1,11 @@
+Home 
+ NPCs
+ Characters that give quests or sell powers.
+ Sath 
+ The quest giver near spawn who hands out all main quests. 
+ Gangs 
+ Enemy gangs from Tier 1 (Bully) to Tier 10 (Overlord): difficulty, recommended Total Power, Soul Attack PP and drop rates. 
+ Shard Collector 
+ The NPC who sells Mystery Merchant packs for Shards: roll for Wings and Presence auras. 
+ Shop Keeper 
+ The NPC behind the counter of the Exclusive Shop: buy Armor, Presence auras and Wings.

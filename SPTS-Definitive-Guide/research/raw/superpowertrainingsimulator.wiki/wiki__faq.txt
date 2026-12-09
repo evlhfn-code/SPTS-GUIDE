@@ -1,0 +1,49 @@
+Home 
+ › Guides 
+ FAQ
+ Quick answers to the questions new players ask most.
+ Contents
+ Are there codes in SPTS? 
+ Are there VIP or private servers? 
+ How do I fly? 
+ Why do I take damage at a training area? 
+ Does flying make me faster with more Movement Speed? 
+ Do ranks or auras make me stronger? 
+ Why can someone see me while I'm invisible? 
+ Why doesn't my Body Toughness protect me against Soul Attack? 
+ What's the fastest way to get tokens? 
+ When do daily and weekly quests reset? 
+ I played SPTS Classic. Do I get anything? 
+ Are there codes in SPTS?
+ No. SPTS has no code system: there is no place in the game to type a code, and there never has been. Websites that list "SPTS codes" are wrong or mix it up with other games (Super Power Fighting , Grinding or Endless ). Never enter your Roblox password or account details on a site that promises codes or free Robux.
+ Are there VIP or private servers?
+ No. SPTS has no VIP or private servers, and none are planned. You always play on a public server.
+ How do I fly?
+ Finish main quest Tier 9 : 10K Jump Force and 10K Psychic Power.
+ Why do I take damage at a training area?
+ You're below its requirement. FS and PP areas hurt you and give nothing until you meet the requirement. BT areas already give BT from 1/20 of the requirement, but only stop hurting you at about 4×.
+ Does flying make me faster with more Movement Speed?
+ No. Flight speed comes from Jump Force . Movement Speed is for running and Teleport .
+ Do ranks or auras make me stronger?
+ Ranks and the normal stat auras are only cosmetic. A Presence aura is different: it gives a bonus to how much FS, BT or PP you gain. See Ranks and Presence Auras .
+ Why can someone see me while I'm invisible?
+ Players with more Psychic Power than you can see through Invisibility .
+ Why doesn't my Body Toughness protect me against Soul Attack?
+ Psychic attacks ignore BT. Only Psychic Power reduces them.
+ What's the fastest way to get tokens?
+ Play a lot: you get 500 tokens every minute you are online and outside the Safe Zone. That amount stays the same, it does not go up over time. On top of that, do your Daily Quests and Weekly Quests and finish the Main Quests : VIP doubles the quest rewards.
+ When do daily and weekly quests reset?
+ At 12:00 UTC.
+ I played SPTS Classic. Do I get anything?
+ Yes: the Bloxy Trophy . The game reads your Classic save and gives you a trophy whose rank depends on how many Tokens you spent on multipliers in Classic. If you played Classic before the new SPTS launched, you are also an OG . Classic itself is still there: use the SPTS CLASSIC button at the top of the screen.
+ Last updated 2 Dec 2026, 20:32 by DeGamingLionNL.
+ Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
+ More in Guides
+ Beginner's Guide 
+ Your first hours in SPTS: what to train, which quests to do and how to unlock Fly. 
+ Number Abbreviations 
+ What K, M, B, T, Qa, Qi, Sx, Sp and Oc mean, from a thousand up to an octillion. 
+ Glossary 
+ Abbreviations and words players use in SPTS chat. 
+ Statuses 
+ What the info labels mean: Community info, Stage 1 (Wiki Tester), Stage 2 (Senior Wiki Te…

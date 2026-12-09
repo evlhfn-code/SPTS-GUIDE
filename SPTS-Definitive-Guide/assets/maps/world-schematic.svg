@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" width="1000" height="640" role="img" aria-labelledby="t d">
+  <title id="t">New SPTS world — schematic side view (not to scale)</title>
+  <desc id="d">Three layers: City Island at sea level on the left, islands across the sea, and sky locations above. Heights and horizontal positions are illustrative, drawn from written descriptions, not measurements.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1a3a"/>
+      <stop offset="0.55" stop-color="#2d5d9a"/>
+      <stop offset="1" stop-color="#9cc7ee"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a7ab8"/>
+      <stop offset="1" stop-color="#174d7a"/>
+    </linearGradient>
+    <style>
+      .lbl{font:600 13px system-ui,-apple-system,Segoe UI,Roboto,sans-serif;fill:#fff}
+      .sub{font:12px system-ui,-apple-system,Segoe UI,Roboto,sans-serif;fill:#e8f1ff}
+      .dark{fill:#13233d}
+      .darksub{font:12px system-ui,-apple-system,Segoe UI,Roboto,sans-serif;fill:#13233d}
+      .layer{font:700 12px system-ui,-apple-system,Segoe UI,Roboto,sans-serif;fill:#cfe3ff;letter-spacing:1px}
+      .note{font:italic 12px system-ui,-apple-system,Segoe UI,Roboto,sans-serif;fill:#cfe3ff}
+      .dash{stroke:#cfe3ff;stroke-width:1.2;stroke-dasharray:4 4;fill:none}
+    </style>
+  </defs>
+  <rect width="1000" height="640" fill="url(#sky)"/>
+  <rect y="520" width="1000" height="120" fill="url(#sea)"/>
+  <text x="14" y="24" class="layer">SKY — needs FLY (Main Quest Tier 9)</text>
+  <text x="14" y="512" class="layer">SEA LEVEL — Water Run (Tier 6) or Fly</text>
+  <text x="986" y="24" class="note" text-anchor="end">Schematic only: not to scale; horizontal order partly arbitrary</text>
+
+  <!-- City Island -->
+  <path d="M0 520 L0 470 L300 470 L330 520 Z" fill="#6b7a8f"/>
+  <rect x="20" y="440" width="40" height="30" fill="#c9b79c"/>
+  <rect x="70" y="430" width="60" height="40" fill="#8c4a3a"/>
+  <rect x="140" y="445" width="36" height="25" fill="#9aa3ad"/>
+  <rect x="186" y="438" width="44" height="32" fill="#7d3b2e"/>
+  <ellipse cx="262" cy="462" rx="22" ry="12" fill="#f3f3f3"/>
+  <text x="150" y="560" class="lbl" text-anchor="middle">CITY ISLAND (spawn)</text>
+  <text x="150" y="578" class="sub" text-anchor="middle">Safe Zone · Sath · the Rock (FS x10) · City Port (BT x5/x10)</text>
+  <text x="150" y="594" class="sub" text-anchor="middle">Gym · Exclusive Shop · Park (Shard Collector) · DST entrance</text>
+  <text x="150" y="610" class="sub" text-anchor="middle">Diamond Motor (T1 Bully) · Construction Site (T2 Gangster)</text>
+  <text x="262" y="452" class="darksub" text-anchor="middle">Rock</text>
+
+  <!-- Campfire -->
+  <ellipse cx="380" cy="520" rx="34" ry="10" fill="#c2a36b"/>
+  <text x="380" y="545" class="sub" text-anchor="middle">Campfire</text>
+  <text x="380" y="560" class="sub" text-anchor="middle">T3 Crusher</text>
+
+  <!-- Iceberg -->
+  <path d="M440 520 L470 455 L500 520 Z" fill="#e9f6ff"/>
+  <text x="470" y="545" class="sub" text-anchor="middle">Iceberg</text>
+  <text x="470" y="560" class="sub" text-anchor="middle">BT x20</text>
+
+  <!-- Tornado on pillar -->
+  <rect x="560" y="470" width="24" height="50" fill="#5b4b3a"/>
+  <path d="M548 470 L596 470 L585 380 L559 380 Z" fill="#b9c4cf" opacity="0.85"/>
+  <ellipse cx="572" cy="372" rx="60" ry="16" fill="#3b4656"/>
+  <text x="572" y="545" class="sub" text-anchor="middle">Tornado</text>
+  <text x="572" y="560" class="sub" text-anchor="middle">BT x50</text>
+  <ellipse cx="625" cy="520" rx="22" ry="8" fill="#8d8d6a"/>
+  <text x="640" y="578" class="sub" text-anchor="middle">Storm Island (T4)</text>
+
+  <!-- Crystal above tornado -->
+  <ellipse cx="572" cy="318" rx="58" ry="14" fill="#f4f7fb"/>
+  <path d="M562 312 L572 282 L582 312 Z" fill="#59c4ff"/>
+  <text x="572" y="272" class="lbl" text-anchor="middle">Crystal — FS x100</text>
+  <line x1="572" y1="332" x2="572" y2="356" class="dash"/>
+
+  <!-- Old Runic -->
+  <ellipse cx="700" cy="520" rx="30" ry="9" fill="#7f8b6e"/>
+  <text x="700" y="545" class="sub" text-anchor="middle">Old Runic</text>
+  <text x="700" y="560" class="sub" text-anchor="middle">T5 The Bolt</text>
+
+  <!-- Volcano -->
+  <path d="M760 520 L805 440 L825 440 L870 520 Z" fill="#3a2a2a"/>
+  <path d="M805 440 L815 452 L825 440 Z" fill="#ff5a1f"/>
+  <text x="815" y="545" class="sub" text-anchor="middle">Volcano — BT x100</text>
+  <text x="815" y="560" class="sub" text-anchor="middle">T9 Champion · T10 Overlord</text>
+
+  <!-- Fire and Ice -->
+  <ellipse cx="935" cy="520" rx="42" ry="9" fill="#e2cf9b"/>
+  <circle cx="918" cy="511" r="6" fill="#ff7a2b"/>
+  <circle cx="952" cy="511" r="6" fill="#bfe9ff"/>
+  <text x="935" y="545" class="sub" text-anchor="middle">Fire and Ice</text>
+  <text x="935" y="560" class="sub" text-anchor="middle">T7 Rogue · T8 Slayer</text>
+
+  <!-- Zen Temple -->
+  <path d="M230 260 L340 260 L310 300 L260 300 Z" fill="#5d7f4e"/>
+  <rect x="268" y="232" width="34" height="28" fill="#b23a2c"/>
+  <text x="285" y="320" class="lbl" text-anchor="middle">Floating Zen Temple</text>
+  <text x="285" y="336" class="sub" text-anchor="middle">10 PP spots (x100 → x400Qa)</text>
+  <!-- Crescent Moon -->
+  <path d="M300 150 a22 22 0 1 0 22 30 a18 18 0 1 1 -22 -30 Z" fill="#f6e7a7"/>
+  <text x="330" y="148" class="sub">Crescent Moon — PP x400Qa (15Oc)</text>
+  <line x1="300" y1="190" x2="285" y2="228" class="dash"/>
+
+  <!-- Blue God Star (corner, ~Zen height) -->
+  <circle cx="930" cy="270" r="22" fill="#79b8ff"/>
+  <text x="930" y="310" class="lbl" text-anchor="middle">Blue God Star</text>
+  <text x="930" y="326" class="sub" text-anchor="middle">FS x2,000 · 1B FS</text>
+
+  <!-- Green God Star above Iceberg -->
+  <circle cx="470" cy="150" r="20" fill="#6be38c"/>
+  <ellipse cx="470" cy="150" rx="34" ry="8" fill="none" stroke="#b8ffd0" stroke-width="2"/>
+  <text x="470" y="192" class="lbl" text-anchor="middle">Green God Star</text>
+  <text x="470" y="208" class="sub" text-anchor="middle">FS x40,000 · 100B FS</text>
+  <line x1="470" y1="214" x2="470" y2="448" class="dash"/>
+
+  <!-- Red God Star, highest, centre -->
+  <circle cx="640" cy="70" r="28" fill="#ff5d5d"/>
+  <text x="640" y="118" class="lbl" text-anchor="middle">Red God Star — highest point</text>
+  <text x="640" y="134" class="sub" text-anchor="middle">FS x800,000 · 10T FS · walkable</text>
+
+  <!-- Sky Hideout -->
+  <ellipse cx="800" cy="200" rx="56" ry="15" fill="#e9eef5"/>
+  <text x="800" y="236" class="lbl" text-anchor="middle">Sky Hideout</text>
+  <text x="800" y="252" class="sub" text-anchor="middle">T6 Primal</text>
+</svg>

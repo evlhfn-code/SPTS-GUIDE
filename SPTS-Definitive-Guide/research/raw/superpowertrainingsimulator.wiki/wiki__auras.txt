@@ -1,0 +1,119 @@
+Home 
+ › Progression 
+ Auras
+ Auras for every stat (Fist Strength, Body Toughness, Movement Speed, Jump Force, Psychic Power) and all of them together.
+ Your aura shows how strong you are. It's only for looks. Every stat has its own aura, and when you have them all they show together . Pick an aura with the buttons below.
+ Fist Strength Aura Body Toughness Aura Movement Speed Aura Jump Force Aura Psychic Power Aura All Auras Combined 
+ Fist Strength Aura
+ | | Tier | FS needed | Colour | Image | Status 
+ | 1 | 100 | Faint white glow on the hands | | Confirmed 
+ | 2 | 1K | Faint pink glow on the hands | | Confirmed 
+ | 3 | 10K | Pink glow on the hands | | Confirmed 
+ | 4 | 100K | Light red glow on the hands | | Confirmed 
+ | 5 | 1M | Red | | Confirmed 
+ | 6 | 10M | Blue | | Confirmed 
+ | 7 | 100M | Orange flames | | Confirmed 
+ | 8 | 10B | Cyan + red glow | | Confirmed 
+ | 9 | 1T | Bright red + blue glow | | Confirmed 
+ | 10 | 1Qa | Green + purple glow | | Confirmed 
+ | 11 | 100Qa | Yellow + orange-red glow | | Confirmed 
+ | 12 | 10Qi | Red glow on the hands | | Confirmed 
+ Body Toughness Aura
+ | | Tier | BT needed | Colour | Image | Status 
+ | 1 | 100 | Very faint, hard to see | | Confirmed 
+ | 2 | 1K | Very faint, hard to see | | Confirmed 
+ | 3 | 10K | Very faint, hard to see | | Confirmed 
+ | 4 | 100K | Faint orange glow | | Confirmed 
+ | 5 | 1M | Orange glow behind the legs | | Confirmed 
+ | 6 | 10M | Blue flame behind the back + red glow | | Confirmed 
+ | 7 | 100M | Blue lightning + dark red glow | | Confirmed 
+ | 8 | 10B | Blue lightning + pink-red glow | | Confirmed 
+ | 9 | 1T | Purple glow + red lightning (flashes very fast) | | Confirmed 
+ | 10 | 1Qa | Pink lightning + blue glow | | Confirmed 
+ | 11 | 100Qa | Big red glow + dark smoke behind the back | | Confirmed 
+ | 12 | 10Qi | Black, very hard to see | | Confirmed 
+ Movement Speed Aura
+ | | Tier | MS needed | Colour | Image | Status 
+ | 1 | 100 | White wind trails | | Confirmed 
+ | 2 | 1K | Cyan wind trails | | Confirmed 
+ | 3 | 10K | Yellow wind trails | | Confirmed 
+ | 4 | 100K | Orange-gold wind trails | | Confirmed 
+ | 5 | 1M | Faint gold sparkles | | Confirmed 
+ | 6 | 10M | Red wind trails | | Confirmed 
+ | 7 | 100M | Gold wind trails | | Confirmed 
+ | 8 | 10B | Teal wind trails | | Confirmed 
+ | 9 | 1T | Coming soon | Coming soon | Community info 
+ | 10 | 1Qa | Coming soon | Coming soon | Community info 
+ | 11 | 100Qa | Coming soon | Coming soon | Community info 
+ | 12 | 10Qi | Coming soon | Coming soon | Community info 
+ Jump Force Aura
+ | | Tier | JF needed | Colour | Image | Status 
+ | 1 | 100 | Very faint, hard to see | | Confirmed 
+ | 2 | 1K | Very faint, hard to see | | Confirmed 
+ | 3 | 10K | Very faint, hard to see | | Confirmed 
+ | 4 | 100K | Faint red glow at the feet | | Confirmed 
+ | 5 | 1M | Red glow at the feet | | Confirmed 
+ | 6 | 10M | Blue flames at the feet | | Confirmed 
+ | 7 | 100M | Orange flames at the feet | | Confirmed 
+ | 8 | 10B | Cyan glow at the feet + red glow | | Confirmed 
+ | 9 | 1T | Coming soon | Coming soon | Community info 
+ | 10 | 1Qa | Coming soon | Coming soon | Community info 
+ | 11 | 100Qa | Coming soon | Coming soon | Community info 
+ | 12 | 10Qi | Coming soon | Coming soon | Community info 
+ Psychic Power Aura
+ | | Tier | PP needed | Colour | Image | Status 
+ | 1 | 100 | White eye above the head | | Confirmed 
+ | 2 | 1K | Green eye | | Confirmed 
+ | 3 | 10K | Orange eye | | Confirmed 
+ | 4 | 100K | White eye with light beams | | Confirmed 
+ | 5 | 1M | Cyan eye with bubbles | | Confirmed 
+ | 6 | 10M | Grey eye with a white glow | | Confirmed 
+ | 7 | 100M | Gold eye | | Confirmed 
+ | 8 | 10B | Purple eye | | Confirmed 
+ | 9 | 1T | Red eye | | Confirmed 
+ | 10 | 1Qa | Blue flaming eye | | Confirmed 
+ | 11 | 100Qa | Orange flaming eye | | Confirmed 
+ | 12 | 10Qi | Purple flaming eye | | Confirmed 
+ All Auras Combined
+ When you have the aura of every stat, they all show together on your character.
+ | | Tier | Every stat needs | Colour | Image | Status 
+ | 1 | 100 | White eye | | Confirmed 
+ | 2 | 1K | Green eye | | Confirmed 
+ | 3 | 10K | Orange eye + faint red glow | | Confirmed 
+ | 4 | 100K | White eye with light beams + orange glow | | Confirmed 
+ | 5 | 1M | Cyan eye + red glow on hands and feet | | Confirmed 
+ | 6 | 10M | Grey eye + blue flames on hands and feet + pink glow | | Confirmed 
+ | 7 | 100M | Gold eye + orange flames on hands and feet + red glow | | Confirmed 
+ | 8 | 10B | Purple eye + cyan glow on hands and feet + red glow | | Confirmed 
+ | 9 | 1T | Coming soon | Coming soon | Community info 
+ | 10 | 1Qa | Coming soon | Coming soon | Community info 
+ | 11 | 100Qa | Coming soon | Coming soon | Community info 
+ | 12 | 10Qi | Coming soon | Coming soon | Community info 
+ Each new tier of an aura replaces the previous one.
+ Being checked
+ The game may have changed some aura requirements. We are checking them again in game. Confirmed so far: Fist Strength tier 11 at 100Qa and tier 12 at 10Qi .
+ After a community poll (85% voted yes), update V1.82 lowered the two top Fist Strength and Body Toughness aura requirements from 1Qi / 1Sx to 100Qa / 10Qi . That is what the tables above use for tier 11 and 12. Psychic Power tier 12 was also reached at about 10Qi PP. For Movement Speed and Jump Force, tier 11 and 12 are not confirmed yet.
+ Use Conceal/Reveal Aura to hide yours.
+ Big auras slowing your device down? Since update 1.23 you can turn on Settings > Hide Other Players' Auras . It hides other players' auras on your own screen only : your own aura stays, and everybody else still sees theirs.
+ Last updated 8 Dec 2026, 20:22 by DeGamingLionNL.
+ Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
+ Parts of this page are adapted from Aura (Roblox Super Power Training Simulator Wiki, authors ) on Fandom, licensed CC BY-SA 3.0 . We rewrote and updated it for the new SPTS (numbers checked in game where marked) and share it under CC BY-SA 4.0 .
+ More in Progression
+ Tokens 
+ Tokens are the game's currency, used to buy multipliers. 
+ Multipliers 
+ Token multipliers for each stat: costs from x2 to x131,072. 
+ Ranks 
+ Ranks F to XX: what you need for each one. 
+ Presence Auras 
+ Auras for your Presence slot that make you train faster, and where to get them. 
+ Reputation 
+ How killing players makes you a hero or a villain, and all 44 reputation titles from Prot… 
+ Armor 
+ Armor sets from gangs: five pieces per tier that give you extra health. 
+ Wings 
+ All wings from the Shard Collector packs, with their chance and price. 
+ Bloxy Trophy 
+ The trophy SPTS Classic players get in the new SPTS: ranks, OG status and what it does. 
+ Squads 
+ Squads: up to 100 members, and what each squad rank can do.

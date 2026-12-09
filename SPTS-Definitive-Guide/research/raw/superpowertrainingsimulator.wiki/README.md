@@ -1,0 +1,19 @@
+# Raw snapshot — superpowertrainingsimulator.wiki
+
+Plain-text snapshots of the unofficial **Super Power Training Simulator Wiki**
+(<https://superpowertrainingsimulator.wiki/>), captured **2026-12-09** for research
+and later diffing. Navigation menus and footers were stripped; page text is
+otherwise unchanged.
+
+- **Source:** Super Power Training Simulator Wiki (fan wiki for the *new* SPTS,
+  launched 25 Nov 2026). Wiki owner: DeGamingLionNL; helpers listed on
+  <https://superpowertrainingsimulator.wiki/team>.
+- **Licence:** Text is © its authors and available under
+  [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Parts of it
+  are in turn adapted from Fandom wikis under CC BY-SA 3.0 (see `about.txt`).
+- **Changes made here:** HTML converted to text, site navigation removed.
+- File names map to URLs: `wiki__fist-strength.txt` →
+  `https://superpowertrainingsimulator.wiki/wiki/fist-strength`.
+
+These snapshots are **research inputs**, not part of the guide itself. The guide
+cites the live URLs.

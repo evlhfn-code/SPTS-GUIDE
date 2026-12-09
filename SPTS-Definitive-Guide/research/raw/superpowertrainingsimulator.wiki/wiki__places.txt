@@ -1,0 +1,35 @@
+Home 
+ Places
+ The main areas of the SPTS map: training places, shops and NPCs.
+ Contents
+ Training places 
+ Shops and NPCs 
+ Good to know 
+ The map is big, and early on you can only reach a small part of it. Once you unlock Fly and Teleport you can go almost anywhere, including the clouds and space.
+ Training places
+ | | Place | What's there 
+ | Safe Zone | The starter street at spawn. Nobody can hurt you here. Sath stands nearby. 
+ | Rock | FS training (x10), next to the Safe Zone. 
+ | City Port | Secret training port with the Ice Bath and Fire Bath (BT): the long brick warehouse with garage doors. 
+ | Iceberg | BT training (x20). 
+ | Tornado | BT training (x50). The Crystal floats on a cloud above it. 
+ | Volcano | BT training (x100). You can even get inside it through a gap in the rocks. 
+ | Devil's Secret Training Area | Three pools for high BT. 
+ | Floating Zen Temple | Four PP training spots in the sky. 
+ | God Stars | Three FS training stars high in the sky. 
+ Shops and NPCs
+ | | Place | What's there 
+ | Exclusive Shop | Brick building with a big green-lit window on the street. The Shop Keeper sells Armor , Presence Auras and Wings . 
+ | Shard Collector | NPC in the park in the middle of the city, across the street from the Exclusive Shop. Spend Shards on Mystery Merchant packs for Wings and Presence auras. 
+ | Sath | Near spawn, by the big rock at the water. Gives the Main Quests . 
+ | Gangs | Groups of enemy NPCs around the map, from the Bully (Tier 1) to the Overlord (Tier 10). They drop Shards and Armor. See the map below. 
+ Good to know
+ The starter street is the only Safe Zone.
+ While you talk to an NPC you get a force field, so you can't be hurt during the dialogue.
+ You can gain Body Toughness by flying over a BT area, not only by standing in it.
+ See Training Areas for all requirements.
+ Help us map it
+ Know where a gang or shop is exactly, or a place that's missing here? Send a screenshot .
+ Last updated 4 Dec 2026, 19:11 by DeGamingLionNL.
+ Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
+ Parts of this page are adapted from Places (Roblox Super Power Training Simulator Wiki, authors ) on Fandom, licensed CC BY-SA 3.0 . We rewrote and updated it for the new SPTS (numbers checked in game where marked) and share it under CC BY-SA 4.0 .

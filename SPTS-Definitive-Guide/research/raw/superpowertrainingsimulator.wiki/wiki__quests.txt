@@ -1,0 +1,22 @@
+Home 
+ › Quests 
+ Quests
+ All quest types, where to find them and what they give.
+ Quests are the main way to unlock skills and earn Tokens . Open the quests tab in the game menu to see them.
+ | | Type | Given by | Resets | Rewards 
+ | Main Quests | Sath | Never | Tokens and skills 
+ | Daily Quests | Quests tab, page 2 | Every day at 12:00 UTC | Tokens 
+ | Weekly Quests | Quests tab, page 3 | Every week at 12:00 UTC | Tokens 
+ | Special Quests | Grim Reaper (not in the game right now) | – | Tokens and Soul Reap 
+ With VIP all token rewards are doubled (see Robux Shop ).
+ Last updated 4 Dec 2026, 19:11 by DeGamingLionNL.
+ Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
+ More in Quests
+ Main Quests 
+ Every main quest from Sath: tiers 1 to 30 with tasks, token rewards and unlocks. 
+ Daily Quests 
+ Eight training quests that reset every day, worth 42.5K tokens (85K with VIP). 
+ Weekly Quests 
+ Eleven weekly training quests in three tiers, worth 432.5K tokens (865K with VIP). 
+ Special Quests 
+ None

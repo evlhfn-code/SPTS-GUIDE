@@ -1,0 +1,74 @@
+Home 
+ › Progression 
+ Presence Auras
+ Auras for your Presence slot that make you train faster, and where to get them.
+ Contents
+ From the Exclusive Shop 
+ How much faster? 
+ Collection bonus 
+ Turning it off 
+ A Presence aura goes in your Presence slot. Unlike the normal stat auras , it is not only for looks: it raises how much Fist Strength, Body Toughness and Psychic Power you gain. You can wear one at a time.
+ You need 1B Psychic Power to wear one
+ You can only equip a Presence aura once you have at least 1B Psychic Power . With less, the game says "Require 1B Psychic Power to wear this item!". You can still roll or buy them before that, and they still count in the Collection tab.
+ You can buy them at the Shop Keeper (Exclusive Shop) or roll for them at the Shard Collector (Mystery Merchant) with Shards. Each pack has two Presence auras; they are rarer than the wings in the same pack.
+ | | Presence aura | Pack | Shards per roll | Chance | Bonus | Image | Status 
+ | Eye of Abyss | Pack 1 | 50 | 12.8% | +5% FS, BT and PP gain | | Confirmed 
+ | Darkness | Pack 1 | 50 | 9.2% | +10% FS, BT and PP gain | | Confirmed 
+ | Bubble | Pack 2 | 250 | 10.6% | +15% FS, BT and PP gain | | Community info 
+ | Radiance | Pack 2 | 250 | 7.4% | +20% FS, BT and PP gain | | Community info 
+ | Inner Burst | Pack 3 | 600 | 7% | +25% FS, BT and PP gain | | Community info 
+ | Halo | Pack 3 | 600 | 5% | +35% FS, BT and PP gain | | Community info 
+ | Toxic Smog | Pack 4 | 1.5K | 5.9% | +45% FS, BT and PP gain | | Community info 
+ | Death Walker | Pack 4 | 1.5K | 4.1% | +60% FS, BT and PP gain | | Community info 
+ | Wraith | Pack 5 | 4K | 5.4% | +85% FS, BT and PP gain | | Community info 
+ | Divine Pillar | Pack 5 | 4K | 3.6% | +115% FS, BT and PP gain | | Community info 
+ | Blue and Red | Pack 6 | 16K | 4.6% | +160% FS, BT and PP gain | | Community info 
+ | Tidal Surge | Pack 6 | 16K | 2.9% | +220% FS, BT and PP gain | | Community info 
+ | Thunder God | Pack 7 | 25K | 4.1% | +300% FS, BT and PP gain | | Community info 
+ | Soul | Pack 7 | 25K | 2.4% | +410% FS, BT and PP gain | | Community info 
+ | Holy Beacon | Pack 8 | 80K | 6% | +560% FS, BT and PP gain | | Community info 
+ | Abyssal Tide | Pack 9 | 250K | 5% | +770% FS, BT and PP gain | | Community info 
+ | Void | Pack 10 | 800K | 1.5% | +1000% FS, BT and PP gain | | Community info 
+ From the Exclusive Shop
+ These Presence auras are Shop Only : you can't roll them at the Shard Collector , only buy them at the Shop Keeper (Exclusive Shop). Some of them boost only one stat, but by a lot. Frost Wraith is the only Presence aura that boosts Movement Speed and Jump Force.
+ | | Presence aura | Rarity | Bonus | Price | Image | Status 
+ | Singularity | Mythic | +150% FS, BT and PP gain | Coming soon | Picture coming soon | Community info 
+ | Storm King | Mythic | +250% FS gain | 5M Shards or 2,400 R$ | | Community info 
+ | Magic | Mythic | +250% PP gain | 5M Shards or 2,400 R$ | | Community info 
+ | Angel Light | Mythic | +250% BT gain | 5M Shards or 2,400 R$ | | Community info 
+ | Hellfire | Legendary | +50% FS, BT and PP gain | 400K Shards or 1,200 R$ | | Community info 
+ | Frost Wraith | Legendary | +50% BT, MS and JF gain | Coming soon | Picture coming soon | Community info 
+ How much faster?
+ The bonus multiplies your gain. Tested with the same dumbbell (see How stat gain works ):
+ | | Presence aura | You gain (none = 1) | Status 
+ | None | 1 | Community info 
+ | Eye of Abyss (+5%) | 1.05 | Community info 
+ | Singularity (+150%) | 2.42 | Community info 
+ From the game
+ All bonuses come from the in-game tooltips at the Shard Collector . Every Presence aura boosts Fist Strength, Body Toughness and Psychic Power .
+ Collection bonus
+ Every presence aura you have ever gotten counts in the Collection tab of the menu, even if you don't wear it. Each one gives +1% FS, BT and PP , and this bonus is added to the aura you wear. With 8 auras collected the Collection tab shows FS: +8% PP: +8% BT: +8% .
+ The Collection also has Disciple Presence , which is not in the packs or the shop. You get it from the Tier 19 main quest ( Train 100B PP ) Confirmed : a player sent in screenshots of the finished quest and the reward. The 500M Psychic Power quest in Tier 16 does not give it (a player finished it and didn't get it). Got it from Tier 19 too, or somewhere else? Send it in .
+ Turning it off
+ You can turn your Presence aura off with Disable Presence in Settings. That setting unlocks after main quest Tier 19 (Train 100B Psychic Power).
+ Last updated 8 Dec 2026, 20:22 by DeGamingLionNL.
+ Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
+ More in Progression
+ Tokens 
+ Tokens are the game's currency, used to buy multipliers. 
+ Multipliers 
+ Token multipliers for each stat: costs from x2 to x131,072. 
+ Ranks 
+ Ranks F to XX: what you need for each one. 
+ Auras 
+ Auras for every stat (Fist Strength, Body Toughness, Movement Speed, Jump Force, Psychic … 
+ Reputation 
+ How killing players makes you a hero or a villain, and all 44 reputation titles from Prot… 
+ Armor 
+ Armor sets from gangs: five pieces per tier that give you extra health. 
+ Wings 
+ All wings from the Shard Collector packs, with their chance and price. 
+ Bloxy Trophy 
+ The trophy SPTS Classic players get in the new SPTS: ranks, OG status and what it does. 
+ Squads 
+ Squads: up to 100 members, and what each squad rank can do.

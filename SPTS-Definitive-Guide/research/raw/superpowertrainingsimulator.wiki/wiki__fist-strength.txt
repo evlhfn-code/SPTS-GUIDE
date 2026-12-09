@@ -1,0 +1,54 @@
+Home 
+ › Stats 
+ Fist Strength
+ Fist Strength (FS) decides how much damage your punches and energy attacks do.
+ Contents
+ Where to train 
+ Unlocks 
+ Tips 
+ Tick speed 
+ Fist Strength
+ | Short | FS 
+ | Trained by | Punching (first slot on your hotbar) 
+ | Gain every | about 0.72 seconds 
+ | Best area | Red God Star (x800,000) 
+ | Used by | Punch, Energy Sphere Punch, Bullet Punch 
+ Fist Strength is the stat for physical and energy damage. You train it with the training punch in the first slot of your hotbar. This is not the same as the Punch skill that hits other players: that one does damage but does not train FS.
+ A higher FS also makes your Energy Sphere Punch and Bullet Punch bigger, and gives you a stronger fist aura .
+ Where to train
+ Punching special objects multiplies your gain. Full details are on Fist Strength Training Areas .
+ | | Area | Requirement | Multiplier | Status 
+ | Normal punch | – | x1 | Confirmed 
+ | Rock | Finish Main quest Tier 3 | x10 | Confirmed 
+ | Crystal | Reach it (needs Fly) | x100 | Confirmed 
+ | Blue God Star | 1B FS | x2,000 | Confirmed 
+ | Green God Star | 100B FS | x40,000 | Confirmed 
+ | Red God Star | 10T FS | x800,000 | Confirmed 
+ Don't punch a star too early
+ If you hit a God Star before you meet its requirement you lose health and gain nothing.
+ Unlocks
+ main quest Tier 1 needs 20 FS (and 20 BT).
+ main quest Tier 4 (1K FS) unlocks Energy Sphere Punch .
+ main quest Tier 10 (100K FS) unlocks Bullet Punch .
+ main quest Tier 12 needs 1M FS (and 1M BT and PP) and unlocks Conceal Aura .
+ main quest Tier 14 needs 50M FS (and 500K MS) and unlocks Dash .
+ Tips
+ Your FS per gain (about every 0.72 seconds ) at an area is roughly token multiplier × area multiplier × Presence bonus .
+ Train FS at the Rock while you wait for other quests: it is the only FS area you can use without flying.
+ Players often farm kills at the Rock, so keep your Body Toughness up.
+ Tick speed
+ You gain Fist Strength about once every 0.72 seconds (measured: 0.717 s). This is the same with the training punch alone, in an area and with a dumbbell : a dumbbell makes each gain bigger, not faster.
+ Last updated 4 Dec 2026, 19:14 by DeGamingLionNL.
+ Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
+ Parts of this page are adapted from Fist Strength (Roblox Super Power Training Simulator Wiki, authors ) on Fandom, licensed CC BY-SA 3.0 . We rewrote and updated it for the new SPTS (numbers checked in game where marked) and share it under CC BY-SA 4.0 .
+ More in Stats
+ Stats 
+ The five stats you train in SPTS, what they do and how they work together. 
+ Body Toughness 
+ Body Toughness (BT) gives you more health and protects you against punches. 
+ Movement Speed 
+ Movement Speed (MS) decides how fast you run and how far you can teleport. 
+ Jump Force 
+ Jump Force (JF) decides how high you jump and how fast you fly. 
+ Psychic Power 
+ Psychic Power (PP) powers psychic skills, invisibility and your defence against psychic a…

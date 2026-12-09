@@ -1,0 +1,110 @@
+Home 
+ › Progression 
+ Multipliers
+ Token multipliers for each stat: costs from x2 to x131,072.
+ Contents
+ How your gain is built 
+ How fast you train 
+ How long until my goal? 
+ A multiplier multiplies how much of one stat you gain each time you train. You buy them per stat with Tokens , in the game menu.
+ Your multiplier stacks with the area multiplier: a x32 FS multiplier at the Crystal (x100) gives 3,200 FS per punch.
+ | | Multiplier | Cost (tokens) | Short | Status 
+ | x2 | 100 | 100 | Confirmed 
+ | x4 | 200 | 200 | Confirmed 
+ | x8 | 500 | 500 | Confirmed 
+ | x16 | 1,000 | 1K | Confirmed 
+ | x32 | 2,000 | 2K | Confirmed 
+ | x64 | 5,000 | 5K | Confirmed 
+ | x128 | 10,000 | 10K | Confirmed 
+ | x256 | 15,000 | 15K | Confirmed 
+ | x512 | 20,000 | 20K | Confirmed 
+ | x1,024 | 50,000 | 50K | Confirmed 
+ | x2,048 | 100,000 | 100K | Confirmed 
+ | x4,096 | 200,000 | 200K | Confirmed 
+ | x8,192 | 500,000 | 500K | Confirmed 
+ | x16,384 | 1,000,000 | 1M | Confirmed 
+ | x32,768 | 2,000,000 | 2M | Confirmed 
+ | x65,536 | 5,000,000 | 5M | Confirmed 
+ | x131,072 | 10,000,000 | 10M | Confirmed 
+ | x262,144 | 20,000,000 | 20M | Confirmed 
+ | x524,288 | 50,000,000 | 50M | Confirmed 
+ | x1,048,576 | 100,000,000 | 100M | Confirmed 
+ | x2,097,152 | 200,000,000 | 200M | Confirmed 
+ | x4,194,304 | 500,000,000 | 500M | Confirmed 
+ | x8,388,608 | 1,000,000,000 | 1B | Confirmed 
+ | x16,777,216 | 2,000,000,000 | 2B | Confirmed 
+ | x33,554,432 | 5,000,000,000 | 5B | Confirmed 
+ | x67,108,864 | 10,000,000,000 | 10B | Confirmed 
+ | x134,217,728 | 20,000,000,000 | 20B | Confirmed 
+ | x268,435,456 | 50,000,000,000 | 50B | Confirmed 
+ | x536,870,912 | 100,000,000,000 | 100B | Confirmed 
+ | x1,073,741,824 | 200,000,000,000 | 200B | Confirmed 
+ | x2,147,483,648 | 500,000,000,000 | 500B | Confirmed 
+ | x4,294,967,296 | 1,000,000,000,000 | 1T | Confirmed 
+ | x8,589,934,592 | 2,000,000,000,000 | 2T | Confirmed 
+ | x17,179,869,184 | 5,000,000,000,000 | 5T | Confirmed 
+ | x34,359,738,368 | 10,000,000,000,000 | 10T | Confirmed 
+ | x68,719,476,736 | 20,000,000,000,000 | 20T | Confirmed 
+ | x137,438,953,472 | 50,000,000,000,000 | 50T | Confirmed 
+ | x274,877,906,944 | 100,000,000,000,000 | 100T | Confirmed 
+ | x549,755,813,888 | 200,000,000,000,000 | 200T | Confirmed 
+ | x1,099,511,627,776 | 500,000,000,000,000 | 500T | Confirmed 
+ Confirmed in game
+ The first 40 upgrades are confirmed, from x2 up to x1,099,511,627,776 . Each upgrade doubles your multiplier. There is no maximum : after these the upgrades keep going. The price most likely keeps following the same 1-2-5 steps (next 1Qa, 2Qa, 5Qa…). Buying the 40 in the table for one stat costs 888,888,888,903,800 tokens (888.9T).
+ Which stat first?
+ Most players put their first tokens into the stat they train most (often Fist Strength or Body Toughness). See the Beginner's Guide . You can also do Psychic Power, then Body Toughness, then Fist Strength: in that order it goes from the hardest one to train to the easiest.
+ Your current multipliers are shown under the yellow Menu button at the bottom right.
+ How your gain is built
+ Every gain is three numbers multiplied:
+ gain = area (or weight) × your token multiplier × (1 + your bonus %) 
+ Area: the training area, dumbbell or weight you use. No area counts as x1.
+ Token multiplier: what you bought on this page for that stat.
+ Bonus %: only for Fist Strength, Body Toughness and Psychic Power. It is your presence aura + your Hunt Index set bonuses + your Collection bonus. In game: Inventory → Bonus Detail shows the total.
+ When you train, the game shows it like this: +464.5Qa (52.42Qa+412.0Qa) . The first number in the brackets is your gain without the bonus; the second is what the bonus adds.
+ Checked in game
+ This player had +786% in Bonus Detail: Abyssal Tide (+770%), the Hunt Index sets from Crusher to Slayer (+1 +1 +1 +1.5 +1.5 +2 = +8% ) and the presence Collection ( +8% ). 52.42Qa × 7.86 = 412.0Qa , exactly what the game showed.
+ How fast you train
+ How often you gain depends on the stat. An area (or a weight) only changes the speed for Body Toughness. These times are around that, not exact: we counted gains by hand, so the real number can be a little higher or lower (about ±0.02 seconds).
+ | | Stat | Without area | With area | Status 
+ | Fist Strength | 0.72 seconds (about 83 per minute, tested with dumbbells ) | 0.72 seconds (the same) | Confirmed 
+ | Body Toughness | 0.72 seconds (about 84 per minute, push-ups) | 1.27 seconds (about 47 per minute) | Confirmed 
+ | Psychic Power | 1.5 seconds (about 39 per minute) | 1.5 seconds (the same, tested on the Yin Yang Lawn) | Confirmed 
+ | Movement Speed | 1.5 seconds (about 40 per minute) | 1.5 seconds (the same, with a weight ) | Confirmed 
+ | Jump Force | 1.15 seconds (about 52 per minute) | 1.15 seconds (the same, with a weight ) | Confirmed 
+ Measured in game
+ We timed it several times while training Fist Strength with the same gain every time: over 34 minutes, 21 minutes, 2 minutes and 10 minutes. Every test came out between 0.70 and 0.73 seconds , and a later count gave 83 gains in the first minute and 167 after two minutes (83 + 84). Body Toughness with the tool (push-ups) is just as fast: 84 gains in one minute. Fist Strength is always this fast with the tool; Body Toughness in the BT areas is slower: in a pool with +5 per gain , BT went from 168 to 408 in the first minute and to 648 after two minutes. That is 96 gains in 120 seconds, so about one gain every 1.25 seconds (a longer screen-recorded test measured 1.27 s ). You still gain far more there, because of the area multiplier.
+ Movement Speed went from 166 to 206 in the first minute and to 246 after two minutes, with +1 per gain : 80 gains in 120 seconds, so one gain every 1.5 seconds , the same as Psychic Power.
+ Jump Force went from 39 to 91 in the first minute and to 143 after two minutes, with +1 per gain : 104 gains in 120 seconds, so one gain every 1.15 seconds . Lag or a rejoin makes it a bit slower.
+ Psychic Power is about twice as slow: meditating on the Yin Yang Lawn with the same gain (+13.65Qa) for 10 minutes went from 24.44Qi to 29.86Qi. That is about 397 gains in 600 seconds, so one gain every 1.51 seconds ; every single minute gave about the same (0.53 to 0.55Qi). A later count gave 39 gains in the first minute and 78 after two minutes (39 + 39): one gain every 1.54 seconds .
+ How long until my goal?
+ Gap: your goal minus what you have now.
+ Gains needed: the gap divided by what you get per gain (the +number you see when you train).
+ Time: gains needed × 0.72 = seconds (× 1.5 for Psychic Power). Divide by 60 for minutes, and again by 60 for hours.
+ Example
+ You have 726.5Qa FS and want 1Qi . You get +59.06T per gain.
+ Gap: 1Qi − 726.5Qa = 273.5Qa 
+ Gains needed: 273.5Qa ÷ 59.06T ≈ 4,631 
+ Time: 4,631 × 0.72 ≈ 3,334 seconds ≈ 56 minutes 
+ In game it took 55 minutes (03:48 to 04:43).
+ Last updated 8 Dec 2026, 09:37 by DeGamingLionNL.
+ Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
+ Parts of this page are adapted from Multipliers (Roblox Super Power Training Simulator Wiki, authors ) on Fandom, licensed CC BY-SA 3.0 . We rewrote and updated it for the new SPTS (numbers checked in game where marked) and share it under CC BY-SA 4.0 .
+ More in Progression
+ Tokens 
+ Tokens are the game's currency, used to buy multipliers. 
+ Ranks 
+ Ranks F to XX: what you need for each one. 
+ Auras 
+ Auras for every stat (Fist Strength, Body Toughness, Movement Speed, Jump Force, Psychic … 
+ Presence Auras 
+ Auras for your Presence slot that make you train faster, and where to get them. 
+ Reputation 
+ How killing players makes you a hero or a villain, and all 44 reputation titles from Prot… 
+ Armor 
+ Armor sets from gangs: five pieces per tier that give you extra health. 
+ Wings 
+ All wings from the Shard Collector packs, with their chance and price. 
+ Bloxy Trophy 
+ The trophy SPTS Classic players get in the new SPTS: ranks, OG status and what it does. 
+ Squads 
+ Squads: up to 100 members, and what each squad rank can do.

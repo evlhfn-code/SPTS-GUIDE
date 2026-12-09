@@ -1,0 +1,38 @@
+Home 
+ › Quests 
+ Weekly Quests
+ Eleven weekly training quests in three tiers, worth 432.5K tokens (865K with VIP).
+ Contents
+ Tier 1 
+ Tier 2 
+ Total 
+ Weekly quests are on the third page of the quests tab and reset at 12:00 UTC . Since update 1.21 the three small 2.5K quests are gone: the weekly quests now start at 25K tokens.
+ Tier 1
+ | | # | Quest | Task | Tokens | Tokens with VIP | Status 
+ | Q1 | Train Fist Strength | Train 10T FS | 25K | 50K | Confirmed 
+ | Q2 | Train Body Toughness | Train 5T BT | 25K | 50K | Confirmed 
+ | Q3 | Train Psychic Power | Train 1T PP | 25K | 50K | Confirmed 
+ | Q4 | Train Movement Speed | Train 100M MS | 25K | 50K | Confirmed 
+ | Q5 | Train Jump Force | Train 100M JF | 25K | 50K | Confirmed 
+ Tier 2
+ | | # | Quest | Task | Tokens | Tokens with VIP | Status 
+ | Q6 | Train Fist Strength | Train 10Qi FS | 100K | 200K | Confirmed 
+ | Q7 | Train Body Toughness | Train 5Qi BT | 100K | 200K | Confirmed 
+ | Q8 | Train Psychic Power | Train 1Qi PP | 100K | 200K | Confirmed 
+ Total
+ | | | Tokens | Tokens with VIP 
+ | Tier 1 (Q1–Q5) | 125K | 250K 
+ | Tier 2 (Q6–Q8) | 300K | 600K 
+ | All 8 together | 425K | 850K 
+ Last updated 6 Dec 2026, 15:24 by DeGamingLionNL.
+ Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
+ Parts of this page are adapted from Weekly Quests (Roblox Super Power Training Simulator Wiki, authors ) on Fandom, licensed CC BY-SA 3.0 . We rewrote and updated it for the new SPTS (numbers checked in game where marked) and share it under CC BY-SA 4.0 .
+ More in Quests
+ Quests 
+ All quest types, where to find them and what they give. 
+ Main Quests 
+ Every main quest from Sath: tiers 1 to 30 with tasks, token rewards and unlocks. 
+ Daily Quests 
+ Eight training quests that reset every day, worth 42.5K tokens (85K with VIP). 
+ Special Quests 
+ None

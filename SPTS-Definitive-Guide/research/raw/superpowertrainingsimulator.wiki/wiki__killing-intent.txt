@@ -1,0 +1,46 @@
+Home 
+ › Skills 
+ Killing Intent
+ A psychic aura that kills or slows players with far less Psychic Power.
+ Killing Intent
+ | Key | Z (old game) 
+ | Unlocked by | main quest Tier 29 
+ | Based on | Psychic Power 
+ Still in the game: you get it from main quest Tier 29 (250Qi BT and 1Sx PP). When you get it, Sath explains it: it works on players whose Psychic Power is at least 1,000,000 times lower than yours (in the old game this was 1,000×).
+ In the old game
+ From the Classic wiki: key Z . It sends out an aura that hits players with less than half your hero and villain kills . Players in it with 1,000× less Psychic Power die at once; with 100× less they are slowed down and die slowly. It needed 100M PP and 1,000 hero or villain kills.
+ Know how it works now? Send it in .
+ Last updated 30 Nov 2026, 23:29 by DeGamingLionNL.
+ Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
+ Parts of this page are adapted from Skills (Roblox Super Power Training Simulator Wiki, authors ) on Fandom, licensed CC BY-SA 3.0 . We rewrote and updated it for the new SPTS (numbers checked in game where marked) and share it under CC BY-SA 4.0 .
+ More in Skills
+ Skills 
+ All skills, how you unlock them and what they are based on. Every skill has its own page. 
+ Walk/Run 
+ Your normal walking and running; the speed comes from Movement Speed. 
+ Punch 
+ Hits other players with damage based on your Fist Strength. 
+ Invisibility 
+ Makes you invisible to players with less Psychic Power than you. 
+ Energy Sphere Punch 
+ The Fireball: a ball of energy that grows through 10 tiers with your Fist Strength. 
+ Damage Reflection 
+ A passive skill that sends part of the damage back to the attacker. 
+ Water Run 
+ Lets you run over water. 
+ Teleport 
+ Jumps you a short distance in the direction you look. 
+ Fly 
+ Lets you fly; flight speed comes from Jump Force. 
+ Bullet Punch 
+ The Beam: a long beam that gets wider through 6 tiers with your Fist Strength. 
+ Soul Attack 
+ A psychic attack that only Psychic Power can block. 
+ Conceal/Reveal Aura 
+ Hide or show your aura. 
+ Dash 
+ Dashes you forward in the direction you are moving. 
+ Hammer Strike 
+ A skill from main quest Tier 24; its damage is based on your Fist Strength. 
+ Sword Array 
+ A skill from main quest Tier 25; its damage is based on your Psychic Power, and it one-sh…

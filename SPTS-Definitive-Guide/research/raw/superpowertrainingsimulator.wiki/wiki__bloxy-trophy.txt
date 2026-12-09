@@ -1,0 +1,73 @@
+Home 
+ › Progression 
+ Bloxy Trophy
+ The trophy SPTS Classic players get in the new SPTS: ranks, OG status and what it does.
+ Contents
+ How to get it 
+ Trophy ranks 
+ OG players 
+ How to use it 
+ When it doesn't work 
+ Ranking up 
+ Title under your name 
+ The Bloxy Trophy is a reward for players of SPTS Classic . The more you invested in Classic, the higher your trophy rank. It is for respect only: raising it plays an animation on players near you, but it deals no damage and gives no stats .
+ Bloxy Trophy
+ | Type | Hotbar item 
+ | Who gets it | SPTS Classic players 
+ | Cooldown | 8 seconds 
+ | Stats | None (cosmetic) 
+ How to get it
+ You don't have to do anything. When you join the new SPTS, the game reads your Classic save and puts the trophy in your hotbar. Your Classic save is only read, never changed.
+ Trophy ranks
+ Your rank depends on the total Tokens you spent on your 5 stat multipliers in Classic (Fist, Body, Speed, Jump and Psychic added together). Tokens you are still holding don't count.
+ | | Rank | Tokens spent in Classic | Range | What players near you do | Status 
+ | 🥉 Veteran | 20,000 | – | Nothing, you just show it off | Community info 
+ | 🥈 Elite | 200,000 | 14 studs | Shield their eyes | Community info 
+ | 🥇 Finest | 2,000,000 | 18 studs | Fall over | Community info 
+ | 💎 Apex | 5,000,000 | 22 studs | Kneel | Community info 
+ | 👑 Strongest | 10,000,000 | 30 studs | Bow to you | Community info 
+ Since update 1.23 Apex needs 5,000,000 and Strongest 10,000,000 Tokens (before: 20,000,000 and 200,000,000). Your trophy updates the next time you join.
+ Only players with a lower trophy rank than yours (or no trophy) react. The trophy also counts how many times players have bowed to you: hover over it in your hotbar.
+ OG players
+ If you played Classic before the new SPTS launched (25 November 2026), you are an OG :
+ Your rank reads "OG Veteran", "OG Strongest" and so on. Players who start Classic later get "Classic Veteran" etc.
+ Your trophy is engraved with your name and the year you started.
+ Every OG gets at least Veteran , even with fewer than 20,000 Tokens spent.
+ Once an OG, always an OG.
+ OG can't be earned anymore
+ OG status only belongs to players who played Classic before the launch. Anyone can still climb to Classic Strongest, but never to OG.
+ How to use it
+ Equip the Bloxy Trophy from your hotbar and click or tap to raise it. You can raise it once every 8 seconds .
+ On phones the tool bar only has room for 3 tools. If your trophy is not on it, it is in your backpack : since update 1.19 the game tells you this. On emulators this hint no longer shows (since update 1.23).
+ When it doesn't work
+ On players with the same or a higher trophy rank.
+ On players who attacked someone in the last 10 seconds : players in a fight are left alone.
+ On players who are more than 1,000× stronger than you in Total Power: you see "Trophy failed!".
+ It can bounce back
+ If that much stronger player also has a better trophy than yours, your trophy bounces back and you are the one who falls over.
+ Ranking up
+ Your rank is checked every time you join the new SPTS. Keep upgrading your multipliers in SPTS Classic and your trophy goes up the next time you join. It never goes down. 
+ You can go back to Classic at any time with the SPTS CLASSIC button at the top of the screen.
+ Title under your name
+ Your trophy rank is shown under your name. You can hide it in Settings > "Show Classic Rank Under Name" .
+ Last updated 8 Dec 2026, 18:05 by DeGamingLionNL.
+ Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
+ More in Progression
+ Tokens 
+ Tokens are the game's currency, used to buy multipliers. 
+ Multipliers 
+ Token multipliers for each stat: costs from x2 to x131,072. 
+ Ranks 
+ Ranks F to XX: what you need for each one. 
+ Auras 
+ Auras for every stat (Fist Strength, Body Toughness, Movement Speed, Jump Force, Psychic … 
+ Presence Auras 
+ Auras for your Presence slot that make you train faster, and where to get them. 
+ Reputation 
+ How killing players makes you a hero or a villain, and all 44 reputation titles from Prot… 
+ Armor 
+ Armor sets from gangs: five pieces per tier that give you extra health. 
+ Wings 
+ All wings from the Shard Collector packs, with their chance and price. 
+ Squads 
+ Squads: up to 100 members, and what each squad rank can do.

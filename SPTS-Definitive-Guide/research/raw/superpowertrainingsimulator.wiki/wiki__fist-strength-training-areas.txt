@@ -1,0 +1,62 @@
+Home 
+ › Training Areas 
+ Fist Strength Areas
+ Every Fist Strength area, from the Rock to the Red God Star: requirement, multiplier and pictures.
+ Contents
+ Rock 
+ Crystal 
+ Blue God Star 
+ Green God Star 
+ Red God Star 
+ Punch one of these objects instead of thin air to multiply your Fist Strength gain. You don't always have to hit them: standing on the Rock works too.
+ | | Area | Requirement | Multiplier | Location | Status 
+ | Rock | Finish Main quest Tier 3 | x10 | Next to the Safe Zone | Confirmed 
+ | Crystal | Reach it (Fly) | x100 | On a cloud above the Tornado | Confirmed 
+ | Blue God Star | 1B FS | x2,000 | In the sky, about as high as the Floating Zen Temple | Confirmed 
+ | Green God Star | 100B FS | x40,000 | High in the sky above the Iceberg | Confirmed 
+ | Red God Star | 10T FS | x800,000 | The highest point of the map, above the centre | Confirmed 
+ Rock
+ The first FS area and the only one you can use without flying. It works once you finish main quest Tier 3 . It's a big white boulder in the park right next to spawn, Sath and the Safe Zone, so expect other players to farm kills here.
+ The Rock
+ 1 / 2 The Rock 
+ 2 / 2 Next to spawn, seen from above 
+ ‹ › 
+ Tested in game
+ If you gain 1 without an area, you gain 10 at the Rock: exactly x10 .
+ Crystal
+ A blue glowing crystal on a cloud above the Tornado. There's no stat requirement, but you basically need Fly ( main quest Tier 9 ) to get there.
+ Tested in game
+ If you gain 1 without an area, you gain 100 at the Crystal: exactly x100 .
+ Blue God Star
+ The first and smallest star, hard to see during the day because it's the colour of the sky. It glows blue at night and has a faint ring. Needs 1B FS .
+ Tested in game
+ If you gain 1 without an area, you gain 2,000 at the Blue God Star: exactly x2,000 .
+ Green God Star
+ Bigger and easier to spot, with rings around it. Needs 100B FS .
+ Tested in game
+ If you gain 1 without an area, you gain 40,000 at the Green God Star: exactly x40,000 .
+ Red God Star
+ A huge star, big enough to walk on, and the highest place in the game. Needs 10T FS .
+ Tested in game
+ If you gain 1 without an area, you gain 800,000 at the Red God Star: exactly x800,000 .
+ Hitting a God Star without the requirement costs health and gives nothing.
+ After the Red God Star
+ Reached the Red God Star? Keep training Fist Strength with Dumbbells (Weight I–VII).
+ Last updated 4 Dec 2026, 19:14 by DeGamingLionNL.
+ Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
+ Parts of this page are adapted from Fist Strength Training Areas (Roblox Super Power Training Simulator Wiki, authors ) , Rock (Roblox Super Power Training Simulator Wiki, authors ) , Crystal (Roblox Super Power Training Simulator Wiki, authors ) , Blue God Star (Roblox Super Power Training Simulator Wiki, authors ) , Green God Star (Roblox Super Power Training Simulator Wiki, authors ) , Red God Star (Roblox Super Power Training Simulator Wiki, authors ) on Fandom, licensed CC BY-SA 3.0 . We rewrote and updated it for the new SPTS (numbers checked in game where marked) and share it under CC BY-SA 4.0 .
+ More in Training Areas
+ Training Areas 
+ Overview of every place that multiplies your training, per stat. 
+ Body Toughness Areas 
+ Every Body Toughness area, from the Ice Bath to the Red Acid Pool: requirement, multiplie… 
+ Movement Speed Areas 
+ Movement Speed has no multiplier areas: train it with weights, AFK in the Gym if you like. 
+ Jump Force Areas 
+ Jump Force has no multiplier areas: train it with weights, AFK in the Gym if you like. 
+ Psychic Power Areas 
+ All 10 Psychic Power areas on the Floating Zen Temple, from the First Lawn to the Crescen… 
+ Weights 
+ Weights multiply Movement Speed and Jump Force training. 
+ Dumbbells and Chains 
+ Endgame training: Dumbbells (Weight I–VII) for Fist Strength and Chains for Body Toughnes…

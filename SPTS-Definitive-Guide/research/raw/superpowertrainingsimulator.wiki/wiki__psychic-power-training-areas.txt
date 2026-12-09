@@ -1,0 +1,92 @@
+Home 
+ › Training Areas 
+ Psychic Power Areas
+ All 10 Psychic Power areas on the Floating Zen Temple, from the First Lawn to the Crescent Moon.
+ Contents
+ Floating Zen Temple 
+ The areas 
+ First Lawn 
+ Second Lawn 
+ Bridge 
+ Waterfall 
+ Spirit Lantern 
+ Yin Yang Lawn 
+ Life Tree 
+ Mind Moai 
+ Spirit Gate 
+ Crescent Moon 
+ All Psychic Power areas are on the Floating Zen Temple , a floating island high in the sky. You need Fly to reach it. There are 10 areas : the higher you go on the temple, the stronger they get.
+ | | Area | Where on the temple | Requirement | Multiplier | Status 
+ | First Lawn | Right of the waterfall | 1M PP | x100 | Confirmed 
+ | Second Lawn | Left of the waterfall | 1B PP | x10,000 | Confirmed 
+ | Bridge | Above the waterfall | 1T PP | x1,000,000 | Confirmed 
+ | Waterfall | Middle of the temple | 1Qa PP | x100,000,000 | Confirmed 
+ | Spirit Lantern | Right of the bridge | 100Qa PP | x2,000,000,000 | Confirmed 
+ | Yin Yang Lawn | Left of the bridge | 10Qi PP | x40,000,000,000 | Confirmed 
+ | Life Tree | Above the Spirit Lantern | 1Sx PP | x800,000,000,000 | Confirmed 
+ | Mind Moai | Above the Yin Yang Lawn | 250Sx PP | x60,000,000,000,000 | Confirmed 
+ | Spirit Gate | Above the bridge | 60Sp PP | x5,000,000,000,000,000 (5Qa) | Community info 
+ | Crescent Moon | Behind and above the Spirit Gate | 15Oc PP | x400,000,000,000,000,000 (400Qa) | Stage 1 · Wiki Tester 
+ Before you have 1M PP, meditate while flying for x10.
+ Tested in game
+ What you gain if meditating without an area gives 1 :
+ | | Where | You gain | Status 
+ | Default | 1 | Confirmed 
+ | Meditating while flying | 10 | Confirmed 
+ | First Lawn | 100 | Confirmed 
+ | Second Lawn | 10,000 | Confirmed 
+ | Bridge | 1,000,000 | Confirmed 
+ | Waterfall | 100,000,000 | Confirmed 
+ | Spirit Lantern | 2,000,000,000 | Confirmed 
+ | Yin Yang Lawn | 40,000,000,000 | Confirmed 
+ | Life Tree | 800,000,000,000 | Confirmed 
+ | Mind Moai | 60,000,000,000,000 | Confirmed 
+ | Spirit Gate | 5,000,000,000,000,000 | Community info 
+ All match the multipliers above. The Life Tree was tested by a player: 209.7Qa per gain (before Presence) with a x262,144 multiplier, so the Life Tree is x800B (20× the Yin Yang Lawn). A player also confirmed the Waterfall at x100M . Omnimas tested every area up to the Spirit Gate with a x1,048,576 multiplier (gain before Presence) and all of them match, including the Mind Moai at x60T (a second player reported the same) and the Spirit Gate at x5Qa . The Crescent Moon is not tested yet.
+ You can't use a psychic area early: below the requirement you take damage instead of gaining PP. You also don't get the flying bonus on top of the temple multiplier.
+ Floating Zen Temple
+ A tall floating island in the sky with trees, a red gate at the top, a red bridge and a waterfall running down the middle. The Blue God Star floats at about the same height, in a corner of the map.
+ The areas
+ First Lawn
+ A small grass lawn with a tree, the first spot on the temple. Needs 1M+ PP .
+ Second Lawn
+ A grass lawn with a tree on the other side of the waterfall. Needs 1B+ PP .
+ Bridge
+ The red wooden bridge over the waterfall. Needs 1T+ PP .
+ Waterfall
+ Stand in the glowing waterfall itself. Needs 1Qa+ PP .
+ Spirit Lantern
+ A lawn under a tree with a small glowing lantern. Needs 100Qa+ PP .
+ Yin Yang Lawn
+ A lawn under a big tree with a yin-yang sign on the ground. Needs 10Qi+ PP .
+ Life Tree
+ A tree with glowing golden leaves. Needs 1Sx+ PP .
+ Mind Moai
+ A lawn under a tree with a small stone head that glows purple. Needs 250Sx+ PP .
+ Spirit Gate
+ The red gate at the top of the temple, with a glowing circle in the middle. Needs 60Sp+ PP .
+ Crescent Moon
+ A big crescent moon with glowing rings, floating behind and above the temple. The strongest Psychic Power spot. Needs 15Oc+ PP .
+ Crescent Moon
+ 1 / 2 Crescent Moon 
+ 2 / 2 Crescent Moon requirement 
+ ‹ › 
+ Coming soon
+ The Mind Moai is x60T (60,000,000,000,000), reported by a player but not confirmed yet (no screenshot of a gain there). A player reported the Spirit Gate at x5Qa and the Crescent Moon at x400Qa ; also not confirmed yet. They fit the pattern: every area from the Life Tree on is about 75 to 83× the one before (x800B → x60T → x5Qa → x400Qa), while the requirement goes up about 250× each time. Tested one? Send in a screenshot of your gain .
+ Last updated 7 Dec 2026, 19:07 by DeGamingLionNL.
+ Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
+ More in Training Areas
+ Training Areas 
+ Overview of every place that multiplies your training, per stat. 
+ Fist Strength Areas 
+ Every Fist Strength area, from the Rock to the Red God Star: requirement, multiplier and … 
+ Body Toughness Areas 
+ Every Body Toughness area, from the Ice Bath to the Red Acid Pool: requirement, multiplie… 
+ Movement Speed Areas 
+ Movement Speed has no multiplier areas: train it with weights, AFK in the Gym if you like. 
+ Jump Force Areas 
+ Jump Force has no multiplier areas: train it with weights, AFK in the Gym if you like. 
+ Weights 
+ Weights multiply Movement Speed and Jump Force training. 
+ Dumbbells and Chains 
+ Endgame training: Dumbbells (Weight I–VII) for Fist Strength and Chains for Body Toughnes…

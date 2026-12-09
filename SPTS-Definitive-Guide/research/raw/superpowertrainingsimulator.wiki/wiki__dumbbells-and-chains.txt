@@ -1,0 +1,94 @@
+Home 
+ › Training Areas 
+ Dumbbells and Chains
+ Endgame training: Dumbbells (Weight I–VII) for Fist Strength and Chains for Body Toughness, after the last training areas.
+ Once you have trained as far as the normal training areas go, the game gives you a new way to keep growing: Dumbbells for Fist Strength and Chains for Body Toughness. Both come from the Main Quests .
+ Still being filled in
+ The game recently changed some of these numbers, so they may still move. Not everything is known yet. Know one that's missing? Send it in with a screenshot.
+ Training both at once
+ Since update 1.21 , swapping a chain and a dumbbell back and forth no longer trains both : after training with a chain, wait 2 seconds before you lift, and the other way round. Lifting a dumbbell while you stand in a Body Toughness pool still trains both .
+ Too heavy
+ Since update 1.22 the game warns you when your chain is too heavy for the area you stand in (you gain nothing there). Since update 1.19 a dumbbell or chain that is too heavy for you no longer kills you instantly . You can still put it on, but it hurts you every second until you take it off or switch to one you are strong enough for.
+ Dumbbells
+ For Fist Strength . You get them from a main quest after you reach the last Fist Strength area, the Red God Star . There are 7 dumbbells, from Weight I to Weight VII.
+ | | Dumbbell | FS needed | Multiplier | Status 
+ | Weight I | 250T | x35M | Confirmed 
+ | Weight II | 30Qa | x700M | Confirmed 
+ | Weight III | 3Qi | x13B | Confirmed 
+ | Weight IV | 300Qi | x250B | Confirmed 
+ | Weight V | 35Sx | x5T Community info | Confirmed 
+ | Weight VI | 3.5Sp | x100T Community info | Confirmed 
+ | Weight VII | 400Sp | x1.8Qa Community info | Confirmed 
+ Each dumbbell is roughly 20× the one before it. The multipliers of Weight V and VI were sent in by a player; Weight IV is tested. Weight VII needs 400Sp FS and is x1.8Qa : a player went from 1.192Sx to 21.46Sx per gain when switching from Weight VI to Weight VII, so it is 18× Weight VI instead of the usual 20×.
+ Dumbbells
+ 1 / 7 Weight I 
+ 2 / 7 Weight II 
+ 3 / 7 Weight III 
+ 4 / 7 Weight IV 
+ 5 / 7 Weight V 
+ 6 / 7 Weight VI 
+ 7 / 7 Weight VII 
+ ‹ › 
+ The dumbbells are the reward of main quest Tier 23 : Train 250T FS, 200T BT and 50T PP . It comes right after the chains quest (Tier 22).
+ Tested in game
+ If you gain 1 with a plain punch (no area), you gain 35,000,000 with Weight I: x35,000,000 . With Weight II you gain 700,000,000 : x700,000,000 , 20× Weight I.
+ With Weight III and a x16,384 multiplier you gain 212.9T per punch (tested in game, before bonuses), so Weight III is x13,000,000,000 (x13B), a bit less than 20× Weight II.
+ Switching from Weight III to Weight IV (same multiplier, same Presence) made every punch 19.22× stronger (7.548Qa → 145.1Qa), so Weight IV is x250B , just as listed (tested in game).
+ All FS requirements (Weight I to VII) are confirmed by the wiki team. The multipliers of Weight I to IV are tested in game; Weight V to VII still come from the community. A tester checked Weight I to III the same way on video: no weight 369.6K per punch, Weight I 12.93T (×35M), Weight II 258.7T (×700M), Weight III 4.805Qa (×13B).
+ Chains
+ For Body Toughness . The requirements below were checked in game on video for all four chains. Unlike dumbbells, the Body Toughness you need for a chain depends on the area you train in : the stronger the area, the more BT you need (about 2.65× more for every next area).
+ How chains work
+ When you equip a chain you start over at the first area : you go through all the Body Toughness areas again, from the Ice Bath up to the Red Acid Pool. With a chain on, even the Ice Bath gives you more than the Red Acid Pool did without one. Each next chain makes every area stronger again.
+ | | Chain | Image 
+ | Chain I | 
+ | Chain II | 
+ | Chain III | 
+ | Chain IV | 
+ | | Area | Chain I | Chain II | Chain III | Chain IV | Status 
+ | Can equip at | 25T ( main quest Tier 22 ) | 30Qa | 75Qi | 200Sx | Confirmed 
+ | Ice Bath | 25T | 60Qa | 150Qi | 399.9Sx | Confirmed 
+ | Fire Bath | 66.25T | 159Qa | 397.5Qi | 1.059Sp | Confirmed 
+ | Iceberg | 175.5T | 421.3Qa | 1.053Sx | 2.808Sp | Confirmed 
+ | Tornado | 465.2T | 1.116Qi | 2.791Sx | 7.443Sp | Confirmed 
+ | Volcano | 1.232Qa | 2.958Qi | 7.397Sx | 19.72Sp | Confirmed 
+ | Hell Fire Pit | 3.267Qa | 7.841Qi | 19.60Sx | 52.27Sp | Confirmed 
+ | Green Acid Pool | 8.657Qa | 20.77Qi | 51.94Sx | 138.5Sp | Confirmed 
+ | Red Acid Pool | 22.94Qa | 55.06Qi | 137.6Sx | 367.0Sp | Confirmed 
+ Equip vs train
+ You can put a chain on before you can train with it: Chain IV can be equipped from 200Sx BT, but even the Ice Bath with Chain IV needs 399.9Sx . The "Can equip at" row is the first number, the area rows are what you need to train there. Chain II to IV can be put on at half of their Ice Bath requirement (30Qa, 75Qi, 200Sx). Chain I is unlocked by main quest Tier 22 from Sath (Train 25T BT), so you can wear it from 25T.
+ Tested in game
+ If you gain 1 doing push-ups (no area, no chain), you gain 1,500,000 in the Ice Bath with Chain I. The Ice Bath alone is x5, so Chain I is about x300,000 on top of the area.
+ Every next area is 2× with a chain (tested in game)
+ With a chain on, every next area gives 2× the gain of the area before it. Without a chain the step between areas is much bigger (up to 20×). Chain I: 4.132T in the Green Acid Pool and 8.265T in the Red Acid Pool. Chain III: 2.346Qi in the Hell Fire Pit and 4.693Qi in the Green Acid Pool. Confirmed 
+ AFK with a chain (tested in game)
+ With 340Qa BT you can stand AFK in the Fire Bath with Chain II (159Qa) without dying: that is about 2.1× the number in the table. That tester had max armor . Without good armor you can need more than the usual ~4× from the Body Toughness Training Areas page.
+ Not the same everywhere
+ How much Body Toughness you need to AFK differs per area. Players found anywhere from about 2× to 4× the requirement, both with and without a chain. With max armor one tester got as low as 2.1× , but never a flat 2.0×. For example: AFK in the Ice Bath with Chain I needed about 90–100T (3.7–4× its 25T), but the Red Acid Pool without a chain was already safe at 20T (2× its 10T). A player with little armor still kept dying in the Ice Bath with Chain I at 104.8T (4.2×). We are going to test this again for every area. If you still take damage, train a bit more before going AFK. One tester expects about 3.8× without a chain, and thinks the different results come from armour : the extra HP from Armor lets you AFK with less BT. The 2.1× with max armor fits that. A player tested every chain without any armor : then you need about 7.87× the requirement Community info .
+ No death training with chains
+ Without a chain you can death train : stand in the next area before you have its requirement, gain Body Toughness until you die, come back and repeat. This only works up to a point: you need at least about 1/20 of the requirement . If you are too far below it, you die almost instantly and gain nothing.
+ With a chain this doesn't work. Below the area's requirement for your chain you only take damage until you die, and you gain nothing . So with a chain you need the requirement in the table before you can train in an area.
+ Chain multipliers: 
+ | | Chain | Multiplier | Status 
+ | Chain I | about x300K | Confirmed 
+ | Chain II | x80M | Stage 1 · Wiki Tester 
+ | Chain III | x20B | Confirmed 
+ | Chain IV | x5T | Stage 1 · Wiki Tester 
+ Chain III was checked with a real gain: a x65,536 multiplier in the Iceberg (x20) with Chain III and +1019% bonus gave exactly +293.3Qa per gain (65,536 × 20 × 20B = 26.2Qa, × 11.19). Chain II's x80M comes from the SPTS Calculator and is not tested yet. With these numbers a higher chain always beats a lower chain in a higher area: Chain III in the Ice Bath (x5) already gives more than Chain II in the Red Acid Pool (x640). The chains are the reward of main quest Tier 22 : Train 1T FS, 25T BT and 5T PP . Tier 21 (100B FS, 6T BT, 500B PP) comes right before it. Know them? Send it in .
+ Don't mix these up with the Weights for Movement Speed and Jump Force (100 LB up to 10M TON).
+ Last updated 7 Dec 2026, 19:07 by DeGamingLionNL.
+ Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
+ More in Training Areas
+ Training Areas 
+ Overview of every place that multiplies your training, per stat. 
+ Fist Strength Areas 
+ Every Fist Strength area, from the Rock to the Red God Star: requirement, multiplier and … 
+ Body Toughness Areas 
+ Every Body Toughness area, from the Ice Bath to the Red Acid Pool: requirement, multiplie… 
+ Movement Speed Areas 
+ Movement Speed has no multiplier areas: train it with weights, AFK in the Gym if you like. 
+ Jump Force Areas 
+ Jump Force has no multiplier areas: train it with weights, AFK in the Gym if you like. 
+ Psychic Power Areas 
+ All 10 Psychic Power areas on the Floating Zen Temple, from the First Lawn to the Crescen… 
+ Weights 
+ Weights multiply Movement Speed and Jump Force training.

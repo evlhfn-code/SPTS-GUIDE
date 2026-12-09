@@ -1,0 +1,72 @@
+Home 
+ › NPCs 
+ Gangs
+ Enemy gangs from Tier 1 (Bully) to Tier 10 (Overlord): difficulty, recommended Total Power, Soul Attack PP and drop rates.
+ Contents
+ Difficulty 
+ Overview 
+ Where to find them 
+ Drop rates 
+ The gangs 
+ Around the map you can fight groups of enemy NPCs (gangs). Each gang has a tier and a recommended Total Power (TP) , and the sign shows a difficulty that depends on your own stats. Beating them gives a chance at drops: Shards and Armor .
+ Stand near a gang to see its info board with the tier, difficulty, recommended TP and drop rates.
+ Difficulty
+ Since update 1.15 the difficulty on the sign is about you : it tells you if you can actually hurt the gang. It is not fixed : as your stats go up, a gang goes from Impossible to Extreme, Hard and in the end Easy.
+ | | Difficulty | What it means 
+ | Easy | Your punches do full damage (your Fist Strength is above the enemy's Body Toughness), or your Soul Attack works (your Psychic Power is at least 10× the enemy's). 
+ | Hard | 10% to 100% of each punch lands. 
+ | Extreme | 1% to 10% of each punch lands. 
+ | Impossible | You do no damage at all. 
+ Because the difficulty changes with your stats, we don't list one per gang. Look at the sign next to the gang to see your own.
+ Overview
+ | | Tier | Gang | Recommended TP | Soul Attack PP | Shards per drop | Dismantled Shard | Enemies | Status 
+ | 1 | Bully | 65M | 50M | 3 | 6 | 10 | Community info 
+ | 2 | Gangster | 12B | 40B | 8 | 16 | 8 | Community info 
+ | 3 | Crusher | 1.03T | 300B | 15 | 30 | 6 | Community info 
+ | 4 | Scarface | 7.8T | 8T | 40 | 80 | 5 | Community info 
+ | 5 | The Bolt | 420T | 500T | 125 | 250 | 5 | Community info 
+ | 6 | Primal | 41.5Qa | 15Qa | 350 | 700 | 5 | Community info 
+ | 7 | Rogue | 21.5Qi | 100Qi | 1,000 | 2,000 | 4 | Confirmed 
+ | 8 | Slayer | 490Qi | 1.7Sx | 2,500 | 5,000 | 3 | Confirmed 
+ | 9 | Champion | 60Sx | 30Sx | 7,500 | 15,000 | 2 | Confirmed 
+ | 10 | Overlord | 204Sp | 700Sx | 50,000 | 100,000 | 2 | Community info 
+ Soul Attack PP = the Psychic Power you need for Soul Attack to work on that gang, as the sign shows it since update 1.21 (checked with screenshots of all 10 signs). It is 10× the enemies' own Psychic Power.
+ Enemies = how many spawn in one group (tested in game for tiers 7 to 10; tiers 1 to 6 counted or sent in by players).
+ Where to find them
+ | | Tier | Gang | Where | Status 
+ | 1 | Bully | On the big city island where you spawn, at Diamond Motor . | Confirmed 
+ | 2 | Gangster | At the far end of the city island, at Construction Site . | Confirmed 
+ | 3 | Crusher | Small island just past the city, at Campfire . | Confirmed 
+ | 4 | Scarface | Small island near the tornado: Storm Island . | Confirmed 
+ | 5 | The Bolt | Island past the tornado, at Old Runic . | Confirmed 
+ | 6 | Primal | On a cloud high in the sky: the Sky Hideout . | Confirmed 
+ | 7 and 8 | Rogue , Slayer | Fire and Ice : a camp at the edge of the sandbank, with a fire side and an ice side. | Confirmed 
+ | 9 and 10 | Champion , Overlord | At the volcano. | Confirmed 
+ Drop rates
+ All gangs have the same drop rates:
+ | | Drop | Chance | Status 
+ | Shard (spend them at the Shard Collector ; how many depends on the tier, see the table above; the numbers are without the 2× Shards gamepass) | 90% (80% with the X2 Armor Drop Chance gamepass) | Confirmed 
+ | Armor | 10% (20% with the X2 Armor Drop Chance gamepass) | Confirmed 
+ The gangs
+ The sign above every gang, from Tier 1 to Tier 10. Use the arrows to go through them; all numbers are also in the Overview table above.
+ Gang signs
+ 1 / 10 Tier 1: Bully · 65M TP · Soul Attack 50M PP 
+ 2 / 10 Tier 2: Gangster · 12B TP · Soul Attack 40B PP 
+ 3 / 10 Tier 3: Crusher · 1.03T TP · Soul Attack 300B PP 
+ 4 / 10 Tier 4: Scarface · 7.8T TP · Soul Attack 8T PP 
+ 5 / 10 Tier 5: The Bolt · 420T TP · Soul Attack 500T PP 
+ 6 / 10 Tier 6: Primal · 41.5Qa TP · Soul Attack 15Qa PP 
+ 7 / 10 Tier 7: Rogue · 21.5Qi TP · Soul Attack 100Qi PP 
+ 8 / 10 Tier 8: Slayer · 490Qi TP · Soul Attack 1.7Sx PP 
+ 9 / 10 Tier 9: Champion · 60Sx TP · Soul Attack 30Sx PP 
+ 10 / 10 Tier 10: Overlord · 204Sp TP · Soul Attack 700Sx PP 
+ ‹ › 
+ Last updated 7 Dec 2026, 17:34 by DeGamingLionNL.
+ Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
+ More in NPCs
+ Sath 
+ The quest giver near spawn who hands out all main quests. 
+ Shard Collector 
+ The NPC who sells Mystery Merchant packs for Shards: roll for Wings and Presence auras. 
+ Shop Keeper 
+ The NPC behind the counter of the Exclusive Shop: buy Armor, Presence auras and Wings.

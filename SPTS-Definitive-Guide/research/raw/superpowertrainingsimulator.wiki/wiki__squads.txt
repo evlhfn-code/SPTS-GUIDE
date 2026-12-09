@@ -1,0 +1,77 @@
+Home 
+ › Progression 
+ Squads
+ Squads: up to 100 members, and what each squad rank can do.
+ Contents
+ Squad ranks 
+ How it works 
+ Top Squads 
+ Squad Points 
+ When the Leader leaves 
+ A squad is a group of players. Your squad's name shows on a line above your name tag (centred since update 1.21 ).
+ | | | Needed | Status 
+ | Join a squad | 1T Total Power | Confirmed 
+ | Create a squad | 1Qa Total Power | Confirmed 
+ | Squad size | Up to 100 members | Confirmed 
+ Squad ranks
+ | | Rank | Above your head | How many | Invite | Kick | Promote / demote | Icon and announcements | Status 
+ | Leader | | 1 | ✓ | ✓ everyone below | ✓ everyone below | ✓ | Community info 
+ | Vice | | 2 | ✓ | ✓ Officers, Recruiters, Members | ✓ Officers, Recruiters, Members | ✓ | Confirmed 
+ | Officer | | 3 | ✓ | ✓ Recruiters, Members | ✓ Recruiters, Members | – | Confirmed 
+ | Recruiter | | 4 | ✓ | – | – | – | Confirmed 
+ | Member | | no limit | – | – | – | – | Confirmed 
+ Leader: owns the squad and can do everything.
+ Vice: can do everything an Officer can, also to Officers, and changes the squad icon and writes announcements .
+ Officer: can invite, and kick, promote and demote Recruiters and Members.
+ Recruiter: can only invite players. Recruiters can't kick.
+ Member: can't do anything in the squad menu, but can leave the squad at any time.
+ Since update 1.23 your rank shows as a small coloured word in front of your squad's name above your head: LEADER , VICE , OFFICER , RECRUITER or MEMBER .
+ How it works
+ Inviting: the player you invite must be in the same server as you.
+ Kicking, promoting and demoting work from any server : the other player doesn't have to be in your server.
+ Squad activity log: changes can take up to 10 minutes to show (usually about 1 minute).
+ Friendly fire: turn it off with Prevent Damage to Squad Members in the Settings menu (called that since update 1.22).
+ Top Squads
+ Menu > Squad > Top Squads has two boards (the second one came in update 1.23 ):
+ | | Board | What counts | Place worn | Status 
+ | Most Active | Squad Points of the week (see below) | Right side of the squad line, the week after the Saturday reset | Confirmed 
+ | Strongest | The strength of the squad's 10 strongest members only | Left side of the squad line, after 48 hours in your squad | Confirmed 
+ The top 100 squads of each board wear their place on the squad line above their heads. #1 to #3 shine , #4 to #10 are in colour, #11 to #100 show a plain number.
+ The Strongest board fills up as squads play after update 1.23. Permanently banned players don't count for their squad.
+ Don't want to show it? Settings > Hide My Most Active Squad Rank and Hide My Strongest Squad Rank take your squad's place off your own squad line, for everybody.
+ Squad Points
+ The Most Active board is a weekly squad leaderboard that counts Squad Points (since update 1.22 ).
+ | | How you earn points | Points 
+ | Every minute alive outside the Safe Zone | 1 (max 240 a day) 
+ | Every daily quest | 15 
+ | Every weekly quest | 60 
+ | Most you can earn per member | 400 a day 
+ Reset: every Saturday at 11:00 UTC .
+ Reward: the next week the top 100 squads wear their Most Active place on their squad line (see above). To get it you need 300+ points of your own and must have joined the squad 48+ hours before the reset. The first top 100 places are worn after the reset of Saturday 12 December 2026 . Before update 1.23 only the top 3 got a reward (a gold, silver or bronze squad line).
+ When the Leader leaves
+ If the Leader is the only member , the squad is deleted .
+ If there are still members, the highest-ranked member becomes the new Leader.
+ With two Vices , one of them is picked at random . Want a certain Vice to take over? Make sure only that Vice is left before the Leader leaves.
+ Where this comes from
+ Join and create requirements, squad size and what each rank can do were checked in game. The rank limits, the Leader rules and the other details come from the squad update log of SPTS Classic (V1.80) , which uses the same squad system. That log also says bigger features (squad upgrades, owning a server, squad raids) are planned for later, and that a "Total Squad Power" feature was left out. Something different in the new game? Send it in .
+ Last updated 8 Dec 2026, 19:33 by DeGamingLionNL.
+ Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
+ More in Progression
+ Tokens 
+ Tokens are the game's currency, used to buy multipliers. 
+ Multipliers 
+ Token multipliers for each stat: costs from x2 to x131,072. 
+ Ranks 
+ Ranks F to XX: what you need for each one. 
+ Auras 
+ Auras for every stat (Fist Strength, Body Toughness, Movement Speed, Jump Force, Psychic … 
+ Presence Auras 
+ Auras for your Presence slot that make you train faster, and where to get them. 
+ Reputation 
+ How killing players makes you a hero or a villain, and all 44 reputation titles from Prot… 
+ Armor 
+ Armor sets from gangs: five pieces per tier that give you extra health. 
+ Wings 
+ All wings from the Shard Collector packs, with their chance and price. 
+ Bloxy Trophy 
+ The trophy SPTS Classic players get in the new SPTS: ranks, OG status and what it does.

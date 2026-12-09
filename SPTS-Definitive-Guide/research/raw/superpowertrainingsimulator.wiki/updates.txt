@@ -1,0 +1,387 @@
+Home 
+ Game Updates
+ Every Super Power Training Simulator update we know about, newest first: what was added, changed and fixed.
+ 1.23 Dec 2026 
+ 1.22 Dec 2026 
+ 1.21 Dec 2026 
+ 1.20 Dec 2026 
+ 1.19 Dec 2026 
+ 1.18 Dec 2026 
+ 1.17 Nov 2026 
+ 1.16 Nov 2026 
+ 1.15 Nov 2026 
+ 1.14 Nov 2026 
+ 1.13 Nov 2026 
+ 1.12 Nov 2026 
+ 1.11 Nov 2026 
+ 1.10 Nov 2026 
+ 1.09 Nov 2026 
+ 1.08 Nov 2026 
+ 1.07 Nov 2026 
+ 1.06 Nov 2026 
+ 1.05 Nov 2026 
+ 1.04 Nov 2026 
+ 1.03 Nov 2026 
+ 1.02 Nov 2026 
+ 1.01 Nov 2026 
+ Launch Nov 2026 
+ 1.23 Top Squads, hide other auras and fixes
+ Latest 8 December 2026 
+ Two squad boards with places for the top 100, a switch to hide other players' auras, and a batch of fixes.
+ Top Squads
+ Added: a second squad board, Strongest : Menu > Squad > Top Squads. A squad's strength counts only its 10 strongest members (see Top Squads ).
+ Added: the top 100 squads of each board wear their place on the squad line above their heads: Strongest on the left, Most Active on the right. #1 to #3 shine, #4 to #10 are in colour, #11 to #100 show a plain number.
+ Changed: the Most Active reward now reaches the top 100 squads , not only the top 3. The first places are worn after the reset of Saturday 12 December (11:00 UTC). You need 300+ points of your own and must have joined your squad 48+ hours before the reset.
+ Changed: your squad rank is now a small coloured word in front of your squad's name: LEADER, VICE, OFFICER, RECRUITER, MEMBER.
+ Added: Settings: Hide My Most Active Squad Rank and Hide My Strongest Squad Rank . They take your squad's place off your own squad line, for everybody.
+ A Strongest place is worn after 48 hours in your squad. The Strongest board fills up as squads play after the update. Permanently banned players do not count for their squad.
+ Auras
+ Added: Settings: Hide Other Players' Auras . It hides other players' auras on your own screen only: your own aura stays and everybody else still sees theirs. Worth a try if big auras slow your device down (see Auras ).
+ Energy Sphere
+ Fixed: an Energy Sphere exploit.
+ Respawn
+ Changed: right after you respawn, walk first before you attack other players. Monsters are not affected.
+ AFK
+ Fixed: other players can no longer move you off your training spot while you are away. If something nudges you while you are AFK, you are put back on your spot.
+ Flight
+ Fixed: after rejoining while flying you can start flying again in the air. Before, you had to land first.
+ Leg weights
+ Fixed: the "too heavy" warning keeps showing how much Jump Force and Movement Speed the weight needs.
+ Bloxy Trophy
+ Changed: the two highest Classic trophies are now within reach: Apex at 5,000,000 and Strongest at 10,000,000 Tokens spent on Classic multipliers (they were 20,000,000 and 200,000,000). Your trophy updates the next time you join (see Bloxy Trophy ).
+ Fixed: the "trophy is in your backpack" hint no longer shows on emulators.
+ Rank emblem shine
+ Changed: the shine on Y - Class and higher emblems is now always shown. The Hide Rank Effects switch is gone for now (see Ranks ).
+ Send Gifts
+ Fixed: the player list now follows players who join or leave while the window is open.
+ Settings
+ Fixed: "Prevent Damage to Gang Members" now reads "Prevent Damage to Squad Members".
+ 1.22 Squad Points
+ 7 December 2026 
+ Squad Points (new)
+ Added: a weekly squad leaderboard: Menu > Squad > Top Squads (see Squad Points ).
+ How to earn: 1 point per minute alive outside the Safe Zone (max 240 a day), 15 per daily quest, 60 per weekly quest. Max 400 points a day per member.
+ Reset: every Saturday at 11:00 UTC.
+ Reward: the next week the top 3 squads wear a gold, silver or bronze squad line with #1 / #2 / #3. You need 300+ points of your own and must have joined your squad 48+ hours before the reset.
+ Training
+ Fixed: leaving the game right after you are defeated no longer brings you back to your training spot. If you leave while alive and training, you still return there (within 5 minutes).
+ Fixed: leaving and rejoining while training no longer refills your HP: you come back with the HP you left with.
+ Added: a warning when your body chain is too heavy for the area you are in (no gain there; see Dumbbells and Chains ).
+ AFK
+ Changed: the idle auto-rejoin now happens after 15 minutes without input (it was 10).
+ Fixed: an auto-rejoin right after you are defeated no longer brings you back to your training spot.
+ Controller
+ Added: controllers work on touch devices (handheld PCs, phones and tablets): fly, punch, dash, teleport and skills. Touch the screen to go back to the touch buttons.
+ Fixed: the button hints use your controller's own names (PlayStation: L2, Square, Circle, Triangle, Cross).
+ Fixed: skills, punch and teleport work while the menu cursor is on.
+ Monsters
+ Added: "Too weak!" appears when your hit does less than 1% of a monster's HP, so you know the hit landed.
+ Shop
+ Fixed: Menu > Special: the Token / VIP / Game Passes buttons no longer disappear when you click Special again.
+ Squads
+ Fixed: squads without an icon: the squad line sits centred above your name.
+ Changed: the Settings row is now called "Prevent Damage to Squad Members".
+ Rank emblem shine (new)
+ Added: from Y - Class up, a shine runs over your rank emblem every few seconds. It follows the emblem you choose to show; Settings > "Hide Rank Effects" turns it off on your screen.
+ 1.21 Game Pass shop, Psychic balance and new rank rules
+ 6 December 2026 
+ The biggest update since launch, on top of update 1.20 .
+ Shop and gifts
+ Added: buy Game Passes inside the game: Menu > Special > Game Passes (see Gamepasses ).
+ Added: gift a Game Pass to a player in your server from the Send Gifts window. If they leave before the payment is done, the gift waits for them.
+ Added: three buttons at the top of the Special page jump to Token, VIP and Game Passes.
+ Changed: the Send Gifts window has a new look, with a clear "Send to" line and a compact player list.
+ Psychic Power
+ Added: your Wings DMG bonus now multiplies Soul Attack damage, against players and monsters.
+ Added: Armor now protects you from Soul Attack: your Max HP bonus lowers the damage you take.
+ Fixed: Soul Attack no longer stops just before the kill when you are barely strong enough. One cast now runs up to 12 seconds instead of 10.
+ Added: monster zone signs show how much Psychic Power you need for Soul Attack there.
+ Unchanged: you still need 10× your target's Psychic Power.
+ Ranks and alive time
+ Changed: every rank-up needs alive time. From X on, each rank asks 6 hours more than the one before: 2 days 6 hours for the rank after X (X+; the patch notes say X), up to 5 days for the last rank (see Ranks ).
+ Changed: alive time no longer counts in the Safe Zone (tokens already did not). The game tells you when they are paused.
+ Changed: ranks above X were reset to X. Your power is untouched.
+ Training
+ Fixed: swapping a body chain and a dumbbell back and forth no longer trains both. Wait 2 seconds between them (see Dumbbells and Chains ).
+ Unchanged: lifting a dumbbell in a Body Toughness pool still trains both, and punching the air still works everywhere.
+ Fixed: the "leg weight is too heavy" message no longer shows when you wear no leg weight.
+ Skills and combat
+ Fixed: Sphere Punch leaves your hand at once.
+ Fixed: when two players defeat each other with the same hit, the one already down gets no Reputation from it.
+ Fixed: wings, armor and hair of an invisible player are fully hidden from players with less Psychic Power.
+ Quests
+ Changed: the three small weekly quests (2.5K) are gone; Weekly Quests now start at 25K.
+ Name tags
+ Fixed: the squad line sits centred above your name, the VIP crown keeps its colours, and names keep the right colours when your reputation changes (Innocent names are no longer see-through).
+ Settings and controls
+ Added: "Hide Touch Buttons" for touch-screen PCs, to hide the skill buttons when you play with a keyboard.
+ Fixed: the three training guide buttons work with a controller.
+ Legacy Trophy
+ Added: hover over your trophy, or hold it, to see how many Tokens you spent on Classic multipliers and where the next tier starts.
+ Art and world
+ Fixed: the Thunder God aura's lightning comes from under the clouds; the Undead Pauldrons look like shoulder armor; a Tier 6 monster no longer falls off its island; two trees and a streetlight in town; the Sword Array swords no longer play their sound all at once at full volume.
+ Fair play
+ Changed: a ban message now says why and where to appeal. The chat no longer names banned players; once an hour it shows how many were banned.
+ Improved: new moderator tools and more protection against cheating.
+ 1.20 Invisible chains and smoother spawning
+ 6 December 2026 
+ A small bug fix and stability update on top of update 1.19 . The developers say bigger updates with new content are on the way.
+ Invisibility
+ Fixed: body chains you put on while invisible now turn invisible too (see Invisibility ).
+ Spawning
+ Improved: your character no longer waits for a background check before it appears, so joining and respawning should be smoother.
+ Added: if your character still takes long to appear, the game now tells you it is loading instead of leaving you on an empty screen.
+ Behind the scenes
+ Added: new server-side tracking.
+ 1.19 Controllers, mobile skills and save fixes
+ 3 December 2026 
+ Controllers
+ Added: controller support for Xbox, PlayStation and controllers on PC. The buttons are on the Skills page. This is the first version: console players, tell the developers in bug-reports what works and what doesn't.
+ Skills
+ Fixed: Hammer Strike and Sword Array now work on phones and tablets.
+ Fixed: Soul Attack now works when you aim at a monster's armour, helmet or hair.
+ Fixed: Soul Attack's beams now show in first person.
+ Fixed: Walk/Run sometimes leaving you unable to move right after joining.
+ Fixed: flying slowly after rejoining a server.
+ Fixed: the Half Skill Cooldown pass from SPTS Classic now also works in the new game for players who bought it but removed it before the new version came out.
+ Bloxy Trophy
+ Added: on phones the tool bar only has room for 3 tools. If your Bloxy Trophy is not on it, the game now tells you it is in your backpack.
+ Map
+ Fixed: the "Require : 1Qa+ Psychic Power" sign is now centred on its waterfall.
+ Saves
+ Fixed: a rare case where progress or a purchase could be lost when you changed server very quickly. If your last server is still saving, you now see "LOADING YOUR SAVE" for a moment when you join.
+ Training gear
+ Changed: a body chain or dumbbell that is too heavy no longer kills you instantly. You can still put it on, but it hurts you every second until you take it off or switch to one you are strong enough for (see Dumbbells and Chains ).
+ Invisibility
+ Fixed: bodies staying see-through after turning visible again while the armour still showed.
+ Fixed: dumbbells, chains, leg weights, auras and armour looking different after invisibility ended, and a tool you put away while invisible staying faded.
+ Changed: other players can no longer hear an invisible player's footsteps (see Invisibility ).
+ Monsters
+ Changed: monsters now attack players flying just above their heads instead of running around underneath.
+ Changed: monsters no longer see invisible players who are much stronger in Psychic Power.
+ Sound
+ Changed: your own footsteps are quieter and less sped up, and silent while flying or in the air.
+ 1.18 Flying, training spot and Starter Packs
+ 1 December 2026 
+ Flying
+ Fixed: letting go of one fly key while you still hold the opposite key now flies you the way of the key you are holding (see Fly ).
+ NPC Island
+ Fixed: the island's ground was glaring bright ice. It is now a matte snow look that is easier on the eyes.
+ Training
+ Fixed: if you get pushed off your training spot while training, you are now put back on it.
+ Ranks
+ Fixed: new pictures for rank 17 and rank 22 (see Ranks ).
+ Starter Pack
+ Added: Starter Packs! Each pack can only be received once, so you never get the same pack twice.
+ Purchases
+ Added: your save is now written right after every purchase, instead of waiting for the next automatic save. This closes a rare case where Tokens bought just before switching servers were lost.
+ Behind the scenes
+ Added: a tool for the developers to send a message to a player in game and to give back Tokens when a purchase was not delivered. If a purchase ever goes missing, report it in the Discord with your username and the time of the purchase.
+ 1.17 Leg weight, invisibility and rank fixes
+ 29 November 2026 
+ Leg weights
+ Fixed: with a leg weight on, your walk and jump stayed stuck at the minimum no matter how much you trained.
+ Fixed: taking a leg weight off right after putting it on sometimes didn't work and left you stuck at the minimum speed.
+ Dumbbell and body chain
+ Fixed: the dumbbell and body chain no longer stay on you after you put the tool away.
+ Invisibility
+ Fixed: you stay invisible after an auto rejoin, and your accessories no longer show up while you are invisible.
+ Skill sounds
+ Fixed: Sword Array and Hammer Strike sounds are now only heard near the player who uses them.
+ Ranks
+ Fixed: from rank 12 up, the rank image on your character and in the menu now matches the one in the rank list .
+ 1.16 Death and training: a harder grind
+ 28 November 2026 
+ Death and training: a harder, more meaningful grind
+ Changed: get killed and you no longer go back to AFK training, and you are no longer sent back to your last training area. Now you walk back to your spot and earn it.
+ Early players, this one is for you! You jumped in early and grinded while training was easier, and you got a real head start from it. Everything you earned before this update is 100% yours to keep. 
+ From now on the grind hits harder, but every stat you earn is worth way more.
+ What this means
+ AFK training still works as long as nobody kills you. Once you die, you stop training until you walk back yourself. "Suicide farming" in Body Toughness areas is a lot slower now.
+ Shards
+ Added: a Shard amount now shows on screen every time you kill an NPC, so you can keep track of how many Shards you get from farming. This one came from player suggestions.
+ Leaderboards
+ Reworked: all five leaderboards got a complete makeover with a clean new design.
+ Gym
+ Reworked: the gym building got a complete makeover (see the Gym ).
+ Walk sound
+ Fixed: the walk sound now matches your walk speed.
+ Leg weights
+ Fixed: the warning you get when your leg weight is too heavy now shows short numbers, so you see 1M instead of 1000000.
+ Trees
+ Fixed: some trees on NPC Island were solid all over. Now only the trunk is solid, so you can fly straight through the leaves.
+ 1.15 Monster zone difficulty, skill levels and Exclusive Shop
+ 27 November 2026 
+ Monster zones: difficulty label
+ The "Difficulty" on each monster zone sign now tells you what you can really do there. It used to compare your total power with the monster's, so a player with high Body Toughness or Psychic Power but low Fist Strength saw "EASY" and still couldn't hurt the monster.
+ See Gangs for what each label means now. The monsters themselves are unchanged.
+ Settings
+ Fixed a rare case where the Settings list ended too early and its last options couldn't be reached until you rejoined.
+ Skill levels and auras
+ Fixed skills staying on an old level after you reached a new one (for example Energy Sphere Punch still blue at 1T Fist Strength). Skill levels and selected auras now follow your stats on every gain and every time you join.
+ A level or aura you lowered yourself in the menu stays where you put it. If you lowered one before this update, set it again once.
+ Exclusive Shop
+ Fixed the Shard counter in the Exclusive Shop not changing when you earned or spent Shards somewhere else.
+ 1.14 Aura Selector fixes
+ 26 November 2026 
+ Aura settings (Aura Selector pass)
+ Fixed: typing a number above your highest aura (for example 999) in the Movement Speed, Jump Force or Psychic Power box did nothing unless that stat was already above 1Qi. It now sets the box to your highest unlocked aura, like Fist Strength and Body Toughness always did.
+ New: an up arrow button next to each of the five aura boxes sets that aura to your highest unlocked one with one press.
+ 1.13 Idle kick safety net
+ 26 November 2026 
+ Auto rejoin
+ Added a second safety net against the "disconnected for being idle 20 minutes" kick (Error 278). The game now also follows Roblox's own idle clock when it decides to rejoin you, so being AFK should get you kicked less often.
+ 1.12 Energy Sphere Punch fix
+ 26 November 2026 
+ Energy Sphere Punch
+ Fixed: after using Energy Sphere many times in a row, a sphere only came out every second or third press. A sphere now comes out on every press.
+ 1.11 Helmets, trophy sound and Bonus Detail fix
+ 26 November 2026 
+ Helmets
+ A helmet now only hides your own hats. Your hair and face items stay visible. Body, shoulder and leg armor still only hide what you wear on that part of the body.
+ Bloxy Trophy
+ Raising your trophy has its own victory sound now, instead of the level-up sound.
+ Quest bars
+ Fixed: a completed quest bar showed a thin white edge at its right end.
+ All Bonus Stat
+ Fixed: after rejoining, the "Bonus Detail" window in your Inventory left out the bonuses from the Collection and the Hunt Index. They were always applied to your training, damage and health; only the window didn't show them.
+ 1.10 Auto rejoin, armor and invisibility fixes
+ 26 November 2026 
+ Auto rejoin / coming back to your training spot
+ Fixed: after an auto rejoin (or after being killed while training) you could come back with empty hands and your training tool still in the backpack, and every later rejoin stayed that way. The game now keeps trying until the tool is back in your hand.
+ If you are killed while training on a lagging server, you are now much less likely to be sent to the city instead of back to your spot.
+ Armor and your avatar
+ Fixed: putting on a helmet hid every accessory of your avatar ("armor removes body").
+ Each armor piece now only hides what you wear on that part of the body: helmet = hats and face items, body = jackets, shirts and back items, shoulders = shoulder items, legs = pants, shoes and waist items. Your hair stays. Everything comes back when you take the piece off.
+ Invisibility
+ Fixed: things you put on while invisible (leg weights, chains, dumbbells, armor, wings) showed up fully visible. They now fade with you.
+ Daily and weekly quest lists
+ Fixed: both lists could be scrolled far past the last quest into empty space.
+ Restart notice
+ Before a server restarts for an update, a window tells you so with a live countdown. It stays until you press "I understand", and reminders follow in chat. Your progress is saved automatically.
+ 1.09 Short +Xp text and Armor drop sign
+ 26 November 2026 
+ Settings: Short +Xp Text
+ New option Short +Xp Text (total only) at the top of Settings. Turn it on and the +Xp text only shows the amount you gained, for example "+103.4K Fist Strength" instead of "+103.4K (102.4K+1.024K) Fist Strength".
+ Off by default. It works for all five stats.
+ x2 Armor Drop Rate pass
+ Owners of the pass now see their real odds on the sign above each monster zone: "Armor: 20% (x2)" and "Shard: 80%".
+ The drops were always doubled for pass owners; only the sign was missing. The numbers in the Hunt Index stay the same for everyone: they are the base chances.
+ 1.08 Server Age, invisibility and Psychic Power zones
+ 26 November 2026 
+ Server Age
+ Server Age now shows units and seconds, for example "2h 10m 35s". The old days:hours:minutes text only moved once a minute and looked stuck.
+ Invisibility
+ The training location guide (and the quest and tutorial guide lines) no longer disappears for you while you are invisible. Other players still can't see them.
+ Daily and weekly quests
+ Fixed: pressing Claim on an unfinished quest could show "Done" with a sound without giving Tokens, then switch back to "Claim". Finished quests were always paid correctly.
+ Auras
+ An aura you unlock while your auras are concealed now stays hidden until you reveal them again.
+ Shards
+ Fixed: after spending exactly all of your Shards, the Shard count kept showing the old number until you got more.
+ Psychic Power training
+ The 100Qa, 10Qi, 1Sx and 250Sx Psychic Power zones now cover their whole grass platform. Before, standing near the edge only gave the basic gain.
+ 1.07 OG status: the real fix
+ 25 November 2026 
+ OG status
+ Since launch, nobody was shown as OG : every Classic player saw "Classic ..." instead of "OG ...". It was a bug in the part of the game that shows the rank; the fixes in 1.02 and 1.05 did not solve it.
+ Your OG status itself was never lost. It was saved correctly the whole time, it just wasn't displayed.
+ OG players now see "OG ..." under their name, their own name and "Since <year>" on the trophy plaque, and OG players with a low Classic rank now get their Bloxy Trophy too.
+ You only need to join a server running 1.07.
+ 1.06 Settings scroll, respawn and Hunt Index fixes
+ 25 November 2026 
+ Settings
+ Fixed: since 1.05 the Settings list couldn't be scrolled all the way down, so the last options (for example Hide Presence) were out of reach.
+ Respawn
+ Respawning after death is more reliable. If the first respawn request gets lost, the game now asks again every few seconds instead of leaving you dead.
+ Hunt Index
+ A set whose reward is already Activated now shows as complete (5/5) instead of (0/5).
+ Classic rank tag
+ Turning "Show Classic Rank Under Name" off and on while invisible no longer makes the tag visible to others.
+ Lighting
+ The glow of the lava, acid and green fire pools in town no longer shines through the walls at night.
+ 1.05 Number format choice, Hide Tutorial and aura/skill tier fix
+ 25 November 2026 
+ Number format: your choice
+ Numbers are back to the classic suffixes by default: Qa, Qi, Sx, Sp and so on (see Number Abbreviations ).
+ Prefer scientific notation (1.25e15, 4.8e21)? Turn on Scientific Numbers in Menu > Settings. It is saved with your data.
+ The switch also changes the signs in the world, for you only: the recommended power of each monster zone, the training zone requirements and the leaderboards.
+ After you flip it, a few texts change the next time they update (or when you rejoin).
+ Tutorial
+ New Hide Tutorial switch in Menu > Settings. It hides the tutorial tips and arrows.
+ The tip card also has a small Hide tips button.
+ Turn Hide Tutorial off again and the tips come back.
+ OG status
+ The OG check is much more reliable: if the game can't read your Classic save when you join, it keeps trying instead of giving up.
+ Auras and skills
+ Fixed: reaching a new tier (for example 1Qa Fist Strength) sometimes didn't give the new aura , and Sphere Punch, Bullet Punch or Soul Attack stayed on the old level.
+ If you were stuck one tier behind, it is corrected automatically the next time you join.
+ Fog
+ The haze now thins out as you climb, so you can see the map again from high in the air. On the ground nothing changes.
+ 1.04 Scientific numbers, islands and smaller quests removed
+ 25 November 2026 
+ Big numbers
+ Very large numbers were shown in scientific notation: from 1e15 on, 1.25e15, 4.8e21 and so on instead of Qa, Qi, Sx... K, M, B and T stayed the same.
+ Update 1.05 made this optional again: the classic suffixes are back by default. See Number Abbreviations .
+ Islands
+ Fixed the flickering ground on the monster islands (Coral Harbour, Stormwatch, Sunspire and Blighted Grove).
+ Daily and weekly quests
+ Removed the smallest daily and weekly quests (the ones that paid 20 to 500 Tokens). They were worth less than a minute of playing. The bigger quests and their rewards are unchanged.
+ Rejoin
+ Leaving the game while dead no longer brings you back to your training spot with full HP. If you leave while alive, you still return to the same spot with the same HP.
+ Collection
+ The Collection page now shows the damage bonus of every wing tier (I to IV), and says that the big number is the max tier's. Before, a wing family only showed its tier IV bonus, which looked like the bonus of the wings you own.
+ Text
+ Fixed two spelling mistakes in the Menu: "Setting" is now "Settings" and "Hide Wing" is now "Hide Wings".
+ 1.03 Tutorial arrow fix
+ 25 November 2026 
+ Tutorial
+ The tutorial arrow on the toolbar should now stay on the right tool after your tools change (for example after main quest 6).
+ 1.02 OG status fix (first try)
+ 25 November 2026 
+ OG status and Bloxy Trophy
+ Fixed: on launch day some SPTS Classic players were not recognized as OG. They saw "Classic ..." instead of "OG ...", and OG players with a low Classic rank got no Bloxy Trophy at all.
+ Nobody lost their OG status.
+ Still missing it? Rejoin a new server.
+ This did not fully fix it. The real fix came in update 1.07.
+ 1.01 Bloxy Trophy, leg weights and quest fixes
+ 25 November 2026 
+ Bloxy Trophy
+ The Classic rank tag now fades together with your name when you go invisible, so it no longer gives your position away.
+ A trophy you are holding fades with you too.
+ Raising the trophy now ends invisibility, the same way attacking does.
+ The raise sound is now only heard by the player who raises it and the players who react to it. It used to play for everyone nearby and sounded like a rank-up.
+ Training
+ Push Up no longer disappears from your toolbar after you finish main quest 6.
+ Leg Weights now tell you when they are too heavy for you. Below a weight's requirement you can't jump or run properly and you get no training XP; the game now says what you need (for example 500 Jump Force for the 100 LB weight).
+ Menu
+ Opening the Menu now closes the Shard Collector shop and the item shop, and hides the weight buttons. They can no longer be clicked or seen through the Menu.
+ Tutorial
+ The tutorial tip sound now plays once per tip instead of every time the tip pops up again.
+ Quests
+ You can now click or tap anywhere on the screen to continue a quest dialogue, not only on the dialogue box.
+ The quest dialogue sits a little lower, so it is no longer hidden behind the top buttons on phones.
+ Quest progress bars keep their rounded shape at low progress.
+ Gift
+ The player list in the Gift window is visible again.
+ Launch The new SPTS is live
+ 25 November 2026 
+ Super Power Training Simulator has been rebuilt from the ground up. Same game, a lot more to do.
+ What's new
+ A quest story with Sath : train, fight and unlock new powers step by step. The launch post said 31 quests; see Main Quests for the full list.
+ +500 Tokens every minute , 100× more than Classic. Token packs also give more tokens for your Robux.
+ New enemies ( Gangs ), each one stronger than the last.
+ Hunt Index : collect full gear sets from every enemy for permanent bonuses (see Armor ).
+ Wings , Auras & Presence Auras : craft and roll at the Mystery Merchant.
+ New training gear : leg Weights , dumbbells, body chains , plus treadmills and trampolines to train while AFK.
+ Daily & weekly quests with token rewards.
+ Squads, hero & villain reputation and PvP .
+ A remastered city with a day and night cycle.
+ Better phone and tablet support, plus a step-by-step guide for new players.
+ Classic players
+ Your Classic progress gives you the Bloxy Trophy and a title in the new game. Long-time players get an OG title.
+ SPTS Classic isn't going anywhere : tap the SPTS CLASSIC button at the top of the screen to go back.
+ Thank-you gifts
+ Bought a private server in the 30 days before launch ? You get 60,000 tokens .
+ Free VIP : play the new SPTS in the first 14 days and get 1 day of VIP in SPTS Classic .
+ Missing an update or spotted a mistake? Let the wiki team know .

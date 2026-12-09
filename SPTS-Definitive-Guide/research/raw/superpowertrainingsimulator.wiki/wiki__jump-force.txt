@@ -1,0 +1,47 @@
+Home 
+ › Stats 
+ Jump Force
+ Jump Force (JF) decides how high you jump and how fast you fly.
+ Contents
+ Weights 
+ Tick speed 
+ Unlocks 
+ Jump Force
+ | Short | JF 
+ | Trained by | Jumping 
+ | Boosted by | Weights (from main quest Tier 6) 
+ | Also affects | Flight speed 
+ Jump Force sets how high you can jump and, once you can fly , how fast you fly. Jump height stops growing at around 2M JF; after that more JF only makes you fly faster, up to a cap.
+ Weights
+ Every weight needs both enough Movement Speed and enough Jump Force, whether you run or jump with it. See Weights for all 9.
+ | | Weight | Multiplier | MS needed | JF needed | Status 
+ | None | x1 | – | – | Stage 2 · Senior Wiki Tester 
+ | 100 LB | x2 | Unknown | 500 | Community info 
+ | 1 TON | x5 | 5K | 10K | Stage 2 · Senior Wiki Tester 
+ | 10 TON | x10 | 10K | 20K | Stage 2 · Senior Wiki Tester 
+ | 100 TON | x20 | 50K | 50K | Stage 2 · Senior Wiki Tester 
+ | 1K TON | x50 | 250K | 250K | Stage 2 · Senior Wiki Tester 
+ | 10K TON | x100 | 1M | 1M | Stage 2 · Senior Wiki Tester 
+ | 100K TON | x250 | 5M | 5M | Stage 2 · Senior Wiki Tester 
+ | 1M TON | x500 | 25M | 25M | Stage 2 · Senior Wiki Tester 
+ | 10M TON | x1,000 | 100M | 100M | Stage 2 · Senior Wiki Tester 
+ Tick speed
+ You gain about once every 1.55 seconds while running (MS) and every 1.03 seconds while jumping (JF) (measured: 1.545 s and 1.033 s). A weight does not change this: it makes each gain bigger, not faster. The treadmills and trampolines in the gym give the steadiest ticks; outside, jumping is slower and less regular because your jump height varies.
+ Unlocks
+ main quest Tier 2 needs 20 JF (and 20 MS) and unlocks the Psychic Power tool.
+ main quest Tier 7 (1K JF) unlocks Speed while AFK.
+ main quest Tier 9 needs 10K JF (and 10K PP) and unlocks Fly .
+ Last updated 8 Dec 2026, 20:22 by DeGamingLionNL.
+ Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
+ Parts of this page are adapted from Jump Force (Roblox Super Power Training Simulator Wiki, authors ) on Fandom, licensed CC BY-SA 3.0 . We rewrote and updated it for the new SPTS (numbers checked in game where marked) and share it under CC BY-SA 4.0 .
+ More in Stats
+ Stats 
+ The five stats you train in SPTS, what they do and how they work together. 
+ Fist Strength 
+ Fist Strength (FS) decides how much damage your punches and energy attacks do. 
+ Body Toughness 
+ Body Toughness (BT) gives you more health and protects you against punches. 
+ Movement Speed 
+ Movement Speed (MS) decides how fast you run and how far you can teleport. 
+ Psychic Power 
+ Psychic Power (PP) powers psychic skills, invisibility and your defence against psychic a…
