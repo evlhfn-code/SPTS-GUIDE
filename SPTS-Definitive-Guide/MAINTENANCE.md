@@ -73,9 +73,9 @@ fixes, or pages about things the guide leaves out on purpose (such as the macro 
 patch is new and no edit changes what the guide says, stop here: change nothing and open no pull
 request. Those edits are listed again next time, until a release refreshes the snapshot.
 
-The wiki sometimes revises a patch's notes after posting them (1.24's warp rule changed within the
-hour). Fetch again just before you release: `python3 tools/check_updates.py` lists any page edited
-since your snapshot.
+The wiki sometimes revises a patch's notes after posting them (1.24's warp rule changed the same
+evening it was posted). Fetch again just before you release: `python3 tools/check_updates.py`
+lists any page edited since your snapshot.
 
 ## 3. Apply the patch notes
 
