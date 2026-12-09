@@ -1,0 +1,60 @@
+Home 
+ › Stats 
+ Psychic Power
+ Psychic Power (PP) powers psychic skills, invisibility and your defence against psychic attacks.
+ Contents
+ Unlocks 
+ Where to train 
+ Tick speed 
+ Psychic Power
+ | Short | PP / psy 
+ | Trained by | Meditating 
+ | Gain every | about 1.5 seconds 
+ | Best area | Crescent Moon (15Oc PP) 
+ | Used by | Invisibility, Soul Attack 
+ Psychic Power is the stat of the mind. It is used for:
+ turning invisible , and seeing invisible players who have less PP than you;
+ the damage of psychic skills such as Soul Attack and Killing Intent (Killing Intent kills or slows players with far less PP than you; Hellfire and Soul Reap are not in the game right now);
+ protecting you against those psychic attacks (Body Toughness does not help there);
+ several Main Quests , including the one that unlocks Fly .
+ PP does not make you fly faster: that is Jump Force .
+ Unlocks
+ main quest Tier 3 (100 PP) unlocks Invisibility .
+ main quest Tier 6 needs 1K PP (and 1K MS) and unlocks Water Run .
+ main quest Tier 9 needs 10K PP (and 10K JF) and unlocks Fly .
+ main quest Tier 11 (100K PP) unlocks Soul Attack .
+ main quest Tier 12 needs 1M PP (and 1M FS and BT) and unlocks Conceal Aura .
+ main quest Tier 13 needs 10M PP (and 10M BT).
+ Where to train
+ Meditating sits you down, so early on you can't do anything else at the same time. Once you can fly, meditate in the air for x10.
+ | | Place | Requirement | Multiplier | Status 
+ | Meditate | – | x1 | Confirmed 
+ | Meditate while flying | Fly skill | x10 | Confirmed 
+ | First Grass Lawn | 1M PP | x100 | Confirmed 
+ | Second Grass Lawn | 1B PP | x10,000 | Confirmed 
+ | The Bridge | 1T PP | x1,000,000 | Confirmed 
+ | Waterfall | 1Qa PP | x100,000,000 | Confirmed 
+ | Spirit Lantern | 100Qa PP | x2,000,000,000 | Confirmed 
+ | Yin Yang Lawn | 10Qi PP | x40,000,000,000 | Confirmed 
+ | Life Tree | 1Sx PP | x800,000,000,000 | Confirmed 
+ | Mind Moai | 250Sx PP | x60,000,000,000,000 | Confirmed 
+ | Spirit Gate | 60Sp PP | x5Qa | Community info 
+ | Crescent Moon | 15Oc PP | x400Qa | Stage 1 · Wiki Tester 
+ All 10 areas are on the Floating Zen Temple . Flying does not stack with the temple multipliers.
+ Unlike Body Toughness, you can't train in a psychic area before you meet its requirement: you take damage instead.
+ Tick speed
+ You gain Psychic Power about once every 1.51 seconds while meditating (measured: 1.514 s).
+ Last updated 7 Dec 2026, 19:07 by DeGamingLionNL.
+ Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
+ Parts of this page are adapted from Psychic Power (Roblox Super Power Training Simulator Wiki, authors ) on Fandom, licensed CC BY-SA 3.0 . We rewrote and updated it for the new SPTS (numbers checked in game where marked) and share it under CC BY-SA 4.0 .
+ More in Stats
+ Stats 
+ The five stats you train in SPTS, what they do and how they work together. 
+ Fist Strength 
+ Fist Strength (FS) decides how much damage your punches and energy attacks do. 
+ Body Toughness 
+ Body Toughness (BT) gives you more health and protects you against punches. 
+ Movement Speed 
+ Movement Speed (MS) decides how fast you run and how far you can teleport. 
+ Jump Force 
+ Jump Force (JF) decides how high you jump and how fast you fly.

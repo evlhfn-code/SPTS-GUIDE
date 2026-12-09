@@ -1,0 +1,51 @@
+Home 
+ › Stats 
+ Movement Speed
+ Movement Speed (MS) decides how fast you run and how far you can teleport.
+ Contents
+ Weights 
+ Tick speed 
+ Unlocks 
+ Movement Speed
+ | Short | MS 
+ | Trained by | Running 
+ | Boosted by | Weights (from main quest Tier 6) 
+ | Also affects | Teleport distance 
+ | Does not affect | Flight speed 
+ Movement Speed decides how fast you run. It also sets how far you can Teleport . Running speed stops growing at a cap, but MS keeps counting up.
+ Flying does not use or train MS: flight speed comes from Jump Force .
+ Weights
+ After you accept main quest Tier 6 from Sath you can wear weights while running. Heavier weights multiply your gain, but you need enough MS to use them.
+ Every weight needs both enough Movement Speed and enough Jump Force, whether you run or jump with it. See Weights for all 9.
+ | | Weight | Multiplier | MS needed | JF needed | Status 
+ | None | x1 | – | – | Stage 2 · Senior Wiki Tester 
+ | 100 LB | x2 | Unknown | 500 | Community info 
+ | 1 TON | x5 | 5K | 10K | Stage 2 · Senior Wiki Tester 
+ | 10 TON | x10 | 10K | 20K | Stage 2 · Senior Wiki Tester 
+ | 100 TON | x20 | 50K | 50K | Stage 2 · Senior Wiki Tester 
+ | 1K TON | x50 | 250K | 250K | Stage 2 · Senior Wiki Tester 
+ | 10K TON | x100 | 1M | 1M | Stage 2 · Senior Wiki Tester 
+ | 100K TON | x250 | 5M | 5M | Stage 2 · Senior Wiki Tester 
+ | 1M TON | x500 | 25M | 25M | Stage 2 · Senior Wiki Tester 
+ | 10M TON | x1,000 | 100M | 100M | Stage 2 · Senior Wiki Tester 
+ Tick speed
+ You gain about once every 1.55 seconds while running (MS) and every 1.03 seconds while jumping (JF) (measured: 1.545 s and 1.033 s). A weight does not change this: it makes each gain bigger, not faster. The treadmills and trampolines in the gym give the steadiest ticks; outside, jumping is slower and less regular because your jump height varies.
+ Unlocks
+ main quest Tier 2 needs 20 MS (and 20 JF) and unlocks the Psychic Power tool.
+ main quest Tier 6 needs 1K MS (and 1K PP) and unlocks Water Run .
+ main quest Tier 8 (10K MS) unlocks Teleport .
+ main quest Tier 14 needs 500K MS (and 50M FS) and unlocks Dash .
+ Last updated 8 Dec 2026, 20:22 by DeGamingLionNL.
+ Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
+ Parts of this page are adapted from Movement Speed (Roblox Super Power Training Simulator Wiki, authors ) on Fandom, licensed CC BY-SA 3.0 . We rewrote and updated it for the new SPTS (numbers checked in game where marked) and share it under CC BY-SA 4.0 .
+ More in Stats
+ Stats 
+ The five stats you train in SPTS, what they do and how they work together. 
+ Fist Strength 
+ Fist Strength (FS) decides how much damage your punches and energy attacks do. 
+ Body Toughness 
+ Body Toughness (BT) gives you more health and protects you against punches. 
+ Jump Force 
+ Jump Force (JF) decides how high you jump and how fast you fly. 
+ Psychic Power 
+ Psychic Power (PP) powers psychic skills, invisibility and your defence against psychic a…

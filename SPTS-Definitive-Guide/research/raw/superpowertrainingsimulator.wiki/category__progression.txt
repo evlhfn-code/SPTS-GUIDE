@@ -1,0 +1,23 @@
+Home 
+ Progression
+ Tokens, multipliers, ranks, auras and reputation.
+ Tokens 
+ Tokens are the game's currency, used to buy multipliers. 
+ Multipliers 
+ Token multipliers for each stat: costs from x2 to x131,072. 
+ Ranks 
+ Ranks F to XX: what you need for each one. 
+ Auras 
+ Auras for every stat (Fist Strength, Body Toughness, Movement Speed, Jump Force, Psychic Power) and all of them together. 
+ Presence Auras 
+ Auras for your Presence slot that make you train faster, and where to get them. 
+ Reputation 
+ How killing players makes you a hero or a villain, and all 44 reputation titles from Protector to Savior of Worlds and Lawbreaker to Harbinger of Doom. 
+ Armor 
+ Armor sets from gangs: five pieces per tier that give you extra health. 
+ Wings 
+ All wings from the Shard Collector packs, with their chance and price. 
+ Bloxy Trophy 
+ The trophy SPTS Classic players get in the new SPTS: ranks, OG status and what it does. 
+ Squads 
+ Squads: up to 100 members, and what each squad rank can do.

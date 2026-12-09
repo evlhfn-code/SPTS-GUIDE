@@ -1,0 +1,32 @@
+Home 
+ › Progression 
+ Tokens
+ Tokens are the game's currency, used to buy multipliers.
+ Tokens are the main currency. You spend them on Multipliers , which make all your training faster.
+ How to get tokens
+ Playing : you get 500 tokens every minute you are online and outside the Safe Zone. Since update 1.21 the game tells you when tokens (and alive time for Ranks ) are paused.
+ Quests : Main Quests , Daily Quests and Weekly Quests . special quest .
+ Robux : buy them in the Robux Shop .
+ VIP doubles token rewards and token purchases.
+ Last updated 6 Dec 2026, 15:24 by DeGamingLionNL.
+ Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
+ Parts of this page are adapted from Token (Roblox Super Power Training Simulator Wiki, authors ) on Fandom, licensed CC BY-SA 3.0 . We rewrote and updated it for the new SPTS (numbers checked in game where marked) and share it under CC BY-SA 4.0 .
+ More in Progression
+ Multipliers 
+ Token multipliers for each stat: costs from x2 to x131,072. 
+ Ranks 
+ Ranks F to XX: what you need for each one. 
+ Auras 
+ Auras for every stat (Fist Strength, Body Toughness, Movement Speed, Jump Force, Psychic … 
+ Presence Auras 
+ Auras for your Presence slot that make you train faster, and where to get them. 
+ Reputation 
+ How killing players makes you a hero or a villain, and all 44 reputation titles from Prot… 
+ Armor 
+ Armor sets from gangs: five pieces per tier that give you extra health. 
+ Wings 
+ All wings from the Shard Collector packs, with their chance and price. 
+ Bloxy Trophy 
+ The trophy SPTS Classic players get in the new SPTS: ranks, OG status and what it does. 
+ Squads 
+ Squads: up to 100 members, and what each squad rank can do.

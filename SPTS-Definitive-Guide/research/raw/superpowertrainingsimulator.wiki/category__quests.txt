@@ -1,0 +1,13 @@
+Home 
+ Quests
+ Main, daily, weekly and special quests and their rewards.
+ Quests 
+ All quest types, where to find them and what they give. 
+ Main Quests 
+ Every main quest from Sath: tiers 1 to 30 with tasks, token rewards and unlocks. 
+ Daily Quests 
+ Eight training quests that reset every day, worth 42.5K tokens (85K with VIP). 
+ Weekly Quests 
+ Eleven weekly training quests in three tiers, worth 432.5K tokens (865K with VIP). 
+ Special Quests 
+ None

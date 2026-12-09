@@ -1,0 +1,55 @@
+Home 
+ › Skills 
+ Bullet Punch
+ The Beam: a long beam that gets wider through 6 tiers with your Fist Strength.
+ Bullet Punch
+ | Also called | Beam 
+ | Key | F 
+ | Unlocked by | Main quest Tier 10 (100K FS) 
+ | Based on | Fist Strength 
+ | Tiers | 6 
+ Bullet Punch , also called the Beam , fires a long beam at the enemy you aim at. It gets wider and changes colour as your Fist Strength grows: there are 6 tiers , the same as in the old game.
+ Tiers
+ | | Tier | FS needed | Look | Width (old game) | Image | Status 
+ | 1 | 100K | Very thin white beam | Thin | | Community info 
+ | 2 | 1M | Thin blue beam | About 0.75 studs | | Community info 
+ | 3 | 10M | Thick purple beam | About 1 stud | | Community info 
+ | 4 | 100M | Very thick red beam | About 3 studs | | Community info 
+ | 5 | 1B | Extremely thick yellow beam | Very thick | | Community info 
+ | 6 | 1Qi | Black beam, the last tier | Extremely thick | | Community info 
+ Damage (from the SPTS Classic wiki)
+ The Beam does a random 1.6× to 2.4× your Fist Strength . The FS needed per tier and the widths also come from the Classic wikis. The FS needed matched the pictures sent in so far; the widths are from the old game and are not checked in the new one yet.
+ Last updated 4 Dec 2026, 19:06 by DeGamingLionNL.
+ Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
+ Parts of this page are adapted from Bullet Punch (Roblox Super Power Training Simulator Wiki, authors ) , Bullet Punch (The Super Power Training Simulator Wiki, authors ) on Fandom, licensed CC BY-SA 3.0 . We rewrote and updated it for the new SPTS (numbers checked in game where marked) and share it under CC BY-SA 4.0 .
+ More in Skills
+ Skills 
+ All skills, how you unlock them and what they are based on. Every skill has its own page. 
+ Walk/Run 
+ Your normal walking and running; the speed comes from Movement Speed. 
+ Punch 
+ Hits other players with damage based on your Fist Strength. 
+ Invisibility 
+ Makes you invisible to players with less Psychic Power than you. 
+ Energy Sphere Punch 
+ The Fireball: a ball of energy that grows through 10 tiers with your Fist Strength. 
+ Damage Reflection 
+ A passive skill that sends part of the damage back to the attacker. 
+ Water Run 
+ Lets you run over water. 
+ Teleport 
+ Jumps you a short distance in the direction you look. 
+ Fly 
+ Lets you fly; flight speed comes from Jump Force. 
+ Soul Attack 
+ A psychic attack that only Psychic Power can block. 
+ Conceal/Reveal Aura 
+ Hide or show your aura. 
+ Dash 
+ Dashes you forward in the direction you are moving. 
+ Hammer Strike 
+ A skill from main quest Tier 24; its damage is based on your Fist Strength. 
+ Sword Array 
+ A skill from main quest Tier 25; its damage is based on your Psychic Power, and it one-sh… 
+ Killing Intent 
+ A psychic aura that kills or slows players with far less Psychic Power.

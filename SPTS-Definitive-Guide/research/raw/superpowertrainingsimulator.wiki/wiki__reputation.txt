@@ -1,0 +1,62 @@
+Home 
+ › Progression 
+ Reputation
+ How killing players makes you a hero or a villain, and all 44 reputation titles from Protector to Savior of Worlds and Lawbreaker to Harbinger of Doom.
+ Reputation tracks who you fight. Kill villains and you become a hero; attack innocent players or heroes and you become a villain. The higher (or lower) your reputation, the bigger your title.
+ Attacking an innocent player or a hero costs 1 reputation.
+ Killing one costs more, depending on their rank.
+ Killing villains raises your reputation.
+ Killing the same player again probably doesn't give reputation right away: there seems to be a cooldown per player before a new kill on them counts. The cooldown is estimated at about 30 seconds (not measured exactly).
+ A hero who kills a hero or an innocent player is turned into a villain right away.
+ In the settings you can choose to only be able to damage villains, so you don't lose reputation by accident.
+ Since update 1.21, when two players defeat each other with the same hit, the one who is already down gets no reputation from it.
+ Titles
+ Everyone starts as Innocent (0). There are 22 hero titles (🌟 +REP) and 22 villain titles (💀 −REP). You get a title as soon as your reputation reaches its number.
+ | | # | 🌟 Hero title | Reputation | 💀 Villain title | Reputation | Status 
+ | – | Innocent | 0 | Innocent | 0 | Community info 
+ | 1 | Protector | +1 | Lawbreaker | −1 | Community info 
+ | 2 | Guardian | +10 | Criminal | −10 | Community info 
+ | 3 | Superhero | +40 | Supervillain | −40 | Community info 
+ | 4 | Punisher | +100 | Devilish | −100 | Community info 
+ | 5 | Lightbringer | +200 | Satanic | −200 | Community info 
+ | 6 | Saint | +300 | Hellish | −300 | Community info 
+ | 7 | Paragon | +400 | Death | −400 | Community info 
+ | 8 | Lionheart | +500 | Archdemon | −500 | Community info 
+ | 9 | Chosen One | +600 | The Devourer | −600 | Community info 
+ | 10 | Liberator | +800 | Wicked Revengers | −800 | Community info 
+ | 11 | One With Glory | +1,000 | Soulcounter | −1,000 | Community info 
+ | 12 | Wonderbringer | +1,500 | The Dark Sun | −1,500 | Community info 
+ | 13 | Benefactor | +2,000 | Infernal Judge | −2,000 | Community info 
+ | 14 | Executioner | +2,500 | The Last Nemesis | −2,500 | Community info 
+ | 15 | Morningstar | +3,500 | Minister of Chaos | −3,500 | Community info 
+ | 16 | Flames of Fire | +5,000 | Great Disaster | −5,000 | Community info 
+ | 17 | Blinding Lights | +7,500 | Ruler of All Evil | −7,500 | Community info 
+ | 18 | Peace Dominion | +10,000 | Inferno Furies | −10,000 | Community info 
+ | 19 | Constellations | +20,000 | Warmaster | −20,000 | Community info 
+ | 20 | Supreme Unknown | +30,000 | Lord of Calamity | −30,000 | Community info 
+ | 21 | Eternal Life | +50,000 | False God | −50,000 | Community info 
+ | 22 | Savior of Worlds | +100,000 | Harbinger of Doom | −100,000 | Community info 
+ Reading the table
+ Each row shows the hero and villain title at the same distance from 0. For example Superhero needs +40 and Supervillain needs −40.
+ Last updated 6 Dec 2026, 15:24 by DeGamingLionNL.
+ Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
+ Parts of this page are adapted from Reputation (Roblox Super Power Training Simulator Wiki, authors ) on Fandom, licensed CC BY-SA 3.0 . We rewrote and updated it for the new SPTS (numbers checked in game where marked) and share it under CC BY-SA 4.0 .
+ More in Progression
+ Tokens 
+ Tokens are the game's currency, used to buy multipliers. 
+ Multipliers 
+ Token multipliers for each stat: costs from x2 to x131,072. 
+ Ranks 
+ Ranks F to XX: what you need for each one. 
+ Auras 
+ Auras for every stat (Fist Strength, Body Toughness, Movement Speed, Jump Force, Psychic … 
+ Presence Auras 
+ Auras for your Presence slot that make you train faster, and where to get them. 
+ Armor 
+ Armor sets from gangs: five pieces per tier that give you extra health. 
+ Wings 
+ All wings from the Shard Collector packs, with their chance and price. 
+ Bloxy Trophy 
+ The trophy SPTS Classic players get in the new SPTS: ranks, OG status and what it does. 
+ Squads 
+ Squads: up to 100 members, and what each squad rank can do.

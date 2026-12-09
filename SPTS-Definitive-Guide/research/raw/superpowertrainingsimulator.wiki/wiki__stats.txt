@@ -1,0 +1,51 @@
+Home 
+ › Stats 
+ Stats
+ The five stats you train in SPTS, what they do and how they work together.
+ Every player has five stats. You raise them by training, and together they decide how strong, tough and fast you are. Your Total Power is the sum of your stats and is used for Ranks .
+ | | Stat | Short | What it does | Trained by 
+ | Fist Strength | FS | Damage of punches and energy attacks | Punching 
+ | Body Toughness | BT | Max health and defence against punches | Push-ups and bathing in dangerous places 
+ | Movement Speed | MS | Running speed and Teleport distance | Running (with weights) 
+ | Jump Force | JF | Jump height and flight speed | Jumping (with weights) 
+ | Psychic Power | PP | Psychic attacks, seeing invisible players, defence against psychic attacks | Meditating 
+ How stat gain works
+ Each time you train you get one "gain" (a tick). How much you get per gain is:
+ your token multiplier × the multiplier of the place you train × your Presence bonus 
+ So with a x32 token multiplier at the Crystal (x100) you get 3,200 Fist Strength per punch.
+ The Presence bonus comes from the aura in your Presence slot (see Presence Auras ). A +150% Fist Strength Gain aura gives you 2.5× as much FS: 3,200 becomes 8,000.
+ Tested in game
+ Fist Strength per punch with the same dumbbell:
+ | | Presence aura | You gain (none = 1) | Status 
+ | None | 1 | Community info 
+ | Eye of Abyss (+5%) | 1.05 | Community info 
+ | Singularity (+150%) | 2.42 | Community info 
+ So the bonus really multiplies your gain. +5% matches exactly; +150% came out a bit under the 2.5× you would expect. ::: Without a Presence aura it is just ×1. Raise both numbers to grow faster: buy multipliers with Tokens and move to better Training Areas when you meet their requirements.
+ Tick speed
+ How often you get a gain while training (measured in game from screen recordings, 60 to 120+ gains each):
+ | | Stat | One gain every | Status 
+ | Fist Strength | 0.72 s | Confirmed 
+ | Body Toughness in a training area | 1.27 s | Confirmed 
+ | Body Toughness doing push-ups | 0.72 s | Confirmed 
+ | Psychic Power (meditating) | 1.51 s | Confirmed 
+ | Movement Speed (running) | 1.55 s | Confirmed 
+ | Jump Force (jumping) | 1.03 s | Confirmed 
+ Dumbbells, chains and weights don't change these times: they make each gain bigger, not faster. The times are a little longer than round numbers (about one frame), because the game waits for the next server frame after every gain.
+ Fighting
+ Fist Strength attacks are blocked by Body Toughness. Someone with 10× more FS than your BT can kill you in one hit.
+ If your BT is 10× higher than the attacker's FS, you reflect all of the damage back (see Damage Reflection ).
+ Psychic attacks (like Soul Attack) ignore Body Toughness. Only Psychic Power protects you against them.
+ Last updated 4 Dec 2026, 19:14 by DeGamingLionNL.
+ Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
+ Parts of this page are adapted from Stats (Roblox Super Power Training Simulator Wiki, authors ) on Fandom, licensed CC BY-SA 3.0 . We rewrote and updated it for the new SPTS (numbers checked in game where marked) and share it under CC BY-SA 4.0 .
+ More in Stats
+ Fist Strength 
+ Fist Strength (FS) decides how much damage your punches and energy attacks do. 
+ Body Toughness 
+ Body Toughness (BT) gives you more health and protects you against punches. 
+ Movement Speed 
+ Movement Speed (MS) decides how fast you run and how far you can teleport. 
+ Jump Force 
+ Jump Force (JF) decides how high you jump and how fast you fly. 
+ Psychic Power 
+ Psychic Power (PP) powers psychic skills, invisibility and your defence against psychic a…

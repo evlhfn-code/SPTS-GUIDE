@@ -1,0 +1,29 @@
+Home 
+ › Guides 
+ Statuses
+ What the info labels mean: Community info, Stage 1 (Wiki Tester), Stage 2 (Senior Wiki Tester) and Confirmed.
+ Every table on the wiki has a Status column. It tells you how sure we are about that info. Hover over a label (or tap it on your phone) to see what it means.
+ | | Label | What it means | Status 
+ | Community info | Sent in by players, or we are still finding it out. The wiki team has not tested it yet . Know more? Click the label to send it in. | Confirmed 
+ | Stage 1 · Wiki Tester | A Wiki Tester is testing it in game. This is the first test . | Confirmed 
+ | Stage 2 · Senior Wiki Tester | Tested once by a Wiki Tester. A Senior Wiki Tester is testing it a second time . | Confirmed 
+ | Confirmed | Tested twice by the wiki team (a Wiki Tester and a Senior Wiki Tester). The most certain info on the wiki. | Confirmed 
+ How info moves up
+ Community info : a player sends something in, or we don't know it yet.
+ Stage 1 · Wiki Tester : a Wiki Tester tests it in game.
+ Stage 2 · Senior Wiki Tester : a Senior Wiki Tester tests it again.
+ Confirmed : both tests agree, so it's confirmed.
+ If a later test shows something is different, it goes back to Community info until it is tested again.
+ Help us
+ Know something we don't, or see a number that is wrong? Send it in . A screenshot or a short video helps a lot: it lets us test and confirm it much faster.
+ Last updated 8 Dec 2026, 20:22 by DeGamingLionNL.
+ Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
+ More in Guides
+ Beginner's Guide 
+ Your first hours in SPTS: what to train, which quests to do and how to unlock Fly. 
+ FAQ 
+ Quick answers to the questions new players ask most. 
+ Number Abbreviations 
+ What K, M, B, T, Qa, Qi, Sx, Sp and Oc mean, from a thousand up to an octillion. 
+ Glossary 
+ Abbreviations and words players use in SPTS chat.

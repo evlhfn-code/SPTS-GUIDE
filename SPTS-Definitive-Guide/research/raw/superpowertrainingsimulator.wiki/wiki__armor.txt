@@ -1,0 +1,136 @@
+Home 
+ › Progression 
+ Armor
+ Armor sets from gangs: five pieces per tier that give you extra health.
+ Contents
+ Drop chance 
+ Sets 
+ From the Exclusive Shop 
+ Armor gives you extra health (HP) . Since update 1.21 that also lowers the damage you take from Soul Attack . You get it as a drop from the gang NPCs you defeat, or buy it at the Shop Keeper (Exclusive Shop).
+ Every gang tier has its own armor set of 5 pieces : Helmet, Pauldron, Chest, Glove and Leg Guard. Stronger gangs drop better armor.
+ Drop chance
+ Each gang enemy has a 10% chance to drop a piece of armor ( 20% with the X2 Armor Drop Chance gamepass).
+ Reading the sign
+ With the gamepass, the sign above a gang says "Armor: 20% (x2)": that is already the doubled chance. Without the pass it shows 10%. The Hunt Index always shows the base chance.
+ Sets
+ Every gang drops its own set of 5 pieces . Each piece gives a percentage of extra HP (for example +7% HP). You can check the bonuses in the Hunt Index or the Collection .
+ | | Tier | Gang | Set | Location | Total HP | Full set bonus | Status 
+ | 1 | Bully | Iron | Diamond Motor | +25% HP | +5% HP | Confirmed 
+ | 2 | Gangster | Dark | Construction Site | +40% HP | +5% damage | Community info 
+ | 3 | Crusher | Warrior | Campfire | +65% HP | +1% FS, BT and PP | Community info 
+ | 4 | Scarface | Berserker | Storm Island | +100% HP | +1% FS, BT and PP | Community info 
+ | 5 | The Bolt | Volt | Old Runic | +150% HP | +1% FS, BT and PP | Community info 
+ | 6 | Primal | Lion | Sky Hideout | +225% HP | +1.5% FS, BT and PP | Community info 
+ | 7 | Rogue | Titan | Fire and Ice | +325% HP | +1.5% FS, BT and PP | Community info 
+ | 8 | Slayer | Demon | Fire and Ice | +450% HP | +2% FS, BT and PP | Community info 
+ | 9 | Champion | Crystal | Unknown | +600% HP | +2% FS, BT and PP | Community info 
+ | 10 | Overlord | Unknown | Unknown | +800% HP | +3% FS, BT and PP | Community info 
+ HP per piece. The first row is your chance to get that piece per defeated enemy (from the Hunt Index); the 5 chances add up to the 10% armor drop chance.
+ | | Tier | Gang | Helmet | Pauldron | Chest | Glove | Leg Guard | Status 
+ | | Chance | 1 in 100 | 1 in 50 | 1 in 67 | 1 in 33 | 1 in 40 | Community info 
+ | 1 | Bully | +7% HP | +5% HP | +6% HP | +3% HP | +4% HP | Community info 
+ | 2 | Gangster | +11% HP | +8% HP | +10% HP | +5% HP | +6% HP | Community info 
+ | 3 | Crusher | +18% HP | +13% HP | +16% HP | +8% HP | +10% HP | Community info 
+ | 4 | Scarface | +28% HP | +20% HP | +25% HP | +12% HP | +15% HP | Community info 
+ | 5 | The Bolt | +42% HP | +30% HP | +37% HP | +18% HP | +23% HP | Community info 
+ | 6 | Primal | +63% HP | +45% HP | +56% HP | +27% HP | +34% HP | Community info 
+ | 7 | Rogue | +91% HP | +65% HP | +81% HP | +39% HP | +49% HP | Community info 
+ | 8 | Slayer | +126% HP | +90% HP | +112% HP | +54% HP | +68% HP | Community info 
+ | 9 | Champion | +168% HP | +120% HP | +150% HP | +72% HP | +90% HP | Community info 
+ | 10 | Overlord | +224% HP | +160% HP | +200% HP | +96% HP | +120% HP | Community info 
+ Full set: collect all 5 pieces of a gang's set and it is Activated in the Hunt Index, which gives you the bonus. The Champion set is the Crystal set. The Overlord set is not known yet; in the Hunt Index it shows as Unknown .
+ Gang armor vs shop armor
+ Both gang armor (for example +7% HP) and the armor from the Exclusive Shop (for example +30% HP) give a percentage of extra HP.
+ Bully: Iron set
+ 1 / 5 Iron Chest 
+ 2 / 5 Iron Glove 
+ 3 / 5 Iron Helmet 
+ 4 / 5 Iron Leg Guard 
+ 5 / 5 Iron Pauldron 
+ ‹ › 
+ Gangster: Dark set
+ 1 / 5 Dark Chest 
+ 2 / 5 Dark Glove 
+ 3 / 5 Dark Helmet 
+ 4 / 5 Dark Leg Guard 
+ 5 / 5 Dark Pauldron 
+ ‹ › 
+ Crusher: Warrior set
+ 1 / 5 Warrior Chest 
+ 2 / 5 Warrior Glove 
+ 3 / 5 Warrior Helmet 
+ 4 / 5 Warrior Leg Guard 
+ 5 / 5 Warrior Pauldron 
+ ‹ › 
+ Scarface: Berserker set
+ 1 / 5 Berserker Chest 
+ 2 / 5 Berserker Glove 
+ 3 / 5 Berserker Helmet 
+ 4 / 5 Berserker Leg Guard 
+ 5 / 5 Berserker Pauldron 
+ ‹ › 
+ The Bolt: Volt set
+ 1 / 5 Volt Chest 
+ 2 / 5 Volt Glove 
+ 3 / 5 Volt Helmet 
+ 4 / 5 Volt Leg Guard 
+ 5 / 5 Volt Pauldron 
+ ‹ › 
+ Primal: Lion set
+ 1 / 5 Lion Chest 
+ 2 / 5 Lion Glove 
+ 3 / 5 Lion Helmet 
+ 4 / 5 Lion Leg Guard 
+ 5 / 5 Lion Pauldron 
+ ‹ › 
+ Rogue: Titan set
+ 1 / 5 Titan Chest 
+ 2 / 5 Titan Glove 
+ 3 / 5 Titan Helmet 
+ 4 / 5 Titan Leg Guard 
+ 5 / 5 Titan Pauldron 
+ ‹ › 
+ Slayer: Demon set
+ 1 / 5 Demon Chest 
+ 2 / 5 Demon Glove 
+ 3 / 5 Demon Helmet 
+ 4 / 5 Demon Leg Guard 
+ 5 / 5 Demon Pauldron 
+ ‹ › 
+ From the Exclusive Shop
+ The Shop Keeper sells 12 armor pieces in 3 sets. They are Shop Only : gangs don't drop them. You pay with Shards or Robux.
+ | | Armor | Set | Slot | Rarity | HP | Price | Image | Status 
+ | Undead Lanterns | Undead | Glove | Epic | +30% HP | 15K Shards or 320 R$ | | Community info 
+ | Undead Charms | Undead | Leg | Epic | +35% HP | 18K Shards or 320 R$ | | Community info 
+ | Undead Pauldrons | Undead | Shoulder | Epic | +45% HP | 20K Shards or 320 R$ | | Community info 
+ | Undead Helm | Undead | Helmet | Epic | +65% HP | 35K Shards or 320 R$ | | Community info 
+ | Frost Wraith Shields | Frost Wraith | Glove | Legendary | +45% HP | 45K Shards or 640 R$ | | Community info 
+ | Frost Wraith Charms | Frost Wraith | Leg | Legendary | +55% HP | 50K Shards or 640 R$ | | Community info 
+ | Frost Wraith Crown | Frost Wraith | Helmet | Legendary | +100% HP | 65K Shards or 640 R$ | | Community info 
+ | Infernal Rings | Infernal | Glove | Legendary | +45% HP | 50K Shards or 640 R$ | | Community info 
+ | Infernal Magma | Infernal | Leg | Legendary | +55% HP | 55K Shards or 640 R$ | | Community info 
+ | Infernal Pauldrons | Infernal | Shoulder | Legendary | +70% HP | 60K Shards or 640 R$ | | Community info 
+ | Infernal Core | Infernal | Chest | Legendary | +90% HP | 75K Shards or 640 R$ | | Community info 
+ | Infernal Helm | Infernal | Helmet | Legendary | +100% HP | 85K Shards or 640 R$ | | Community info 
+ The Infernal set is the only full set in the shop (all 5 pieces): together +360% HP for 325K Shards. The strongest single pieces are the Infernal Helm and the Frost Wraith Crown : +100% HP each.
+ Last updated 8 Dec 2026, 20:22 by DeGamingLionNL.
+ Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
+ More in Progression
+ Tokens 
+ Tokens are the game's currency, used to buy multipliers. 
+ Multipliers 
+ Token multipliers for each stat: costs from x2 to x131,072. 
+ Ranks 
+ Ranks F to XX: what you need for each one. 
+ Auras 
+ Auras for every stat (Fist Strength, Body Toughness, Movement Speed, Jump Force, Psychic … 
+ Presence Auras 
+ Auras for your Presence slot that make you train faster, and where to get them. 
+ Reputation 
+ How killing players makes you a hero or a villain, and all 44 reputation titles from Prot… 
+ Wings 
+ All wings from the Shard Collector packs, with their chance and price. 
+ Bloxy Trophy 
+ The trophy SPTS Classic players get in the new SPTS: ranks, OG status and what it does. 
+ Squads 
+ Squads: up to 100 members, and what each squad rank can do.

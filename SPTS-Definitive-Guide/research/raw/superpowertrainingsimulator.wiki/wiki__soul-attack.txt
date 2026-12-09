@@ -1,0 +1,66 @@
+Home 
+ › Skills 
+ Soul Attack
+ A psychic attack that only Psychic Power can block.
+ Soul Attack
+ | Key | B 
+ | Unlocked by | Main quest Tier 11 (100K PP) 
+ | Based on | Psychic Power 
+ | Tiers | 10 
+ Soul Attack is a psychic attack. Body Toughness does not block it; only the target's Psychic Power does. The beams change colour as your Psychic Power grows: there are 10 tiers . Since update 1.19 it also hits when you aim at a monster's armour, helmet or hair, and you can see the beams in first person.
+ Damage and protection
+ Since update 1.21 Psychic builds play by the same rules as Fist builds:
+ You need 10× your target's Psychic Power for Soul Attack to work. That did not change Confirmed .
+ Wings boost Soul Attack. The DMG bonus of your Wings multiplies Soul Attack damage, against players and monsters, just like it does for punches. Wings make it faster; they don't let you hit someone you could not hit before.
+ Armor protects against it. The Max HP bonus of your Armor lowers the Soul Attack damage you take, the same way it helps against punches.
+ One cast runs up to 12 seconds (was 10), so it no longer stops just before the kill when you are barely strong enough.
+ Monster zone signs show how much Psychic Power you need for Soul Attack to work there.
+ Tiers
+ | | Tier | PP needed | Look | Image | Status 
+ | 1 | Unknown Community info | Thin, faint pink-red beams | | Confirmed 
+ | 2 | 100K | Blue beams | | Confirmed 
+ | 3 | 10M | Yellow beams with a dark edge | | Confirmed 
+ | 4 | 1B | Green beams with a yellow core | | Confirmed 
+ | 5 | 100B | Orange fire beams | | Confirmed 
+ | 6 | 10T | Bright cyan beams | | Confirmed 
+ | 7 | 1Qa | Purple beams with pink and blue in the middle | | Confirmed 
+ | 8 | 100Qa | White beams with a dark edge | | Confirmed 
+ | 9 | 10Qi | Thick molten orange-gold beams | | Confirmed 
+ | 10 | 1Sx | Black and magenta beams, the last tier | | Confirmed 
+ Tier 10 also makes a black and purple splash where it hits the other player:
+ PP needed
+ All 10 tiers and their pictures are from the game and checked by the wiki team Confirmed . Every tier needs 100× the Psychic Power of the one before: tier 2 at 100K , tier 3 at 10M , tier 4 at 1B , tier 5 at 100B , tier 6 at 10T , tier 7 at 1Qa , tier 8 at 100Qa , tier 9 at 10Qi and tier 10 , the last one, at 1Sx . You unlock Soul Attack at 100K, so you start at tier 2: the skill menu then shows (LVL:2) . The LVL number is the tier (at tier 8 it shows Soul Attack [T7] (LVL:8) ).
+ Last updated 8 Dec 2026, 20:22 by DeGamingLionNL.
+ Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
+ Parts of this page are adapted from Skills (Roblox Super Power Training Simulator Wiki, authors ) on Fandom, licensed CC BY-SA 3.0 . We rewrote and updated it for the new SPTS (numbers checked in game where marked) and share it under CC BY-SA 4.0 .
+ More in Skills
+ Skills 
+ All skills, how you unlock them and what they are based on. Every skill has its own page. 
+ Walk/Run 
+ Your normal walking and running; the speed comes from Movement Speed. 
+ Punch 
+ Hits other players with damage based on your Fist Strength. 
+ Invisibility 
+ Makes you invisible to players with less Psychic Power than you. 
+ Energy Sphere Punch 
+ The Fireball: a ball of energy that grows through 10 tiers with your Fist Strength. 
+ Damage Reflection 
+ A passive skill that sends part of the damage back to the attacker. 
+ Water Run 
+ Lets you run over water. 
+ Teleport 
+ Jumps you a short distance in the direction you look. 
+ Fly 
+ Lets you fly; flight speed comes from Jump Force. 
+ Bullet Punch 
+ The Beam: a long beam that gets wider through 6 tiers with your Fist Strength. 
+ Conceal/Reveal Aura 
+ Hide or show your aura. 
+ Dash 
+ Dashes you forward in the direction you are moving. 
+ Hammer Strike 
+ A skill from main quest Tier 24; its damage is based on your Fist Strength. 
+ Sword Array 
+ A skill from main quest Tier 25; its damage is based on your Psychic Power, and it one-sh… 
+ Killing Intent 
+ A psychic aura that kills or slows players with far less Psychic Power.

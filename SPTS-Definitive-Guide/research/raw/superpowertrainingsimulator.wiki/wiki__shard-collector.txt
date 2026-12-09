@@ -1,0 +1,63 @@
+Home 
+ › NPCs 
+ Shard Collector
+ The NPC who sells Mystery Merchant packs for Shards: roll for Wings and Presence auras.
+ Contents
+ Where to find him 
+ Getting Shards 
+ Shards per gang tier 
+ Shop: all packs 
+ Shard Collector
+ | Shop | Mystery Merchant 
+ | Pay with | Shards 
+ | Gives | Wings , Presence Auras 
+ The Shard Collector is an NPC who runs the Mystery Merchant shop. You pay Shards to open a pack, and each pack gives you one random item: a pair of Wings or a Presence aura .
+ Where to find him
+ The Shard Collector stands in the park in the middle of the city, between the trees, across the street from the Exclusive Shop .
+ Getting Shards
+ Main Quests : some main quests give Shards (for example 150 Shards for Tier 15).
+ Defeating NPCs : the gang enemies drop Shards (90% chance per enemy, as the gang sign says). Higher gang tiers give more Shards per drop. Since update 1.16 the amount you got shows on screen after every kill.
+ Auto Dismantle Shard : sometimes a defeated NPC drops a Shard item on the ground. It is dismantled automatically and gives you extra Shards.
+ Shards per gang tier
+ A normal Shard drop and a Dismantled Shard (the Shard item on the ground) give this many Shards. A Dismantled Shard is always 2× a normal drop. These numbers are without the 2× Shards gamepass; with it you get double.
+ | | Gang tier | Gang | Shard drop | Dismantled Shard | Status 
+ | 1 | Bully | 3 | 6 | Confirmed 
+ | 2 | Gangster | 8 | 16 | Confirmed 
+ | 3 | Crusher | 15 | 30 | Confirmed 
+ | 4 | Scarface | 40 | 80 | Confirmed 
+ | 5 | The Bolt | 125 | 250 | Confirmed 
+ | 6 | Primal | 350 | 700 | Confirmed 
+ | 7 | Rogue | 1,000 | 2,000 | Confirmed 
+ | 8 | Slayer | 2,500 | 5,000 | Confirmed 
+ | 9 | Champion | 7,500 | 15,000 | Confirmed 
+ | 10 | Overlord | 50,000 | 100,000 | Community info 
+ Shop: all packs
+ There are 10 packs . Each pack has its own items; the percentage is your chance to get that item from one roll. Wings are by far the most likely item in every pack.
+ | | Pack | Shards per roll | Wings | Presence auras | Status 
+ | 1 | 50 | Demon Wings (78%) | Eye of Abyss (12.8%), Darkness (9.2%) | Confirmed 
+ | 2 | 250 | Obsidian Wings (82%) | Bubble (10.6%), Radiance (7.4%) | Confirmed 
+ | 3 | 600 | Frost Feather Wings (88%) | Inner Burst (7%), Halo (5%) | Confirmed 
+ | 4 | 1.5K | Phantom Wings (90%) | Toxic Smog (5.9%), Death Walker (4.1%) | Confirmed 
+ | 5 | 4K | Sunblades Wings (91%) | Wraith (5.4%), Divine Pillar (3.6%) | Confirmed 
+ | 6 | 16K | Loki Wings (92.5%) | Blue and Red (4.6%), Tidal Surge (2.9%) | Confirmed 
+ | 7 | 25K | Phoenix Wings (93.5%) | Thunder God (4.1%), Soul (2.4%) | Confirmed 
+ | 8 | 80K | Valkyrie Wings (94%) | Holy Beacon (6%) | Confirmed 
+ | 9 | 250K | Venom Fang Wings (95%) | Abyssal Tide (5%) | Confirmed 
+ | 10 | 800K | Archdemon Wings (98.5%) | Void (1.5%) | Confirmed 
+ You can open a pack ×1, ×3 or ×9 at a time; ×3 and ×9 cost exactly 3 or 9 times the price (for example Pack 10: 800K, 2.4M or 7.2M Shards). Wings come in Tier 1 to 4 ; Presence auras have 1 tier.
+ Mystery Merchant
+ 1 / 5 Packs 1 and 2 
+ 2 / 5 Packs 3 and 4 
+ 3 / 5 Packs 5 and 6 
+ 4 / 5 Packs 7 and 8 
+ 5 / 5 Packs 9 and 10 
+ ‹ › 
+ Last updated 7 Dec 2026, 17:34 by DeGamingLionNL.
+ Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
+ More in NPCs
+ Sath 
+ The quest giver near spawn who hands out all main quests. 
+ Gangs 
+ Enemy gangs from Tier 1 (Bully) to Tier 10 (Overlord): difficulty, recommended Total Powe… 
+ Shop Keeper 
+ The NPC behind the counter of the Exclusive Shop: buy Armor, Presence auras and Wings.

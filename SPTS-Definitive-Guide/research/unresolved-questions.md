@@ -1,0 +1,81 @@
+# Unresolved Questions, Conflicts & Research Gaps
+
+Research cut-off 2026-12-09 (game v1.23). Each item lists what is known, what conflicts, and a
+**reproducible test** a player could run to settle it. Nothing here has been tested in game by
+the author of this guide — the author had no in-game access (see Chapter 15 §Limitations).
+
+Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for history)
+
+## A. Economy
+
+| # | Question | Status | What we have | How to test |
+|---|---|---|---|---|
+| A1 | Does **VIP** double the passive 500 tokens/min? | 🔴 | Wiki Tokens/Robux pages: "double tokens from all rewards"; wiki calculator applies VIP only to daily/weekly quests | With VIP, stand outside the Safe Zone with no quests completing for 10 min; note token delta (expect 5,000 or 10,000) |
+| A2 | Token-multiplier prices after x1,099,511,627,776 | 🟡 | Pattern 1-2-5 suggests 1Qa, 2Qa, 5Qa… | Read the next price in the menu at that level |
+| A3 | **Starter Pack** contents and prices (added 1.18) | 🔴 | "Each pack can only be received once" | Screenshot Menu → Special |
+| A4 | Prices of shop-only presence auras **Singularity** and **Frost Wraith** | 🔴 | — | Visit the Exclusive Shop |
+| A5 | Wing tier odds (T1–T4) when rolling a pack | 🔴 | Tiers exist; odds unknown | Record ≥100 rolls of one pack, tally tiers |
+| A6 | Wing damage at Tier 2 and Tier 3 | 🔴 | T1/T4 known; Collection page shows all tiers since 1.04 | Read the Collection page |
+| A7 | Beginner Wings damage bonus | 🔴 | Reward of T17 | Inventory/Collection tooltip |
+| A8 | "Aura Selector pass" named in patch 1.14 | 🔴 | No such Roblox game pass exists (API lists 3 passes) | Check Menu → Special and the aura menu |
+| A9 | Overlord (T10) armor set name & Shard drop (50,000?) | 🟡 | Hunt Index shows "Unknown" | Defeat Overlords; read Hunt Index |
+| A10 | Whether gang-kill Shards scale with anything besides tier/pass | 🔴 | — | Compare drops with/without VIP, squads |
+
+## B. Training
+
+| # | Question | Status | What we have | How to test |
+|---|---|---|---|---|
+| B1 | Does a **dumbbell stack with an FS area** (e.g. Red God Star)? | 🔴 | Wiki formula "area *or* weight"; tests done without area | Punch once with Weight I in open air and once on the Red God Star with the same multiplier; compare the +number |
+| B2 | Exact AFK-safe BT ratio per area (2×–4× with armor, ~7.87× without) | 🟡 | Several conflicting player tests | Stand in each area with known BT, Max HP %, and record whether HP falls |
+| B3 | Spirit Gate x5Qa and Crescent Moon x400Qa multipliers | 🟡 | Spirit Gate tested by one player; Crescent Moon untested | Meditate at each spot, compare +gain with a plain meditation at the same multiplier |
+| B4 | Weight V–VII dumbbell multipliers (x5T, x100T, x1.8Qa) | 🟡 | Community values | Same method as B1 |
+| B5 | Chain II (x80M) and Chain IV (x5T) multipliers | 🟡 | Calculator / Stage 1 | Ice Bath push-up comparison |
+| B6 | What exactly **"Speed while AFK"** (Main Quest T7) does | 🔴 | Name only | Compare AFK MS/JF gains before/after T7 on a fresh account |
+| B7 | Can you **meditate while flying over a BT area** to train PP (x10) and BT at once? | 🔴 | Flying over BT areas trains BT; flying meditation is x10 | Try it; watch both stat counters |
+| B8 | Jump Force tick: 1.03 s vs 1.15 s | 🟡 | Trampoline (recorded) vs outdoors (manual) | Count gains for 5 min on a trampoline and outdoors |
+| B9 | 100 LB weight MS requirement (100 vs "Unknown") | 🟡 | Weights page says 100 (Confirmed) | Equip 100 LB with 99 vs 100 MS |
+| B10 | Does main-quest "Train X" count stat *gained* or stat *total*? | 🔴 | Not stated | Accept a "Train 1K FS" quest when already above 1K FS |
+| B11 | Run-speed cap and flight-speed cap values | 🔴 | "stops growing at a cap" | Time a fixed distance at increasing MS/JF |
+
+## C. Combat
+
+| # | Question | Status | What we have | How to test |
+|---|---|---|---|---|
+| C1 | Base punch damage and HP-from-BT formulas | 🔴 | Only ratio rules (10× one-shot, reflection 10 %/×) | Controlled duels with known FS/BT, read HP bars |
+| C2 | Energy Sphere / Bullet Punch damage in the new game | 🔴 | Wiki quotes Classic 2.4–3.6× and 1.6–2.4× FS | Hit a training partner with known BT |
+| C3 | Killing Intent behaviour (range, slow effect) | 🔴 | Sath: works at ≥1,000,000× PP gap | Observe use on weaker players |
+| C4 | Cooldowns of Energy Sphere, Bullet Punch, Soul Attack, Teleport, Dash | 🔴 | Punch 1 s (T1), Hammer 1 s, Sword Array 2 s (R) | Time repeated casts |
+| C5 | Reputation titles in the new game (list adapted from Classic) | 🟡 | 44 titles "Community info" | Screenshot titles as reputation changes |
+| C6 | Reputation cost per kill by rank | 🔴 | "costs more depending on rank" | Track reputation before/after kills |
+
+## D. World
+
+| # | Question | Status | What we have | How to test |
+|---|---|---|---|---|
+| D1 | Which monster island is which (Coral Harbour, Stormwatch, Sunspire, Blighted Grove vs gang landmarks) | 🔴 | Names from patch 1.04 | Fly to each gang; read island name signs |
+| D2 | What "NPC Island" is | 🔴 | Patch 1.16/1.18 mentions | Visit and screenshot |
+| D3 | Exact map coordinates / a reliable full map | 🔴 | Only relative descriptions | Community map project |
+| D4 | Whether the "space" area contains anything beyond the God Stars | 🔴 | "clouds and space" mention | Fly up past the Red God Star |
+
+## E. Systems
+
+| # | Question | Status | What we have | How to test |
+|---|---|---|---|---|
+| E1 | Does the alive-time timer keep running past rank-ups (5 days → ΩΩΩΩ)? | 🔴 | Wiki: "most likely" | Watch timer after a rank-up |
+| E2 | Weekly quest reset weekday | 🔴 | 12:00 UTC, day unknown | Note the day weeklies refresh |
+| E3 | "Disable Presence" (after T19) vs "Hide Presence" (T20) — same setting? | 🔴 | Two wiki pages differ | Check Settings list after each tier |
+| E4 | What the five global leaderboards rank | 🔴 | "All five leaderboards" reworked 1.16 | Look at the boards in town |
+| E5 | Launch post "31 quests" vs 60 quests in 30 tiers | 🔴 | — | Count Sath's dialogue steps |
+| E6 | Content of the T16 "Collection Reward" | 🔴 | — | Check Collection after T16 |
+| E7 | Squad rules carried from Classic V1.80 (Leader succession) | 🟡 | Not re-tested in new game | Test with a squad |
+| E8 | Official Discord invite / announcement texts | 🔴 | Patch notes mirrored by fan wiki | Join the Discord linked on the Roblox page (social links need login) |
+
+## F. Resolved conflicts (kept for transparency)
+
+| # | Conflict | Resolution |
+|---|---|---|
+| F1 | Launch date 25 Nov (wiki) vs Classic sub-place created 4 Nov (API) | 🟢 Both true: Nov 4–6 = pre-launch build-out; 25 Nov = public launch |
+| F2 | Wiki rank tip "build alive time in an empty private server" | 🟢 Invalid: private servers disabled (Roblox API) and FAQ says none exist |
+| F3 | "Places" page: Zen Temple has 4 PP spots; Exclusive Shop sells wings | 🟢 Stale; specific pages list 10 PP spots and "no wings in the shop" |
+| F4 | Weekly quests "eleven… 432.5K" subtitle vs table of 8 (425K) | 🟢 1.21 removed three 2.5K quests; 8 quests / 425K is current |
+| F5 | Aura history "V1.82 community poll" | 🟢 Classic version history; excluded |

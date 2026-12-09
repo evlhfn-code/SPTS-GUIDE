@@ -1,0 +1,62 @@
+Home 
+ › Stats 
+ Body Toughness
+ Body Toughness (BT) gives you more health and protects you against punches.
+ Contents
+ Damage reflection 
+ Where to train 
+ Unlocks 
+ Tips 
+ Tick speed 
+ Body Toughness
+ | Short | BT 
+ | Trained by | Push-ups, standing in dangerous areas 
+ | Gain every | 1 second 
+ | Best area | Red Acid Pool (x800,000) 
+ | Protects against | Fist Strength attacks 
+ Body Toughness raises your maximum health and lowers the damage you take from Fist Strength attacks. It does not protect you against psychic attacks such as Soul Attack: only Psychic Power does that.
+ Damage reflection
+ Damage Reflection works on a sliding scale: you reflect about 10% for every 1× that your BT is stronger.
+ 10× the attacker's FS or more: you reflect 100% of the damage.
+ 5× : you reflect 50% and take the other half.
+ Lower: you reflect less and take more.
+ Attacker's FS 10× higher than your BT: one hit can kill you.
+ Where to train
+ You train BT by doing push-ups, or much faster by standing in hot, cold or toxic places. Full list: Body Toughness Training Areas .
+ | | Area | Requirement | Multiplier | Safe to AFK from Stage 1 · Wiki Tester | Status 
+ | Push-ups | – | x1 | – | Confirmed 
+ | Ice Bath | 100 | x5 | ~400 | Confirmed 
+ | Fire Bath | 10K | x10 | ~40K | Confirmed 
+ | Iceberg | 100K | x20 | ~400K | Confirmed 
+ | Tornado | 1M | x50 | ~4M | Confirmed 
+ | Volcano | 10M | x100 | ~40M | Confirmed 
+ | Hell Fire Pit | 1B | x2,000 | ~4B | Confirmed 
+ | Green Acid Pool | 100B | x40,000 | ~300B | Confirmed 
+ | Red Acid Pool | 10T | x800,000 | ~23T–40T (lower with Max HP armor) | Community info 
+ Train early in the next area
+ BT areas are different from the others: you can already gain BT in an area with only 1/20 of its requirement . You take a lot of damage and will die, but the much higher multiplier can still be faster. You only stop taking damage at about 4× the requirement .
+ Unlocks
+ main quest Tier 1 needs 20 BT (and 20 FS).
+ main quest Tier 5 (1K BT) unlocks Damage Reflection and lets you change your keys.
+ main quest Tier 12 needs 1M BT (and 1M FS and PP) and unlocks Conceal Aura .
+ main quest Tier 13 needs 10M BT (and 10M PP).
+ Tips
+ "Suicide farming": stand in a stronger area until you die, respawn and repeat. This is often faster than staying alive in a weaker area, as long as you survive at least ~10 gains each time. Since update 1.16 you no longer respawn where you died : after every death you have to walk back to the area, so this is slower than it used to be.
+ Dying resets your alive time, which matters for some Ranks .
+ You also gain the other stats in BT areas, but FS and PP train faster in their own areas.
+ Tick speed
+ In a BT area you gain Body Toughness about once every 1.27 seconds (measured: 1.266 s). A chain does not change this: it makes each gain bigger, not faster. Doing push-ups with the BT tool is faster: about once every 0.72 seconds (measured: 0.719 s), the same speed as Fist Strength.
+ Last updated 7 Dec 2026, 19:07 by DeGamingLionNL.
+ Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
+ Parts of this page are adapted from Body Toughness (Roblox Super Power Training Simulator Wiki, authors ) on Fandom, licensed CC BY-SA 3.0 . We rewrote and updated it for the new SPTS (numbers checked in game where marked) and share it under CC BY-SA 4.0 .
+ More in Stats
+ Stats 
+ The five stats you train in SPTS, what they do and how they work together. 
+ Fist Strength 
+ Fist Strength (FS) decides how much damage your punches and energy attacks do. 
+ Movement Speed 
+ Movement Speed (MS) decides how fast you run and how far you can teleport. 
+ Jump Force 
+ Jump Force (JF) decides how high you jump and how fast you fly. 
+ Psychic Power 
+ Psychic Power (PP) powers psychic skills, invisibility and your defence against psychic a…

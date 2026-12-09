@@ -1,0 +1,41 @@
+Home 
+ › Progression 
+ Wings
+ All wings from the Shard Collector packs, with their chance and price.
+ Your first pair, the Beginner Wings , is the reward of main quest Tier 17 . After that, you get wings by rolling at the Shard Collector (Mystery Merchant) with Shards. The Shop Keeper (Exclusive Shop) doesn't sell wings. Every pack has one pair of wings, and it is the most likely item in that pack. Wings come in Tier 1 to 4 .
+ | | Wings | Tiers | Pack | Shards per roll | Chance | Damage | Image | Status 
+ | Demon Wings | 1 – 4 | Pack 1 | 50 | 78% | +50% to +150% | | Confirmed 
+ | Obsidian Wings | 1 – 4 | Pack 2 | 250 | 82% | +80% to +200% | | Confirmed 
+ | Frost Feather Wings | 1 – 4 | Pack 3 | 600 | 88% | +120% to +270% | | Confirmed 
+ | Phantom Wings | 1 – 4 | Pack 4 | 1.5K | 90% | +170% to +350% | | Confirmed 
+ | Sunblades Wings | 1 – 4 | Pack 5 | 4K | 91% | +230% to +440% | | Confirmed 
+ | Loki Wings | 1 – 4 | Pack 6 | 16K | 92.5% | +300% to +540% | | Confirmed 
+ | Phoenix Wings | 1 – 4 | Pack 7 | 25K | 93.5% | +370% to +650% | | Confirmed 
+ | Valkyrie Wings | 1 – 4 | Pack 8 | 80K | 94% | +440% to +740% | | Confirmed 
+ | Venom Fang Wings | 1 – 4 | Pack 9 | 250K | 95% | +500% to +820% | | Confirmed 
+ | Archdemon Wings | 1 – 4 | Pack 10 | 800K | 98.5% | +550% to +900% | | Confirmed 
+ Damage
+ Wings raise your damage , and since update 1.21 also your Soul Attack damage. Demon Wings give +50% (Tier 1) up to +150% (Tier 4). Each next pair gives more. Archdemon Wings at Tier 4 give the most: +900% . Know it? Send it in .
+ Collection bonus
+ Every pair of wings you have ever gotten counts in the Collection tab of the menu, the Beginner Wings too. Each pair gives +1% damage , on top of the wings you wear. Checked in game: 8 of the 11 wings collected gave DMG: +8% , and Venom Fang Wings Tier 4 (+820%) + the collection (+8%) + the Gangster set (+5%) made exactly the +833% damage in Bonus Detail.
+ Last updated 6 Dec 2026, 15:24 by DeGamingLionNL.
+ Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
+ More in Progression
+ Tokens 
+ Tokens are the game's currency, used to buy multipliers. 
+ Multipliers 
+ Token multipliers for each stat: costs from x2 to x131,072. 
+ Ranks 
+ Ranks F to XX: what you need for each one. 
+ Auras 
+ Auras for every stat (Fist Strength, Body Toughness, Movement Speed, Jump Force, Psychic … 
+ Presence Auras 
+ Auras for your Presence slot that make you train faster, and where to get them. 
+ Reputation 
+ How killing players makes you a hero or a villain, and all 44 reputation titles from Prot… 
+ Armor 
+ Armor sets from gangs: five pieces per tier that give you extra health. 
+ Bloxy Trophy 
+ The trophy SPTS Classic players get in the new SPTS: ranks, OG status and what it does. 
+ Squads 
+ Squads: up to 100 members, and what each squad rank can do.

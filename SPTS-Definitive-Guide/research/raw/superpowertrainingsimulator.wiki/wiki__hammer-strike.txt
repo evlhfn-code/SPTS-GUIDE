@@ -1,0 +1,45 @@
+Home 
+ › Skills 
+ Hammer Strike
+ A skill from main quest Tier 24; its damage is based on your Fist Strength.
+ Hammer Strike
+ | Unlocked by | Main quest Tier 24 (5Qa FS, 3Qa BT, 2Qa PP) 
+ | Damage based on | Fist Strength 
+ | Cooldown | 1 second 
+ Hammer Strike is unlocked by main quest Tier 24 . Its damage is based on your Fist Strength .
+ It only works on a player whose Fist Strength is at least 100 times lower than yours. If it isn't, nothing happens and you get the message "Your Fist Strength must be at least 100 times greater than your target's Fist Strength." A player reported that when it does work, the target dies right away . But it does not always kill: another player with very high Body Toughness (and low Fist Strength) was hit by it and was unharmed, while the attacker died from Damage Reflection Community info .
+ On phones and tablets this skill only works since update 1.19: tap the skill, then tap the player. With a controller, choose it with the D-pad and press LT to use it at the dot in the middle of the screen.
+ It has a 1 second cooldown. Know more about it, like what it looks like? Send it in .
+ Last updated 6 Dec 2026, 18:44 by DeGamingLionNL.
+ Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
+ More in Skills
+ Skills 
+ All skills, how you unlock them and what they are based on. Every skill has its own page. 
+ Walk/Run 
+ Your normal walking and running; the speed comes from Movement Speed. 
+ Punch 
+ Hits other players with damage based on your Fist Strength. 
+ Invisibility 
+ Makes you invisible to players with less Psychic Power than you. 
+ Energy Sphere Punch 
+ The Fireball: a ball of energy that grows through 10 tiers with your Fist Strength. 
+ Damage Reflection 
+ A passive skill that sends part of the damage back to the attacker. 
+ Water Run 
+ Lets you run over water. 
+ Teleport 
+ Jumps you a short distance in the direction you look. 
+ Fly 
+ Lets you fly; flight speed comes from Jump Force. 
+ Bullet Punch 
+ The Beam: a long beam that gets wider through 6 tiers with your Fist Strength. 
+ Soul Attack 
+ A psychic attack that only Psychic Power can block. 
+ Conceal/Reveal Aura 
+ Hide or show your aura. 
+ Dash 
+ Dashes you forward in the direction you are moving. 
+ Sword Array 
+ A skill from main quest Tier 25; its damage is based on your Psychic Power, and it one-sh… 
+ Killing Intent 
+ A psychic aura that kills or slows players with far less Psychic Power.

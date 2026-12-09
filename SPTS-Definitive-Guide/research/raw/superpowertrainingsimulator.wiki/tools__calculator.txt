@@ -1,0 +1,52 @@
+Home › Tools 
+ SPTS Calculator
+ How long until you reach a stat, how long to farm tokens, and what a multiplier upgrade costs.
+ Wiki Partner 
+ Made by Just a Cat (TobybreakYT on Roblox, justacxt on Discord), our calculator maintainer. Found a bug or have an idea for the calculator? Send Just a Cat a DM on Discord. 
+ Stats 
+ Tokens 
+ English Español Русский 
+ How long to train a stat?
+ Stat 
+ Current stat 
+ Target stat 
+ Current supporting stat 
+ example: 1M, 1Qa, 1Sx, etc.
+ Dumbbells 
+ Training area 
+ Presence 
+ Presence Collection 
+ How many different Presences have you collected?
+ − 
+ Presences collected
+ + 
+ +0%
+ FS
+ +0%
+ BT
+ +0%
+ PP
+ Collection bonus: +0%
+ NPC armor sets 
+ None (+0%) ▾ 
+ Only select an NPC once you have collected its full armor set.
+ Your multiplier 
+ Formula: gain per tick = multiplier × area (+chains if apply) × percentage of presence. Assumes that the multiplier, area, and presence remain constant during training. Supports values such as 5k, 2.5M, 1T, 3Qa, etc.
+ How long to farm tokens?
+ Current tokens 
+ Target tokens 
+ Base farming rate: 500 tokens/min
+ Daily quests 
+ None (+0/day) ▾ 
+ Weekly quests 
+ None (+0/week) ▾ 
+ Hours until daily reset 
+ Daily quests already completed 
+ Hours until weekly reset 
+ Weekly quests already completed 
+ If quests are not completed, the calculator assumes you can claim them now. Reset timers control when they become available again.
+ VIP (2x on daily and weekly quests) 
+ You do not earn tokens per minute while inside the Safe Zone.
+ Multiplier upgrade cost
+ Current multiplier (x) 
+ Desired multiplier (x)

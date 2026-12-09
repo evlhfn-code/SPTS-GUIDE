@@ -1,0 +1,59 @@
+Home 
+ › Skills 
+ Energy Sphere Punch
+ The Fireball: a ball of energy that grows through 10 tiers with your Fist Strength.
+ Energy Sphere Punch
+ | Also called | Fireball 
+ | Key | R 
+ | Unlocked by | Main quest Tier 4 (1K FS) 
+ | Based on | Fist Strength 
+ | Tiers | 10 
+ Energy Sphere Punch , also called the Fireball , fires a ball of energy that can hit several enemies at once. It gets bigger and changes look as your Fist Strength grows: there are 10 tiers ; tier 10, the black Void ball, is the biggest and stays the same after 1Qi.
+ Tiers
+ | | Tier | FS needed | Look | Size (old game) | Image | Status 
+ | 1 | 1K | Small yellow ball with a fiery tail | Extremely small ("Chicken Nugget") | | Community info 
+ | 2 | 10K | Bigger yellow ball with a wide fiery tail | Small ("Crispy Chicken Nugget") | | Community info 
+ | 3 | 100K | Red-orange ball with a long yellow-orange fire tail | About as big as a pumpkin ("Pumpkin") | | Community info 
+ | 4 | 1M | Big cyan ball with a cyan glow | About as wide as the Crystal ("Water Ball") | | Community info 
+ | 5 | 10M | Pink ball with a blue-purple tail | Large ("Plasma Ball") | | Community info 
+ | 6 | 100M | Big white ball with a pink-red tail | About as big as a stack of pumpkins ("Mini Meatball") | | Community info 
+ | 7 | 10B | Huge cyan ball with a cyan glow | About as big as the Blue God Star ("Iceball") | | Community info 
+ | 8 | 1T | Huge red ball with a soft glow | 1.75× bigger than the Green God Star ("Meatball") | | Community info 
+ | 9 | 1Qa | Giant bright white ball that fills the screen | About as big as the Red God Star ("Snowball") | | Community info 
+ | 10 | 1Qi | Black "Void" ball, the last tier | About 1.5× bigger than tier 9 ("Void Ball") | | Community info 
+ Damage (from the SPTS Classic wiki)
+ The Fireball does a random 2.4× to 3.6× your Fist Strength . The FS needed per tier and the sizes also come from the Classic wikis (the names in quotes are what players called the balls there). The FS needed matched the pictures sent in so far; the sizes are from the old game and are not checked in the new one yet.
+ Last updated 4 Dec 2026, 19:06 by DeGamingLionNL.
+ Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
+ Parts of this page are adapted from Energy Sphere Punch (Roblox Super Power Training Simulator Wiki, authors ) , Energy Sphere Punch (The Super Power Training Simulator Wiki, authors ) on Fandom, licensed CC BY-SA 3.0 . We rewrote and updated it for the new SPTS (numbers checked in game where marked) and share it under CC BY-SA 4.0 .
+ More in Skills
+ Skills 
+ All skills, how you unlock them and what they are based on. Every skill has its own page. 
+ Walk/Run 
+ Your normal walking and running; the speed comes from Movement Speed. 
+ Punch 
+ Hits other players with damage based on your Fist Strength. 
+ Invisibility 
+ Makes you invisible to players with less Psychic Power than you. 
+ Damage Reflection 
+ A passive skill that sends part of the damage back to the attacker. 
+ Water Run 
+ Lets you run over water. 
+ Teleport 
+ Jumps you a short distance in the direction you look. 
+ Fly 
+ Lets you fly; flight speed comes from Jump Force. 
+ Bullet Punch 
+ The Beam: a long beam that gets wider through 6 tiers with your Fist Strength. 
+ Soul Attack 
+ A psychic attack that only Psychic Power can block. 
+ Conceal/Reveal Aura 
+ Hide or show your aura. 
+ Dash 
+ Dashes you forward in the direction you are moving. 
+ Hammer Strike 
+ A skill from main quest Tier 24; its damage is based on your Fist Strength. 
+ Sword Array 
+ A skill from main quest Tier 25; its damage is based on your Psychic Power, and it one-sh… 
+ Killing Intent 
+ A psychic aura that kills or slows players with far less Psychic Power.

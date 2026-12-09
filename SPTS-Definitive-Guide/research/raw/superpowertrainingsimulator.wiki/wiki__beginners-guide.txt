@@ -1,0 +1,43 @@
+Home 
+ › Guides 
+ Beginner's Guide
+ Your first hours in SPTS: what to train, which quests to do and how to unlock Fly.
+ Contents
+ 1. Talk to Sath 
+ 2. Train a bit of everything 
+ 3. Buy your first multipliers 
+ 4. Body Toughness at the City Port 
+ 5. Weights 
+ 6. Unlock Fly (main quest Tier 9) 
+ 7. Stay safe 
+ New to Super Power Training Simulator? Follow these steps and you will be flying within your first session.
+ 1. Talk to Sath
+ Go to Sath next to the Safe Zone and accept the first main quest . Main quests give Tokens and unlock almost every skill.
+ 2. Train a bit of everything
+ Main quest Tier 1 to 3 only need small numbers: 20 FS and 20 BT, then 20 MS and 20 JF (this unlocks the Psychic Power tool), then 100 PP (this unlocks Invisibility ). Use your hotbar to punch, do push-ups, run, jump and meditate. Finishing Tier 3 makes the Rock work (x10 Fist Strength).
+ 3. Buy your first multipliers
+ Spend your tokens on Multipliers . Doubling your multiplier doubles your training, so this is the best thing to buy early. Do the Daily Quests for extra tokens.
+ 4. Body Toughness at the City Port
+ At 100 BT the Ice Bath (x5) works, and at 10K BT the Fire Bath (x10). They're at the City Port. You can already gain BT there with much less, but you'll take damage. See Body Toughness Training Areas .
+ 5. Weights
+ main quest Tier 6 gives you Weights for Movement Speed and Jump Force, plus Water Run.
+ 6. Unlock Fly (main quest Tier 9)
+ Get 10K Jump Force and 10K Psychic Power . Fly is the biggest upgrade in the early game:
+ meditate while flying for x10 PP;
+ reach the Crystal (x100 FS);
+ later reach the Floating Zen Temple and the God Stars.
+ 7. Stay safe
+ The Safe Zone at spawn is the only place nobody can hurt you.
+ Players with 10× more Fist Strength than your Body Toughness can kill you in one punch. Keep your BT up.
+ Psychic attacks ignore BT: train some Psychic Power too.
+ Last updated 29 Nov 2026, 10:50 by DeGamingLionNL.
+ Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
+ More in Guides
+ FAQ 
+ Quick answers to the questions new players ask most. 
+ Number Abbreviations 
+ What K, M, B, T, Qa, Qi, Sx, Sp and Oc mean, from a thousand up to an octillion. 
+ Glossary 
+ Abbreviations and words players use in SPTS chat. 
+ Statuses 
+ What the info labels mean: Community info, Stage 1 (Wiki Tester), Stage 2 (Senior Wiki Te…

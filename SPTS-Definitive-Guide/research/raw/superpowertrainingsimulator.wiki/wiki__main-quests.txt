@@ -1,0 +1,120 @@
+Home 
+ › Quests 
+ Main Quests
+ Every main quest from Sath: tiers 1 to 30 with tasks, token rewards and unlocks.
+ The main quests come from Sath near spawn. We know all 60 main quests , in tiers 1 to 30 . Tier 30 is the last tier : after it there are no more main quests. They unlock most Skills and give Tokens . The quests are split into tiers : finish every quest in a tier to get its unlock and the next tier. Token rewards are per quest; VIP doubles them. Finishing all of them gives the Roblox badge "Completed All Sath's Quests" .
+ All main quests
+ | | Tier | Quest | Task | Tokens | Tokens with VIP | Unlocks | Status 
+ | 1 | Train Fist Strength | Train 20 FS | – | – | – | Confirmed 
+ | | Train Body Toughness | Train 20 BT | – | – | – | Confirmed 
+ | | | | | | | Confirmed 
+ | 2 | Train Movement Speed | Train 20 MS | 10 | 20 | Psychic Power tool | Confirmed 
+ | | Train Jump Force | Train 20 JF | 10 | 20 | Psychic Power tool | Confirmed 
+ | | | | | | | Confirmed 
+ | 3 | Train Psychic Power | Train 100 PP | 50 | 100 | Invisibility + the Rock (FS area) | Confirmed 
+ | | | | | | | Confirmed 
+ | 4 | Train Fist Strength | Train 1K FS | 100 | 200 | Energy Sphere Punch (Fireball) | Confirmed 
+ | | | | | | | Confirmed 
+ | 5 | Train Body Toughness | Train 1K BT | 100 | 200 | Damage Reflection + change your keys | Confirmed 
+ | | | | | | | Confirmed 
+ | 6 | Train Movement Speed | Train 1K MS | 100 | 200 | Run On Water | Confirmed 
+ | | Train Psychic Power | Train 1K PP | 100 | 200 | Run On Water | Confirmed 
+ | | | | | | | Confirmed 
+ | 7 | Train Jump Force | Train 1K JF | 100 | 200 | Speed while AFK | Confirmed 
+ | | | | | | | Confirmed 
+ | 8 | Train Movement Speed | Train 10K MS | 250 | 500 | Teleport | Confirmed 
+ | | | | | | | Confirmed 
+ | 9 | Train Jump Force | Train 10K JF | 250 | 500 | Fly | Confirmed 
+ | | Train Psychic Power | Train 10K PP | 250 | 500 | Fly | Confirmed 
+ | | | | | | | Confirmed 
+ | 10 | Train Fist Strength | Train 100K FS | 500 | 1,000 | Bullet Punch (Beam) | Confirmed 
+ | | | | | | | Confirmed 
+ | 11 | Train Psychic Power | Train 100K PP | 500 | 1,000 | Soul Attack | Confirmed 
+ | | | | | | | Confirmed 
+ | 12 | Train Fist Strength | Train 1M FS | 2K | 4K | Conceal Aura | Confirmed 
+ | | Train Body Toughness | Train 1M BT | 2K | 4K | Conceal Aura | Confirmed 
+ | | Train Psychic Power | Train 1M PP | 2K | 4K | Conceal Aura | Confirmed 
+ | | | | | | | Confirmed 
+ | 13 | Train Body Toughness | Train 10M BT | 4.25K | 8.5K | – | Confirmed 
+ | | Train Psychic Power | Train 10M PP | 4.25K | 8.5K | – | Confirmed 
+ | | | | | | | Confirmed 
+ | 14 | Train Fist Strength | Train 50M FS | 5K | 10K | Dash | Confirmed 
+ | | Train Movement Speed | Train 500K MS | 5K | 10K | Dash | Confirmed 
+ | | | | | | | Confirmed 
+ | 15 | Train Body Toughness | Train 100M BT | 20.5K | 41K | 150 Shards | Confirmed 
+ | | Defeat City Bullies | Defeat 10 City Bullies | 20.5K | 41K | 150 Shards | Confirmed 
+ | | | | | | | Confirmed 
+ | 16 | Train Psychic Power | Train 500M PP | 43K | 86K | Collection Reward & Hide Equipment setting | Confirmed 
+ | | | | | | | Confirmed 
+ | 17 | Train Movement Speed | Train 1M MS | 15K | 30K | Beginner Wings | Confirmed 
+ | | Train Jump Force | Train 1M JF | 15K | 30K | Beginner Wings | Confirmed 
+ | | Train Psychic Power | Train 1B PP | 15K | 30K | Beginner Wings | Confirmed 
+ | | | | | | | Confirmed 
+ | 18 | Train Fist Strength | Train 1B FS | 46.5K | 93K | Hide Wings setting | Confirmed 
+ | | Train Body Toughness | Train 1B BT | 46.5K | 93K | Hide Wings setting | Confirmed 
+ | | | | | | | Confirmed 
+ | 19 | Train Psychic Power | Train 100B PP | 98K | 196K | Disciple Presence Confirmed | Confirmed 
+ | | | | | | | Confirmed 
+ | 20 | Train Fist Strength | Train 10B FS | 85K | 170K | Hide Presence setting | Confirmed 
+ | | Train Body Toughness | Train 100B BT | 85K | 170K | Hide Presence setting | Confirmed 
+ | | | | | | | Confirmed 
+ | 21 | Train Fist Strength | Train 100B FS | 100K | 200K | – | Confirmed 
+ | | Train Body Toughness | Train 6T BT | 100K | 200K | – | Confirmed 
+ | | Train Psychic Power | Train 500B PP | 100K | 200K | – | Confirmed 
+ | | | | | | | Confirmed 
+ | 22 | Train Fist Strength | Train 1T FS | 110K | 220K | Chains | Confirmed 
+ | | Train Body Toughness | Train 25T BT | 110K | 220K | Chains | Confirmed 
+ | | Train Psychic Power | Train 5T PP | 110K | 220K | Chains | Confirmed 
+ | | | | | | | Confirmed 
+ | 23 | Train Fist Strength | Train 250T FS | 116.65K | 233.3K | Dumbbells | Confirmed 
+ | | Train Body Toughness | Train 200T BT | 116.65K | 233.3K | Dumbbells | Confirmed 
+ | | Train Psychic Power | Train 50T PP | 116.65K | 233.3K | Dumbbells | Confirmed 
+ | | | | | | | Confirmed 
+ | 24 | Train Fist Strength | Train 5Qa FS | 130K | 260K | Hammer Strike (skill) | Confirmed 
+ | | Train Body Toughness | Train 3Qa BT | 130K | 260K | Hammer Strike (skill) | Confirmed 
+ | | Train Psychic Power | Train 2Qa PP | 130K | 260K | Hammer Strike (skill) | Confirmed 
+ | | | | | | | Confirmed 
+ | 25 | Train Psychic Power | Train 100Qa PP | 410K | 820K | Sword Array (skill) | Confirmed 
+ | | | | | | | Confirmed 
+ | 26 | Train Fist Strength | Train 250Qa FS | 107.5K | 215K | - | Confirmed 
+ | | Train Psychic Power | Train 2Qi PP | 107.5K | 215K | - | Confirmed 
+ | | Train Movement Speed | Train 100M MS | 107.5K | 215K | - | Confirmed 
+ | | Train Jump Force | Train 100M JF | 107.5K | 215K | - | Confirmed 
+ | | | | | | | Confirmed 
+ | 27 | Train Body Toughness | Train 200Qa BT | 225K | 450K | - | Confirmed 
+ | | Train Psychic Power | Train 20Qi PP | 225K | 450K | - | Confirmed 
+ | | | | | | | Confirmed 
+ | 28 | Train Fist Strength | Train 10Qi FS | 193.3K | 386.6K | - | Confirmed 
+ | | Train Body Toughness | Train 5Qi BT | 193.3K | 386.6K | - | Confirmed 
+ | | Defeat Rogue | Defeat 10 Rogue | 193.3K | 386.6K | - | Confirmed 
+ | | | | | | | Confirmed 
+ | 29 | Train Body Toughness | Train 250Qi BT | 500K | 1M | Killing Intent (skill) | Confirmed 
+ | | Train Psychic Power | Train 1Sx PP | 500K | 1M | Killing Intent (skill) | Confirmed 
+ | | | | | | | Confirmed 
+ | 30 | Train Fist Strength | Train 400Qi FS | 433.3K | 866.6K | - | Confirmed 
+ | | Train Body Toughness | Train 2Sx BT | 433.3K | 866.6K | - | Confirmed 
+ | | Train Psychic Power | Train 24.99Sx PP | 433.3K | 866.6K | - | Confirmed 
+ | | | | | | | Confirmed 
+ | | Tiers 1 to 30 together | | 6,056.57K | 12,113.14K | | Confirmed 
+ Tier 30 is the last main quest. It comes right after Tier 29 and gives only tokens, no skill or setting. 
+ Tier 21 and 22 together are the chain quests: after Tier 21 Sath explains how chains work, and Tier 22 gives the chains. The place of Tier 22 comes from other players; we haven't reached it on our own account yet. 
+ Settings from quests
+ Some settings unlock after certain main quests.
+ Hide Equipment comes from the 500M Psychic Power quest (Tier 16), checked in game.
+ Hide Wings does not come from Tier 16 or Tier 17 (Tier 17 only gives the wings). It comes from Tier 18 (1B Fist Strength and 1B Body Toughness), checked in game.
+ Tier 19 (100B Psychic Power) gives no setting.
+ Hide Presence comes from the 10B Fist Strength and 100B Body Toughness quest (Tier 20).
+ Finished all main quests?
+ When you finish Tier 30 you get the Roblox badge "Completed All Sath's Quests" and your Main Quest list stays empty: there are no more main quests (tested in game).
+ Last updated 7 Dec 2026, 10:06 by DeGamingLionNL.
+ Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
+ Parts of this page are adapted from Main Quests (Roblox Super Power Training Simulator Wiki, authors ) on Fandom, licensed CC BY-SA 3.0 . We rewrote and updated it for the new SPTS (numbers checked in game where marked) and share it under CC BY-SA 4.0 .
+ More in Quests
+ Quests 
+ All quest types, where to find them and what they give. 
+ Daily Quests 
+ Eight training quests that reset every day, worth 42.5K tokens (85K with VIP). 
+ Weekly Quests 
+ Eleven weekly training quests in three tiers, worth 432.5K tokens (865K with VIP). 
+ Special Quests 
+ None

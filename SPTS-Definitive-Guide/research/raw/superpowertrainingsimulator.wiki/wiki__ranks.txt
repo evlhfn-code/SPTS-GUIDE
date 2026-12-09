@@ -1,0 +1,64 @@
+Home 
+ › Progression 
+ Ranks
+ Ranks F to XX: what you need for each one.
+ Ranks are only cosmetic : they give no power. You can pick which of your unlocked ranks to show by clicking the rank icon in the bottom left.
+ | | Rank | Icon | Total Power | Stay alive | Other | Status 
+ | F | | – | – | | Confirmed 
+ | E | | 100 | 5 min | | Confirmed 
+ | D | | 1k | 7 min | | Community info 
+ | C | | 10k | 10 min | | Confirmed 
+ | B | | 100k | 30 min | | Community info 
+ | A | | 1M | 1 hour | | Confirmed 
+ | S | | 10M | 8 hours | | Confirmed 
+ | SS | | 100M | 16 hours | | Confirmed 
+ | SSS | | 1B | 1 day | | Confirmed 
+ | X | | 10B | 2 days | | Community info 
+ | X+ | | 100B | 2 days 6 hours | Screenshot from 1.21 | Confirmed 
+ | X++ | | 1T | 2 days 12 hours | | Confirmed 
+ | Y | | 10T | 2 days 18 hours | | Community info 
+ | YY | | 1Qa | 3 days | | Community info 
+ | YYY | | 100Qa | 3 days 6 hours | | Confirmed 
+ | Z | | 10Qi | 3 days 12 hours | | Confirmed 
+ | ZZ | | 1Sx | 3 days 18 hours | New picture since update 1.18 | Confirmed 
+ | ZZZ | | 100Sx | 4 days | | Confirmed 
+ | Ω | | 10Sp | 4 days 6 hours | | Community info 
+ | ΩΩ | | 1Oc | 4 days 12 hours | | Community info 
+ | ΩΩΩ | | 10Oc | 4 days 18 hours | | Community info 
+ | ΩΩΩΩ | | 1No | 5 days | Last rank. New picture since update 1.18, coming soon | Community info 
+ There are 22 ranks : F, E, D, C, B, A, S, SS, SSS, X, X+, X++, Y, YY, YYY, Z, ZZ, ZZZ, Ω, ΩΩ, ΩΩΩ and ΩΩΩΩ. The rank-up box in game ("Next Rank Req.") always shows what the next rank needs.
+ New rank rules since update 1.21
+ Every rank-up needs alive time. 
+ From X+ on, each rank asks 6 hours more than the one before: 2 days 6 hours for X+, up to 5 days for the last rank (ΩΩΩΩ). The patch notes call the 2 days 6 hours "X - Class", but in game it is the rank after X: a 1.21 screenshot of a player on X shows Have 100B Total Power and Stay Alive for 2 d 6 h for the next rank.
+ Alive time no longer counts in the Safe Zone. Step outside to earn it; the game tells you when it is paused (tokens already worked this way).
+ Ranks above X were reset to X , so everyone earns them again under the new rule. Your power is not touched.
+ Most of the list was sent in by players after update 1.21 and fits the patch notes (11 steps of 6 hours from X+ to 5 days). Checked with screenshots: X+ (100B, 2 d 6 h), X++ (1T), YYY (100Qa), Z (10Qi) and ZZ (1Sx). The icons: X has the crossed swords, X+ the blue crown (checked by the wiki team). Have a screenshot of another rank? Send it in .
+ Tips
+ Since update 1.22 rank Y and above gets a shine that runs over your emblem every few seconds. Since update 1.23 the shine is always shown : the Hide Rank Effects switch is gone for now.
+ Get the Total Power first and the alive time last: dying resets your alive time.
+ Alive time is not lost when you leave or switch servers.
+ Alive time does not count in the Safe Zone (since update 1.21). An empty private server is now the easiest place to build it.
+ With the alive times from X+ on, your timer most likely keeps running: if you never die, you reach every rank up to ΩΩΩΩ in one run of 5 days. This is not confirmed yet.
+ Ranks don't show real power: many strong players show a lower rank.
+ Last updated 8 Dec 2026, 20:22 by DeGamingLionNL.
+ Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
+ Parts of this page are adapted from Ranks (Roblox Super Power Training Simulator Wiki, authors ) on Fandom, licensed CC BY-SA 3.0 . We rewrote and updated it for the new SPTS (numbers checked in game where marked) and share it under CC BY-SA 4.0 .
+ More in Progression
+ Tokens 
+ Tokens are the game's currency, used to buy multipliers. 
+ Multipliers 
+ Token multipliers for each stat: costs from x2 to x131,072. 
+ Auras 
+ Auras for every stat (Fist Strength, Body Toughness, Movement Speed, Jump Force, Psychic … 
+ Presence Auras 
+ Auras for your Presence slot that make you train faster, and where to get them. 
+ Reputation 
+ How killing players makes you a hero or a villain, and all 44 reputation titles from Prot… 
+ Armor 
+ Armor sets from gangs: five pieces per tier that give you extra health. 
+ Wings 
+ All wings from the Shard Collector packs, with their chance and price. 
+ Bloxy Trophy 
+ The trophy SPTS Classic players get in the new SPTS: ranks, OG status and what it does. 
+ Squads 
+ Squads: up to 100 members, and what each squad rank can do.

@@ -1,0 +1,185 @@
+# Research Notes — Currencies, Items, Equipment & Shops (new SPTS)
+
+Research date 2026-12-09 · Labels T1/C/P/R/D/U · Sources S16 (progression pages), S17 (NPC pages), S18 (Robux Shop), S05 (Roblox game-pass API), S10 (patch log).
+
+## 1. Currencies
+
+| Currency | Earned by | Spent on | Conf. |
+|---|---|---|---|
+| **Tokens** | 500/min outside Safe Zone; main/daily/weekly quests; Robux packs; gifts | Token multipliers (per stat) | C |
+| **Shards** | Gang drops (90 % per kill; 80 % with X2 Armor pass); Dismantled Shard ground items (2× a normal drop); Main Quest T15 (150) | Mystery Merchant packs (Shard Collector); Exclusive Shop items | C |
+| Robux (R$) | Real money | Token packs, VIP, game passes, Exclusive Shop items | T1/C |
+
+Shard amount shows on screen after each kill (1.16). Shard counter fixes 1.08, 1.15.
+**X2 Shard Drop** pass doubles every Shard drop. [S05 T1, S18 C]
+
+### Shards per kill by gang tier (normal / dismantled, without pass) [S17 C; T10 R]
+Bully 3/6 · Gangster 8/16 · Crusher 15/30 · Scarface 40/80 · The Bolt 125/250 · Primal 350/700 ·
+Rogue 1,000/2,000 · Slayer 2,500/5,000 · Champion 7,500/15,000 · Overlord 50,000/100,000.
+
+## 2. Mystery Merchant (Shard Collector) — 10 packs [S17 C]
+
+Open ×1, ×3 or ×9 (exactly 3× / 9× price). Each roll gives one item.
+
+| Pack | Shards/roll | Wings (chance) | Presence auras (chance) |
+|---|---|---|---|
+| 1 | 50 | Demon Wings 78 % | Eye of Abyss 12.8 %, Darkness 9.2 % |
+| 2 | 250 | Obsidian Wings 82 % | Bubble 10.6 %, Radiance 7.4 % |
+| 3 | 600 | Frost Feather Wings 88 % | Inner Burst 7 %, Halo 5 % |
+| 4 | 1.5K | Phantom Wings 90 % | Toxic Smog 5.9 %, Death Walker 4.1 % |
+| 5 | 4K | Sunblades Wings 91 % | Wraith 5.4 %, Divine Pillar 3.6 % |
+| 6 | 16K | Loki Wings 92.5 % | Blue and Red 4.6 %, Tidal Surge 2.9 % |
+| 7 | 25K | Phoenix Wings 93.5 % | Thunder God 4.1 %, Soul 2.4 % |
+| 8 | 80K | Valkyrie Wings 94 % | Holy Beacon 6 % |
+| 9 | 250K | Venom Fang Wings 95 % | Abyssal Tide 5 % |
+| 10 | 800K | Archdemon Wings 98.5 % | Void 1.5 % |
+
+Wings come in **Tier 1–4** (rolled tier odds per tier **not documented** → U). Presence auras have 1 tier.
+
+### Derived: expected Shards per presence aura (D)
+Expected rolls = 1 / chance. Example Pack 1 Darkness: 1/0.092 ≈ 10.9 rolls ≈ 543 Shards;
+Pack 10 Void: 1/0.015 ≈ 66.7 rolls ≈ 53.3M Shards. (Probability of at least one in n rolls = 1 − (1−p)ⁿ.)
+
+## 3. Wings (damage) [S16 C]
+
+| Wings | Pack | Damage bonus T1 → T4 |
+|---|---|---|
+| Beginner Wings | Main Quest T17 reward | not documented |
+| Demon | 1 | +50 % → +150 % |
+| Obsidian | 2 | +80 % → +200 % |
+| Frost Feather | 3 | +120 % → +270 % |
+| Phantom | 4 | +170 % → +350 % |
+| Sunblades | 5 | +230 % → +440 % |
+| Loki | 6 | +300 % → +540 % |
+| Phoenix | 7 | +370 % → +650 % |
+| Valkyrie | 8 | +440 % → +740 % |
+| Venom Fang | 9 | +500 % → +820 % |
+| Archdemon | 10 | +550 % → +900 % |
+
+- Wings DMG multiplies punches and, since 1.21, Soul Attack (players and monsters). Wings make
+  kills faster; they **don't** let you hit something you otherwise couldn't. [S10]
+- Collection: +1 % damage per wing family ever obtained (Beginner Wings included). 11 wings in
+  Collection. Checked: Venom Fang T4 +820 % + collection 8 % + Gangster set 5 % = +833 %. [C]
+- Intermediate tier values (T2, T3) shown in the Collection page since 1.04; not listed by the wiki → U.
+- "Hide Wings" setting from Main Quest T18.
+
+## 4. Presence auras (training bonus) — wearing needs 1B PP [S16]
+
+Rollable (Mystery Merchant): Eye of Abyss +5 %, Darkness +10 %, Bubble +15 %, Radiance +20 %,
+Inner Burst +25 %, Halo +35 %, Toxic Smog +45 %, Death Walker +60 %, Wraith +85 %, Divine
+Pillar +115 %, Blue and Red +160 %, Tidal Surge +220 %, Thunder God +300 %, Soul +410 %,
+Holy Beacon +560 %, Abyssal Tide +770 %, Void +1000 % — each to **FS, BT and PP gain**.
+(Bonuses from in-game tooltips; most rows R, pack 1 C.)
+
+Shop-only (Exclusive Shop / Shop Keeper) [R]:
+
+| Aura | Rarity | Bonus | Price |
+|---|---|---|---|
+| Singularity | Mythic | +150 % FS, BT, PP | not documented |
+| Storm King | Mythic | +250 % FS | 5M Shards or 2,400 R$ |
+| Magic | Mythic | +250 % PP | 5M Shards or 2,400 R$ |
+| Angel Light | Mythic | +250 % BT | 5M Shards or 2,400 R$ |
+| Hellfire | Legendary | +50 % FS, BT, PP | 400K Shards or 1,200 R$ |
+| Frost Wraith | Legendary | +50 % BT, MS, JF (only aura that boosts MS/JF) | not documented |
+
+- Collection: +1 % FS/BT/PP per presence aura ever obtained; includes **Disciple Presence**
+  (Main Quest T19, not in packs/shop). [C]
+- One worn at a time. "Disable Presence" (after T19) / "Hide Presence" (T20).
+
+## 5. Armor (HP) [S16]
+
+- Drops from gang enemies: **10 % per kill** (20 % with X2 Armor Drop Chance pass); the 5
+  piece chances sum to 10 %: Helmet 1/100, Pauldron 1/50, Chest 1/67, Glove 1/33, Leg Guard 1/40. [R]
+- Each gang tier has a 5-piece set (Helmet, Pauldron, Chest, Glove, Leg Guard). Full set →
+  "Activated" in the **Hunt Index** → set bonus.
+
+| Tier | Gang | Set | Pieces (Helm/Paul/Chest/Glove/Leg) | Total HP | Set bonus |
+|---|---|---|---|---|---|
+| 1 | Bully | Iron | 7/5/6/3/4 % | +25 % | +5 % HP (C) |
+| 2 | Gangster | Dark | 11/8/10/5/6 % | +40 % | +5 % damage |
+| 3 | Crusher | Warrior | 18/13/16/8/10 % | +65 % | +1 % FS/BT/PP |
+| 4 | Scarface | Berserker | 28/20/25/12/15 % | +100 % | +1 % FS/BT/PP |
+| 5 | The Bolt | Volt | 42/30/37/18/23 % | +150 % | +1 % FS/BT/PP |
+| 6 | Primal | Lion | 63/45/56/27/34 % | +225 % | +1.5 % FS/BT/PP |
+| 7 | Rogue | Titan | 91/65/81/39/49 % | +325 % | +1.5 % FS/BT/PP |
+| 8 | Slayer | Demon | 126/90/112/54/68 % | +450 % | +2 % FS/BT/PP |
+| 9 | Champion | Crystal | 168/120/150/72/90 % | +600 % | +2 % FS/BT/PP |
+| 10 | Overlord | Unknown | 224/160/200/96/120 % | +800 % | +3 % FS/BT/PP |
+
+Exclusive-Shop armor (Shop Only) [R]: Undead (Epic, 320 R$ each): Lanterns glove +30 %
+(15K Sh), Charms leg +35 % (18K), Pauldrons shoulder +45 % (20K), Helm +65 % (35K). Frost
+Wraith (Legendary, 640 R$ each): Shields glove +45 % (45K), Charms leg +55 % (50K), Crown
+helmet +100 % (65K). Infernal (Legendary, 640 R$ each): Rings glove +45 % (50K), Magma leg
++55 % (55K), Pauldrons +70 % (60K), Core chest +90 % (75K), Helm +100 % (85K) → full Infernal
+set +360 % HP for 325K Shards.
+
+Armor visuals: each piece hides only the avatar items on that body part (1.10/1.11): helmet =
+hats (hair/face stay), body = jackets/shirts/back, shoulders = shoulder items, legs =
+pants/shoes/waist.
+
+## 6. Hunt Index & Collection (menu tabs) [S16, S10]
+- **Hunt Index:** per-gang list of drops with base chances; full armor set shows "Activated"
+  (fix 1.06: shows 5/5). Base chances shown even with the pass.
+- **Collection:** wings (+1 % DMG each), presence auras (+1 % FS/BT/PP each), Disciple
+  Presence; shows each wing tier's bonus (1.04). Main Quest T16 gives a "Collection Reward".
+- Both bonuses always applied; "Bonus Detail" display bug fixed 1.11.
+
+## 7. Training equipment
+Leg Weights (9), Dumbbells Weight I–VII, Chains I–IV — see training.md.
+
+## 8. Robux shop (Menu → Special) [S18 C unless noted]
+
+| Token pack | Tokens | With VIP |
+|---|---|---|
+| 100 R$ | 24,000 | 48,000 |
+| 400 R$ | 132,000 | 264,000 |
+| 800 R$ | 312,000 | 624,000 |
+| 1,600 R$ | 720,000 | 1,440,000 |
+| 3,200 R$ | 1,680,000 | 3,360,000 |
+| 5,000 R$ | 3,600,000 | 7,200,000 |
+
+Tokens can be gifted at the same prices. Derived tokens per Robux: 240, 330, 390, 450, 525, 720 (D).
+
+VIP: 1 week 400 R$ · 1 month 800 R$ · 3 months 1,500 R$ — double tokens from rewards and
+purchases, VIP cape, VIP name & chat tag. Launch gift: 1 day VIP in Classic for playing the new
+game in its first 14 days. [S18, S10]
+
+Game passes (Roblox API, 2026-12-09) [T1]:
+
+| Pass | ID | Price | Created | Effect |
+|---|---|---|---|---|
+| X2 Shard Drop | 2070170254 | 1,599 R$ | 2026-11-05 | Every Shard drop counts double |
+| X2 Armor Drop Chance | 2070600896 | 799 R$ | 2026-11-05 | Armor 10 % → 20 % (shards 90 % → 80 %) |
+| Half Skill Cooldown | 5145588 | 799 R$ | 2018-09-17 | Skills recharge 2× faster |
+
+- Official pass descriptions (Roblox API `apis.roblox.com/game-passes/v1/.../product-info`, T1):
+  - *X2 Shard Drop* — "Get double the Shards from every NPC you defeat! Every Shard drop is
+    multiplied by 2, so you earn twice as much from the same grind." (updated 2026-11-25)
+  - *X2 Armor Drop Chance* — "Double your chance of armor drops from every monster you defeat!
+    Collect Helmets, Shoulders, Body, Hands and Legs twice as fast and complete your armor sets
+    sooner." (updated 2026-11-25)
+  - *Half Skill Cooldown* — "launch your skills 2X Faster … 0.5 second between each punch instead
+    of 1 second … IT MAKES YOU ATTACK FASTER NOT MAKE YOU TRAIN FASTER" → base punch cooldown
+    is **1 s** (T1).
+- The experience has exactly **3** game passes (query with `includeOffSale=true` returns the
+  same 3). Patch 1.14 mentions an "Aura Selector pass" — no such game pass exists on the
+  experience → probably the free in-menu aura selector; **U**.
+- In-game Game Pass shop and gifting since 1.21; Premium users may see lower prices.
+- **Starter Packs** added 1.18 — "each pack can only be received once". Contents/prices **U**.
+- Save is written right after every purchase (1.18). Missing purchase → report in Discord with
+  username and time; devs can refund tokens (1.18 tool).
+
+## 9. Bloxy Trophy & OG (Classic migration) [S16]
+- Hotbar item for SPTS Classic players; cosmetic; 8 s cooldown; rank by tokens spent on Classic
+  multipliers: Veteran 20K · Elite 200K · Finest 2M · Apex 5M · Strongest 10M (Apex/Strongest
+  lowered from 20M/200M in 1.23). Effects on lower-rank players near you: nothing / shield eyes
+  (14 studs) / fall over (18) / kneel (22) / bow (30).
+- Fails on equal/higher trophy ranks, on players who attacked in the last 10 s, and on players
+  >1,000× your TP ("Trophy failed!"; may bounce back).
+- **OG** = played Classic before 25 Nov 2026 → "OG <rank>" title, engraved name + "Since <year>",
+  minimum Veteran. Display bug fixed 1.07. Others get "Classic <rank>".
+- Rank re-checked on every join; never goes down.
+
+## 10. Trading
+No player-to-player trading of items is documented. Gifting exists for Robux purchases
+(tokens, game passes) via **Send Gifts**. → item trading **not present** (absence R).

@@ -1,0 +1,47 @@
+Home 
+ › Training Areas 
+ Movement Speed Areas
+ Movement Speed has no multiplier areas: train it with weights, AFK in the Gym if you like.
+ Movement Speed has no area with a multiplier . You train it by running with weights : the weight is what multiplies your gain. The Gym is only a place to train it while you are AFK.
+ The Gym
+ A grey building with GYM on the front. Inside are treadmills marked AFK MS : stand on one to train Movement Speed while you are AFK. The Gym gives no extra multiplier (x1): only your weight counts.
+ New look
+ The Gym got a complete makeover in update 1.16 . The pictures below still show the old Gym.
+ The Gym
+ 1 / 3 The Gym from outside 
+ 2 / 3 Inside: treadmills (MS) and trampolines (JF) 
+ 3 / 3 An AFK MS treadmill 
+ ‹ › 
+ Weights
+ Weights come from main quest Tier 6 at Sath . A heavier weight multiplies your gain more, but you need enough MS to use it.
+ Every weight needs both enough Movement Speed and enough Jump Force, whether you run or jump with it. See Weights for all 9.
+ | | Weight | Colour | Multiplier | MS needed | JF needed | Status 
+ | None | – | x1 | – | – | Stage 2 · Senior Wiki Tester 
+ | 100 LB | White | x2 | Unknown | 500 | Community info 
+ | 1 TON | Yellow | x5 | 5K | 10K | Stage 2 · Senior Wiki Tester 
+ | 10 TON | Cyan | x10 | 10K | 20K | Stage 2 · Senior Wiki Tester 
+ | 100 TON | Red | x20 | 50K | 50K | Stage 2 · Senior Wiki Tester 
+ | 1K TON | Black/Purple | x50 | 250K | 250K | Stage 2 · Senior Wiki Tester 
+ | 10K TON | Black/Red | x100 | 1M | 1M | Stage 2 · Senior Wiki Tester 
+ | 100K TON | Black/Blue | x250 | 5M | 5M | Stage 2 · Senior Wiki Tester 
+ | 1M TON | Black/Orange | x500 | 25M | 25M | Stage 2 · Senior Wiki Tester 
+ | 10M TON | Black/White | x1,000 | 100M | 100M | Stage 2 · Senior Wiki Tester 
+ Coming soon
+ Pictures of the weights and in-game tests are coming. See also Weights and Movement Speed .
+ Last updated 8 Dec 2026, 20:22 by DeGamingLionNL.
+ Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
+ More in Training Areas
+ Training Areas 
+ Overview of every place that multiplies your training, per stat. 
+ Fist Strength Areas 
+ Every Fist Strength area, from the Rock to the Red God Star: requirement, multiplier and … 
+ Body Toughness Areas 
+ Every Body Toughness area, from the Ice Bath to the Red Acid Pool: requirement, multiplie… 
+ Jump Force Areas 
+ Jump Force has no multiplier areas: train it with weights, AFK in the Gym if you like. 
+ Psychic Power Areas 
+ All 10 Psychic Power areas on the Floating Zen Temple, from the First Lawn to the Crescen… 
+ Weights 
+ Weights multiply Movement Speed and Jump Force training. 
+ Dumbbells and Chains 
+ Endgame training: Dumbbells (Weight I–VII) for Fist Strength and Chains for Body Toughnes…
