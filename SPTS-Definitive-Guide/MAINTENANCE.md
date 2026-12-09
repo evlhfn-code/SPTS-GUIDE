@@ -132,11 +132,12 @@ step 1. If the game has a patch the guide does not cover, it works through steps
 branch and opens a pull request for review; it never merges. When nothing is new, it changes
 nothing. The task can be paused or deleted from Claude's list of scheduled tasks.
 
-Releases stack. If an earlier release is still waiting in an open pull request, the task starts
-its branch from that pull request's branch, not from `main`, and says so at the top of its own
-pull request. Merge them oldest first, with a merge commit, as pull request #1 was. A squash or
-rebase merge copies the earlier commits instead of merging them, so the newer pull request can
-then conflict with `main`.
+Releases stack. If an earlier release is still waiting in an open pull request, the task builds
+on that pull request's branch, not on `main`. If it opened that pull request itself, it adds to
+it; otherwise it opens its own and says at the top that it must be merged after the earlier one.
+Merge them oldest first, with a merge commit, as pull request #1 was. A squash or rebase merge
+copies the earlier commits instead of merging them, so the newer pull request can then conflict
+with `main`.
 
 ---
 
