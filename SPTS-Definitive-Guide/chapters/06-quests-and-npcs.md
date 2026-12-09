@@ -351,8 +351,9 @@ The order of tiers is fixed, so "optimal" means **never waiting on one stat**:
 
 1. **Train every stat a tier needs in parallel.** Put the slowest stat on AFK (BT in a safe
    area or PP on a Zen spot) while you actively punch.
-2. **Look one tier ahead.** Tier 26 asks for 100M MS/JF and Tier 28 for 100Qi PP; start those
-   early so they are not the last thing missing.
+2. **Look one tier ahead.** Tier 26 suddenly asks for 100M MS and JF after eight tiers with no
+   movement goal, and Tier 30 for 24.99Sx PP; start those early so they are not the last thing
+   missing.
 3. **Do dailies and weeklies on the way.** They overlap with main-quest training at no extra
    cost.
 4. **Spend tokens on the stat that gates you next** (see
@@ -366,7 +367,7 @@ The order of tiers is fixed, so "optimal" means **never waiting on one stat**:
 | Tier 12 (1M PP) | Only x10 flying meditation before 1M | Buy PP multipliers; AFK flying meditation is not documented as AFK-safe — test it |
 | Tier 15 (Bullies) | Can't kill them | Get 50M PP for Soul Attack, or 65M TP |
 | Tier 25 (100Qa PP) | Long Waterfall stretch | AFK PP overnight; token PP multipliers |
-| Tier 30 (24.99Sx PP) | Longest wall | Life Tree → Mind Moai; presence/Hunt Index bonus |
+| Tier 30 (24.99Sx PP) | Longest wall: the Life Tree (x800B, 1Sx) is the last PP spot below 24.99Sx (Mind Moai needs 250Sx) | PP token multipliers and bonus % — see [Chapter 12 §7](12-advanced-strategies.md#7-progression-bottlenecks-in-numbers) |
 
 ---
 
