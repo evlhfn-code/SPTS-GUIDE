@@ -1,6 +1,6 @@
 # The Definitive Super Power Training Simulator Encyclopedia
 
-**Guide v1.0** · research closed **9 December 2026** · documents game version **1.23** ·
+**Guide v1.1** · research closed **9 December 2026** · documents game version **1.23** ·
 unofficial fan guide
 
 A complete, sourced guide to the **rebuilt** *Super Power Training Simulator* on Roblox
@@ -107,7 +107,7 @@ Big numbers use the game's suffixes (K, M, B, T, Qa, Qi, Sx, Sp, Oc, No …); se
   YouTube videos could not be played, so only their titles, descriptions and automatic stills
   were used.
 - **The game changes fast:** 24 releases in its first 14 days. Anything after version 1.23
-  (8 Dec 2026) is not covered.
+  (8 Dec 2026) is not covered; `tools/check_updates.py` says when a newer patch is out.
 - Every open question has a test any player can run:
   [research/unresolved-questions.md](research/unresolved-questions.md).
 
@@ -120,6 +120,10 @@ Full details: [Limitations of this research](chapters/15-sources-and-changelog.m
 | [`tools/strategy_math.py`](tools/strategy_math.py) | Recomputes every derived number in Part XII: `python3 tools/strategy_math.py` |
 | [`tools/check_links.py`](tools/check_links.py) | Checks every link and heading anchor in the guide: `python3 tools/check_links.py` |
 | [`tools/build_guide.py`](tools/build_guide.py) | Rebuilds the master table of contents, the one-page master guide and the HTML edition |
+| [`tools/check_updates.py`](tools/check_updates.py) | Says whether the game has a patch the guide doesn't cover yet: `python3 tools/check_updates.py` |
+| [`tools/snapshot_wiki.py`](tools/snapshot_wiki.py) | Fetches the wiki again and lists every page that changed since the snapshot in `research/raw` |
+
+How the guide is updated after a game patch, step by step: [MAINTENANCE.md](MAINTENANCE.md).
 
 ## Folder layout
 
@@ -129,19 +133,21 @@ SPTS-Definitive-Guide/
 ├── MASTER-TOC.md        every section of every chapter, linked
 ├── MASTER-GUIDE.md      the whole guide on one page (generated)
 ├── CHANGELOG.md         versions, game changes covered, corrections
+├── MAINTENANCE.md       how to update the guide after a game patch
 ├── chapters/            Parts I–XV
 ├── tables/              seven reference tables
 ├── research/            research notes, source register, open questions, raw wiki snapshot
 ├── assets/              maps, diagrams, screenshots
 ├── html/                searchable one-page HTML edition (generated)
-└── tools/               maths, link checker, build script
+└── tools/               maths, link checker, build script, update checks
 ```
 
 ## Corrections
 
-Found a number that is wrong or out of date? Open an issue or pull request with your evidence —
-ideally a screenshot that shows the game's version label (bottom-left corner of the screen). The
-guide records the source and confidence of every change in the [changelog](CHANGELOG.md).
+Found a number that is wrong or out of date? Open an issue (there is a form for corrections) or a
+pull request with your evidence — ideally a screenshot that shows the game's version label
+(bottom-left corner of the screen). The guide records the source and confidence of every change
+in the [changelog](CHANGELOG.md).
 Screenshots for the guide itself are welcome too: [assets/screenshots](assets/screenshots/README.md)
 says what is needed and how to submit them.
 

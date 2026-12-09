@@ -164,6 +164,8 @@ strongest BT area). Tested x2,000 / x40,000 / x800,000. [S12]
 - Red Acid Pool without a chain was safe at 20T (2× its 10T).
 - Ice Bath with Chain I needed 90–100T (3.6–4× of 25T); a lightly-armored player still died at 104.8T (4.2×).
 - With **no armor at all**, one player measured ~**7.87×** (R).
+- On video, Chain I in the Ice Bath needed **185T (7.4×)** without armor but only **120T (4.8×)**
+  with the Warrior armor set (R, added to the wiki on 9 Dec).
 
 Armor's extra HP is the likely reason for the spread. If you still lose HP, train more before
 going AFK.
@@ -308,6 +310,13 @@ ladder as checked in two areas [S20]):
 | Without a chain | x5 | x10 | x20 | x50 | x100 | x2,000 | x40,000 | x800,000 |
 | **With a chain** (then × chain mult.) | x5 | x10 | x20 | **x40** | x80 | x160 | x320 | x640 |
 
+**The chain multipliers are Ice Bath figures.** Each compares a chain with the Ice Bath *without*
+one; the wiki's table has said "measured in the Ice Bath" since 9 Dec. Further up the ladder a
+chain's lead over the same area without one shrinks, because without a chain the steps between
+areas are up to 20× and with one only 2×: Chain I gives about **300,000×** the Ice Bath alone but
+only about **24,000×** the Hell Fire Pit alone (160 × 300K = 48M against x2,000; D). For the other
+areas use the ladder above or the wiki's SPTS Calculator. [S12]
+
 Worked example (D): Chain I in the Fire Bath at token x8,192 → 10 × 8,192 × 300,000 =
 **24.58B per gain** before bonus. Chain II is called the **"Body Lock Chain"** in game (R, single
 source); P → R+ for Chains II and IV means a second site reports checking them in game. [S20]
@@ -338,7 +347,9 @@ AFK stops); AFK-safe BT is higher than the requirement.
 > [!CAUTION]
 > These are developer-provided features. Third-party auto-clickers, macros and scripts are not
 > part of this guide and can break Roblox's rules; the game added "new moderator tools and more
-> protection against cheating" in 1.21. [S10]
+> protection against cheating" in 1.21. [S10] The wiki's *SPTS NPC Macro* (added 9 Dec) is said to
+> have the game group admin's permission; see [Chapter 12 §13](12-advanced-strategies.md#13-bugs-exploits-and-unintended-behaviour) for what is and
+> isn't known.
 
 ---
 

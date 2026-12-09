@@ -344,7 +344,7 @@ Hours of training for each wall (D). Late walls show **no bonus / +560 % bonus**
 | One-hit a player with punches | Your FS ≥ 10× their BT | R |
 | Reflect **all** FS damage back | Your BT ≥ 10× their FS (≈10 % reflected per 1×) | R |
 | Soul Attack works | Your PP ≥ 10× their PP (unchanged in 1.21) | C |
-| Sword Array one-shots | Your PP ≥ 100× theirs | R |
+| Sword Array does any damage | Your PP ≥ 100× theirs (a minimum, not a one-shot) | C |
 | Hammer Strike works | Your FS ≥ 100× **their FS** | R |
 | Killing Intent works | Their PP ≤ your PP ÷ 1,000,000 | R |
 
@@ -443,6 +443,7 @@ toward several rank-ups is not confirmed (Ch11 §2).
 | Zen spot edges paid only base gain | Fixed 1.08 | Bug — patched | S10 |
 | Singularity aura gives ×2.42 instead of ×2.5 | Open, unexplained | Possible bug (**R**) | S16 |
 | Macro / auto-clicker shard farming (third-party software that keeps attacking while you are away) | Shown in several creator videos | **Unauthorized automation** — third-party software, not the game's own Auto Train; may break Roblox's rules; not recommended and not described here | S30 #64, #72 |
+| **SPTS NPC Macro**, on the wiki since 9 Dec: a Windows program that finds an NPC's colour on screen and presses your skill key | The wiki says its owner read the code and allowed it, and that **SirZellek1994** granted permission (R). SirZellek1994 is the only holder of the **Admin** role in the game's Roblox group (T1) | **Third-party automation that the wiki says is permitted.** No statement from the developer or in game was found, so this guide does not recommend it or link to it (open question G6) | S19, S06 |
 | **Dumbbell in a BT pool trains FS and BT** | Listed as "unchanged" in 1.21 | **Intended** — not a bug | S10 |
 | **Air punching works everywhere** | Listed as "unchanged" in 1.21 | **Intended** | S10 |
 | **Death training** | Slowed on purpose in 1.16 | **Legitimate**, nerfed by design | S10 |

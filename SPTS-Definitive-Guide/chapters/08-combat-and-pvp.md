@@ -69,7 +69,7 @@ Sources: S11, S14, S17.
 | R4 | **Psychic attacks ignore BT.** Only the defender's PP protects. | C |
 | R5 | **Soul Attack** works only if the attacker's **PP ≥ 10× the target's PP**. One cast lasts up to **12 s**. | C / T1-mirror |
 | R6 | **Hammer Strike** works only if the attacker's **FS ≥ 100× the target's FS** ("Your Fist Strength must be at least 100 times greater than your target's Fist Strength."). A very-high-BT target was unharmed and the attacker died to reflection. | R |
-| R7 | **Sword Array** one-shots players with **≥ 100× less PP**. | R |
+| R7 | **Sword Array** damages a target only if the attacker's **PP ≥ 100× the target's PP** ("Your Psychic Power must be at least 100 times greater than your target's Psychic Power. If it is, the swords can damage them. If it isn't, they won't deal any damage at all."). It is a minimum, **not a one-shot**: above it the damage depends on your PP. | C |
 | R8 | **Killing Intent** works on players with **≥ 1,000,000× less PP** (Sath's in-game explanation). | R |
 | R9 | **Wings** multiply punch damage and, since 1.21, **Soul Attack** damage. | C / T1-mirror |
 | R10 | **Armor** adds **Max HP**; since 1.21 it also **lowers Soul Attack damage** taken. | C / T1-mirror |
@@ -103,7 +103,7 @@ flowchart LR
   H -- "< 100" --> H2["Nothing happens + message"]
   B -- "Soul Attack / Sword Array / Killing Intent (PP)" --> P{"Your PP ÷ their PP"}
   P -- "≥ 1,000,000" --> P1["Killing Intent works (R8)"]
-  P -- "≥ 100" --> P2["Sword Array one-shots (R7)"]
+  P -- "≥ 100" --> P2["Sword Array can hurt them (R7)"]
   P -- "≥ 10" --> P3["Soul Attack works; BT irrelevant (R4, R5)"]
   P -- "< 10" --> P4["Psychic attacks fail"]
 ```
@@ -124,7 +124,7 @@ labels; the **arithmetic** is **D**.
 | E3 | Attacker 1B FS vs defender 20B BT | 20 ≥ 10 | **100 % reflected** — the attacker only hurts themself (R3) |
 | E4 | Attacker 2T PP; targets with 150B and 300B PP | 2T ÷ 150B = **13.3** ✓; 2T ÷ 300B = **6.7** ✗ | Soul Attack works on the first only — regardless of BT (R4, R5) |
 | E5 | Hammer Strike: attacker 5Qa FS; targets 40T and 60T FS | 5Qa ÷ 40T = **125** ✓; 5Qa ÷ 60T = **83** ✗ | Works on the first; "must be at least 100 times greater" on the second (R6) |
-| E6 | Sword Array: attacker 100Qa PP; target 900T PP | 100Qa ÷ 900T = **111 ≥ 100** | One-shot (R7) |
+| E6 | Sword Array: attacker 100Qa PP; target 900T PP | 100Qa ÷ 900T = **111 ≥ 100** | The swords can hurt them; not a guaranteed kill (R7) |
 | E7 | Killing Intent: attacker 1Sx PP (10²¹); target 1Qa PP (10¹⁵) | 10²¹ ÷ 10¹⁵ = **1,000,000** | Works — exactly at the threshold (R8) |
 | E8 | Gang sign says "Soul Attack 50M PP" (Bully) | Sign = 10× enemy PP (C) → Bully PP = **5M** | Any PP ≥ 50M makes Bullies "Easy" for Soul Attack |
 
@@ -167,7 +167,7 @@ would cancel out. The exact formula is **U**.
 | Bullet Punch | Fleeing targets | Same as punch | [Ch. 5](05-powers-and-abilities.md#bullet-punch) |
 | **Soul Attack** | **Tanks** with low PP | Target PP > 1/10 of yours | [Ch. 5](05-powers-and-abilities.md#soul-attack) |
 | Hammer Strike | Much weaker FS targets | High-BT targets (reflection) | [Ch. 5](05-powers-and-abilities.md#hammer-strike) |
-| Sword Array | Late-game one-shots | Target PP > 1/100 of yours | [Ch. 5](05-powers-and-abilities.md#sword-array) |
+| Sword Array | Late-game PP damage on much weaker players | Target PP > 1/100 of yours (then it does no damage) | [Ch. 5](05-powers-and-abilities.md#sword-array) |
 | Killing Intent | Clearing far weaker crowds | Almost every equal fight | [Ch. 5](05-powers-and-abilities.md#killing-intent) |
 | Invisibility | Escaping, ambushes | Targets with more PP see you | [Ch. 5](05-powers-and-abilities.md#invisibility) |
 | Teleport / Dash / Fly | Disengage, chase | — | [Ch. 5](05-powers-and-abilities.md#teleport) |
@@ -214,10 +214,10 @@ falling far behind in PP is the most dangerous gap in PvP.
 | Killing an innocent or a hero | Costs more, depending on their rank | R |
 | Killing a villain | **Raises** your reputation | R |
 | Hero kills hero/innocent | Turns **villain immediately** | R |
-| Same victim again | A per-player cooldown, **~30 s** (estimate) | R |
+| Same victim again | **60 s** per victim: you can kill them again, but the kill gives no reputation until the 60 s are over (the wiki's earlier "~30 s" was an estimate) | C |
 | Mutual kill (same hit) | The player already down gets no reputation (1.21) | T1-mirror |
 | Protection setting | Only be able to damage villains | R |
-| Names | Name colour changes with reputation | T1-mirror |
+| Names | Name colour changes with reputation (T1-mirror). Each title colours your name tag and your chat name: **Protector (+1)** pale yellow tag; **Lightbringer (+200)** blue tag, bright green in chat (C). The other titles' colours are not documented yet | T1-mirror / C |
 
 **Titles:** 22 hero titles from **Protector (+1)** to **Savior of Worlds (+100,000)** and 22 villain
 titles from **Lawbreaker (−1)** to **Harbinger of Doom (−100,000)**. Full list:

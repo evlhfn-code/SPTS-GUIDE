@@ -52,7 +52,8 @@ where they stop hurting. Only BT areas change the tick speed (1.27 s). [S12, S19
 | Green Acid Pool | DST | 5B | 100B | ~300B | x40,000 | C |
 | Red Acid Pool | DST | 500B | 10T | ~23T–40T | x800,000 | C (mult.) / R (AFK) |
 
-Safe AFK is about **2–4×** the requirement with armor and **~7.87×** without (R).
+Safe AFK is about **2–4×** the requirement with armor and **~7.87×** without (R). A video test of
+Chain I in the Ice Bath: 7.4× without armor, 4.8× with the Warrior set (R).
 
 ## Psychic Power spots
 
@@ -131,7 +132,10 @@ requirement**. Chain II is called "Body Lock Chain" in game (R). [S12, S20]
 | **Chain multiplier** | ~x300K | x80M | x20B | x5T |
 | Conf. | C | P → R+ | C | P → R+ |
 
-Total per gain = chained pool mult. × chain mult. × token mult. × (1 + bonus). The chained
+Total per gain = chained pool mult. × chain mult. × token mult. × (1 + bonus). The chain
+multipliers are Ice Bath figures, each against the Ice Bath without a chain; in later areas a
+chain's lead over the same area without one is smaller (Chain I: ≈300,000× in the Ice Bath,
+≈24,000× in the Hell Fire Pit, where 160 × 300K = 48M meets x2,000) [S12]. The chained
 pool multipliers (x5 … x640) follow from the tested 2× rule (D) and were checked in two pools
 by a second site. Three cells are also legible on screen in recordings: Ice Bath Chain I "Min
 Req : 25T+ BT", and the Chain II minimums 20.77Qi (Green Acid) and 55.06Qi (Red Acid); the Ice

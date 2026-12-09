@@ -98,7 +98,7 @@ Spots marked † need **Fly** (Tier 9). Full details: [tables/training.md](train
 |---|---|---|---|
 | Leg weights 100 LB → 10M TON | MS **and** JF: 100/500 … 100M/100M | x2 → x1,000 | C / P |
 | Dumbbells Weight I → VII | FS 250T, 30Qa, 3Qi, 300Qi, 35Sx, 3.5Sp, 400Sp | x35M → x1.8Qa | C / R+ |
-| Chains I → IV (equip) | BT 25T, 30Qa, 75Qi, 200Sx | x300K, x80M, x20B, x5T | C / P / R+ |
+| Chains I → IV (equip) | BT 25T, 30Qa, 75Qi, 200Sx | x300K, x80M, x20B, x5T (Ice Bath) | C / P / R+ |
 | Chains in an area | Each area has its own chain requirement (Chain I: Ice Bath 25T … Red Acid 22.94Qa) | area x5 → x640 × chain | C |
 
 ---
@@ -114,7 +114,7 @@ Spots marked † need **Fly** (Tier 9). Full details: [tables/training.md](train
 | Wear your squad's Top Squads place | 300+ own Squad Points and 48 h in the squad before reset | T1-mirror | same |
 | Soul Attack works | Your PP ≥ **10×** the target's PP | C | [Ch8 §3](../chapters/08-combat-and-pvp.md#3-the-damage-rules) |
 | Hammer Strike works | Your FS ≥ **100×** the target's **FS** | R | same |
-| Sword Array one-shots | Your PP ≥ **100×** the target's PP | R | same |
+| Sword Array does any damage | Your PP ≥ **100×** the target's PP (a minimum, not a one-shot) | C | same |
 | Killing Intent works | Target's PP ≤ your PP ÷ **1,000,000** | R | same |
 | Invisibility hides you | From players with **less PP** than you | C | [Ch5](../chapters/05-powers-and-abilities.md#invisibility) |
 | One-hit kill with punches | Your FS ≥ **10×** the target's BT | R | [Ch8](../chapters/08-combat-and-pvp.md) |
@@ -190,7 +190,8 @@ times (open question E9). Ranks display as "&lt;letter&gt; - Class" in game ("E-
 
 Everyone starts as **Innocent** (0). A title is yours as soon as your reputation reaches its
 number. Attacking an innocent player or a hero costs reputation; killing villains raises it.
-All rows are community-reported (**R**) and adapted from the Classic wiki. Rules:
+All rows are community-reported (**R**) and adapted from the Classic wiki; Protector and Lightbringer
+have since been seen in the new game, with their name colours (**C**, 9 Dec). Rules:
 [Chapter 8 §10](../chapters/08-combat-and-pvp.md#10-reputation-hero-or-villain). [S16]
 
 | # | Hero title | Reputation | Villain title | Reputation |

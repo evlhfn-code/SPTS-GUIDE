@@ -26,7 +26,7 @@ uncertain, and which chapters need more research. Source IDs are explained in
 | [sources-video.md](sources-video.md) | 87 YouTube videos | Complete within access limits (no transcripts) |
 | [unresolved-questions.md](unresolved-questions.md) | Every open question with a reproducible test | Living list |
 | [source-directory.md](source-directory.md) | Master source register | Complete |
-| [raw/](raw/superpowertrainingsimulator.wiki/README.md) | Text snapshot of all 59 wiki pages, the update log and the calculator | Snapshot of 2026-12-09 |
+| [raw/](raw/superpowertrainingsimulator.wiki/README.md) | Text snapshot of every wiki page (60 since 9 Dec), the update log and the calculator; `tools/snapshot_wiki.py` refreshes it | 2026-12-09, refreshed 14:31 UTC |
 
 ## 2. Mechanics and the sources that support them
 

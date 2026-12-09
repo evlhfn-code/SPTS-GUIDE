@@ -29,7 +29,7 @@ Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for histor
 | # | Question | Status | What we have | How to test |
 |---|---|---|---|---|
 | B1 | Does a **dumbbell stack with an FS area** (e.g. Red God Star)? | 🔴 | Wiki formula "area *or* weight"; tests done without area | Punch once with Weight I in open air and once on the Red God Star with the same multiplier; compare the +number |
-| B2 | Exact AFK-safe BT ratio per area (2×–4× with armor, ~7.87× without) | 🟡 | Several conflicting player tests | Stand in each area with known BT, Max HP %, and record whether HP falls |
+| B2 | Exact AFK-safe BT ratio per area (2×–4× with armor, ~7.87× without) | 🟡 | Several conflicting player tests; a video test (wiki, 9 Dec): Chain I in the Ice Bath 7.4× without armor, 4.8× with the Warrior set | Stand in each area with known BT, Max HP %, and record whether HP falls |
 | B3 | Spirit Gate x5Qa and Crescent Moon x400Qa multipliers | 🟡 | Spirit Gate tested by one player; Crescent Moon untested | Meditate at each spot, compare +gain with a plain meditation at the same multiplier |
 | B4 | Weight V–VII dumbbell multipliers (x5T, x100T, x1.8Qa) | 🟡 | Community values; S20 one-punch measurements agree (e.g. Weight VII: 3.774Sx at x2,097,152 → x1.8Qa) | Same method as B1 |
 | B5 | Chain II (x80M) and Chain IV (x5T) multipliers | 🟡 | Calculator / Stage 1; S20 reports in-game checks of all four chain multipliers | Ice Bath push-up comparison |
@@ -50,8 +50,9 @@ Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for histor
 | C2 | Energy Sphere / Bullet Punch damage in the new game | 🔴 | Wiki quotes Classic 2.4–3.6× and 1.6–2.4× FS | Hit a training partner with known BT |
 | C3 | Killing Intent behaviour (range, slow effect) | 🔴 | Sath: works at ≥1,000,000× PP gap | Observe use on weaker players |
 | C4 | Cooldowns of Energy Sphere, Bullet Punch, Soul Attack, Teleport, Dash | 🔴 | Punch 1 s (T1), Hammer 1 s, Sword Array 2 s (R) | Time repeated casts |
-| C5 | Reputation titles in the new game (list adapted from Classic) | 🟡 | 44 titles "Community info" | Screenshot titles as reputation changes |
+| C5 | Reputation titles in the new game (list adapted from Classic) | 🟡 | 44 titles "Community info"; Protector (+1) and Lightbringer (+200) seen in the new game with their name colours (C, 9 Dec) | Screenshot titles as reputation changes |
 | C6 | Reputation cost per kill by rank | 🔴 | "costs more depending on rank" | Track reputation before/after kills |
+| C7 | How much damage **Sword Array** does above the 100× PP minimum | 🔴 | The game's text (quoted on the wiki): below 100× it does no damage at all; the wiki: "above it, the damage depends on your PP" | Hit a willing player at known PP ratios (100×, 1,000×, 10,000×) and record the HP lost |
 
 ## D. World
 
@@ -90,6 +91,8 @@ Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for histor
 | F6 | spts.run (7 Dec): "no Discord invite for the main game" | 🟢 Wrong: `discord.gg/spts` is the official server (Discord invite API) [S40] |
 | F7 | Blogs/NamuWiki: "SPTS abandoned", "SPTS 2 coming", place 2202352383 = "SPTS Classic" | 🟢 Outdated: true before the 25 Nov 2026 relaunch only |
 | F8 | Events API lists a Halloween event (Grim Reaper, Ghost Rider) for the experience | 🟢 Pre-rework Classic content (24 Oct–15 Nov 2026); "active" flag is stale |
+| F9 | Sword Array "one-shots players with 100× less PP" (wiki until 9 Dec; guide v1.0, R) vs the game's own text, quoted on the wiki since 9 Dec | 🟢 The game's text: 100× is the minimum to do any damage, not a one-shot (guide v1.1) |
+| F10 | Reputation cooldown per victim "about 30 seconds (not measured exactly)" (wiki until 9 Dec) vs "60 second cooldown" (Confirmed, 9 Dec) | 🟢 60 s (guide v1.1) |
 
 ## G. Research access gaps (not game questions)
 
@@ -100,3 +103,4 @@ Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for histor
 | G3 | Roblox group forums & social links | Roblox login required | Logged-in check |
 | G4 | X/Twitter @sathopian after 2018 | Login required for the timeline | Logged-in check |
 | G5 | In-game verification | The author had no Roblox client access | Run the tests in this file |
+| G6 | Permission for the wiki's **SPTS NPC Macro** | The wiki names SirZellek1994, the Admin of the game's Roblox group (S06), as granting it; no statement from the developer or in game is public, and the Discord needs membership (G2) | An announcement by the developer or an admin in the official Discord or in game |

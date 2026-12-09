@@ -2,7 +2,7 @@
 
 # The Definitive Super Power Training Simulator Encyclopedia — Master Guide
 
-**Guide v1.0** · research closed **9 December 2026** · documents game version **1.23** ·
+**Guide v1.1** · research closed **9 December 2026** · documents game version **1.23** ·
 unofficial fan guide
 
 A complete, sourced guide to the **rebuilt** *Super Power Training Simulator* on Roblox
@@ -781,7 +781,7 @@ Sources: S11, S12, S13.
 | **Locations** | The Floating Zen Temple (sky island; Fly required): First Lawn, Second Lawn, Bridge, Waterfall, Spirit Lantern, Yin Yang Lawn, Life Tree, Mind Moai, Spirit Gate, Crescent Moon. |
 | **Requirements** | 1M · 1B · 1T · 1Qa · 100Qa · 10Qi · 1Sx · 250Sx · 60Sp · 15Oc. Below a requirement you take damage and gain nothing. [S12] |
 | **Multipliers & bonuses** | Spot × PP token multiplier × (1 + bonus). Flying x10 does **not** stack with Zen Temple spots. Magic presence +250 % PP. [S12, S16] |
-| **Combat applications** | Soul Attack ignores BT; Sword Array one-shots at 100× PP; Killing Intent at 1,000,000× PP; seeing through invisibility. [S14] |
+| **Combat applications** | Soul Attack ignores BT; Sword Array needs 100× the target's PP to do any damage (not a one-shot); Killing Intent at 1,000,000× PP; seeing through invisibility. [S14] |
 | **Relationships** | Defends only against psychic attacks; BT doesn't help there. Paired with JF for Fly; with MS for Water Run; with FS/BT for many tiers. |
 | **Progression importance** | ★★★★★ — Invisibility (100), Fly (10K), Soul Attack (100K), presence auras (1B), the longest quest requirements (24.99Sx PP in Tier 30). |
 | **Efficient strategies** | PP is the slowest stat early (1.5 s ticks and no area until 1M) — start it early, buy PP multipliers early, and meditate **in the air** as soon as you can fly. Some players buy multipliers in the order PP → BT → FS (hardest stat first). [S13] |
@@ -1019,6 +1019,8 @@ strongest BT area). Tested x2,000 / x40,000 / x800,000. [S12]
 - Red Acid Pool without a chain was safe at 20T (2× its 10T).
 - Ice Bath with Chain I needed 90–100T (3.6–4× of 25T); a lightly-armored player still died at 104.8T (4.2×).
 - With **no armor at all**, one player measured ~**7.87×** (R).
+- On video, Chain I in the Ice Bath needed **185T (7.4×)** without armor but only **120T (4.8×)**
+  with the Warrior armor set (R, added to the wiki on 9 Dec).
 
 Armor's extra HP is the likely reason for the spread. If you still lose HP, train more before
 going AFK.
@@ -1163,6 +1165,13 @@ ladder as checked in two areas [S20]):
 | Without a chain | x5 | x10 | x20 | x50 | x100 | x2,000 | x40,000 | x800,000 |
 | **With a chain** (then × chain mult.) | x5 | x10 | x20 | **x40** | x80 | x160 | x320 | x640 |
 
+**The chain multipliers are Ice Bath figures.** Each compares a chain with the Ice Bath *without*
+one; the wiki's table has said "measured in the Ice Bath" since 9 Dec. Further up the ladder a
+chain's lead over the same area without one shrinks, because without a chain the steps between
+areas are up to 20× and with one only 2×: Chain I gives about **300,000×** the Ice Bath alone but
+only about **24,000×** the Hell Fire Pit alone (160 × 300K = 48M against x2,000; D). For the other
+areas use the ladder above or the wiki's SPTS Calculator. [S12]
+
 Worked example (D): Chain I in the Fire Bath at token x8,192 → 10 × 8,192 × 300,000 =
 **24.58B per gain** before bonus. Chain II is called the **"Body Lock Chain"** in game (R, single
 source); P → R+ for Chains II and IV means a second site reports checking them in game. [S20]
@@ -1193,7 +1202,9 @@ AFK stops); AFK-safe BT is higher than the requirement.
 > [!CAUTION]
 > These are developer-provided features. Third-party auto-clickers, macros and scripts are not
 > part of this guide and can break Roblox's rules; the game added "new moderator tools and more
-> protection against cheating" in 1.21. [S10]
+> protection against cheating" in 1.21. [S10] The wiki's *SPTS NPC Macro* (added 9 Dec) is said to
+> have the game group admin's permission; see [Chapter 12 §13](#13-bugs-exploits-and-unintended-behaviour) for what is and
+> isn't known.
 
 ---
 
@@ -1852,7 +1863,7 @@ information (R, unverified — open question [B13](#appendix-j--unresolved-quest
 | Field | Detail |
 |---|---|
 | Unlock | **Tier 9** (10K JF + 10K PP). Activate by **double jump** (controller A twice). |
-| Effect | Free flight; **speed from Jump Force** (cap exists). Opens the Crystal, God Stars, Zen Temple, Sky Hideout, Fire and Ice. Meditating while flying = **x10 PP**. [S14, S12] |
+| Effect | Free flight; **speed from Jump Force** (cap exists). Opens the Crystal, God Stars, Zen Temple, Sky Hideout, Fire and Ice. Meditating while flying = **x10 PP**. [S14, S12] On PC you steer with **WASD** only, and a heavier **Jump Force weight** makes you fly slower (R, added to the wiki on 9 Dec). [S14] |
 | Fixes | 1.18 (opposite keys), 1.19 (slow after rejoin), 1.23 (restart flying in the air after rejoin). |
 | Progression | ★★★★★ — the most important early unlock. |
 | Risk | Monsters attack players flying just above them (1.19). |
@@ -1914,10 +1925,10 @@ information (R, unverified — open question [B13](#appendix-j--unresolved-quest
 | Field | Detail |
 |---|---|
 | Unlock | **Tier 25** (100Qa PP). |
-| Damage | Based on **PP**; **one-shots players with ≥ 100× less PP**. **Cooldown 2 s.** (R) |
+| Damage | Based on **PP**: the more PP you have, the harder it hits (R). Your PP must be **at least 100×** the target's PP or the swords **deal no damage at all** — a minimum, **not a one-shot** (C; the wiki quotes the game: *"Your Psychic Power must be at least 100 times greater than your target's Psychic Power. If it is, the swords can damage them. If it isn't, they won't deal any damage at all."* [S14]). How much damage it does above 100× is not documented (U). **Cooldown 2 s.** |
 | Key | **J** — the unlock tip reads *"Aim at a monster and press J for Sword Array (target needs 100x less Psychic Power)"* (C, legible in a v1.22 recording [S30 #84]). |
 | Mobile / controller | As Hammer Strike. Sound fixes 1.17/1.21. |
-| Use | Late-game finisher for PP builds, against players **and monsters** (the tip names monsters); ignores BT (psychic). |
+| Use | Late-game PP damage against much weaker players **and monsters** (the tip names monsters); ignores BT (psychic). Useless on anyone with more than 1/100 of your PP. |
 
 ## Killing Intent
 
@@ -1959,7 +1970,7 @@ information (R, unverified — open question [B13](#appendix-j--unresolved-quest
 | Bullet Punch | FS | BT | none | long beam | fleeing targets |
 | Hammer Strike | FS | BT? (reflection observed) | **FS ≥ 100× target FS** | targeted | much weaker players |
 | Soul Attack | PP | **target PP only** | **PP ≥ 10× target PP** | beam, ≤12 s | high-BT / low-PP players, gangs |
-| Sword Array | PP | target PP | one-shot at **100×** PP | targeted | late PvP |
+| Sword Array | PP | target PP | **PP ≥ 100× target PP** to do any damage (not a one-shot) | targeted | late PvP |
 | Killing Intent | PP | target PP | **≥1,000,000×** PP | aura | far weaker crowds |
 
 ### Mobility skills
@@ -2803,7 +2814,7 @@ Sources: S11, S14, S17.
 | R4 | **Psychic attacks ignore BT.** Only the defender's PP protects. | C |
 | R5 | **Soul Attack** works only if the attacker's **PP ≥ 10× the target's PP**. One cast lasts up to **12 s**. | C / T1-mirror |
 | R6 | **Hammer Strike** works only if the attacker's **FS ≥ 100× the target's FS** ("Your Fist Strength must be at least 100 times greater than your target's Fist Strength."). A very-high-BT target was unharmed and the attacker died to reflection. | R |
-| R7 | **Sword Array** one-shots players with **≥ 100× less PP**. | R |
+| R7 | **Sword Array** damages a target only if the attacker's **PP ≥ 100× the target's PP** ("Your Psychic Power must be at least 100 times greater than your target's Psychic Power. If it is, the swords can damage them. If it isn't, they won't deal any damage at all."). It is a minimum, **not a one-shot**: above it the damage depends on your PP. | C |
 | R8 | **Killing Intent** works on players with **≥ 1,000,000× less PP** (Sath's in-game explanation). | R |
 | R9 | **Wings** multiply punch damage and, since 1.21, **Soul Attack** damage. | C / T1-mirror |
 | R10 | **Armor** adds **Max HP**; since 1.21 it also **lowers Soul Attack damage** taken. | C / T1-mirror |
@@ -2837,7 +2848,7 @@ flowchart LR
   H -- "< 100" --> H2["Nothing happens + message"]
   B -- "Soul Attack / Sword Array / Killing Intent (PP)" --> P{"Your PP ÷ their PP"}
   P -- "≥ 1,000,000" --> P1["Killing Intent works (R8)"]
-  P -- "≥ 100" --> P2["Sword Array one-shots (R7)"]
+  P -- "≥ 100" --> P2["Sword Array can hurt them (R7)"]
   P -- "≥ 10" --> P3["Soul Attack works; BT irrelevant (R4, R5)"]
   P -- "< 10" --> P4["Psychic attacks fail"]
 ```
@@ -2858,7 +2869,7 @@ labels; the **arithmetic** is **D**.
 | E3 | Attacker 1B FS vs defender 20B BT | 20 ≥ 10 | **100 % reflected** — the attacker only hurts themself (R3) |
 | E4 | Attacker 2T PP; targets with 150B and 300B PP | 2T ÷ 150B = **13.3** ✓; 2T ÷ 300B = **6.7** ✗ | Soul Attack works on the first only — regardless of BT (R4, R5) |
 | E5 | Hammer Strike: attacker 5Qa FS; targets 40T and 60T FS | 5Qa ÷ 40T = **125** ✓; 5Qa ÷ 60T = **83** ✗ | Works on the first; "must be at least 100 times greater" on the second (R6) |
-| E6 | Sword Array: attacker 100Qa PP; target 900T PP | 100Qa ÷ 900T = **111 ≥ 100** | One-shot (R7) |
+| E6 | Sword Array: attacker 100Qa PP; target 900T PP | 100Qa ÷ 900T = **111 ≥ 100** | The swords can hurt them; not a guaranteed kill (R7) |
 | E7 | Killing Intent: attacker 1Sx PP (10²¹); target 1Qa PP (10¹⁵) | 10²¹ ÷ 10¹⁵ = **1,000,000** | Works — exactly at the threshold (R8) |
 | E8 | Gang sign says "Soul Attack 50M PP" (Bully) | Sign = 10× enemy PP (C) → Bully PP = **5M** | Any PP ≥ 50M makes Bullies "Easy" for Soul Attack |
 
@@ -2901,7 +2912,7 @@ would cancel out. The exact formula is **U**.
 | Bullet Punch | Fleeing targets | Same as punch | [Ch. 5](#bullet-punch) |
 | **Soul Attack** | **Tanks** with low PP | Target PP > 1/10 of yours | [Ch. 5](#soul-attack) |
 | Hammer Strike | Much weaker FS targets | High-BT targets (reflection) | [Ch. 5](#hammer-strike) |
-| Sword Array | Late-game one-shots | Target PP > 1/100 of yours | [Ch. 5](#sword-array) |
+| Sword Array | Late-game PP damage on much weaker players | Target PP > 1/100 of yours (then it does no damage) | [Ch. 5](#sword-array) |
 | Killing Intent | Clearing far weaker crowds | Almost every equal fight | [Ch. 5](#killing-intent) |
 | Invisibility | Escaping, ambushes | Targets with more PP see you | [Ch. 5](#invisibility) |
 | Teleport / Dash / Fly | Disengage, chase | — | [Ch. 5](#teleport) |
@@ -2948,10 +2959,10 @@ falling far behind in PP is the most dangerous gap in PvP.
 | Killing an innocent or a hero | Costs more, depending on their rank | R |
 | Killing a villain | **Raises** your reputation | R |
 | Hero kills hero/innocent | Turns **villain immediately** | R |
-| Same victim again | A per-player cooldown, **~30 s** (estimate) | R |
+| Same victim again | **60 s** per victim: you can kill them again, but the kill gives no reputation until the 60 s are over (the wiki's earlier "~30 s" was an estimate) | C |
 | Mutual kill (same hit) | The player already down gets no reputation (1.21) | T1-mirror |
 | Protection setting | Only be able to damage villains | R |
-| Names | Name colour changes with reputation | T1-mirror |
+| Names | Name colour changes with reputation (T1-mirror). Each title colours your name tag and your chat name: **Protector (+1)** pale yellow tag; **Lightbringer (+200)** blue tag, bright green in chat (C). The other titles' colours are not documented yet | T1-mirror / C |
 
 **Titles:** 22 hero titles from **Protector (+1)** to **Savior of Worlds (+100,000)** and 22 villain
 titles from **Lawbreaker (−1)** to **Harbinger of Doom (−100,000)**. Full list:
@@ -3713,7 +3724,7 @@ hair or face). *Hide Equipment* (Tier 16) hides gear. [S10]
 |---|---|---|---|---|
 | **Leg Weights** (9) | Main Quest Tier 6 | MS, JF | 100 LB x2 → 10M TON x1,000 | [Ch. 3 §5.1](#51-leg-weights-9) |
 | **Dumbbells** (Weight I–VII) | Tier 23 | FS | x35M → x1.8Qa | [Ch. 3 §6.1](#61-dumbbells-fs--main-quest-tier-23-250t-fs-200t-bt-50t-pp) |
-| **Chains** (I–IV) | Tier 22 | BT (stacks on areas) | x300K → x5T | [Ch. 3 §6.2](#62-chains-bt--main-quest-tier-22-1t-fs-25t-bt-5t-pp) |
+| **Chains** (I–IV) | Tier 22 | BT (on the chained area ladder) | x300K → x5T (Ice Bath) | [Ch. 3 §6.2](#62-chains-bt--main-quest-tier-22-1t-fs-25t-bt-5t-pp) |
 | Training tools (FS, BT push-ups, PP meditation) | Start / Tier 2 | FS, BT, PP | x1 | Hotbar |
 
 ---
@@ -3933,7 +3944,9 @@ switching servers; ranks above X were reset to X in 1.21. [S16, S10]
 ## 3. Reputation titles
 
 22 hero and 22 villain titles, from **Protector (+1) / Lawbreaker (−1)** to **Savior of Worlds
-(+100,000) / Harbinger of Doom (−100,000)**; everyone starts as **Innocent**. Rules and caveats are
+(+100,000) / Harbinger of Doom (−100,000)**; everyone starts as **Innocent**. Each title also colours
+your name: only Protector (pale yellow name tag) and Lightbringer (blue tag, bright green in chat) are
+documented, and both have been seen in the new game (C). Rules and caveats are
 in [Chapter 8 §10](#10-reputation-hero-or-villain); the full list is in
 [tables/requirements.md](#reputation-titles). (R — adapted from the
 Classic wiki.)
@@ -4398,7 +4411,7 @@ Hours of training for each wall (D). Late walls show **no bonus / +560 % bonus**
 | One-hit a player with punches | Your FS ≥ 10× their BT | R |
 | Reflect **all** FS damage back | Your BT ≥ 10× their FS (≈10 % reflected per 1×) | R |
 | Soul Attack works | Your PP ≥ 10× their PP (unchanged in 1.21) | C |
-| Sword Array one-shots | Your PP ≥ 100× theirs | R |
+| Sword Array does any damage | Your PP ≥ 100× theirs (a minimum, not a one-shot) | C |
 | Hammer Strike works | Your FS ≥ 100× **their FS** | R |
 | Killing Intent works | Their PP ≤ your PP ÷ 1,000,000 | R |
 
@@ -4497,6 +4510,7 @@ toward several rank-ups is not confirmed (Ch11 §2).
 | Zen spot edges paid only base gain | Fixed 1.08 | Bug — patched | S10 |
 | Singularity aura gives ×2.42 instead of ×2.5 | Open, unexplained | Possible bug (**R**) | S16 |
 | Macro / auto-clicker shard farming (third-party software that keeps attacking while you are away) | Shown in several creator videos | **Unauthorized automation** — third-party software, not the game's own Auto Train; may break Roblox's rules; not recommended and not described here | S30 #64, #72 |
+| **SPTS NPC Macro**, on the wiki since 9 Dec: a Windows program that finds an NPC's colour on screen and presses your skill key | The wiki says its owner read the code and allowed it, and that **SirZellek1994** granted permission (R). SirZellek1994 is the only holder of the **Admin** role in the game's Roblox group (T1) | **Third-party automation that the wiki says is permitted.** No statement from the developer or in game was found, so this guide does not recommend it or link to it (open question G6) | S19, S06 |
 | **Dumbbell in a BT pool trains FS and BT** | Listed as "unchanged" in 1.21 | **Intended** — not a bug | S10 |
 | **Air punching works everywhere** | Listed as "unchanged" in 1.21 | **Intended** | S10 |
 | **Death training** | Slowed on purpose in 1.16 | **Legitimate**, nerfed by design | S10 |
@@ -4605,7 +4619,7 @@ Full table: [tables/stats.md](#appendix-a--stats-reference).
 | FS area | FS | x10 (Rock) → x800,000 (Red God Star) | Stand at / punch the spot | [training.md](#fist-strength-spots) |
 | BT pool | BT | x5 (Ice Bath) → x800,000 (Red Acid Pool) | Stand in or fly over | [training.md](#body-toughness-pools) |
 | Chained pool | BT | x5 → x640 (pool) × chain | Wear a chain in a pool | [training.md](#chains-bt) |
-| Chain | BT | ~x300K → x5T | Main Quest Tier 22+ | same |
+| Chain | BT | ~x300K → x5T (Ice Bath figures) | Main Quest Tier 22+ | same |
 | Flying meditation | PP | x10 | Meditate in the air (Fly) | [training.md](#psychic-power-spots) |
 | Zen Temple spot | PP | x100 (First Lawn) → x400Qa (Crescent Moon) | Meditate on the spot | same |
 | Leg weight | MS, JF | x2 (100 LB) → x1,000 (10M TON) | Wear it (needs MS **and** JF) | [training.md](#leg-weights-ms-and-jf) |
@@ -4941,7 +4955,9 @@ the message shows both numbers. → [tables/training.md](#leg-weights-ms-and-jf)
 
 ### Is AFK training allowed?
 **Yes.** "Auto Train" and "Auto Rejoin" are official features. Third-party auto-clickers, macros
-and scripts are not — they break Roblox's rules and the game added anti-cheat tools in 1.21.
+and scripts are not game features: they can break Roblox's rules, and the game added anti-cheat
+tools in 1.21. The wiki's *SPTS NPC Macro* is said to have the game group admin's permission,
+which this guide could not confirm ([Chapter 12 §13](#13-bugs-exploits-and-unintended-behaviour)).
 → [Chapter 3 §7](#7-afk-and-passive-training)
 
 ### Why did my AFK training stop?
@@ -5275,25 +5291,25 @@ were read on **9 December 2026** unless a different date is shown. Times are UTC
 
 | ID | Source | Type | Tier | Published / updated | Cited in |
 |---|---|---|---|---|---|
-| [S01](#s01--roblox-experience-record) | Roblox experience record (Games API, store page) | Official platform data | 1 | place updated 9 Dec 06:17 | Ch 1, 3, 7, 10, 12, 14 |
+| [S01](#s01--roblox-experience-record) | Roblox experience record (Games API, store page) | Official platform data | 1 | place updated 9 Dec 09:21 | Ch 1, 3, 7, 10, 12, 14 |
 | [S02](#s02--roblox-develop-api-places-in-the-universe) | Roblox Develop API: places in the universe | Official platform data | 1 | — | Ch 7 |
 | [S03](#s03--roblox-asset-details-api) | Roblox asset details API | Official platform data | 1 | Classic sub-place created 4 Nov | research only |
 | [S04](#s04--roblox-badges-api) | Roblox Badges API | Official platform data | 1 | badge created 6 Nov | Ch 1, 4, 6, 11, 14; T quests |
 | [S05](#s05--roblox-game-pass-api) | Roblox game-pass API | Official platform data | 1 | passes created 5 Nov | Ch 1, 5, 8, 9, 10, 12, 14; T items, powers |
-| [S06](#s06--roblox-groups-and-users-apis) | Roblox Groups and Users APIs | Official platform data | 1 | — | Ch 1, 14 |
+| [S06](#s06--roblox-groups-and-users-apis) | Roblox Groups and Users APIs | Official platform data | 1 | — | Ch 1, 12, 14 |
 | [S07](#s07--roblox-votes-api) | Roblox Votes API | Official platform data | 1 | — | Ch 1 |
 | [S08](#s08--roblox-developer-products-api) | Roblox developer-products API | Official platform data | 1 | products created 5 Nov – 8 Dec | Ch 10, 12; T items |
 | [S09](#s09--roblox-events-and-public-server-apis) | Roblox virtual-events and public-server APIs | Official platform data | 1 | event 24 Oct – 15 Nov | Ch 1, 9, 14 |
 | [S10](#s10--wiki-game-updates-patch-notes) | Wiki: Game Updates (patch notes Launch – 1.23) | Community mirror of official notes | 3 (T1 content) | 25 Nov – 8 Dec | Ch 1–12, 14; all tables except items |
 | [S11](#s11--wiki-stats-pages) | Wiki: Stats pages | Community wiki | 3 | 4–8 Dec | Ch 1–4, 8, 12, 14; T stats, training |
-| [S12](#s12--wiki-training-area-pages) | Wiki: Training-area pages | Community wiki | 3 | 28 Nov – 8 Dec | Ch 1–5, 7, 11, 12, 14; T locations, requirements, training |
+| [S12](#s12--wiki-training-area-pages) | Wiki: Training-area pages | Community wiki | 3 | 28 Nov – 9 Dec | Ch 1–5, 7, 11, 12, 14; T locations, requirements, training |
 | [S13](#s13--wiki-multipliers-and-tokens) | Wiki: Multipliers, Tokens | Community wiki | 3 | 6–8 Dec | Ch 1–4, 10, 12–14; T requirements, stats, training |
-| [S14](#s14--wiki-skills-pages) | Wiki: Skills and the 15 skill pages | Community wiki | 3 | 29 Nov – 8 Dec | Ch 1, 2, 4–8, 10–12, 14; T powers, stats |
+| [S14](#s14--wiki-skills-pages) | Wiki: Skills and the 15 skill pages | Community wiki | 3 | 29 Nov – 9 Dec | Ch 1, 2, 4–8, 10–12, 14; T powers, stats |
 | [S15](#s15--wiki-quest-pages) | Wiki: Quest pages | Community wiki | 3 | 27 Nov – 7 Dec | Ch 1–6, 10, 12, 14; T powers, quests, requirements |
-| [S16](#s16--wiki-progression-pages) | Wiki: Progression pages | Community wiki | 3 | 6–8 Dec | Ch 1, 2, 4–6, 8–12, 14; T items, quests, requirements, stats |
+| [S16](#s16--wiki-progression-pages) | Wiki: Progression pages | Community wiki | 3 | 6–9 Dec | Ch 1, 2, 4–6, 8–12, 14; T items, quests, requirements, stats |
 | [S17](#s17--wiki-npc-and-gang-pages) | Wiki: NPC and gang pages | Community wiki | 3 | 30 Nov – 7 Dec | Ch 2, 4, 6–10, 12–14; T items, locations, quests, requirements |
 | [S18](#s18--wiki-robux-shop) | Wiki: Robux Shop | Community wiki | 3 | 6 Dec | Ch 6, 10, 12, 14; T items |
-| [S19](#s19--wiki-guides) | Wiki: Guides (FAQ, Places, Glossary …) | Community wiki | 3 | 27 Nov – 8 Dec | Ch 1–4, 6–8, 10–14; T locations, stats, training |
+| [S19](#s19--wiki-guides) | Wiki: Guides (FAQ, Places, Glossary …) | Community wiki | 3 | 27 Nov – 9 Dec | Ch 1–4, 6–8, 10–14; T locations, stats, training |
 | [S20](#s20--superpowertrainingsimulatorcom) | superpowertrainingsimulator.com | Player-run fan site | 3 / 4 | Dec 2026 (≈6–7 Dec) | Ch 2, 3, 5, 7–12, 14; T items, locations, powers, stats, training |
 | [S21](#s21--sptsrun) | spts.run | Fan guide (derivative) | 4 | 7 Dec | Ch 7, 10, 14; T locations |
 | [S22](#s22--superpowertrainingsimulatororg) | superpowertrainingsimulator.org | Fan guide | 4 / Unverified | 6–7 Dec | Ch 14 |
@@ -5322,14 +5338,14 @@ about how the game plays.
 
 - **URL:** <https://www.roblox.com/games/2202352383/Super-Power-Training-Simulator> · API
   <https://games.roblox.com/v1/games?universeIds=767752328>
-- **Type:** official platform data and store text · **Tier 1** · read 9 Dec 2026, 04:49, 05:31 and 06:19
+- **Type:** official platform data and store text · **Tier 1** · read 9 Dec 2026, 04:49, 05:31, 06:19 and 14:15
 - **Information:** name "💥Super Power Training Simulator"; universe 767752328; owner group
   The State of Mind; created 2018-08-10; 30-player servers; private servers not allowed
   (`createVipServersAllowed: false`); 262,988,808 visits and 16,714 players at 05:31;
   1,387,064 favourites. The store description names the official AFK features ("Auto Train",
-  "Auto Rejoin"). The place was **republished at 03:52, 05:09 and 06:17 on 9 Dec**, after
-  patch 1.23. No notes for those publishes were public at the last check (06:19 UTC), and the
-  wiki's update log [S10] still ended at 1.23.
+  "Auto Rejoin"). The place was **republished at 03:52, 05:09, 06:17 and 09:21 on 9 Dec**,
+  after patch 1.23. No notes for those publishes were public at the last check (14:15 UTC), and
+  the wiki's update log [S10] still ended at 1.23.
 - **Supports:** Ch 1 §1–2 (identity, figures), Ch 3 (AFK features), Ch 7 (server size), Ch 10,
   Ch 12 §5, Ch 14 (private servers, "is SPTS dead?", server size).
 
@@ -5380,7 +5396,10 @@ about how the game plays.
 - **Information:** owner group **The State of Mind** (≈422,100 members), owned by **Sathopian**
   ("Sath", user 107288341). The sister group **SPTS Official** (≈71,300 members, also Sathopian's)
   owns the separate spin-off games, which this guide does not cover.
-- **Supports:** Ch 1 §1–2, Ch 14 ("Which SPTS is the real one?").
+- **Also read 9 Dec 2026, about 14:25 UTC:** the user whom the wiki's macro page names as granting
+  permission, **SirZellek1994**, holds the group's **🌟Admin** role (rank 100; the role's only
+  member): <https://groups.roblox.com/v2/users/696224584/groups/roles>.
+- **Supports:** Ch 1 §1–2, Ch 12 §13, Ch 14 ("Which SPTS is the real one?").
 
 ### S07 — Roblox Votes API
 
@@ -5425,13 +5444,15 @@ this guide, so it is rated carefully:
   keeps that distinction: two testers → **C**, one → **P**, community info → **R**.
 - **Why not Tier 2:** the wiki publishes results, not the recordings behind them, so the tests
   cannot be re-checked from the outside.
-- **Pages adapted from the Classic wikis:** 32 of the 59 pages say that parts were adapted from
+- **Pages adapted from the Classic wikis:** 32 of the 60 pages (59 before 9 Dec) say that parts were adapted from
   the two Classic-era Fandom wikis, then rewritten for the new game with numbers "checked in game
   where marked". A "Community info" value on such a page may be a Classic number that nobody has
   re-tested, which is one more reason this guide rates community info only **R**.
 - **Snapshot:** all 59 pages, the update log and the calculator were saved as text on
-  9 Dec 2026 in [`research/raw/superpowertrainingsimulator.wiki/`](research/raw/superpowertrainingsimulator.wiki/README.md).
-  The "updated" times below are the wiki's own (UTC).
+  9 Dec 2026 in [`research/raw/superpowertrainingsimulator.wiki/`](research/raw/superpowertrainingsimulator.wiki/README.md),
+  and saved again at 14:29–14:31 UTC the same day (60 pages) with `tools/snapshot_wiki.py`.
+  The "updated" dates below are the wiki's own. Its clock runs on Central European Time, an hour
+  ahead of UTC: a page fetched at 14:30 UTC said it was last updated at 15:29 (D).
 - **Licence:** CC BY-SA 4.0. This guide adapts its content under the same licence
   (see [Licence and attribution](#licence-and-attribution)).
 
@@ -5440,7 +5461,7 @@ this guide, so it is rated carefully:
 - **URL:** <https://superpowertrainingsimulator.wiki/updates>
 - **Type:** community mirror of the developers' patch notes · **Tier 3** (the content is
   first-party, labelled **T1** in the chapters) · entries dated 25 Nov – 8 Dec 2026; re-checked
-  9 Dec 05:31, still ending at 1.23
+  9 Dec 05:31 and 14:15, still ending at 1.23
 - **Information:** launch notes and patches 1.01–1.23 with dates; see the
   [patch table](#changes-to-documented-mechanics-game-patches-101123) below.
 - **Supports:** almost every chapter (133 tags), above all Ch 1, Ch 3, Ch 12 and Ch 14.
@@ -5462,8 +5483,8 @@ this guide, so it is rated carefully:
   `/wiki/psychic-power-training-areas`, `/wiki/movement-speed-areas`, `/wiki/jump-force-areas`,
   `/wiki/weights`, `/wiki/dumbbells-and-chains`, `/wiki/floating-zen-temple`,
   `/wiki/devils-secret-training-area`
-- **Type:** community wiki · **Tier 3** · updated 28 Nov (Zen Temple, Devil's Secret) to 8 Dec
-  (MS/JF areas, Weights)
+- **Type:** community wiki · **Tier 3** · updated 28 Nov (Zen Temple, Devil's Secret) to 9 Dec
+  (Dumbbells and Chains: the chain table "measured in the Ice Bath" and a new AFK test)
 - **Information:** every training spot, its requirement and multiplier; the 1/20 rule; leg
   weights; dumbbells and chains and their requirement grid.
 - **Supports:** Ch 2, Ch 3 (87 tags in all), Ch 4, Ch 7, Ch 12, `tables/training.md`,
@@ -5486,7 +5507,8 @@ this guide, so it is rated carefully:
   `/wiki/invisibility`, `/wiki/energy-sphere-punch`, `/wiki/damage-reflection`,
   `/wiki/bullet-punch`, `/wiki/soul-attack`, `/wiki/conceal-reveal-aura`, `/wiki/dash`,
   `/wiki/hammer-strike`, `/wiki/sword-array`, `/wiki/killing-intent`
-- **Type:** community wiki · **Tier 3** · updated 29 Nov – 8 Dec (Soul Attack 8 Dec)
+- **Type:** community wiki · **Tier 3** · updated 29 Nov – 9 Dec (Sword Array's 100× rule corrected
+  and Fly steering added on 9 Dec)
 - **Information:** unlock tier, stat condition, keys, levels and behaviour of every skill.
 - **Supports:** Ch 5 (main source), Ch 2, Ch 4, Ch 6–8, Ch 10–12, Ch 14, `tables/powers.md`.
 
@@ -5505,7 +5527,8 @@ this guide, so it is rated carefully:
 - **URL:** `/wiki/ranks`, `/wiki/reputation`, `/wiki/auras`, `/wiki/presence-auras`,
   `/wiki/wings`, `/wiki/armor`, `/wiki/squads`, `/wiki/bloxy-trophy`, all on
   <https://superpowertrainingsimulator.wiki>
-- **Type:** community wiki · **Tier 3** · updated 6–8 Dec
+- **Type:** community wiki · **Tier 3** · updated 6–9 Dec (Reputation on 9 Dec: the 60 s cooldown
+  and name colours)
 - **Information:** the 22 ranks and their alive-time rule; reputation titles; aura tiers;
   presence auras and their bonuses; wings; gang armor and the Hunt Index; squads; Bloxy Trophy.
 - **Supports:** Ch 10 (main source for items), Ch 11, Ch 1, Ch 2, Ch 4–6, Ch 8, Ch 9, Ch 12,
@@ -5531,10 +5554,12 @@ this guide, so it is rated carefully:
 ### S19 — Wiki: Guides
 
 - **URL:** `/wiki/faq`, `/wiki/places`, `/wiki/glossary`, `/wiki/beginners-guide`,
-  `/wiki/number-abbreviations`, `/wiki/statuses`, `/wiki/main-page`, and the calculator
-  `/tools/calculator`, all on <https://superpowertrainingsimulator.wiki>
-- **Type:** community wiki · **Tier 3** · updated 27 Nov (Main Page) to 8 Dec (Statuses)
-- **Information:** answers to common questions, the list of places, terms, number suffixes.
+  `/wiki/number-abbreviations`, `/wiki/statuses`, `/wiki/main-page`, `/wiki/spts-npc-macro`
+  (from 9 Dec) and the calculator `/tools/calculator`, all on <https://superpowertrainingsimulator.wiki>
+- **Type:** community wiki · **Tier 3** · updated 27 Nov (Main Page) to 9 Dec (SPTS NPC Macro)
+- **Information:** answers to common questions, the list of places, terms, number suffixes; since
+  9 Dec, a page for a third-party macro (the guide's view is in Ch 12 §13; the download is not
+  linked).
 - **Supports:** Ch 1, Ch 7 (places), Ch 13 (glossary), Ch 14 (FAQ), Ch 2–4, Ch 6, Ch 8,
   Ch 10–12, `tables/locations.md`, `tables/stats.md`, `tables/training.md`.
 
@@ -5781,6 +5806,7 @@ script advertising, are listed with reasons in `research/sources-video.md` §2�
 | Source | Why it is excluded |
 |---|---|
 | Script and exploit sites (listings seen in search results only) | Not opened and not linked. The guide never recommends scripts or automation; see Ch 12 §13. |
+| The macro download on the wiki's `/wiki/spts-npc-macro` page | The page was read; the program was not downloaded, run or linked. See Ch 12 §13. |
 | Classic Fandom wiki *content pages* | Document SPTS Classic. Used only as background for what changed, never for values. |
 | Beebom (Oct 2025), Gamerant (Nov 2024) | Cover "SPTS: Return of the Reaper", a different game. |
 | laughora.pages.dev | Scraper copy of a Classic training-areas page. |
@@ -5832,9 +5858,10 @@ Read this before relying on any number in the guide.
    video were examined. Anything only *said* in a video is not reflected. See
    [Video sources](#video-sources).
 8. **The game changes quickly.** 24 releases in 14 days (launch plus 1.01–1.23). The Roblox
-   record shows three more publishes on 9 Dec 2026 (03:52, 05:09 and 06:17 UTC), with no public
-   notes at the last check (06:19 UTC).
-   Anything after 1.23 is not covered.
+   record shows four more publishes on 9 Dec 2026 (03:52, 05:09, 06:17 and 09:21 UTC), with no
+   public notes at the last check (14:15 UTC). Anything after 1.23 is not covered, and the wiki
+   was still being edited when version 1.1 closed. `tools/check_updates.py` says when a new
+   patch appears; [MAINTENANCE.md](MAINTENANCE.md) says how to update the guide.
 9. **Snapshot numbers drift.** Player counts, visits, badge holders and Discord members are
    dated readings; the badge count rose from 473 to 477 within an hour of research.
 10. **Calculated values carry assumptions.** Derived numbers (label **D**) assume continuous
@@ -5849,6 +5876,63 @@ Read this before relying on any number in the guide.
 ---
 
 ## Changelog
+
+### Version 1.1 — 9 December 2026
+
+| Field | Value |
+|---|---|
+| Guide version | **1.1** |
+| Last research date | **9 December 2026**: the Roblox record re-read at 14:15 UTC, every wiki page at 14:29–14:31 UTC |
+| Game version documented | **1.23** (8 Dec 2026). A fourth publish on 9 Dec (09:21 UTC) is recorded, again without patch notes |
+| Scope | Unchanged |
+
+#### Wiki changes since version 1.0
+
+The wiki was edited during 9 December, after research for version 1.0 had closed.
+`tools/snapshot_wiki.py` compared every page with the 1.0 snapshot; these edits change what the
+guide says:
+
+- **Sword Array (correction):** 100× the target's PP is the *minimum* for the swords to do any
+  damage, in the game's own words; it is not a one-shot. Ch 2, Ch 5, Ch 8 (R7, E6, Figure 8.1),
+  Ch 12 §9.1, `tables/powers.md`, `tables/requirements.md` and the research notes said "one-shot"
+  (R); they now give the minimum (C).
+- **Reputation:** the per-victim cooldown is **60 s** (C), not "about 30 s", which was an estimate.
+  Each title colours your name tag and your chat name; two titles are documented, Protector and
+  Lightbringer (C). Ch 8 §10, Ch 11 §3, `tables/requirements.md`.
+- **Chains:** the chain multipliers are Ice Bath figures. Further up the ladder a chain's lead over
+  the same area without one shrinks: Chain I gives ≈300,000× the Ice Bath alone but ≈24,000× the
+  Hell Fire Pit alone. The guide's chained ladder already gave these numbers; Ch 3 §6.2 and
+  `tables/training.md` now say so, and the summary rows say "Ice Bath".
+- **AFK in BT areas:** a video test of Chain I in the Ice Bath needed 7.4× the requirement without
+  armor and 4.8× with the Warrior set (R). Ch 3, `tables/training.md`, open question B2.
+- **Fly:** on PC you steer with WASD only, and a heavier Jump Force weight makes you fly slower (R).
+  Ch 5, `tables/powers.md`.
+- **New page, SPTS NPC Macro:** a Windows macro that attacks NPCs by colour. The wiki says its owner
+  checked and allowed it, and that SirZellek1994, the Admin of the game's Roblox group [S06],
+  granted permission. [Ch 12 §13](#13-bugs-exploits-and-unintended-behaviour) records it as third-party
+  automation that the wiki says is permitted; the guide does not recommend it or link to it.
+
+#### Other corrections in version 1.1
+
+- The FAQ said third-party macros "break Roblox's rules". No source says so; it now says they
+  *can*, as Ch 3 does.
+- The wiki's "updated" times are Central European Time (UTC+1), not UTC as the wiki entry above
+  said.
+
+#### New in version 1.1
+
+- `tools/check_updates.py` compares the newest patch on the wiki and the place's last Roblox
+  publish with what the guide covers.
+- `tools/snapshot_wiki.py` fetches every wiki page again, lists what changed, and refreshes the
+  raw snapshot.
+- [`MAINTENANCE.md`](MAINTENANCE.md) gives the update procedure step by step.
+- The HTML edition links the repository's other files on GitHub, so GitHub Pages can serve it.
+
+#### Still open after version 1.1
+
+New: **C7**, Sword Array damage above the 100× minimum, and **G6**, a first-party word on the
+macro's permission. Resolved: **F9** (Sword Array) and **F10** (the reputation cooldown). The rest
+is as listed under version 1.0 below.
 
 ### Version 1.0 — 9 December 2026
 
@@ -6229,7 +6313,8 @@ where they stop hurting. Only BT areas change the tick speed (1.27 s). [S12, S19
 | Green Acid Pool | DST | 5B | 100B | ~300B | x40,000 | C |
 | Red Acid Pool | DST | 500B | 10T | ~23T–40T | x800,000 | C (mult.) / R (AFK) |
 
-Safe AFK is about **2–4×** the requirement with armor and **~7.87×** without (R).
+Safe AFK is about **2–4×** the requirement with armor and **~7.87×** without (R). A video test of
+Chain I in the Ice Bath: 7.4× without armor, 4.8× with the Warrior set (R).
 
 ## Psychic Power spots
 
@@ -6308,7 +6393,10 @@ requirement**. Chain II is called "Body Lock Chain" in game (R). [S12, S20]
 | **Chain multiplier** | ~x300K | x80M | x20B | x5T |
 | Conf. | C | P → R+ | C | P → R+ |
 
-Total per gain = chained pool mult. × chain mult. × token mult. × (1 + bonus). The chained
+Total per gain = chained pool mult. × chain mult. × token mult. × (1 + bonus). The chain
+multipliers are Ice Bath figures, each against the Ice Bath without a chain; in later areas a
+chain's lead over the same area without one is smaller (Chain I: ≈300,000× in the Ice Bath,
+≈24,000× in the Hell Fire Pit, where 160 × 300K = 48M meets x2,000) [S12]. The chained
 pool multipliers (x5 … x640) follow from the tested 2× rule (D) and were checked in two pools
 by a second site. Three cells are also legible on screen in recordings: Ice Bath Chain I "Min
 Req : 25T+ BT", and the Chain II minimums 20.77Qi (Green Acid) and 55.06Qi (Red Acid); the Ice
@@ -6515,10 +6603,10 @@ Y = Teleport · click left stick = Walk/Run · D-pad left/right = choose skill �
 | Invisibility | Hides you from players with **less PP** | Silent footsteps (1.19); monsters with much less PP don't see you (1.19); stays on after auto rejoin (1.17); raising the Bloxy Trophy or attacking ends it | C / T1-mirror |
 | Damage Reflection | ~10 % reflected per 1× your BT exceeds their FS | 5× → 50 %, ≥10× → 100 % | R |
 | Teleport | — | Distance grows with MS; weights shorten it | R |
-| Fly | — | JF sets speed; meditating while flying = x10 PP | C |
+| Fly | — | JF sets speed; meditating while flying = x10 PP (C). A heavier JF weight slows flight; on PC you steer with WASD only (R) | C / R |
 | Soul Attack | Your PP ≥ **10×** the target's PP | Ignores BT; Wings DMG multiplies it and armor HP reduces it (1.21); zone signs show the PP needed (1.21) | C |
 | Hammer Strike | Your FS ≥ **100×** the target's **FS** | Otherwise: "Your Fist Strength must be at least 100 times greater than your target's Fist Strength." A very high-BT target can still reflect it | R |
-| Sword Array | One-shots players with ≥ **100×** less PP | — | R |
+| Sword Array | Your PP ≥ **100×** the target's PP; below that it does no damage at all | A minimum, not a one-shot: above it, damage grows with your PP (R); the game's own text, quoted on the wiki | C |
 | Killing Intent | Players with ≥ **1,000,000×** less PP | Explained by Sath in game (Classic used 1,000×) | R |
 
 ## Skill levels
@@ -6867,7 +6955,7 @@ official "Exclusive Item Tier" products — see [Chapter 10 §8.2](#82-shop-armo
 |---|---|---|---|---|
 | Leg weights (9) | Main Quest Tier 6 | MS, JF | x2 → x1,000 | [training.md](#leg-weights-ms-and-jf) |
 | Dumbbells Weight I–VII | Tier 23 | FS | x35M → x1.8Qa | [training.md](#dumbbells-fs) |
-| Chains I–IV | Tier 22 | BT (on top of a pool) | x300K → x5T | [training.md](#chains-bt) |
+| Chains I–IV | Tier 22 | BT (on the chained area ladder) | x300K → x5T (Ice Bath) | [training.md](#chains-bt) |
 | Training tools | Start / Tier 2 (PP) | FS, BT, PP | x1 | — |
 
 ## Robux products
@@ -7018,7 +7106,7 @@ Spots marked † need **Fly** (Tier 9). Full details: [tables/training.md](#appe
 |---|---|---|---|
 | Leg weights 100 LB → 10M TON | MS **and** JF: 100/500 … 100M/100M | x2 → x1,000 | C / P |
 | Dumbbells Weight I → VII | FS 250T, 30Qa, 3Qi, 300Qi, 35Sx, 3.5Sp, 400Sp | x35M → x1.8Qa | C / R+ |
-| Chains I → IV (equip) | BT 25T, 30Qa, 75Qi, 200Sx | x300K, x80M, x20B, x5T | C / P / R+ |
+| Chains I → IV (equip) | BT 25T, 30Qa, 75Qi, 200Sx | x300K, x80M, x20B, x5T (Ice Bath) | C / P / R+ |
 | Chains in an area | Each area has its own chain requirement (Chain I: Ice Bath 25T … Red Acid 22.94Qa) | area x5 → x640 × chain | C |
 
 ---
@@ -7034,7 +7122,7 @@ Spots marked † need **Fly** (Tier 9). Full details: [tables/training.md](#appe
 | Wear your squad's Top Squads place | 300+ own Squad Points and 48 h in the squad before reset | T1-mirror | same |
 | Soul Attack works | Your PP ≥ **10×** the target's PP | C | [Ch8 §3](#3-the-damage-rules) |
 | Hammer Strike works | Your FS ≥ **100×** the target's **FS** | R | same |
-| Sword Array one-shots | Your PP ≥ **100×** the target's PP | R | same |
+| Sword Array does any damage | Your PP ≥ **100×** the target's PP (a minimum, not a one-shot) | C | same |
 | Killing Intent works | Target's PP ≤ your PP ÷ **1,000,000** | R | same |
 | Invisibility hides you | From players with **less PP** than you | C | [Ch5](#invisibility) |
 | One-hit kill with punches | Your FS ≥ **10×** the target's BT | R | [Ch8](#part-viii--combat-and-pvp) |
@@ -7110,7 +7198,8 @@ times (open question E9). Ranks display as "&lt;letter&gt; - Class" in game ("E-
 
 Everyone starts as **Innocent** (0). A title is yours as soon as your reputation reaches its
 number. Attacking an innocent player or a hero costs reputation; killing villains raises it.
-All rows are community-reported (**R**) and adapted from the Classic wiki. Rules:
+All rows are community-reported (**R**) and adapted from the Classic wiki; Protector and Lightbringer
+have since been seen in the new game, with their name colours (**C**, 9 Dec). Rules:
 [Chapter 8 §10](#10-reputation-hero-or-villain). [S16]
 
 | # | Hero title | Reputation | Villain title | Reputation |
@@ -7406,7 +7495,9 @@ The store page advertises **"Auto Train"** and **"Auto Rejoin"** [S01, T1].
 | AFK return after death | **Not** restored (1.16) | S10 |
 
 Ethics note for the guide: these are developer-provided features. Third-party auto-clickers,
-macros or scripts are *not* covered and not recommended.
+macros or scripts are *not* covered and not recommended. The wiki's SPTS NPC Macro (9 Dec), which
+the wiki says the game group's admin permitted, is recorded in Ch 12 §13 and is not recommended
+either.
 
 ## 8. Combat fundamentals
 
@@ -7420,7 +7511,7 @@ macros or scripts are *not* covered and not recommended.
 | Wings DMG bonus multiplies punches and (since 1.21) Soul Attack | — | T1-mirror [S10] |
 | Armor Max-HP bonus also reduces Soul Attack damage (since 1.21) | — | T1-mirror [S10] |
 | Hammer Strike needs your FS ≥ 100× target's FS | Message text quoted | R [S14] |
-| Sword Array one-shots at 100× target PP | — | R [S14] |
+| Sword Array does damage only if your PP ≥ 100× target PP | Game text quoted on the wiki; a minimum, not a one-shot (corrected 9 Dec) | C [S14] |
 | Killing Intent works on players with ≥ 1,000,000× less PP | Explained by Sath in game | R [S14] |
 | Monster hit < 1 % of its HP → "Too weak!" text | 1.22 | T1-mirror [S10] |
 | Gang sign difficulty: Easy (FS > enemy BT, or PP ≥ 10× enemy PP), Hard (10–100 % of punch lands), Extreme (1–10 %), Impossible (0) | since 1.15 | T1-mirror [S10, S17] |
@@ -7478,7 +7569,7 @@ uncertain, and which chapters need more research. Source IDs are explained in
 | [sources-video.md](research/sources-video.md) | 87 YouTube videos | Complete within access limits (no transcripts) |
 | [unresolved-questions.md](#appendix-j--unresolved-questions-conflicts-and-research-gaps) | Every open question with a reproducible test | Living list |
 | [source-directory.md](#appendix-k--source-register) | Master source register | Complete |
-| [raw/](research/raw/superpowertrainingsimulator.wiki/README.md) | Text snapshot of all 59 wiki pages, the update log and the calculator | Snapshot of 2026-12-09 |
+| [raw/](research/raw/superpowertrainingsimulator.wiki/README.md) | Text snapshot of every wiki page (60 since 9 Dec), the update log and the calculator; `tools/snapshot_wiki.py` refreshes it | 2026-12-09, refreshed 14:31 UTC |
 
 ## 2. Mechanics and the sources that support them
 
@@ -7586,7 +7677,7 @@ Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for histor
 | # | Question | Status | What we have | How to test |
 |---|---|---|---|---|
 | B1 | Does a **dumbbell stack with an FS area** (e.g. Red God Star)? | 🔴 | Wiki formula "area *or* weight"; tests done without area | Punch once with Weight I in open air and once on the Red God Star with the same multiplier; compare the +number |
-| B2 | Exact AFK-safe BT ratio per area (2×–4× with armor, ~7.87× without) | 🟡 | Several conflicting player tests | Stand in each area with known BT, Max HP %, and record whether HP falls |
+| B2 | Exact AFK-safe BT ratio per area (2×–4× with armor, ~7.87× without) | 🟡 | Several conflicting player tests; a video test (wiki, 9 Dec): Chain I in the Ice Bath 7.4× without armor, 4.8× with the Warrior set | Stand in each area with known BT, Max HP %, and record whether HP falls |
 | B3 | Spirit Gate x5Qa and Crescent Moon x400Qa multipliers | 🟡 | Spirit Gate tested by one player; Crescent Moon untested | Meditate at each spot, compare +gain with a plain meditation at the same multiplier |
 | B4 | Weight V–VII dumbbell multipliers (x5T, x100T, x1.8Qa) | 🟡 | Community values; S20 one-punch measurements agree (e.g. Weight VII: 3.774Sx at x2,097,152 → x1.8Qa) | Same method as B1 |
 | B5 | Chain II (x80M) and Chain IV (x5T) multipliers | 🟡 | Calculator / Stage 1; S20 reports in-game checks of all four chain multipliers | Ice Bath push-up comparison |
@@ -7607,8 +7698,9 @@ Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for histor
 | C2 | Energy Sphere / Bullet Punch damage in the new game | 🔴 | Wiki quotes Classic 2.4–3.6× and 1.6–2.4× FS | Hit a training partner with known BT |
 | C3 | Killing Intent behaviour (range, slow effect) | 🔴 | Sath: works at ≥1,000,000× PP gap | Observe use on weaker players |
 | C4 | Cooldowns of Energy Sphere, Bullet Punch, Soul Attack, Teleport, Dash | 🔴 | Punch 1 s (T1), Hammer 1 s, Sword Array 2 s (R) | Time repeated casts |
-| C5 | Reputation titles in the new game (list adapted from Classic) | 🟡 | 44 titles "Community info" | Screenshot titles as reputation changes |
+| C5 | Reputation titles in the new game (list adapted from Classic) | 🟡 | 44 titles "Community info"; Protector (+1) and Lightbringer (+200) seen in the new game with their name colours (C, 9 Dec) | Screenshot titles as reputation changes |
 | C6 | Reputation cost per kill by rank | 🔴 | "costs more depending on rank" | Track reputation before/after kills |
+| C7 | How much damage **Sword Array** does above the 100× PP minimum | 🔴 | The game's text (quoted on the wiki): below 100× it does no damage at all; the wiki: "above it, the damage depends on your PP" | Hit a willing player at known PP ratios (100×, 1,000×, 10,000×) and record the HP lost |
 
 ## D. World
 
@@ -7647,6 +7739,8 @@ Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for histor
 | F6 | spts.run (7 Dec): "no Discord invite for the main game" | 🟢 Wrong: `discord.gg/spts` is the official server (Discord invite API) [S40] |
 | F7 | Blogs/NamuWiki: "SPTS abandoned", "SPTS 2 coming", place 2202352383 = "SPTS Classic" | 🟢 Outdated: true before the 25 Nov 2026 relaunch only |
 | F8 | Events API lists a Halloween event (Grim Reaper, Ghost Rider) for the experience | 🟢 Pre-rework Classic content (24 Oct–15 Nov 2026); "active" flag is stale |
+| F9 | Sword Array "one-shots players with 100× less PP" (wiki until 9 Dec; guide v1.0, R) vs the game's own text, quoted on the wiki since 9 Dec | 🟢 The game's text: 100× is the minimum to do any damage, not a one-shot (guide v1.1) |
+| F10 | Reputation cooldown per victim "about 30 seconds (not measured exactly)" (wiki until 9 Dec) vs "60 second cooldown" (Confirmed, 9 Dec) | 🟢 60 s (guide v1.1) |
 
 ## G. Research access gaps (not game questions)
 
@@ -7657,6 +7751,7 @@ Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for histor
 | G3 | Roblox group forums & social links | Roblox login required | Logged-in check |
 | G4 | X/Twitter @sathopian after 2018 | Login required for the timeline | Logged-in check |
 | G5 | In-game verification | The author had no Roblox client access | Run the tests in this file |
+| G6 | Permission for the wiki's **SPTS NPC Macro** | The wiki names SirZellek1994, the Admin of the game's Roblox group (S06), as granting it; no statement from the developer or in game is public, and the Discord needs membership (G2) | An announcement by the developer or an admin in the official Discord or in game |
 
 ---
 

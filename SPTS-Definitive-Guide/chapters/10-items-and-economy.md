@@ -370,7 +370,7 @@ hair or face). *Hide Equipment* (Tier 16) hides gear. [S10]
 |---|---|---|---|---|
 | **Leg Weights** (9) | Main Quest Tier 6 | MS, JF | 100 LB x2 → 10M TON x1,000 | [Ch. 3 §5.1](03-training-encyclopedia.md#51-leg-weights-9) |
 | **Dumbbells** (Weight I–VII) | Tier 23 | FS | x35M → x1.8Qa | [Ch. 3 §6.1](03-training-encyclopedia.md#61-dumbbells-fs--main-quest-tier-23-250t-fs-200t-bt-50t-pp) |
-| **Chains** (I–IV) | Tier 22 | BT (stacks on areas) | x300K → x5T | [Ch. 3 §6.2](03-training-encyclopedia.md#62-chains-bt--main-quest-tier-22-1t-fs-25t-bt-5t-pp) |
+| **Chains** (I–IV) | Tier 22 | BT (on the chained area ladder) | x300K → x5T (Ice Bath) | [Ch. 3 §6.2](03-training-encyclopedia.md#62-chains-bt--main-quest-tier-22-1t-fs-25t-bt-5t-pp) |
 | Training tools (FS, BT push-ups, PP meditation) | Start / Tier 2 | FS, BT, PP | x1 | Hotbar |
 
 ---

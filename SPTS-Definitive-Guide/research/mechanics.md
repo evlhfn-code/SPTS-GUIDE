@@ -159,7 +159,9 @@ The store page advertises **"Auto Train"** and **"Auto Rejoin"** [S01, T1].
 | AFK return after death | **Not** restored (1.16) | S10 |
 
 Ethics note for the guide: these are developer-provided features. Third-party auto-clickers,
-macros or scripts are *not* covered and not recommended.
+macros or scripts are *not* covered and not recommended. The wiki's SPTS NPC Macro (9 Dec), which
+the wiki says the game group's admin permitted, is recorded in Ch 12 §13 and is not recommended
+either.
 
 ## 8. Combat fundamentals
 
@@ -173,7 +175,7 @@ macros or scripts are *not* covered and not recommended.
 | Wings DMG bonus multiplies punches and (since 1.21) Soul Attack | — | T1-mirror [S10] |
 | Armor Max-HP bonus also reduces Soul Attack damage (since 1.21) | — | T1-mirror [S10] |
 | Hammer Strike needs your FS ≥ 100× target's FS | Message text quoted | R [S14] |
-| Sword Array one-shots at 100× target PP | — | R [S14] |
+| Sword Array does damage only if your PP ≥ 100× target PP | Game text quoted on the wiki; a minimum, not a one-shot (corrected 9 Dec) | C [S14] |
 | Killing Intent works on players with ≥ 1,000,000× less PP | Explained by Sath in game | R [S14] |
 | Monster hit < 1 % of its HP → "Too weak!" text | 1.22 | T1-mirror [S10] |
 | Gang sign difficulty: Easy (FS > enemy BT, or PP ≥ 10× enemy PP), Hard (10–100 % of punch lands), Extreme (1–10 %), Impossible (0) | since 1.15 | T1-mirror [S10, S17] |

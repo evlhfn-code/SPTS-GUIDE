@@ -173,7 +173,7 @@ official "Exclusive Item Tier" products — see [Chapter 10 §8.2](../chapters/1
 |---|---|---|---|---|
 | Leg weights (9) | Main Quest Tier 6 | MS, JF | x2 → x1,000 | [training.md](training.md#leg-weights-ms-and-jf) |
 | Dumbbells Weight I–VII | Tier 23 | FS | x35M → x1.8Qa | [training.md](training.md#dumbbells-fs) |
-| Chains I–IV | Tier 22 | BT (on top of a pool) | x300K → x5T | [training.md](training.md#chains-bt) |
+| Chains I–IV | Tier 22 | BT (on the chained area ladder) | x300K → x5T (Ice Bath) | [training.md](training.md#chains-bt) |
 | Training tools | Start / Tier 2 (PP) | FS, BT, PP | x1 | — |
 
 ## Robux products

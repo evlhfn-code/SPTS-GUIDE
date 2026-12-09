@@ -158,7 +158,7 @@ information (R, unverified — open question [B13](../research/unresolved-questi
 | Field | Detail |
 |---|---|
 | Unlock | **Tier 9** (10K JF + 10K PP). Activate by **double jump** (controller A twice). |
-| Effect | Free flight; **speed from Jump Force** (cap exists). Opens the Crystal, God Stars, Zen Temple, Sky Hideout, Fire and Ice. Meditating while flying = **x10 PP**. [S14, S12] |
+| Effect | Free flight; **speed from Jump Force** (cap exists). Opens the Crystal, God Stars, Zen Temple, Sky Hideout, Fire and Ice. Meditating while flying = **x10 PP**. [S14, S12] On PC you steer with **WASD** only, and a heavier **Jump Force weight** makes you fly slower (R, added to the wiki on 9 Dec). [S14] |
 | Fixes | 1.18 (opposite keys), 1.19 (slow after rejoin), 1.23 (restart flying in the air after rejoin). |
 | Progression | ★★★★★ — the most important early unlock. |
 | Risk | Monsters attack players flying just above them (1.19). |
@@ -220,10 +220,10 @@ information (R, unverified — open question [B13](../research/unresolved-questi
 | Field | Detail |
 |---|---|
 | Unlock | **Tier 25** (100Qa PP). |
-| Damage | Based on **PP**; **one-shots players with ≥ 100× less PP**. **Cooldown 2 s.** (R) |
+| Damage | Based on **PP**: the more PP you have, the harder it hits (R). Your PP must be **at least 100×** the target's PP or the swords **deal no damage at all** — a minimum, **not a one-shot** (C; the wiki quotes the game: *"Your Psychic Power must be at least 100 times greater than your target's Psychic Power. If it is, the swords can damage them. If it isn't, they won't deal any damage at all."* [S14]). How much damage it does above 100× is not documented (U). **Cooldown 2 s.** |
 | Key | **J** — the unlock tip reads *"Aim at a monster and press J for Sword Array (target needs 100x less Psychic Power)"* (C, legible in a v1.22 recording [S30 #84]). |
 | Mobile / controller | As Hammer Strike. Sound fixes 1.17/1.21. |
-| Use | Late-game finisher for PP builds, against players **and monsters** (the tip names monsters); ignores BT (psychic). |
+| Use | Late-game PP damage against much weaker players **and monsters** (the tip names monsters); ignores BT (psychic). Useless on anyone with more than 1/100 of your PP. |
 
 ## Killing Intent
 
@@ -265,7 +265,7 @@ information (R, unverified — open question [B13](../research/unresolved-questi
 | Bullet Punch | FS | BT | none | long beam | fleeing targets |
 | Hammer Strike | FS | BT? (reflection observed) | **FS ≥ 100× target FS** | targeted | much weaker players |
 | Soul Attack | PP | **target PP only** | **PP ≥ 10× target PP** | beam, ≤12 s | high-BT / low-PP players, gangs |
-| Sword Array | PP | target PP | one-shot at **100×** PP | targeted | late PvP |
+| Sword Array | PP | target PP | **PP ≥ 100× target PP** to do any damage (not a one-shot) | targeted | late PvP |
 | Killing Intent | PP | target PP | **≥1,000,000×** PP | aura | far weaker crowds |
 
 ### Mobility skills

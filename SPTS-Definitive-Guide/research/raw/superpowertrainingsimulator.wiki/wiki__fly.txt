@@ -8,7 +8,8 @@ Home
  | Based on | Jump Force (speed) 
  Fly lets you fly. It is one of the most important skills: it opens up the sky, the Crystal , the God Stars and the Floating Zen Temple . Flight speed comes from Jump Force .
  Meditating while flying gives x10 Psychic Power .
- Last updated 2 Dec 2026, 10:31 by DeGamingLionNL.
+ On PC you steer only with WASD . The heavier your Jump Force weight (if you wear one), the slower you fly Community info .
+ Last updated 9 Dec 2026, 09:04 by DeGamingLionNL.
  Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
  Parts of this page are adapted from Skills (Roblox Super Power Training Simulator Wiki, authors ) on Fandom, licensed CC BY-SA 3.0 . We rewrote and updated it for the new SPTS (numbers checked in game where marked) and share it under CC BY-SA 4.0 .
  More in Skills
@@ -39,6 +40,6 @@ Home
  Hammer Strike 
  A skill from main quest Tier 24; its damage is based on your Fist Strength. 
  Sword Array 
- A skill from main quest Tier 25; its damage is based on your Psychic Power, and it one-sh… 
+ A skill from main quest Tier 25. Its damage is based on your Psychic Power, and you need … 
  Killing Intent 
  A psychic aura that kills or slows players with far less Psychic Power.

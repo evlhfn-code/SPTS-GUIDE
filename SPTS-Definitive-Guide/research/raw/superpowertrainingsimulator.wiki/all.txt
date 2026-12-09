@@ -1,5 +1,5 @@
 All pages
- 59 pages
+ 60 pages
  | | Page | Section | Updated 
  | Armor 
  | Progression 
@@ -39,7 +39,7 @@ All pages
  | 28 Nov 2026, 00:26 
  | Dumbbells and Chains 
  | Training Areas 
- | 7 Dec 2026, 19:07 
+ | 9 Dec 2026, 09:04 
  | Energy Sphere Punch 
  | Skills 
  | 4 Dec 2026, 19:06 
@@ -57,7 +57,7 @@ All pages
  | 28 Nov 2026, 00:26 
  | Fly 
  | Skills 
- | 2 Dec 2026, 10:31 
+ | 9 Dec 2026, 09:04 
  | Gangs 
  | NPCs 
  | 7 Dec 2026, 17:34 
@@ -120,7 +120,7 @@ All pages
  | 8 Dec 2026, 20:22 
  | Reputation 
  | Progression 
- | 6 Dec 2026, 15:24 
+ | 9 Dec 2026, 15:25 
  | Robux Shop 
  | Shop 
  | 6 Dec 2026, 15:24 
@@ -142,6 +142,9 @@ All pages
  | Special Quests 
  | Quests 
  | 27 Nov 2026, 10:01 
+ | SPTS NPC Macro 
+ | Guides 
+ | 9 Dec 2026, 11:15 
  | Squads 
  | Progression 
  | 8 Dec 2026, 19:33 
@@ -153,7 +156,7 @@ All pages
  | 8 Dec 2026, 20:22 
  | Sword Array 
  | Skills 
- | 6 Dec 2026, 18:44 
+ | 9 Dec 2026, 10:13 
  | Teleport 
  | Skills 
  | 7 Dec 2026, 09:59 

@@ -65,25 +65,25 @@ were read on **9 December 2026** unless a different date is shown. Times are UTC
 
 | ID | Source | Type | Tier | Published / updated | Cited in |
 |---|---|---|---|---|---|
-| [S01](#s01--roblox-experience-record) | Roblox experience record (Games API, store page) | Official platform data | 1 | place updated 9 Dec 06:17 | Ch 1, 3, 7, 10, 12, 14 |
+| [S01](#s01--roblox-experience-record) | Roblox experience record (Games API, store page) | Official platform data | 1 | place updated 9 Dec 09:21 | Ch 1, 3, 7, 10, 12, 14 |
 | [S02](#s02--roblox-develop-api-places-in-the-universe) | Roblox Develop API: places in the universe | Official platform data | 1 | — | Ch 7 |
 | [S03](#s03--roblox-asset-details-api) | Roblox asset details API | Official platform data | 1 | Classic sub-place created 4 Nov | research only |
 | [S04](#s04--roblox-badges-api) | Roblox Badges API | Official platform data | 1 | badge created 6 Nov | Ch 1, 4, 6, 11, 14; T quests |
 | [S05](#s05--roblox-game-pass-api) | Roblox game-pass API | Official platform data | 1 | passes created 5 Nov | Ch 1, 5, 8, 9, 10, 12, 14; T items, powers |
-| [S06](#s06--roblox-groups-and-users-apis) | Roblox Groups and Users APIs | Official platform data | 1 | — | Ch 1, 14 |
+| [S06](#s06--roblox-groups-and-users-apis) | Roblox Groups and Users APIs | Official platform data | 1 | — | Ch 1, 12, 14 |
 | [S07](#s07--roblox-votes-api) | Roblox Votes API | Official platform data | 1 | — | Ch 1 |
 | [S08](#s08--roblox-developer-products-api) | Roblox developer-products API | Official platform data | 1 | products created 5 Nov – 8 Dec | Ch 10, 12; T items |
 | [S09](#s09--roblox-events-and-public-server-apis) | Roblox virtual-events and public-server APIs | Official platform data | 1 | event 24 Oct – 15 Nov | Ch 1, 9, 14 |
 | [S10](#s10--wiki-game-updates-patch-notes) | Wiki: Game Updates (patch notes Launch – 1.23) | Community mirror of official notes | 3 (T1 content) | 25 Nov – 8 Dec | Ch 1–12, 14; all tables except items |
 | [S11](#s11--wiki-stats-pages) | Wiki: Stats pages | Community wiki | 3 | 4–8 Dec | Ch 1–4, 8, 12, 14; T stats, training |
-| [S12](#s12--wiki-training-area-pages) | Wiki: Training-area pages | Community wiki | 3 | 28 Nov – 8 Dec | Ch 1–5, 7, 11, 12, 14; T locations, requirements, training |
+| [S12](#s12--wiki-training-area-pages) | Wiki: Training-area pages | Community wiki | 3 | 28 Nov – 9 Dec | Ch 1–5, 7, 11, 12, 14; T locations, requirements, training |
 | [S13](#s13--wiki-multipliers-and-tokens) | Wiki: Multipliers, Tokens | Community wiki | 3 | 6–8 Dec | Ch 1–4, 10, 12–14; T requirements, stats, training |
-| [S14](#s14--wiki-skills-pages) | Wiki: Skills and the 15 skill pages | Community wiki | 3 | 29 Nov – 8 Dec | Ch 1, 2, 4–8, 10–12, 14; T powers, stats |
+| [S14](#s14--wiki-skills-pages) | Wiki: Skills and the 15 skill pages | Community wiki | 3 | 29 Nov – 9 Dec | Ch 1, 2, 4–8, 10–12, 14; T powers, stats |
 | [S15](#s15--wiki-quest-pages) | Wiki: Quest pages | Community wiki | 3 | 27 Nov – 7 Dec | Ch 1–6, 10, 12, 14; T powers, quests, requirements |
-| [S16](#s16--wiki-progression-pages) | Wiki: Progression pages | Community wiki | 3 | 6–8 Dec | Ch 1, 2, 4–6, 8–12, 14; T items, quests, requirements, stats |
+| [S16](#s16--wiki-progression-pages) | Wiki: Progression pages | Community wiki | 3 | 6–9 Dec | Ch 1, 2, 4–6, 8–12, 14; T items, quests, requirements, stats |
 | [S17](#s17--wiki-npc-and-gang-pages) | Wiki: NPC and gang pages | Community wiki | 3 | 30 Nov – 7 Dec | Ch 2, 4, 6–10, 12–14; T items, locations, quests, requirements |
 | [S18](#s18--wiki-robux-shop) | Wiki: Robux Shop | Community wiki | 3 | 6 Dec | Ch 6, 10, 12, 14; T items |
-| [S19](#s19--wiki-guides) | Wiki: Guides (FAQ, Places, Glossary …) | Community wiki | 3 | 27 Nov – 8 Dec | Ch 1–4, 6–8, 10–14; T locations, stats, training |
+| [S19](#s19--wiki-guides) | Wiki: Guides (FAQ, Places, Glossary …) | Community wiki | 3 | 27 Nov – 9 Dec | Ch 1–4, 6–8, 10–14; T locations, stats, training |
 | [S20](#s20--superpowertrainingsimulatorcom) | superpowertrainingsimulator.com | Player-run fan site | 3 / 4 | Dec 2026 (≈6–7 Dec) | Ch 2, 3, 5, 7–12, 14; T items, locations, powers, stats, training |
 | [S21](#s21--sptsrun) | spts.run | Fan guide (derivative) | 4 | 7 Dec | Ch 7, 10, 14; T locations |
 | [S22](#s22--superpowertrainingsimulatororg) | superpowertrainingsimulator.org | Fan guide | 4 / Unverified | 6–7 Dec | Ch 14 |
@@ -112,14 +112,14 @@ about how the game plays.
 
 - **URL:** <https://www.roblox.com/games/2202352383/Super-Power-Training-Simulator> · API
   <https://games.roblox.com/v1/games?universeIds=767752328>
-- **Type:** official platform data and store text · **Tier 1** · read 9 Dec 2026, 04:49, 05:31 and 06:19
+- **Type:** official platform data and store text · **Tier 1** · read 9 Dec 2026, 04:49, 05:31, 06:19 and 14:15
 - **Information:** name "💥Super Power Training Simulator"; universe 767752328; owner group
   The State of Mind; created 2018-08-10; 30-player servers; private servers not allowed
   (`createVipServersAllowed: false`); 262,988,808 visits and 16,714 players at 05:31;
   1,387,064 favourites. The store description names the official AFK features ("Auto Train",
-  "Auto Rejoin"). The place was **republished at 03:52, 05:09 and 06:17 on 9 Dec**, after
-  patch 1.23. No notes for those publishes were public at the last check (06:19 UTC), and the
-  wiki's update log [S10] still ended at 1.23.
+  "Auto Rejoin"). The place was **republished at 03:52, 05:09, 06:17 and 09:21 on 9 Dec**,
+  after patch 1.23. No notes for those publishes were public at the last check (14:15 UTC), and
+  the wiki's update log [S10] still ended at 1.23.
 - **Supports:** Ch 1 §1–2 (identity, figures), Ch 3 (AFK features), Ch 7 (server size), Ch 10,
   Ch 12 §5, Ch 14 (private servers, "is SPTS dead?", server size).
 
@@ -170,7 +170,10 @@ about how the game plays.
 - **Information:** owner group **The State of Mind** (≈422,100 members), owned by **Sathopian**
   ("Sath", user 107288341). The sister group **SPTS Official** (≈71,300 members, also Sathopian's)
   owns the separate spin-off games, which this guide does not cover.
-- **Supports:** Ch 1 §1–2, Ch 14 ("Which SPTS is the real one?").
+- **Also read 9 Dec 2026, about 14:25 UTC:** the user whom the wiki's macro page names as granting
+  permission, **SirZellek1994**, holds the group's **🌟Admin** role (rank 100; the role's only
+  member): <https://groups.roblox.com/v2/users/696224584/groups/roles>.
+- **Supports:** Ch 1 §1–2, Ch 12 §13, Ch 14 ("Which SPTS is the real one?").
 
 ### S07 — Roblox Votes API
 
@@ -215,13 +218,15 @@ this guide, so it is rated carefully:
   keeps that distinction: two testers → **C**, one → **P**, community info → **R**.
 - **Why not Tier 2:** the wiki publishes results, not the recordings behind them, so the tests
   cannot be re-checked from the outside.
-- **Pages adapted from the Classic wikis:** 32 of the 59 pages say that parts were adapted from
+- **Pages adapted from the Classic wikis:** 32 of the 60 pages (59 before 9 Dec) say that parts were adapted from
   the two Classic-era Fandom wikis, then rewritten for the new game with numbers "checked in game
   where marked". A "Community info" value on such a page may be a Classic number that nobody has
   re-tested, which is one more reason this guide rates community info only **R**.
 - **Snapshot:** all 59 pages, the update log and the calculator were saved as text on
-  9 Dec 2026 in [`research/raw/superpowertrainingsimulator.wiki/`](../research/raw/superpowertrainingsimulator.wiki/README.md).
-  The "updated" times below are the wiki's own (UTC).
+  9 Dec 2026 in [`research/raw/superpowertrainingsimulator.wiki/`](../research/raw/superpowertrainingsimulator.wiki/README.md),
+  and saved again at 14:29–14:31 UTC the same day (60 pages) with `tools/snapshot_wiki.py`.
+  The "updated" dates below are the wiki's own. Its clock runs on Central European Time, an hour
+  ahead of UTC: a page fetched at 14:30 UTC said it was last updated at 15:29 (D).
 - **Licence:** CC BY-SA 4.0. This guide adapts its content under the same licence
   (see [Licence and attribution](#licence-and-attribution)).
 
@@ -230,7 +235,7 @@ this guide, so it is rated carefully:
 - **URL:** <https://superpowertrainingsimulator.wiki/updates>
 - **Type:** community mirror of the developers' patch notes · **Tier 3** (the content is
   first-party, labelled **T1** in the chapters) · entries dated 25 Nov – 8 Dec 2026; re-checked
-  9 Dec 05:31, still ending at 1.23
+  9 Dec 05:31 and 14:15, still ending at 1.23
 - **Information:** launch notes and patches 1.01–1.23 with dates; see the
   [patch table](#changes-to-documented-mechanics-game-patches-101123) below.
 - **Supports:** almost every chapter (133 tags), above all Ch 1, Ch 3, Ch 12 and Ch 14.
@@ -252,8 +257,8 @@ this guide, so it is rated carefully:
   `/wiki/psychic-power-training-areas`, `/wiki/movement-speed-areas`, `/wiki/jump-force-areas`,
   `/wiki/weights`, `/wiki/dumbbells-and-chains`, `/wiki/floating-zen-temple`,
   `/wiki/devils-secret-training-area`
-- **Type:** community wiki · **Tier 3** · updated 28 Nov (Zen Temple, Devil's Secret) to 8 Dec
-  (MS/JF areas, Weights)
+- **Type:** community wiki · **Tier 3** · updated 28 Nov (Zen Temple, Devil's Secret) to 9 Dec
+  (Dumbbells and Chains: the chain table "measured in the Ice Bath" and a new AFK test)
 - **Information:** every training spot, its requirement and multiplier; the 1/20 rule; leg
   weights; dumbbells and chains and their requirement grid.
 - **Supports:** Ch 2, Ch 3 (87 tags in all), Ch 4, Ch 7, Ch 12, `tables/training.md`,
@@ -276,7 +281,8 @@ this guide, so it is rated carefully:
   `/wiki/invisibility`, `/wiki/energy-sphere-punch`, `/wiki/damage-reflection`,
   `/wiki/bullet-punch`, `/wiki/soul-attack`, `/wiki/conceal-reveal-aura`, `/wiki/dash`,
   `/wiki/hammer-strike`, `/wiki/sword-array`, `/wiki/killing-intent`
-- **Type:** community wiki · **Tier 3** · updated 29 Nov – 8 Dec (Soul Attack 8 Dec)
+- **Type:** community wiki · **Tier 3** · updated 29 Nov – 9 Dec (Sword Array's 100× rule corrected
+  and Fly steering added on 9 Dec)
 - **Information:** unlock tier, stat condition, keys, levels and behaviour of every skill.
 - **Supports:** Ch 5 (main source), Ch 2, Ch 4, Ch 6–8, Ch 10–12, Ch 14, `tables/powers.md`.
 
@@ -295,7 +301,8 @@ this guide, so it is rated carefully:
 - **URL:** `/wiki/ranks`, `/wiki/reputation`, `/wiki/auras`, `/wiki/presence-auras`,
   `/wiki/wings`, `/wiki/armor`, `/wiki/squads`, `/wiki/bloxy-trophy`, all on
   <https://superpowertrainingsimulator.wiki>
-- **Type:** community wiki · **Tier 3** · updated 6–8 Dec
+- **Type:** community wiki · **Tier 3** · updated 6–9 Dec (Reputation on 9 Dec: the 60 s cooldown
+  and name colours)
 - **Information:** the 22 ranks and their alive-time rule; reputation titles; aura tiers;
   presence auras and their bonuses; wings; gang armor and the Hunt Index; squads; Bloxy Trophy.
 - **Supports:** Ch 10 (main source for items), Ch 11, Ch 1, Ch 2, Ch 4–6, Ch 8, Ch 9, Ch 12,
@@ -321,10 +328,12 @@ this guide, so it is rated carefully:
 ### S19 — Wiki: Guides
 
 - **URL:** `/wiki/faq`, `/wiki/places`, `/wiki/glossary`, `/wiki/beginners-guide`,
-  `/wiki/number-abbreviations`, `/wiki/statuses`, `/wiki/main-page`, and the calculator
-  `/tools/calculator`, all on <https://superpowertrainingsimulator.wiki>
-- **Type:** community wiki · **Tier 3** · updated 27 Nov (Main Page) to 8 Dec (Statuses)
-- **Information:** answers to common questions, the list of places, terms, number suffixes.
+  `/wiki/number-abbreviations`, `/wiki/statuses`, `/wiki/main-page`, `/wiki/spts-npc-macro`
+  (from 9 Dec) and the calculator `/tools/calculator`, all on <https://superpowertrainingsimulator.wiki>
+- **Type:** community wiki · **Tier 3** · updated 27 Nov (Main Page) to 9 Dec (SPTS NPC Macro)
+- **Information:** answers to common questions, the list of places, terms, number suffixes; since
+  9 Dec, a page for a third-party macro (the guide's view is in Ch 12 §13; the download is not
+  linked).
 - **Supports:** Ch 1, Ch 7 (places), Ch 13 (glossary), Ch 14 (FAQ), Ch 2–4, Ch 6, Ch 8,
   Ch 10–12, `tables/locations.md`, `tables/stats.md`, `tables/training.md`.
 
@@ -571,6 +580,7 @@ script advertising, are listed with reasons in `research/sources-video.md` §2�
 | Source | Why it is excluded |
 |---|---|
 | Script and exploit sites (listings seen in search results only) | Not opened and not linked. The guide never recommends scripts or automation; see Ch 12 §13. |
+| The macro download on the wiki's `/wiki/spts-npc-macro` page | The page was read; the program was not downloaded, run or linked. See Ch 12 §13. |
 | Classic Fandom wiki *content pages* | Document SPTS Classic. Used only as background for what changed, never for values. |
 | Beebom (Oct 2025), Gamerant (Nov 2024) | Cover "SPTS: Return of the Reaper", a different game. |
 | laughora.pages.dev | Scraper copy of a Classic training-areas page. |
@@ -622,9 +632,10 @@ Read this before relying on any number in the guide.
    video were examined. Anything only *said* in a video is not reflected. See
    [Video sources](#video-sources).
 8. **The game changes quickly.** 24 releases in 14 days (launch plus 1.01–1.23). The Roblox
-   record shows three more publishes on 9 Dec 2026 (03:52, 05:09 and 06:17 UTC), with no public
-   notes at the last check (06:19 UTC).
-   Anything after 1.23 is not covered.
+   record shows four more publishes on 9 Dec 2026 (03:52, 05:09, 06:17 and 09:21 UTC), with no
+   public notes at the last check (14:15 UTC). Anything after 1.23 is not covered, and the wiki
+   was still being edited when version 1.1 closed. `tools/check_updates.py` says when a new
+   patch appears; [MAINTENANCE.md](../MAINTENANCE.md) says how to update the guide.
 9. **Snapshot numbers drift.** Player counts, visits, badge holders and Discord members are
    dated readings; the badge count rose from 473 to 477 within an hour of research.
 10. **Calculated values carry assumptions.** Derived numbers (label **D**) assume continuous
@@ -639,6 +650,63 @@ Read this before relying on any number in the guide.
 ---
 
 ## Changelog
+
+### Version 1.1 — 9 December 2026
+
+| Field | Value |
+|---|---|
+| Guide version | **1.1** |
+| Last research date | **9 December 2026**: the Roblox record re-read at 14:15 UTC, every wiki page at 14:29–14:31 UTC |
+| Game version documented | **1.23** (8 Dec 2026). A fourth publish on 9 Dec (09:21 UTC) is recorded, again without patch notes |
+| Scope | Unchanged |
+
+#### Wiki changes since version 1.0
+
+The wiki was edited during 9 December, after research for version 1.0 had closed.
+`tools/snapshot_wiki.py` compared every page with the 1.0 snapshot; these edits change what the
+guide says:
+
+- **Sword Array (correction):** 100× the target's PP is the *minimum* for the swords to do any
+  damage, in the game's own words; it is not a one-shot. Ch 2, Ch 5, Ch 8 (R7, E6, Figure 8.1),
+  Ch 12 §9.1, `tables/powers.md`, `tables/requirements.md` and the research notes said "one-shot"
+  (R); they now give the minimum (C).
+- **Reputation:** the per-victim cooldown is **60 s** (C), not "about 30 s", which was an estimate.
+  Each title colours your name tag and your chat name; two titles are documented, Protector and
+  Lightbringer (C). Ch 8 §10, Ch 11 §3, `tables/requirements.md`.
+- **Chains:** the chain multipliers are Ice Bath figures. Further up the ladder a chain's lead over
+  the same area without one shrinks: Chain I gives ≈300,000× the Ice Bath alone but ≈24,000× the
+  Hell Fire Pit alone. The guide's chained ladder already gave these numbers; Ch 3 §6.2 and
+  `tables/training.md` now say so, and the summary rows say "Ice Bath".
+- **AFK in BT areas:** a video test of Chain I in the Ice Bath needed 7.4× the requirement without
+  armor and 4.8× with the Warrior set (R). Ch 3, `tables/training.md`, open question B2.
+- **Fly:** on PC you steer with WASD only, and a heavier Jump Force weight makes you fly slower (R).
+  Ch 5, `tables/powers.md`.
+- **New page, SPTS NPC Macro:** a Windows macro that attacks NPCs by colour. The wiki says its owner
+  checked and allowed it, and that SirZellek1994, the Admin of the game's Roblox group [S06],
+  granted permission. [Ch 12 §13](12-advanced-strategies.md#13-bugs-exploits-and-unintended-behaviour) records it as third-party
+  automation that the wiki says is permitted; the guide does not recommend it or link to it.
+
+#### Other corrections in version 1.1
+
+- The FAQ said third-party macros "break Roblox's rules". No source says so; it now says they
+  *can*, as Ch 3 does.
+- The wiki's "updated" times are Central European Time (UTC+1), not UTC as the wiki entry above
+  said.
+
+#### New in version 1.1
+
+- `tools/check_updates.py` compares the newest patch on the wiki and the place's last Roblox
+  publish with what the guide covers.
+- `tools/snapshot_wiki.py` fetches every wiki page again, lists what changed, and refreshes the
+  raw snapshot.
+- [`MAINTENANCE.md`](../MAINTENANCE.md) gives the update procedure step by step.
+- The HTML edition links the repository's other files on GitHub, so GitHub Pages can serve it.
+
+#### Still open after version 1.1
+
+New: **C7**, Sword Array damage above the 100× minimum, and **G6**, a first-party word on the
+macro's permission. Resolved: **F9** (Sword Array) and **F10** (the reputation cooldown). The rest
+is as listed under version 1.0 below.
 
 ### Version 1.0 — 9 December 2026
 

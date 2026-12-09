@@ -20,7 +20,7 @@ Research date 2026-12-09 · Labels T1/C/P/R/D/U · Sources S11, S14, S16, S17, S
 | Psychic vs BT | Psychic attacks ignore BT; only PP defends | C |
 | Soul Attack | Needs attacker PP ≥ 10× target PP; damage ×(1+Wings DMG); target armor HP reduces it; casts ≤ 12 s | C / T1-mirror |
 | Hammer Strike | Needs attacker FS ≥ 100× target FS; may be reflected by a very-high-BT target | R |
-| Sword Array | One-shot at ≥ 100× target PP | R |
+| Sword Array | Needs attacker PP ≥ 100× target PP to do any damage; a minimum, not a one-shot (the wiki corrected its earlier "one-shot" on 9 Dec, quoting the game's text) | C |
 | Killing Intent | Works on targets with ≤ 1/1,000,000 of your PP | R |
 | Wings | +DMG % to punches and Soul Attack | C |
 | Armor | +% Max HP; reduces Soul Attack damage | C / T1-mirror |
