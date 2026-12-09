@@ -130,7 +130,9 @@ together.
 Since 9 December 2026 a scheduled Claude Code task runs every Monday at 20:37 UTC. It runs
 step 1. If the game has a patch the guide does not cover, it works through steps 2–6 on a new
 branch and opens a pull request for review; it never merges. When nothing is new, it changes
-nothing. The task can be paused or deleted from Claude's list of scheduled tasks.
+nothing. Its runs arrive in a Claude Code session called "SPTS guide maintenance", which was
+started with this repository attached so that it can push; keep that session. The task can be
+paused or deleted from Claude's list of scheduled tasks.
 
 Releases stack. If an earlier release is still waiting in an open pull request, the task builds
 on that pull request's branch, not on `main`. If it opened that pull request itself, it adds to
