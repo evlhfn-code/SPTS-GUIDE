@@ -9,7 +9,7 @@
 
 1. **No transcripts were available.** Every fact here comes from video descriptions, titles, custom thumbnails, or the three stills YouTube takes automatically from inside each video (§1). Nothing is "stated in transcript".
 2. **New, checkable details not in the wiki snapshot:**
-   - Starter Pack contents and prices (Pack 1 R$9 for 24K tokens; Pack 2 R$19 for 4 days of VIP; Pack 3 = 48K tokens + 1 week of VIP).
+   - Starter Pack contents and prices (Pack 1 R\$9 for 24K tokens; Pack 2 R\$19 for 4 days of VIP; Pack 3 = 48K tokens + 1 week of VIP).
    - Main-quest Tier 1 pays 10 tokens per task.
    - Tasks of the old small weekly quests: 1B FS / 500M BT / 100M PP, 2.5K tokens each.
    - Sword Array is on key **J**, and its target needs 100x less Psychic Power.
@@ -84,7 +84,7 @@ Sorted by upload date (UTC). By type: Video 65, Short 11, Stream (VOD) 8, Live/u
 | 29 | 2026-12-03 18:07 | Redway_Zero | SPTS Noob To Pro \| Part 2 | Video | 16:13 | 3,359 | https://www.youtube.com/watch?v=nDOKFgHVHlY |
 | 30 | 2026-12-03 20:49 | JARLISBLOX | COMO UPAR MAIS RÁPIDO NO SUPER POWER TRAINING SIMULATOR! (EN: *How to level up faster in SPTS!*) | Video | 3:35 | 3,420 | https://www.youtube.com/watch?v=WEmmHXIDA-s |
 | 31 | 2026-12-04 02:06 | Olone | COMPREI A GAMEPASS DE 2X SHARDS NO SPTS! VALE APENA?? (EN: *I bought the 2x Shards gamepass in SPTS! Worth it??*) | Video | 6:18 | 1,556 | https://www.youtube.com/watch?v=RZMZujb8cyU |
-| 32 | 2026-12-04 04:21 | Drello | How strong can $10,000 Robux get you in SPTS? \| Super Power Training Simulator | Video | 11:01 | 44,609 | https://www.youtube.com/watch?v=PT_mvYuXYSQ |
+| 32 | 2026-12-04 04:21 | Drello | How strong can \$10,000 Robux get you in SPTS? \| Super Power Training Simulator | Video | 11:01 | 44,609 | https://www.youtube.com/watch?v=PT_mvYuXYSQ |
 | 33 | 2026-12-04 15:00 | Mehmet Gülcüoğlu | Yıllar Sonra DEV GÜNCELLEME \| ROBLOX Superpower Training Simulator (EN: *Huge update after years*) | Video | 31:16 | 445 | https://www.youtube.com/watch?v=CgIjow01QdQ |
 | 34 | 2026-12-04 15:36 | AuroTricks | How to AFK Farm Shards in SPTS (FAST & EASY) | Video | 7:27 | 11,863 | https://www.youtube.com/watch?v=qpv2s3eg9yg |
 | 35 | 2026-12-04 15:49 | HamanN? | 💎А Вы Помните ЭТУ ЛЕГЕНДУ? - SPTS (super power training simulator типа) (EN: *Do you remember this legend? - SPTS*) | Video | 6:50 | 2,668 | https://www.youtube.com/watch?v=cCpiAAoi_wU |
@@ -127,7 +127,7 @@ Sorted by upload date (UTC). By type: Video 65, Short 11, Stream (VOD) 8, Live/u
 | 72 | 2026-12-07 16:49 | SirUsefull | How to get the MOST Shards in Roblox SPTS \| Pc & Mobile | Video | 6:02 | 5,353 | https://www.youtube.com/watch?v=ASG2m1RALow |
 | 73 | 2026-12-07 19:14 | Sushiwi | I Spent HOURS Training To Reach QUINTILLION In Roblox Super Power Training Simulator... | Video | 12:09 | 7,931 | https://www.youtube.com/watch?v=6DFcFbzlEi4 |
 | 74 | 2026-12-08 00:00 | JARLISBLOX | FARMEI SHARDS POR 10 HORAS NO SUPER POWER TRAINING SIMULATOR! (EN: *I farmed shards for 10 hours in SPTS!*) | Video | 3:49 | 730 | https://www.youtube.com/watch?v=J7TSPZ-7F9Y |
-| 75 | 2026-12-08 02:00 | HyperDjano | I SPEND 400.000$ ON SUPER POWER TRAINING SIMULATOR | Video | 2:57 | 5,873 | https://www.youtube.com/watch?v=8mQoxC069VA |
+| 75 | 2026-12-08 02:00 | HyperDjano | I SPEND 400.000\$ ON SUPER POWER TRAINING SIMULATOR | Video | 2:57 | 5,873 | https://www.youtube.com/watch?v=8mQoxC069VA |
 | 76 | 2026-12-08 02:38 | Olone | 5 MOTIVOS POR QUE OS SERVIDORES VIPS PRECISAM VOLTAR PRO SPTS!!! (EN: *5 reasons why VIP servers need to come back to SPTS!!!*) | Video | 3:23 | 780 | https://www.youtube.com/watch?v=kjnylOE8Al4 |
 | 77 | 2026-12-08 04:50 | Olone | A MINHA GUILDA DO SPTS ESTÁ NO TOP 5!! #shorts #roblox #spts #guild (EN: *My SPTS guild is in the top 5!!*) | Short | Short | 635 | https://www.youtube.com/watch?v=ZTpTjpTvTMQ |
 | 78 | 2026-12-08 05:30 | The J | super power training simulator | Stream (VOD) | 7:40 | 34 | https://www.youtube.com/watch?v=iWwbBU-UR4s |
@@ -342,7 +342,7 @@ Same order and numbers as the table in §2. Labels: [D] in description · [T] fr
 - [T] Thumbnail: "DO THIS NOW" (hooded figure in chains).
 - [F] (version 1.18) STARTER PACK window, "Step 2 of 3":
   - Pack 1: "+24,000 Tokens (x2 with VIP)", marked OWNED.
-  - Pack 2: "x10 VALUE" badge; "4 Days VIP / VIP Tag & Cape / x2 Token buys · x2 Quest rewards"; BUY R$19 with R$229 crossed out.
+  - Pack 2: "x10 VALUE" badge; "4 Days VIP / VIP Tag & Cape / x2 Token buys · x2 Quest rewards"; BUY R\$19 with R\$229 crossed out.
   - Pack 3: "BIGGEST PACK"; "+48,000 Tokens + 1 Week VIP" ("24,000 Tokens x2 from VIP"); "Unlocks after Pack 2"; price not shown.
   - Creator caption: "THAT DOES COST ROBUX".
 - [F] Main quest "Train Body Toughness 18 / 20 - Reward: 10", and the line above also shows "Reward: 10 ... Done". This is main-quest Tier 1, for which the wiki lists no token reward ("-").
@@ -403,14 +403,14 @@ Same order and numbers as the table in §2. Labels: [D] in description · [T] fr
 - **Channel:** Olone · **Uploaded:** 2026-12-04 02:06 · **Views (2026-12-09):** 1,556 · **Length:** 6:18 · **Type:** Video
 - **Title in English:** I bought the 2x Shards gamepass in SPTS! Worth it??
 - [D] Asks whether the 2x Shards gamepass is worth it.
-- [T] Thumbnail: "GAMEPASS 2x Shards - VALE A PENA? - 1280 Robux". The pass price recorded in game-identification.md and on the wiki is 1,599 R$ (the wiki notes that Premium users may see lower prices). The thumbnail price is unverified.
+- [T] Thumbnail: "GAMEPASS 2x Shards - VALE A PENA? - 1280 Robux". The pass price recorded in game-identification.md and on the wiki is 1,599 R\$ (the wiki notes that Premium users may see lower prices). The thumbnail price is unverified.
 - [F] Drop log with the pass: "You got: Shard x700" (x3), "You got: Lion Pauldron x1", "Auto Dismantle: Shard x1400", "You got: Lion Glove x1". This is consistent with the wiki: Primal drops 350 shards (x2 = 700), the Lion armor is the Primal set, and dismantling gives 2x the shard value (1,400).
 
-### 32. How strong can $10,000 Robux get you in SPTS? | Super Power Training Simulator
+### 32. How strong can \$10,000 Robux get you in SPTS? | Super Power Training Simulator
 - **URL:** https://www.youtube.com/watch?v=PT_mvYuXYSQ
 - **Channel:** Drello · **Uploaded:** 2026-12-04 04:21 · **Views (2026-12-09):** 44,609 · **Length:** 11:01 · **Type:** Video
-- [D] Spent "10,000 Robux and $100" to buy "15 MILLION tokens" and put them all into stat multipliers; compares stats before and after; tests them in training areas and PvP.
-- [T] Thumbnail: a "$100 ROBLOX" gift card, "10,000+" Robux, and the token counter "15,764,865".
+- [D] Spent "10,000 Robux and \$100" to buy "15 MILLION tokens" and put them all into stat multipliers; compares stats before and after; tests them in training areas and PvP.
+- [T] Thumbnail: a "\$100 ROBLOX" gift card, "10,000+" Robux, and the token counter "15,764,865".
 - [F] Main Quest Tier 24 panel (Train 5Qa FS / 3Qa BT / 2Qa PP, reward 260K each, which is the wiki's VIP value) at the Floating Zen Temple (red torii gate on a floating island).
 
 ### 33. Yıllar Sonra DEV GÜNCELLEME | ROBLOX Superpower Training Simulator
@@ -419,7 +419,7 @@ Same order and numbers as the table in §2. Labels: [D] in description · [T] fr
 - **Title in English:** Huge update after years
 - [D] (Turkish) "The developer reset everyone's data" and added brand-new training zones and features; he starts from zero.
 - [T] Thumbnail: "EFSANE OYUN GERİ DÖNDÜ!" ("The legendary game is back!").
-- [F] STARTER PACK window, "Step 1 of 3": Pack 1 "+24,000 Tokens (x2 with VIP)" with BUY R$9 and R$100 crossed out (a partly cut "x?0 VALUE" badge); Pack 2 "4 Days VIP / VIP Tag & Cape / x2 Token buys · x2 Quest rewards", "Unlocks after Pack 1"; Pack 3 "+48,000 Tokens + 1 Week VIP", "Unlocks after Pack 2".
+- [F] STARTER PACK window, "Step 1 of 3": Pack 1 "+24,000 Tokens (x2 with VIP)" with BUY R\$9 and R\$100 crossed out (a partly cut "x?0 VALUE" badge); Pack 2 "4 Days VIP / VIP Tag & Cape / x2 Token buys · x2 Quest rewards", "Unlocks after Pack 1"; Pack 3 "+48,000 Tokens + 1 Week VIP", "Unlocks after Pack 2".
 
 ### 34. How to AFK Farm Shards in SPTS (FAST & EASY)
 - **URL:** https://www.youtube.com/watch?v=qpv2s3eg9yg
@@ -712,10 +712,10 @@ Same order and numbers as the table in §2. Labels: [D] in description · [T] fr
   - Shard balance 447.6K in one frame and 27.61K in a later one, with the red message "Not enough Shards!".
 - [F] Toolbar slots 1-7: fist (Fist Training), dumbbell-heart (BT), eye (Meditate), kettlebell (weights), blue lock (Chains), golden dumbbell (Dumbbell), wings stand. Caption "1 QUINTILHÃO" with a Força do Punho gain.
 
-### 75. I SPEND 400.000$ ON SUPER POWER TRAINING SIMULATOR
+### 75. I SPEND 400.000\$ ON SUPER POWER TRAINING SIMULATOR
 - **URL:** https://www.youtube.com/watch?v=8mQoxC069VA
 - **Channel:** HyperDjano · **Uploaded:** 2026-12-08 02:00 · **Views (2026-12-09):** 5,873 · **Length:** 2:57 · **Type:** Video
-- [T] Thumbnail: "$400.000 SPENT!" in front of the TOTAL POWER leaderboard building (list includes "7) HyperDjano"). The amount is the creator's claim and is not verifiable.
+- [T] Thumbnail: "\$400.000 SPENT!" in front of the TOTAL POWER leaderboard building (list includes "7) HyperDjano"). The amount is the creator's claim and is not verifiable.
 - [F] Plaza with a fountain and the TOTAL POWER board, "+32.76K Movement Speed"; the Floating Zen Temple; token counter about 17.4M.
 
 ### 76. 5 MOTIVOS POR QUE OS SERVIDORES VIPS PRECISAM VOLTAR PRO SPTS!!!
@@ -805,8 +805,8 @@ Same order and numbers as the table in §2. Labels: [D] in description · [T] fr
 ### 5.1 New details (not in the wiki snapshot or the brief's known values)
 
 - **Starter Pack** (seen on v1.18 and later). Three steps; each unlocks after the previous one:
-  - **Pack 1:** +24,000 tokens (x2 with VIP), **R$9** (shown reduced from R$100) - [CgIjow01QdQ](https://www.youtube.com/watch?v=CgIjow01QdQ).
-  - **Pack 2:** **4 Days VIP** + VIP Tag & Cape, "x2 Token buys · x2 Quest rewards", "x10 VALUE", **R$19** (shown reduced from R$229) - [1sBa1ahf2Q8](https://www.youtube.com/watch?v=1sBa1ahf2Q8).
+  - **Pack 1:** +24,000 tokens (x2 with VIP), **R\$9** (shown reduced from R\$100) - [CgIjow01QdQ](https://www.youtube.com/watch?v=CgIjow01QdQ).
+  - **Pack 2:** **4 Days VIP** + VIP Tag & Cape, "x2 Token buys · x2 Quest rewards", "x10 VALUE", **R\$19** (shown reduced from R\$229) - [1sBa1ahf2Q8](https://www.youtube.com/watch?v=1sBa1ahf2Q8).
   - **Pack 3 ("BIGGEST PACK"):** +48,000 tokens (24,000 x2 from the included VIP) + **1 Week VIP**. The price was not visible in any frame. Both videos show this pack.
 - **Main-quest Tier 1 pays 10 tokens per task** ("Train Body Toughness 18 / 20 - Reward: 10"; the other Tier 1 row also shows "Reward: 10 ... Done") - [1sBa1ahf2Q8](https://www.youtube.com/watch?v=1sBa1ahf2Q8). The wiki shows "-".
 - **Old small weekly quests** (before 1.21): Train **1B FS / 500M BT / 100M PP**, **2.5K** tokens each - [4R_-g63xDUk](https://www.youtube.com/watch?v=4R_-g63xDUk). The wiki says only that three 2.5K quests were removed in 1.21.
@@ -854,7 +854,7 @@ Same order and numbers as the table in §2. Labels: [D] in description · [T] fr
   - two creators show third-party macro software that keeps attacking while they are away ([xRbcrABhYk4](https://www.youtube.com/watch?v=xRbcrABhYk4), [ASG2m1RALow](https://www.youtube.com/watch?v=ASG2m1RALow)); this is unauthorized automation and the details are omitted;
   - AuroTricks' thumbnail points at the "[TIER: 4] Scarface" gang ([qpv2s3eg9yg](https://www.youtube.com/watch?v=qpv2s3eg9yg)).
   - Shard totals claimed in thumbnails: 1.023M+, 200K+/hour, 600,000, 6.795M, 999M+.
-- **Whale spending (creator claims):** 10,000 Robux + $100 bought 15M tokens (the thumbnail counter shows 15,764,865) - [PT_mvYuXYSQ](https://www.youtube.com/watch?v=PT_mvYuXYSQ); "$400.000 SPENT!" - [8mQoxC069VA](https://www.youtube.com/watch?v=8mQoxC069VA).
+- **Whale spending (creator claims):** 10,000 Robux + \$100 bought 15M tokens (the thumbnail counter shows 15,764,865) - [PT_mvYuXYSQ](https://www.youtube.com/watch?v=PT_mvYuXYSQ); "\$400.000 SPENT!" - [8mQoxC069VA](https://www.youtube.com/watch?v=8mQoxC069VA).
 - **Popularity snapshots:** the Roblox game tile showed 74% likes with 15.4K players ([-T3nAxIBm0U](https://www.youtube.com/watch?v=-T3nAxIBm0U)) and with 8.6K players ([ASG2m1RALow](https://www.youtube.com/watch?v=ASG2m1RALow)).
 
 ### 5.2 Differences from the wiki or the brief's known values
@@ -863,7 +863,7 @@ Same order and numbers as the table in §2. Labels: [D] in description · [T] fr
 |---|---|---|---|
 | Main quest Tier 1 tokens | 10 per task [F] [1sBa1ahf2Q8](https://www.youtube.com/watch?v=1sBa1ahf2Q8) | "-" | Probably a wiki gap. |
 | Rank-up box (v1.17), most likely C->B | 100K Total Power + Stay Alive **10 m** [F] [oLxt2kwRx0s](https://www.youtube.com/watch?v=oLxt2kwRx0s) | B = 100k / **30 min** (community info) | 1.21 changed the rank rules ([m3QMucgKRKk](https://www.youtube.com/watch?v=m3QMucgKRKk) [D]); both values may have been true at different times. |
-| 2x Shards gamepass price | "1280 Robux" [T] [RZMZujb8cyU](https://www.youtube.com/watch?v=RZMZujb8cyU) | 1,599 R$ | Thumbnail only; the wiki says Premium users may see lower prices. Unverified. |
+| 2x Shards gamepass price | "1280 Robux" [T] [RZMZujb8cyU](https://www.youtube.com/watch?v=RZMZujb8cyU) | 1,599 R\$ | Thumbnail only; the wiki says Premium users may see lower prices. Unverified. |
 | Green aura name | "Toxic Gas" [D] [SS54vjjkHHA](https://www.youtube.com/watch?v=SS54vjjkHHA) | No "Toxic Gas" (presence aura "Toxic Smog" is Pack 4) | Name unverified. |
 | 1Qa FS unlock | "the Snowballs" [D] [3KEogPhR3N4](https://www.youtube.com/watch?v=3KEogPhR3N4) | FS aura at 1Qa = "green + purple glow" | Name unverified. |
 | "Sky Orbs" | Chapter title [D] [3R_bVe-pI7o](https://www.youtube.com/watch?v=3R_bVe-pI7o) | Not on the wiki | Low-confidence video (no game HUD in its frames). |

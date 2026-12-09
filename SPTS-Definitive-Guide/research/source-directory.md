@@ -1,6 +1,6 @@
 # Source Directory (research register)
 
-Research closed **2026-12-09** · game version 1.23 · guide version 1.0
+Research closed **2026-12-09** · game version 1.24 · guide version 1.2
 
 This is the master list of source IDs used in the research notes and the chapters. The full
 entry for each source (what it says, why it has its tier, which guide sections use it) is in

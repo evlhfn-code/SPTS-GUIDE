@@ -182,8 +182,8 @@ Sources: S17 (gangs, shard collector), S16 (armor).
 - A **dismantled Shard** is always **2× a normal drop**. [S17] On screen with the X2 Shard Drop
   pass, a Primal drop reads "Shard x700" (350 doubled) and an auto-dismantled one "Shard x1400"
   [S30 #31]; a Scarface drop reads "Shard x40" [S30 #24].
-- **X2 Shard Drop** (1,599 R$) doubles every Shard drop. [S05]
-- **X2 Armor Drop Chance** (799 R$) raises armor from 10 % to 20 % — and so **lowers Shard drops
+- **X2 Shard Drop** (1,599 R\$) doubles every Shard drop. [S05]
+- **X2 Armor Drop Chance** (799 R\$) raises armor from 10 % to 20 % — and so **lowers Shard drops
   from 90 % to 80 %** (−11 % Shards, D). [S17, S05]
 - Since 1.16 the Shards you got show on screen after every kill. [S10]
 

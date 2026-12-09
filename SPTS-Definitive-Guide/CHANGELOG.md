@@ -9,6 +9,64 @@ The complete record, with a row for every game patch the guide covers, is in
 
 ---
 
+## Version 1.2 — 9 December 2026
+
+| Field | Value |
+|---|---|
+| Guide version | **1.2** |
+| Last research date | **9 December 2026**: the game's update record re-read at 20:52 UTC and every wiki page at 20:56–20:58 UTC |
+| Game version documented | **1.24** (9 December 2026). The place was published again at 20:41 and 20:50 UTC, after the 1.24 notes were on the wiki. |
+| Scope | Unchanged. |
+
+### Changes to documented mechanics
+
+Patch 1.24 (9 December), from the patch notes mirrored by the wiki:
+
+- **Defeat Log and revenge:** Menu → Defeat Log lists who defeated you. Each defeat gives a free
+  revenge on that player for 24 hours (up to 3), which never costs reputation; more can be bought
+  with Tokens (5,000, then ×4 each). Warp, Black List, squad alerts and tags come with it.
+- **Skin slots:** wear the look of one item with the stats of another.
+- **Squads:** allies (up to 3) and enemies (up to 5), *Prevent Damage to Ally Squads*, the top 100
+  on both Top Squads boards, and no 48-hour wait to wear a place.
+- **Chains** are worn only from the BT at which they train: Chain II 60Qa, III 150Qi, IV 400Sx
+  (before: half of that).
+- **Invisibility:** a player with over 1,000× your PP is completely hidden from you, and two fixes
+  stop invisible players showing for a moment.
+- Larger menus and an Inventory layout of their own on phones and tablets; the rank light also
+  shows in Menu → Info.
+
+### Newly discovered information
+
+- The 1.24 notes use "Body Lock Chain" for all four chains; a fan site had given it as Chain II's
+  name only.
+- The wiki revised the 1.24 notes at 21:53 CET (20:53 UTC): a warp jumps once to the player's
+  server, the REVENGE tag comes from a SHOW TAG button, and a squad can switch alliance requests
+  off. The guide follows the revised text.
+- The wiki's macro page offers a second version of the macro. The guide's view
+  ([Ch 12 §13](chapters/12-advanced-strategies.md#13-bugs-exploits-and-unintended-behaviour)) is
+  unchanged: it neither recommends nor links the macro.
+
+### Corrected inaccuracies
+
+- The version lines in Part XV and two research files still said guide version 1.0; they now say
+  1.2.
+- The HTML edition showed 20 passages with two Robux prices ("400 R\$ … 800 R\$") as a maths
+  formula, since version 1.0. They read as written now; see [Part XV](chapters/15-sources-and-changelog.md#fixes-to-the-html-edition).
+
+### Information that remains unverified
+
+New open question: C8 (what "completely hidden" hides). C6 now also asks what a revenge win pays.
+The full list is in [research/unresolved-questions.md](research/unresolved-questions.md).
+
+### Added in this release
+
+- `tools/check_updates.py` also lists wiki pages edited since the snapshot, so the weekly check
+  notices wiki edits that come without a patch.
+- The HTML edition fits phone screens (no sideways scrolling), and shared links show a preview
+  card.
+
+---
+
 ## Version 1.1 — 9 December 2026
 
 | Field | Value |

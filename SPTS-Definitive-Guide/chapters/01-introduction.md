@@ -149,10 +149,14 @@ The following elements are documented in patch notes and the fan wiki. [S10, S13
 | **Menu** (yellow button, bottom right) | bottom right | Your current multipliers are shown under it. Opens the tabs below. |
 | Menu → **Quests** | tab, 3 pages | Page 1 main quests, page 2 daily, page 3 weekly. |
 | Menu → **Skills** | tab | Skill list, levels (LVL), key bindings (rebind after Tier 5), controller buttons. |
+| Menu → **Inventory** | tab | Your equipment. Since 1.24 each equipment slot has a skin slot next to it ([Chapter 10 §8.3](10-items-and-economy.md#83-skin-slots-124)). |
 | Menu → **Inventory → Bonus Detail** | tab | Your total bonus % (presence + Hunt Index + Collection). |
 | Menu → **Collection** | tab | Every wing and presence aura you've ever obtained (+1 % each). |
 | Menu → **Hunt Index** | tab | Gang drop tables; full armor sets show "Activated". |
-| Menu → **Squad → Top Squads** | tab | Squad management, Most Active and Strongest boards. |
+| Menu → **Squad → Top Squads** | tab | Squad management, Most Active and Strongest boards (the top 100 of each since 1.24). |
+| Menu → **Squad → Allies & Enemies** | tab (1.24) | Your squad's allied and enemy squads ([Chapter 10 §12](10-items-and-economy.md#12-squads-and-squad-points)). |
+| Menu → **Defeat Log** | tab (1.24) | The players who defeated you, your revenges and your Black List ([Chapter 8 §10.1](08-combat-and-pvp.md#101-defeat-log-and-revenge-124)). |
+| Menu → **Info** | tab | Shows your rank emblem and rank name; from Y - Class up with the rank's light (1.24). |
 | Menu → **Special** | tab | Robux shop: Token, VIP and Game Passes buttons; Starter Packs. |
 | Menu → **Settings** | tab | Number format, hide options, PvP options (full list in [Chapter 13](13-reference-database.md)). |
 | **Send Gifts** | window | Gift tokens or game passes to a player in your server. |
@@ -160,7 +164,12 @@ The following elements are documented in patch notes and the fan wiki. [S10, S13
 | **SPTS CLASSIC** button | top of screen | Teleports you to SPTS Classic. |
 | **+Xp text** | above you while training | e.g. `+464.5Qa (52.42Qa+412.0Qa)`: total (base + bonus part). |
 | **World signs** | at areas and gangs | Area requirements; gang tier, difficulty, recommended TP, Soul Attack PP, drop rates. |
-| **Training guide lines / tutorial arrows** | in the world | Point to the next training spot; can be hidden with *Hide Tutorial*. |
+| **Training guide lines / tutorial arrows** | in the world | Point to the next training spot; can be hidden with *Hide Tutorial*. Since 1.24 they no longer disappear in first person. |
+
+On phones and tablets the menu is larger since 1.24, and the Inventory has a layout of its own
+there: a bigger item list, and a tap on an item opens it as a card with large buttons. Small rule
+text on the Top Squads, Defeat Log and Allies & Enemies pages, or the **?** next to it, can be
+tapped to read it in large letters. [S10]
 
 ## 8. The five stats and how they relate
 

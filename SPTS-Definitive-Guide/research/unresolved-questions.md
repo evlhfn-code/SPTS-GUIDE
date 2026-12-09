@@ -1,6 +1,6 @@
 # Unresolved Questions, Conflicts & Research Gaps
 
-Research cut-off 2026-12-09 (game v1.23). Each item lists what is known, what conflicts, and a
+Research cut-off 2026-12-09 (game v1.24). Each item lists what is known, what conflicts, and a
 **reproducible test** a player could run to settle it. Nothing here has been tested in game by
 the author of this guide — the author had no in-game access (see Chapter 15 §Limitations).
 
@@ -12,8 +12,8 @@ Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for histor
 |---|---|---|---|---|
 | A1 | Does **VIP** double the passive 500 tokens/min? | 🟡 leaning **no** | The only source claiming an in-game check (S20) says "VIP does not change it"; the wiki's own calculator agrees; spts.run's "doubled by VIP" derives from the wiki's ambiguous prose ("double tokens from all rewards"). Product names prove only purchase doubling [S08] | With VIP, stand outside the Safe Zone with no quests completing for 10 min; note token delta (5,000 = not doubled; 10,000 = doubled) |
 | A2 | Token-multiplier prices after x1,099,511,627,776 | 🟡 | Pattern 1-2-5 suggests 1Qa, 2Qa, 5Qa… | Read the next price in the menu at that level |
-| A3 | **Starter Pack** contents and prices (added 1.18) | 🟡 | **Resolved by T1 product data [S08]:** Pack 1 +24K Tokens 9 R$; Pack 2 +4 Days VIP 19 R$; Pack 3 +1 Week VIP and +48K Tokens 49 R$. **Order confirmed on screen:** "Step 2 of 3", Pack 3 "Unlocks after Pack 2" [S30 #23]. Still open: who can buy them (new players only?) | Check Menu → Special on an old and a new account |
-| A4 | Prices of shop-only presence auras **Singularity** and **Frost Wraith** | 🔴 | Wiki: "Coming soon". Developer products "Exclusive Item Tier 1–5" (399/799/1,499/2,999/4,999 R$) exist [S08]; the wiki's reported Robux prices are each ≈ 80 % of Tiers 1–4 | Visit the Exclusive Shop with and without Roblox Premium; note both prices |
+| A3 | **Starter Pack** contents and prices (added 1.18) | 🟡 | **Resolved by T1 product data [S08]:** Pack 1 +24K Tokens 9 R\$; Pack 2 +4 Days VIP 19 R\$; Pack 3 +1 Week VIP and +48K Tokens 49 R\$. **Order confirmed on screen:** "Step 2 of 3", Pack 3 "Unlocks after Pack 2" [S30 #23]. Still open: who can buy them (new players only?) | Check Menu → Special on an old and a new account |
+| A4 | Prices of shop-only presence auras **Singularity** and **Frost Wraith** | 🔴 | Wiki: "Coming soon". Developer products "Exclusive Item Tier 1–5" (399/799/1,499/2,999/4,999 R\$) exist [S08]; the wiki's reported Robux prices are each ≈ 80 % of Tiers 1–4 | Visit the Exclusive Shop with and without Roblox Premium; note both prices |
 | A5 | Wing tier odds (T1–T4) when rolling a pack | 🟡 | S20 ("checked in game", single source): Rare 20 %, Epic 10 %, Legendary 4 % per roll; Uncommon = rest of the wing chance | Record ≥100 rolls of one pack, tally tiers |
 | A6 | Wing damage at Tier 2 and Tier 3 | 🟡 | Full T1–T4 table from S20; its T1/T4 values match the wiki exactly. **Frost Feather's T2 confirmed** by a Collection tooltip ("I +120% / II +160% / III +2..% / IV +270%"; tier III cut off) in a recording [S30 #27]; other families still S20 only | Read the Collection tooltip of each family |
 | A7 | Beginner Wings damage bonus | 🔴 | Reward of T17 | Inventory/Collection tooltip |
@@ -51,8 +51,9 @@ Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for histor
 | C3 | Killing Intent behaviour (range, slow effect) | 🔴 | Sath: works at ≥1,000,000× PP gap | Observe use on weaker players |
 | C4 | Cooldowns of Energy Sphere, Bullet Punch, Soul Attack, Teleport, Dash | 🔴 | Punch 1 s (T1), Hammer 1 s, Sword Array 2 s (R) | Time repeated casts |
 | C5 | Reputation titles in the new game (list adapted from Classic) | 🟡 | 44 titles "Community info"; Protector (+1) and Lightbringer (+200) seen in the new game with their name colours (C, 9 Dec) | Screenshot titles as reputation changes |
-| C6 | Reputation cost per kill by rank | 🔴 | "costs more depending on rank" | Track reputation before/after kills |
+| C6 | Reputation cost per kill by rank, and what a revenge win pays (1.24: "reputation for their rank, on your own side") | 🔴 | "costs more depending on rank"; no amounts published | Track reputation before and after kills, revenge wins included |
 | C7 | How much damage **Sword Array** does above the 100× PP minimum | 🔴 | The game's text (quoted on the wiki): below 100× it does no damage at all; the wiki: "above it, the damage depends on your PP" | Hit a willing player at known PP ratios (100×, 1,000×, 10,000×) and record the HP lost |
+| C8 | What **"completely hidden"** hides that ordinary invisibility does not (1.24: an invisible player with over 1,000× your PP) | 🔴 | The 1.24 notes say only "completely hidden" and "closer in power, nothing changes" | Two players at about 999× and 1,001× PP: note what the weaker one still sees (name tag, aura, effects, chat) |
 
 ## D. World
 
@@ -93,6 +94,7 @@ Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for histor
 | F8 | Events API lists a Halloween event (Grim Reaper, Ghost Rider) for the experience | 🟢 Pre-rework Classic content (24 Oct–15 Nov 2026); "active" flag is stale |
 | F9 | Sword Array "one-shots players with 100× less PP" (wiki until 9 Dec; guide v1.0, R) vs the game's own text, quoted on the wiki since 9 Dec | 🟢 The game's text: 100× is the minimum to do any damage, not a one-shot (guide v1.1) |
 | F10 | Reputation cooldown per victim "about 30 seconds (not measured exactly)" (wiki until 9 Dec) vs "60 second cooldown" (Confirmed, 9 Dec) | 🟢 60 s (guide v1.1) |
+| F11 | "Body Lock Chain": the name of Chain II only (S20, R) or of every chain? | 🟢 The 1.24 patch notes use it for Chains I–IV [S10] (guide v1.2) |
 
 ## G. Research access gaps (not game questions)
 

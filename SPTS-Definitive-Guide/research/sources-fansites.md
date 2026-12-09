@@ -356,6 +356,7 @@ Each fact gives its source URL, the label the site itself uses, and my confidenc
 - **Chain II is called the "Body Lock Chain" in game.**
   - The game's own tip is to equip it "when you reach the arrow, and check your health before you do".
   - **Source:** same page. Single source. **Confidence:** medium.
+  - **Update (guide v1.2):** the 1.24 patch notes use "Body Lock Chain" for all four chains [S10].
 - **Corroborates: chain multipliers.**
   - .com reports in-game checks of all four chain multipliers: x300K, x80M, x20B and x5T.
   - The baseline marks Chain II and IV "Stage 1 · Wiki Tester" and says Chain II's x80M "is not tested yet".
@@ -371,11 +372,11 @@ Each fact gives its source URL, the label the site itself uses, and my confidenc
 
   | Step | Price | You get |
   |---|---|---|
-  | 1 | 9 R$ (shown against 100 R$) | 24,000 tokens (48,000 with VIP) |
-  | 2 | 19 R$ | 4 days of VIP |
-  | 3 | 49 R$ | 24,000 tokens and 1 week of VIP (the VIP week doubles the tokens to 48,000) |
+  | 1 | 9 R\$ (shown against 100 R\$) | 24,000 tokens (48,000 with VIP) |
+  | 2 | 19 R\$ | 4 days of VIP |
+  | 3 | 49 R\$ | 24,000 tokens and 1 week of VIP (the VIP week doubles the tokens to 48,000) |
 
-  - All three steps cost 77 R$ in total, for 72,000 tokens and 11 days of VIP.
+  - All three steps cost 77 R\$ in total, for 72,000 tokens and 11 days of VIP.
   - The baseline only says: "Starter Packs … can only be received once".
   - **Source:** https://superpowertrainingsimulator.com/wiki/new/tokens. "Checked in game".
   - **Confidence:** medium. This is a single source, and prices may vary with Roblox Premium or region.
@@ -488,9 +489,9 @@ Each fact gives its source URL, the label the site itself uses, and my confidenc
 
 | Pass (ID) | Created | Last updated | Price | Note |
 |---|---|---|---|---|
-| Half Skill Cooldown (5145588) | 2018-09-17 | 2026-08-05 | 799 R$ | Carried over from the old game |
-| X2 Shard Drop (2070170254) | 2026-11-05 | 2026-11-25, about 10:37 UTC | 1,599 R$ | Update falls on launch day |
-| X2 Armor Drop Chance (2070600896) | 2026-11-05 | 2026-11-25, about 10:37 UTC | 799 R$ | Update falls on launch day |
+| Half Skill Cooldown (5145588) | 2018-09-17 | 2026-08-05 | 799 R\$ | Carried over from the old game |
+| X2 Shard Drop (2070170254) | 2026-11-05 | 2026-11-25, about 10:37 UTC | 1,599 R\$ | Update falls on launch day |
+| X2 Armor Drop Chance (2070600896) | 2026-11-05 | 2026-11-25, about 10:37 UTC | 799 R\$ | Update falls on launch day |
 
 - The launch-day update times fit the 25 Nov launch.
 - **Source:** `apis.roblox.com/game-passes/v1/universes/767752328/game-passes`. The .org site states the 2018 creation date correctly (https://superpowertrainingsimulator.org/items/).
@@ -512,7 +513,7 @@ Each fact gives its source URL, the label the site itself uses, and my confidenc
   - **Source:** https://www.super-power-training-simulator.wiki/skills/super-power-training-simulator-auras
 - **Videos to review for verification,** cited by https://spts.run/:
   - Drello, "The greatest Roblox game of all time has just been revived..." (29 Nov).
-  - Drello, "How strong can $10,000 Robux get you in SPTS?" (4 Dec; spends 15M tokens on multipliers).
+  - Drello, "How strong can \$10,000 Robux get you in SPTS?" (4 Dec; spends 15M tokens on multipliers).
   - SirUsefull on dumbbells and chains (2 Dec).
   - ReckolFlexSPTS, "NEW SPTS UPDATE!" (5 Dec).
   - AuroTricks, "How to AFK Farm Shards in SPTS".

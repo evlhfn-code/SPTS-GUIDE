@@ -139,27 +139,27 @@ These are Roblox-hosted product names and descriptions written by the developer.
 
 | Price | "Buy … Tokens (x2 for VIP)" | VIP-side product "Buy … Tokens" | Old 2018 pack at the same price |
 |---|---|---|---|
-| 100 R$ | 24,000 | 48,000 | 200 / 400 |
-| 400 R$ | 132,000 | 264,000 | 1,100 / 2,200 |
-| 800 R$ | 312,000 | 624,000 | 2,600 / 5,200 |
-| 1,600 R$ | 720,000 | 1,440,000 | 6,000 / 12,000 |
-| 3,200 R$ | 1,680,000 | 3,360,000 | 14,000 / 28,000 |
-| 5,000 R$ | 3,600,000 | 7,200,000 | 30,000 / 60,000 |
+| 100 R\$ | 24,000 | 48,000 | 200 / 400 |
+| 400 R\$ | 132,000 | 264,000 | 1,100 / 2,200 |
+| 800 R\$ | 312,000 | 624,000 | 2,600 / 5,200 |
+| 1,600 R\$ | 720,000 | 1,440,000 | 6,000 / 12,000 |
+| 3,200 R\$ | 1,680,000 | 3,360,000 | 14,000 / 28,000 |
+| 5,000 R\$ | 3,600,000 | 7,200,000 | 30,000 / 60,000 |
 
 The new packs are **120×** the 2018 packs. Matching "Gift …" products exist. The 2018 packs
 are still on sale, presumably for Classic.
 
 **Other official products:**
-- **Starter Packs**, created **2026-12-01 04:12**: "Starter Pack 1 (+24K Tokens)" **9 R$**,
-  "Starter Pack 2 (+4 Days VIP)" **19 R$**, "Starter Pack 3 (+1 Week VIP and +48K Tokens)"
-  **49 R$**.
-- **VIP subscription:** +1 Week 400 R$, +1 Month 800 R$, +3 Month 1,500 R$. Gift versions
+- **Starter Packs**, created **2026-12-01 04:12**: "Starter Pack 1 (+24K Tokens)" **9 R\$**,
+  "Starter Pack 2 (+4 Days VIP)" **19 R\$**, "Starter Pack 3 (+1 Week VIP and +48K Tokens)"
+  **49 R\$**.
+- **VIP subscription:** +1 Week 400 R\$, +1 Month 800 R\$, +3 Month 1,500 R\$. Gift versions
   exist.
-- **Gift a game pass**, created **2026-12-06 10:20**: "Gift X2 Shard Drop Pass" 1,599 R$,
-  "Gift X2 Armor Drop Chance Pass" 799 R$, "Gift Half Skill Cooldown Pass" 799 R$. Official
+- **Gift a game pass**, created **2026-12-06 10:20**: "Gift X2 Shard Drop Pass" 1,599 R\$,
+  "Gift X2 Armor Drop Chance Pass" 799 R\$, "Gift Half Skill Cooldown Pass" 799 R\$. Official
   description: *"A gift for another player in your server: they get X2 Shard Drop in Super
   Power Training Simulator for good."*
-- **"Exclusive Item Tier 1–5"** (399 / 799 / 1,499 / 2,999 / 4,999 R$), created
+- **"Exclusive Item Tier 1–5"** (399 / 799 / 1,499 / 2,999 / 4,999 R\$), created
   2026-11-05. The products do not say what they sell. They probably belong to the in-game
   "Exclusive Shop" that the mirrored patch notes mention (1.15, 27 Nov). *Inference.*
 - **Not for sale:** "Demon Pact Contract" was **created 2026-12-08 07:01** and has no price.
@@ -167,12 +167,12 @@ are still on sale, presumably for Classic.
   2018 Halloween product) was edited 2026-11-18 and is not for sale.
 
 **Official game-pass descriptions:**
-- **X2 Shard Drop** (1,599 R$, created 2026-11-05): *"Get double the Shards from every NPC you
+- **X2 Shard Drop** (1,599 R\$, created 2026-11-05): *"Get double the Shards from every NPC you
   defeat! Every Shard drop is multiplied by 2, so you earn twice as much from the same grind."*
-- **X2 Armor Drop Chance** (799 R$, created 2026-11-05): *"Double your chance of armor drops
+- **X2 Armor Drop Chance** (799 R\$, created 2026-11-05): *"Double your chance of armor drops
   from every monster you defeat! Collect Helmets, Shoulders, Body, Hands and Legs twice as fast
   and complete your armor sets sooner."*
-- **Half Skill Cooldown** (799 R$, the 2018 text, last edited 2026-08-05): *"This will make you
+- **Half Skill Cooldown** (799 R\$, the 2018 text, last edited 2026-08-05): *"This will make you
   launch your skills 2X Faster … IT MAKES YOU ATTACK FASTER NOT MAKE YOU TRAIN FASTER"*.
 
 ### 3.3 Roblox experience event (S6)

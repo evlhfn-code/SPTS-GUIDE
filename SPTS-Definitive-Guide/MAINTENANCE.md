@@ -30,6 +30,9 @@ They hold for every update, however small:
   ([Part XII §13](chapters/12-advanced-strategies.md#13-bugs-exploits-and-unintended-behaviour)),
   and never link to script or exploit sites or to downloads.
 - **Keep the history.** Corrections go in the changelog; old statements are not rewritten silently.
+- **Write a dollar sign as `\$`** (for example `400 R\$`). Two plain `$` on one line can turn the
+  text between them into a maths formula; GitHub, Obsidian and the HTML edition all show `\$` as
+  "\$".
 
 ## 1. Check for a patch
 
@@ -38,10 +41,11 @@ python3 tools/check_updates.py
 ```
 
 It compares the newest patch on the wiki's update log with `GUIDE["game_version"]` in
-`tools/build_guide.py`, and the place's last publish on Roblox with `GUIDE["place_updated"]`.
-Exit status **0**: the guide covers the newest patch. **1**: it does not, and the patches it is
-missing are listed. **2**: a record could not be read; open
-<https://superpowertrainingsimulator.wiki/updates> and
+`tools/build_guide.py`, the place's last publish on Roblox with `GUIDE["place_updated"]`, and the
+"Updated" time of every page in the wiki's index (<https://superpowertrainingsimulator.wiki/all>)
+with the index in the snapshot. Exit status **0**: nothing new. **1**: a patch the guide does not
+cover, or wiki pages edited since the snapshot; both are listed. **2**: a record could not be
+read; open <https://superpowertrainingsimulator.wiki/updates> and
 <https://games.roblox.com/v1/games?universeIds=767752328> yourself.
 
 A newer publish time alone is not a patch: the developer often republishes the place without
@@ -62,6 +66,17 @@ A change on the wiki is a lead, not a fact. Read it on the live page, note its s
 check whether a patch note explains it. The wiki's "Last updated" times are Central European Time
 (UTC+1).
 
+Then decide whether the guide has to change. It does when an edit changes a value, requirement,
+rule, name or status label that the guide states, or adds something about the game that the guide
+lacks. It does not for "Last updated" lines, rewording that keeps the meaning, typo and layout
+fixes, or pages about things the guide leaves out on purpose (such as the macro download). If no
+patch is new and no edit changes what the guide says, stop here: change nothing and open no pull
+request. Those edits are listed again next time, until a release refreshes the snapshot.
+
+The wiki sometimes revises a patch's notes after posting them (1.24's warp rule changed within the
+hour). Fetch again just before you release: `python3 tools/check_updates.py` lists any page edited
+since your snapshot.
+
 ## 3. Apply the patch notes
 
 For each missing patch, read its entry on the update log; the wiki mirrors the developer's notes,
@@ -70,8 +85,8 @@ and the official Discord needs membership. For each change that affects play:
 1. Find every place where the guide states the old behaviour, for example
    `grep -rn "Sword Array" chapters tables research`.
 2. Change each one and cite the patch, for example "(1.24) [S10]".
-3. Add a row for the patch to the patch table in
-   [Part XV](chapters/15-sources-and-changelog.md#changes-to-documented-mechanics-game-patches-101123).
+3. Add a row for the patch to a patch table in the new version's section of Part XV, as
+   [version 1.2 did for 1.24](chapters/15-sources-and-changelog.md#changes-to-documented-mechanics-game-patch-124).
 
 If a note is too vague to act on ("an exploit was fixed"), say so rather than guess, and add an
 open question if it matters for play.
@@ -125,13 +140,16 @@ together.
   deployment → Source: Deploy from a branch → Branch: `main`, folder `/ (root)` → Save*. The
   edition's links to files it does not contain (scripts, the licence, the raw snapshot) point to
   GitHub; `--link-base relative` builds a copy for offline use instead.
+- **Link previews:** the HTML edition and the root page carry Open Graph tags, so a link shared
+  in Discord or elsewhere shows the title, a description and `assets/social-card.png`. The image
+  carries no version number; `tools/html-template/social-card.html` says how to redo it.
 
 ## Weekly check
 
 Since 9 December 2026 a scheduled Claude Code task runs every Monday at 20:37 UTC. It runs
-step 1. If the game has a patch the guide does not cover, it works through steps 2–6 on a new
-branch and opens a pull request for review; it never merges. When nothing is new, it changes
-nothing. Its runs arrive in a Claude Code session called "SPTS guide maintenance", which was
+step 1. If the game has a patch the guide does not cover, or wiki edits change what the guide says
+(step 2), it works through steps 2–6 on a new branch and opens a pull request for review; it never
+merges. When nothing is new, it changes nothing. Its runs arrive in a Claude Code session called "SPTS guide maintenance", which was
 started with this repository attached so that it can push; keep that session. The task can be
 paused or deleted from Claude's list of scheduled tasks.
 

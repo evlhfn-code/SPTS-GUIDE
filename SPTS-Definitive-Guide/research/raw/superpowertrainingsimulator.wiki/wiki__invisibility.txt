@@ -8,7 +8,8 @@ Home
  | Based on | Psychic Power 
  Invisibility makes you invisible to players with less Psychic Power than you. Players with more PP can still see you.
  Other players can't hear your footsteps while you are invisible, and monsters can't see you either if you have much more Psychic Power than them (both since update 1.19). Since update 1.20 a body chain you put on while invisible turns invisible too, and since update 1.21 your wings, armor and hair are fully hidden as well.
- Last updated 6 Dec 2026, 15:24 by DeGamingLionNL.
+ Since update 1.24 an invisible player with over 1,000× your Psychic Power is completely hidden from you; closer in power, nothing changes. Players who join or rejoin a server no longer see invisible players for a moment, and an invisible player's aura no longer stays visible for a few seconds after they vanish.
+ Last updated 9 Dec 2026, 20:30 by DeGamingLionNL.
  Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
  Parts of this page are adapted from Skills (Roblox Super Power Training Simulator Wiki, authors ) on Fandom, licensed CC BY-SA 3.0 . We rewrote and updated it for the new SPTS (numbers checked in game where marked) and share it under CC BY-SA 4.0 .
  More in Skills

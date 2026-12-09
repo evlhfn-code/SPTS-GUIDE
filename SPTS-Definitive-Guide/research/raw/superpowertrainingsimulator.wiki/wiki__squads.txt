@@ -7,6 +7,7 @@ Home
  How it works 
  Top Squads 
  Squad Points 
+ Allies & Enemies 
  When the Leader leaves 
  A squad is a group of players. Your squad's name shows on a line above your name tag (centred since update 1.21 ).
  | | | Needed | Status 
@@ -35,9 +36,11 @@ Home
  Menu > Squad > Top Squads has two boards (the second one came in update 1.23 ):
  | | Board | What counts | Place worn | Status 
  | Most Active | Squad Points of the week (see below) | Right side of the squad line, the week after the Saturday reset | Confirmed 
- | Strongest | The strength of the squad's 10 strongest members only | Left side of the squad line, after 48 hours in your squad | Confirmed 
+ | Strongest | The strength of the squad's 10 strongest members only | Left side of the squad line, right after you join (since update 1.24 ; it was 48 hours) | Confirmed 
  The top 100 squads of each board wear their place on the squad line above their heads. #1 to #3 shine , #4 to #10 are in colour, #11 to #100 show a plain number.
- The Strongest board fills up as squads play after update 1.23. Permanently banned players don't count for their squad.
+ The Top Squads page lists the top 100 of both boards (since update 1.24; it was 20). The lower rows fill in during a server's first minutes.
+ The squad member list shows each member's points this week and Total Power (since update 1.24).
+ Permanently banned players don't count for their squad.
  Don't want to show it? Settings > Hide My Most Active Squad Rank and Hide My Strongest Squad Rank take your squad's place off your own squad line, for everybody.
  Squad Points
  The Most Active board is a weekly squad leaderboard that counts Squad Points (since update 1.22 ).
@@ -47,14 +50,23 @@ Home
  | Every weekly quest | 60 
  | Most you can earn per member | 400 a day 
  Reset: every Saturday at 11:00 UTC .
- Reward: the next week the top 100 squads wear their Most Active place on their squad line (see above). To get it you need 300+ points of your own and must have joined the squad 48+ hours before the reset. The first top 100 places are worn after the reset of Saturday 12 December 2026 . Before update 1.23 only the top 3 got a reward (a gold, silver or bronze squad line).
+ Reward: the next week the top 100 squads wear their Most Active place on their squad line (see above). To get it you need 300+ points of your own for that squad. Since update 1.24 there is no 48-hour wait any more. The first top 100 places are worn after the reset of Saturday 12 December 2026 . Before update 1.23 only the top 3 got a reward (a gold, silver or bronze squad line).
+ Allies & Enemies
+ Since update 1.24 : Menu > Squad > Allies & Enemies . The Leader, Vices and Officers manage the lists; every member can read them.
+ | | List | How many | How it works | Status 
+ | Allies | Up to 3 squads | Ask a squad by name; it starts when they accept, and either side can end it | Confirmed 
+ | Enemies | Up to 5 squads | Your squad's own list; the other squad is not asked | Confirmed 
+ REQUESTS: ON / OFF on that page: turn it off and no squad can ask yours for an alliance.
+ Members of those squads near you get a small ALLY or ENEMY tag, and you get a chat line when you join a server with players from your enemy list. Only your squad sees them.
+ Settings > Prevent Damage to Ally Squads (off by default): your attacks no longer hurt members of allied squads.
+ Squad alert: when a squadmate is defeated by a player outside your squad, your squad in that server is told and can take revenge for them (see revenge ).
  When the Leader leaves
  If the Leader is the only member , the squad is deleted .
  If there are still members, the highest-ranked member becomes the new Leader.
  With two Vices , one of them is picked at random . Want a certain Vice to take over? Make sure only that Vice is left before the Leader leaves.
  Where this comes from
  Join and create requirements, squad size and what each rank can do were checked in game. The rank limits, the Leader rules and the other details come from the squad update log of SPTS Classic (V1.80) , which uses the same squad system. That log also says bigger features (squad upgrades, owning a server, squad raids) are planned for later, and that a "Total Squad Power" feature was left out. Something different in the new game? Send it in .
- Last updated 8 Dec 2026, 19:33 by DeGamingLionNL.
+ Last updated 9 Dec 2026, 21:53 by DeGamingLionNL.
  Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
  More in Progression
  Tokens 

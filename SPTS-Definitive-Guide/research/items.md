@@ -8,7 +8,7 @@ Research date 2026-12-09 · Labels T1/C/P/R/D/U · Sources S16 (progression page
 |---|---|---|---|
 | **Tokens** | 500/min outside Safe Zone; main/daily/weekly quests; Robux packs; gifts | Token multipliers (per stat) | C |
 | **Shards** | Gang drops (90 % per kill; 80 % with X2 Armor pass); Dismantled Shard ground items (2× a normal drop); Main Quest T15 (150) | Mystery Merchant packs (Shard Collector); Exclusive Shop items | C |
-| Robux (R$) | Real money | Token packs, VIP, game passes, Exclusive Shop items | T1/C |
+| Robux (R\$) | Real money | Token packs, VIP, game passes, Exclusive Shop items | T1/C |
 
 Shard amount shows on screen after each kill (1.16). Shard counter fixes 1.08, 1.15.
 **X2 Shard Drop** pass doubles every Shard drop. [S05 T1, S18 C]
@@ -94,10 +94,10 @@ Shop-only (Exclusive Shop / Shop Keeper) [R]:
 | Aura | Rarity | Bonus | Price |
 |---|---|---|---|
 | Singularity | Mythic | +150 % FS, BT, PP | not documented |
-| Storm King | Mythic | +250 % FS | 5M Shards or 2,400 R$ |
-| Magic | Mythic | +250 % PP | 5M Shards or 2,400 R$ |
-| Angel Light | Mythic | +250 % BT | 5M Shards or 2,400 R$ |
-| Hellfire | Legendary | +50 % FS, BT, PP | 400K Shards or 1,200 R$ |
+| Storm King | Mythic | +250 % FS | 5M Shards or 2,400 R\$ |
+| Magic | Mythic | +250 % PP | 5M Shards or 2,400 R\$ |
+| Angel Light | Mythic | +250 % BT | 5M Shards or 2,400 R\$ |
+| Hellfire | Legendary | +50 % FS, BT, PP | 400K Shards or 1,200 R\$ |
 | Frost Wraith | Legendary | +50 % BT, MS, JF (only aura that boosts MS/JF) | not documented |
 
 - Collection: +1 % FS/BT/PP per presence aura ever obtained; includes **Disciple Presence**
@@ -124,10 +124,10 @@ Shop-only (Exclusive Shop / Shop Keeper) [R]:
 | 9 | Champion | Crystal | 168/120/150/72/90 % | +600 % | +2 % FS/BT/PP |
 | 10 | Overlord | Unknown (S20 calls it "Overlord set" — single source) | 224/160/200/96/120 % | +800 % | +3 % FS/BT/PP |
 
-Exclusive-Shop armor (Shop Only) [R]: Undead (Epic, 320 R$ each): Lanterns glove +30 %
+Exclusive-Shop armor (Shop Only) [R]: Undead (Epic, 320 R\$ each): Lanterns glove +30 %
 (15K Sh), Charms leg +35 % (18K), Pauldrons shoulder +45 % (20K), Helm +65 % (35K). Frost
-Wraith (Legendary, 640 R$ each): Shields glove +45 % (45K), Charms leg +55 % (50K), Crown
-helmet +100 % (65K). Infernal (Legendary, 640 R$ each): Rings glove +45 % (50K), Magma leg
+Wraith (Legendary, 640 R\$ each): Shields glove +45 % (45K), Charms leg +55 % (50K), Crown
+helmet +100 % (65K). Infernal (Legendary, 640 R\$ each): Rings glove +45 % (50K), Magma leg
 +55 % (55K), Pauldrons +70 % (60K), Core chest +90 % (75K), Helm +100 % (85K) → full Infernal
 set +360 % HP for 325K Shards.
 
@@ -149,12 +149,12 @@ Leg Weights (9), Dumbbells Weight I–VII, Chains I–IV — see training.md.
 
 | Token pack | Tokens | With VIP |
 |---|---|---|
-| 100 R$ | 24,000 | 48,000 |
-| 400 R$ | 132,000 | 264,000 |
-| 800 R$ | 312,000 | 624,000 |
-| 1,600 R$ | 720,000 | 1,440,000 |
-| 3,200 R$ | 1,680,000 | 3,360,000 |
-| 5,000 R$ | 3,600,000 | 7,200,000 |
+| 100 R\$ | 24,000 | 48,000 |
+| 400 R\$ | 132,000 | 264,000 |
+| 800 R\$ | 312,000 | 624,000 |
+| 1,600 R\$ | 720,000 | 1,440,000 |
+| 3,200 R\$ | 1,680,000 | 3,360,000 |
+| 5,000 R\$ | 3,600,000 | 7,200,000 |
 
 Tokens can be gifted at the same prices. Derived tokens per Robux: 240, 330, 390, 450, 525, 720 (D).
 
@@ -166,7 +166,7 @@ and "Gift …" versions of each. The prices match the wiki table exactly. The ne
 The product names prove that **VIP doubles purchased tokens**; they say nothing about passive
 income (see mechanics.md, A1).
 
-VIP (T1 prices via S08): 1 week 400 R$ · 1 month 800 R$ · 3 months 1,500 R$ — double tokens from rewards and
+VIP (T1 prices via S08): 1 week 400 R\$ · 1 month 800 R\$ · 3 months 1,500 R\$ — double tokens from rewards and
 purchases, VIP cape, VIP name & chat tag. Launch gift: 1 day VIP in Classic for playing the new
 game in its first 14 days. [S18, S10]
 
@@ -174,9 +174,9 @@ Game passes (Roblox API, 2026-12-09) [T1]:
 
 | Pass | ID | Price | Created | Effect |
 |---|---|---|---|---|
-| X2 Shard Drop | 2070170254 | 1,599 R$ | 2026-11-05 | Every Shard drop counts double |
-| X2 Armor Drop Chance | 2070600896 | 799 R$ | 2026-11-05 | Armor 10 % → 20 % (shards 90 % → 80 %) |
-| Half Skill Cooldown | 5145588 | 799 R$ | 2018-09-17 | Skills recharge 2× faster |
+| X2 Shard Drop | 2070170254 | 1,599 R\$ | 2026-11-05 | Every Shard drop counts double |
+| X2 Armor Drop Chance | 2070600896 | 799 R\$ | 2026-11-05 | Armor 10 % → 20 % (shards 90 % → 80 %) |
+| Half Skill Cooldown | 5145588 | 799 R\$ | 2018-09-17 | Skills recharge 2× faster |
 
 - Official pass descriptions (Roblox API `apis.roblox.com/game-passes/v1/.../product-info`, T1):
   - *X2 Shard Drop* — "Get double the Shards from every NPC you defeat! Every Shard drop is
@@ -192,27 +192,27 @@ Game passes (Roblox API, 2026-12-09) [T1]:
   experience → probably the free in-menu aura selector; **U**.
 - In-game Game Pass shop and gifting since 1.21; Premium users may see lower prices.
 - **Starter Packs** added 1.18 — "each pack can only be received once" (T1-mirror). Official
-  products (T1, S08, created 2026-12-01): **Starter Pack 1 (+24K Tokens) — 9 R$**, **Starter
-  Pack 2 (+4 Days VIP) — 19 R$**, **Starter Pack 3 (+1 Week VIP and +48K Tokens) — 49 R$**.
-  Value check (D): Pack 1 gives the 100 R$ pack's 24K tokens for 9 R$ (≈ 2,667 tokens/R$ vs 240).
+  products (T1, S08, created 2026-12-01): **Starter Pack 1 (+24K Tokens) — 9 R\$**, **Starter
+  Pack 2 (+4 Days VIP) — 19 R\$**, **Starter Pack 3 (+1 Week VIP and +48K Tokens) — 49 R\$**.
+  Value check (D): Pack 1 gives the 100 R\$ pack's 24K tokens for 9 R\$ (≈ 2,667 tokens/R\$ vs 240).
   S20 ("checked in game"): the packs are **three steps bought in order** — each unlocks after the
   previous; Pack 3 is 24K tokens doubled to 48K by its own VIP week, which explains the product
-  name. All three: **77 R$ for 72K tokens + 11 days of VIP** (D). Whether every account (not just
+  name. All three: **77 R\$ for 72K tokens + 11 days of VIP** (D). Whether every account (not just
   new players) sees them is **U**.
-- **Gift a pass** (T1, S08, created 2026-12-06): Gift X2 Shard Drop Pass 1,599 R$, Gift X2 Armor
-  Drop Chance Pass 799 R$, Gift Half Skill Cooldown Pass 799 R$ ("A gift for another player in
+- **Gift a pass** (T1, S08, created 2026-12-06): Gift X2 Shard Drop Pass 1,599 R\$, Gift X2 Armor
+  Drop Chance Pass 799 R\$, Gift Half Skill Cooldown Pass 799 R\$ ("A gift for another player in
   your server: they get X2 Shard Drop … for good").
 - **"Exclusive Item Tier 1–5"** developer products (T1, S08, created 2026-11-05): **399 / 799 /
-  1,499 / 2,999 / 4,999 R$**. The product text does not say what they sell. They very likely
+  1,499 / 2,999 / 4,999 R\$**. The product text does not say what they sell. They very likely
   back the Exclusive Shop's Robux prices. *Observation (D):* the wiki's community-reported shop
-  prices — Undead armor 320 R$, Frost Wraith/Infernal armor 640 R$, Hellfire 1,200 R$, Mythic
-  presence 2,400 R$ — are each **≈ 80 % of Tiers 1–4** (399×0.8 = 319.2, 799×0.8 = 639.2,
+  prices — Undead armor 320 R\$, Frost Wraith/Infernal armor 640 R\$, Hellfire 1,200 R\$, Mythic
+  presence 2,400 R\$ — are each **≈ 80 % of Tiers 1–4** (399×0.8 = 319.2, 799×0.8 = 639.2,
   1,499×0.8 = 1,199.2, 2,999×0.8 = 2,399.2). That pattern fits a 20 % discount (the wiki notes
   Premium players "may see a lower price") at the time of reporting. The mapping and the reason
   are **U**; the guide quotes both numbers.
 - **"Demon Pact Contract"** developer product created 2026-12-08, **not for sale**, no
   description (T1). Purpose unknown — the guide does not speculate.
-- Six **"(Classic)" VIP subscription** products (buy/gift, 400/800/1,500 R$) were created on
+- Six **"(Classic)" VIP subscription** products (buy/gift, 400/800/1,500 R\$) were created on
   launch day, 2026-11-25 (T1) — Classic VIP is sold separately.
 - Save is written right after every purchase (1.18). Missing purchase → report in Discord with
   username and time; devs can refund tokens (1.18 tool).

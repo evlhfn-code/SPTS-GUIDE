@@ -250,9 +250,9 @@ Red Acid Pool right at 10T (AFK needs ~2–4×).
 
 **Gangs:** The Bolt (Old Runic, 420T TP) → Primal (Sky Hideout, 41.5Qa TP). Shard drops jump to
 125 and 350 per kill. [S17]
-**Strategies:** equip Chain II as soon as you can wear it (30Qa BT) — but remember it gives
-nothing until 60Qa (Ice Bath with Chain II). Don't swap chain ↔ dumbbell rapidly (patched;
-wait 2 s).
+**Strategies:** equip Chain II as soon as you can wear it: at **60Qa BT** since 1.24, the BT at
+which it starts training in the Ice Bath (before 1.24 it could be worn from 30Qa but trained
+nothing until 60Qa). Don't swap chain ↔ dumbbell rapidly (patched; wait 2 s).
 **Common mistakes:** trying to death-train with a chain (no gain below requirement); expecting
 Hammer Strike to work on strong players (needs 100× their FS).
 **Bottleneck:** **100Qa PP** for Sword Array — Waterfall → Spirit Lantern takes about **25 h** at
