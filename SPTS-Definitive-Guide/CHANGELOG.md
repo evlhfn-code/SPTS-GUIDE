@@ -14,8 +14,8 @@ The complete record, with a row for every game patch the guide covers, is in
 | Field | Value |
 |---|---|
 | Guide version | **1.0**, first complete release |
-| Last research date | **9 December 2026** (research closed about 05:40 UTC) |
-| Game version documented | **1.23** (8 December 2026). The place was published twice more on 9 December (03:52 and 05:09 UTC) without patch notes; those builds are not covered. |
+| Last research date | **9 December 2026** (research closed about 05:40 UTC; the game's update record was checked again at 06:19 UTC) |
+| Game version documented | **1.23** (8 December 2026). The place was published three more times on 9 December (03:52, 05:09 and 06:17 UTC) without patch notes; those builds are not covered. |
 | Scope | The rebuilt *Super Power Training Simulator*, place 2202352383, relaunched 25 November 2026. SPTS Classic and the spin-offs are out of scope. |
 
 ### Changes to documented mechanics

@@ -65,7 +65,7 @@ were read on **9 December 2026** unless a different date is shown. Times are UTC
 
 | ID | Source | Type | Tier | Published / updated | Cited in |
 |---|---|---|---|---|---|
-| [S01](#s01--roblox-experience-record) | Roblox experience record (Games API, store page) | Official platform data | 1 | place updated 9 Dec 05:09 | Ch 1, 3, 7, 10, 12, 14 |
+| [S01](#s01--roblox-experience-record) | Roblox experience record (Games API, store page) | Official platform data | 1 | place updated 9 Dec 06:17 | Ch 1, 3, 7, 10, 12, 14 |
 | [S02](#s02--roblox-develop-api-places-in-the-universe) | Roblox Develop API: places in the universe | Official platform data | 1 | — | Ch 7 |
 | [S03](#s03--roblox-asset-details-api) | Roblox asset details API | Official platform data | 1 | Classic sub-place created 4 Nov | research only |
 | [S04](#s04--roblox-badges-api) | Roblox Badges API | Official platform data | 1 | badge created 6 Nov | Ch 1, 4, 6, 11, 14; T quests |
@@ -112,13 +112,14 @@ about how the game plays.
 
 - **URL:** <https://www.roblox.com/games/2202352383/Super-Power-Training-Simulator> · API
   <https://games.roblox.com/v1/games?universeIds=767752328>
-- **Type:** official platform data and store text · **Tier 1** · read 9 Dec 2026, 04:49 and 05:31
+- **Type:** official platform data and store text · **Tier 1** · read 9 Dec 2026, 04:49, 05:31 and 06:19
 - **Information:** name "💥Super Power Training Simulator"; universe 767752328; owner group
   The State of Mind; created 2018-08-10; 30-player servers; private servers not allowed
   (`createVipServersAllowed: false`); 262,988,808 visits and 16,714 players at 05:31;
   1,387,064 favourites. The store description names the official AFK features ("Auto Train",
-  "Auto Rejoin"). The place was **republished at 03:52 and again at 05:09 on 9 Dec**, after
-  patch 1.23; no notes for those publishes were public when research closed.
+  "Auto Rejoin"). The place was **republished at 03:52, 05:09 and 06:17 on 9 Dec**, after
+  patch 1.23. No notes for those publishes were public at the last check (06:19 UTC), and the
+  wiki's update log [S10] still ended at 1.23.
 - **Supports:** Ch 1 §1–2 (identity, figures), Ch 3 (AFK features), Ch 7 (server size), Ch 10,
   Ch 12 §5, Ch 14 (private servers, "is SPTS dead?", server size).
 
@@ -617,7 +618,8 @@ Read this before relying on any number in the guide.
    video were examined. Anything only *said* in a video is not reflected. See
    [Video sources](#video-sources).
 8. **The game changes quickly.** 24 releases in 14 days (launch plus 1.01–1.23). The Roblox
-   record shows two more publishes on 9 Dec 2026 (03:52 and 05:09 UTC) with no public notes yet.
+   record shows three more publishes on 9 Dec 2026 (03:52, 05:09 and 06:17 UTC), with no public
+   notes at the last check (06:19 UTC).
    Anything after 1.23 is not covered.
 9. **Snapshot numbers drift.** Player counts, visits, badge holders and Discord members are
    dated readings; the badge count rose from 473 to 477 within an hour of research.
@@ -639,8 +641,8 @@ Read this before relying on any number in the guide.
 | Field | Value |
 |---|---|
 | Guide version | **1.0** (first complete release) |
-| Last research date | **9 December 2026** (research closed about 05:40 UTC) |
-| Game version documented | **1.23** (8 Dec 2026); publishes on 9 Dec at 03:52 and 05:09 UTC not yet documented |
+| Last research date | **9 December 2026** (research closed about 05:40 UTC; update record checked again at 06:19 UTC) |
+| Game version documented | **1.23** (8 Dec 2026); publishes on 9 Dec at 03:52, 05:09 and 06:17 UTC not yet documented |
 | Scope | The rebuilt *Super Power Training Simulator*, place 2202352383 only. SPTS Classic and all spin-offs are out of scope. |
 
 #### Changes to documented mechanics (game patches 1.01–1.23)
