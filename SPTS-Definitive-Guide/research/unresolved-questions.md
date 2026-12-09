@@ -22,6 +22,7 @@ Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for histor
 | A10 | Whether gang-kill Shards scale with anything besides tier/pass | 🔴 | — | Compare drops with/without VIP, squads |
 | A11 | What the unreleased developer product **"Demon Pact Contract"** (created 2026-12-08, not for sale) will be | 🔴 | Name only [S08] | Watch patch notes after 1.23 |
 | A12 | Why community-reported Exclusive Shop Robux prices are 80 % of the official "Exclusive Item Tier" prices | 🔴 | Ratio 0.80 at all four price points (D) | Compare prices on a Premium and a non-Premium account |
+| A13 | Does the **Frost Wraith** presence aura boost MS and JF? | 🔴 | The wiki's aura table says "+50% BT, MS and JF gain" (community info), but the same page says every presence aura boosts FS, BT and PP, and its Multipliers page says bonus % is for FS, BT and PP only. The aura is not sold yet | Once it is sold, compare MS gain per tick with and without it |
 
 ## B. Training
 
@@ -61,6 +62,7 @@ Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for histor
 | D3 | Exact map coordinates / a reliable full map | 🔴 | Only relative descriptions | Community map project |
 | D4 | Whether the "space" area contains anything beyond the God Stars | 🔴 | "clouds and space" mention | Fly up past the Red God Star |
 | D5 | Why busy public servers stop at ~20 of 30 players | 🟡 | Observed in 800 servers (max 24) [S09]; matchmaking reserve for friends is an inference | Join via a friend into a 20-player server and see if it goes above 20 |
+| D6 | Which side of **Fire and Ice** each gang holds (Rogue, Slayer) | 🔴 | The wiki says only "a fire side and an ice side". Recordings hint the opposite of the obvious guess: the Tier 28 Rogue quest on a snowy island with red trees, and the Slayer sign in a dark red volcanic zone [S30 #54, #67, #85] | Fly to Fire and Ice and read the gang signs on each side |
 
 ## E. Systems
 

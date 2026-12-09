@@ -28,8 +28,8 @@ Tier 5**. [S14, S15]
 
 | # | Skill | Unlock (Sath tier) | Stat | Default key | Type | Cooldown | Conf. |
 |---|---|---|---|---|---|---|---|
-| 1 | Walk/Run | start | MS | Left Ctrl | movement toggle | — | C |
-| 2 | Punch | start | FS | C | melee attack | **1 s** (0.5 s with pass) | T1 |
+| 1 | Walk/Run | start (unlock U) | MS | Left Ctrl | movement toggle | — | C |
+| 2 | Punch | start (unlock U) | FS | C | melee attack | **1 s** (0.5 s with pass) | T1 |
 | 3 | Invisibility | T3 — 100 PP | PP | T | stealth | U | C |
 | 4 | Energy Sphere Punch | T4 — 1K FS | FS | R | projectile (multi-hit) | U | C |
 | 5 | Damage Reflection | T5 — 1K BT | BT | passive | defence | — | C |
@@ -93,7 +93,7 @@ information (R, unverified — open question [B13](../research/unresolved-questi
 | Field | Detail |
 |---|---|
 | Description | Hits other players (and monsters) with damage based on **Fist Strength**. Does **not** train FS. [S14] |
-| Unlock | Start. Key **C** (controller X). |
+| Unlock | Start (exact unlock undocumented, U). Key **C** (controller X). |
 | Damage & scaling | Scales with FS; reduced by target BT; **≥10× target BT ⇒ one hit** (R). Multiplied by your Wings DMG bonus. Exact formula **U**. |
 | Cooldown | **1 s** between punches; 0.5 s with Half Skill Cooldown (T1). |
 | Limitations | Reflected by high-BT targets (Damage Reflection). Can't attack right after respawning until you walk (1.23). |

@@ -5,7 +5,8 @@
 > Part of the [reference database](../chapters/13-reference-database.md). Full skill cards:
 > [Chapter 5](../chapters/05-powers-and-abilities.md); combat use: [Chapter 8](../chapters/08-combat-and-pvp.md).
 
-All skills come from **Sath's main quests**; unlocking a skill equips it. Keys can be rebound
+Thirteen skills come from **Sath's main quests** (unlocking a skill equips it); Walk/Run and Punch
+are available from the start, though how they unlock is not documented (U). Keys can be rebound
 after Tier 5 (Menu → Skills). [S14, S15]
 
 **Contents**
@@ -22,8 +23,8 @@ after Tier 5 (Menu → Skills). [S14, S15]
 
 | # | Skill | Unlock (tier — stats) | Stat | Key | Type | Cooldown | Conf. |
 |---|---|---|---|---|---|---|---|
-| 1 | Walk/Run | Start | MS | Left Ctrl | Movement toggle | — | C |
-| 2 | Punch | Start | FS | C | Melee attack (does **not** train) | **1 s** (0.5 s with Half Skill Cooldown) | T1 |
+| 1 | Walk/Run | Start (unlock U) | MS | Left Ctrl | Movement toggle | — | C |
+| 2 | Punch | Start (unlock U) | FS | C | Melee attack (does **not** train) | **1 s** (0.5 s with Half Skill Cooldown) | T1 |
 | 3 | Invisibility | T3 — 100 PP | PP | T | Stealth | U | C |
 | 4 | Energy Sphere Punch | T4 — 1K FS | FS | R | Projectile, hits several | U | C |
 | 5 | Damage Reflection | T5 — 1K BT | BT | Passive | Defence | — | C |
@@ -51,7 +52,7 @@ Y = Teleport · click left stick = Walk/Run · D-pad left/right = choose skill �
 | Skill | Works when | Notes | Conf. |
 |---|---|---|---|
 | Punch | Always; one-hit kill if your FS ≥ 10× their BT | Reduced by the target's BT | R / C |
-| Invisibility | Hides you from players with **less PP** | Silent footsteps (1.19); monsters with much less PP don't see you (1.19); stays on after auto rejoin (1.10); raising the Bloxy Trophy or attacking ends it | C / T1-mirror |
+| Invisibility | Hides you from players with **less PP** | Silent footsteps (1.19); monsters with much less PP don't see you (1.19); stays on after auto rejoin (1.17); raising the Bloxy Trophy or attacking ends it | C / T1-mirror |
 | Damage Reflection | ~10 % reflected per 1× your BT exceeds their FS | 5× → 50 %, ≥10× → 100 % | R |
 | Teleport | — | Distance grows with MS; weights shorten it | R |
 | Fly | — | JF sets speed; meditating while flying = x10 PP | C |

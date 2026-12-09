@@ -47,7 +47,7 @@ Reach with **Water Run** (Tier 6) or **Fly** (Tier 9).
 | **Storm Island** | Small island near the Tornado | Tier 4 gang: Scarface | C |
 | **Old Runic** | Island past the Tornado | Tier 5 gang: The Bolt | C |
 | **Volcano** | Dark volcano with red lava; enter through a gap in the rocks | BT x100 (10M); zone sign "Volcano Cave" (R) with Tier 9 Champion and Tier 10 Overlord | C |
-| **Fire and Ice** | Camp at the edge of a sandbank; fire side and ice side (reach by Fly) | Tier 7 Rogue (fire), Tier 8 Slayer (ice) | C |
+| **Fire and Ice** | Camp at the edge of a sandbank; fire side and ice side (reach by Fly) | Tier 7 Rogue, Tier 8 Slayer (which side each holds: U) | C |
 
 ## Sky
 

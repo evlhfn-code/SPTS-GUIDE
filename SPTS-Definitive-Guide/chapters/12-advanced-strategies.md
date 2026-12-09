@@ -108,7 +108,8 @@ PP ≈ 5.3 h. Both next upgrades cost 10M. BT saves ~9 min per 10M; PP saves ~16
 ### 3.2 How uneven should your multipliers be?
 
 The price ladder rises about ×10 for every ×8 of multiplier, so **cost ∝ multiplier^1.107**
-(D, fitted to all 40 prices [S13]). Minimising total time for a fixed budget gives (D, Lagrange
+(D, from the ×10-per-×8 steps; a least-squares fit to all 40 prices [S13] gives ≈1.08 and the same
+conclusions). Minimising total time for a fixed budget gives (D, Lagrange
 multiplier):
 
 ```
@@ -141,7 +142,8 @@ income) [S13]. For MS/JF that is nearly all you ever need:
 | MS | 116 h | 54 min | 6.8 min |
 | JF | 77 h | 36 min | 4.5 min |
 
-(D.) Bonus % does not apply to MS/JF, so multipliers are their only lever.
+(D.) Bonus % does not apply to MS/JF (Frost Wraith's reported +50 % would be the one exception, but it
+is not sold yet; open question A13), so multipliers are their only lever.
 
 ### 3.4 What free-to-play income buys
 
@@ -220,7 +222,7 @@ scripts are **not** part of this guide (§13).
 
 ### 5.3 Staying alive while AFK
 
-- **Invisibility** hides you from players with less PP, and it stays on after an auto rejoin (1.10) [S10]. High PP makes you invisible to most of a server.
+- **Invisibility** hides you from players with less PP, and it stays on after an auto rejoin (1.17) [S10]. High PP makes you invisible to most of a server.
 - The **10× rules** (§9): BT ≥ 10× an attacker's FS reflects all their damage (R), and a Soul Attack needs 10× **your** PP (C).
 - Monsters don't see invisible players with much more PP (1.19) [S10].
 - If you're **nudged** off your spot you are put back (1.18, 1.23); **auto rejoin** after 15 minutes idle (1.22) keeps you in the server; if you leave alive you return to the same spot (1.04, 1.22) [S10].
@@ -275,7 +277,8 @@ death training never works [S12, C]. *k* per area is not measured — see test B
 
 ### 6.4 Air punching in a pool (early game only)
 
-Punching the air "still works everywhere" (1.21) [S10], so punching in a BT pool trains both.
+Punching the air "still works everywhere" (1.21) [S10], and the wiki's BT page says you "also gain
+the other stats in BT areas" [S11], so punching in a BT pool trains both (no separate test yet).
 But air is x1 against the Rock's x10 or the Crystal's x100: you trade 90–99 % of your FS rate
 for BT. Use it only when BT is what you need (D).
 
@@ -327,8 +330,8 @@ Hours of training for each wall (D). Late walls show **no bonus / +560 % bonus**
 
 > [!NOTE]
 > Starter Packs 2 and 3 include 4 days and 1 week of VIP (19 R$ and 49 R$) [S08]. Timing
-> them with a burst of big quest completions doubles those rewards too (D). A second site
-> says the packs unlock in order (R).
+> them with a burst of big quest completions doubles those rewards too (D). They unlock in
+> order (C, on screen in a v1.18 recording [S30 #23]).
 
 ---
 
@@ -347,8 +350,8 @@ Hours of training for each wall (D). Late walls show **no bonus / +560 % bonus**
 
 Sources: [S11, S14, S10]; details in [Chapter 8 §3](08-combat-and-pvp.md#3-the-damage-rules).
 
-**Why defence is cheap (D):** to be **safe** you need only 1/10 of an attacker's FS in BT (full
-reflection) and just over 1/10 of their PP to block Soul Attack. Since PP is also your biggest
+**Why defence is cheap (D):** to avoid being **one-hit** you need just over 1/10 of an attacker's FS in
+BT (full reflection needs 10× their FS), and just over 1/10 of their PP to block Soul Attack. Since PP is also your biggest
 training stat (§2), training PP for progress makes you hard to kill, invisible to most players
 and a stronger gang farmer — all at once.
 
@@ -367,7 +370,7 @@ and a stronger gang farmer — all at once.
 
 | Ability | Advanced use | Source |
 |---|---|---|
-| Invisibility | AFK shield against lower-PP players; stays on after auto rejoin | S10 (1.10, 1.21) |
+| Invisibility | AFK shield against lower-PP players; stays on after auto rejoin | S10 (1.17, 1.21) |
 | Conceal Aura | Hides your aura so others can't judge your strength | S14 |
 | Teleport / Dash / Fly | Short walk-back after a death (death training, §6.2) | S14 |
 | Soul Attack | Kills BT tanks — psychic attacks ignore BT | S11, S14 |

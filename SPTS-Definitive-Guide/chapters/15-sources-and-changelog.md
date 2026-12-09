@@ -512,7 +512,7 @@ about one request per second, TLS on, nothing executed. The full audit is in
 
 | Finding | Evidence | Effect on the guide |
 |---|---|---|
-| Main Quest **Tier 1 pays 10 tokens per task** | Quest panel in two videos (v1.17, v1.18) | Totals corrected to 6,056,590 (VIP 12,113,180); Ch 6, `tables/quests.md` |
+| Main Quest **Tier 1 pays 10 tokens per task** | Quest panel in a v1.18 video | Totals corrected to 6,056,590 (VIP 12,113,180); Ch 6, `tables/quests.md` |
 | **Sword Array is on J** and works on monsters | The game's unlock tip (v1.22) | Ch 5, Ch 14, `tables/powers.md`; open question B13 partly answered |
 | **Starter Packs unlock in order**; Pack 2 lists the VIP perks | Shop window "Step 2 of 3", "Unlocks after Pack 2" (v1.18) | Upgraded from R to C; Ch 10 §4.3, `tables/items.md` |
 | **Frost Feather wing Tier 2** +160 % (tiers I and IV match the wiki; tier III is cut off) | Collection tooltip in a recording uploaded 3 Dec | T2 for that family upgraded to C; T3 stays R; open question A6 partly answered |
@@ -522,8 +522,8 @@ about one request per second, TLS on, nothing executed. The full audit is in
 
 **What the videos confirmed** (no change needed): Ice Bath "Require: 100+ Body Toughness",
 Red God Star "10T+ Fist Strength", Life Tree "1Sx+ Psychic Power"; chain minimums 25T, 20.77Qi
-and 55.06Qi and the Ice Bath chain selector; quest panels for Tiers 15, 22–24 and 26–30 and daily
-Tier 1; Mystery Merchant odds of packs 1, 2 and 6 and prices of packs 1, 2, 5 and 6; Shard
+and 55.06Qi and the Ice Bath chain selector; quest panels for Tiers 4, 15, 22 (partly), 24, 28 and 30 and
+daily Tier 1; Mystery Merchant odds of packs 1, 2 and 6 and prices of packs 1, 2, 5 and 6; Shard
 drops ("Shard x40" from Scarface; "Shard x700" and an auto-dismantled "Shard x1400" from Primal
 with the X2 Shard Drop pass); the Safe Zone banner "Step outside to earn tokens" and a token
 counter moving in steps of 500; Sath's "x2 → x4, x4 → x8 … and so on" and a 50M-token price for
@@ -543,7 +543,7 @@ which is recorded only as unauthorized automation in
 | 4 | 2026-11-27 | Matridox RBLX | First Time Playing the NEW Super Power Training Simulator!! | 25:39 | Ice Bath sign; Invisibility on T; "E-Class Rank Emblem" | <https://www.youtube.com/watch?v=G7y3ju2s8Ic> |
 | 7 | 2026-11-29 | Drello | The greatest Roblox game of all time has just been revived... | 6:46 | Token multiplier x4,096 → x8,192; the most-viewed relaunch video (324,639 views on 9 Dec) | <https://www.youtube.com/watch?v=xIZ9f6APlpE> |
 | 8 | 2026-11-29 | Godenot | LANÇOU O NOVO SUPER POWER TRAINING SIMULATOR! | 23:46 | Sath's doubling rule for multipliers | <https://www.youtube.com/watch?v=hRuq0PrMJPk> |
-| 20 | 2026-12-02 | JARLISBLOX | SUPER POWER TRAINING SIMULATOR VOLTOU | 13:35 | Tier 1 reward 10; rank B box (v1.17) | <https://www.youtube.com/watch?v=oLxt2kwRx0s> |
+| 20 | 2026-12-02 | JARLISBLOX | SUPER POWER TRAINING SIMULATOR VOLTOU | 13:35 | Rank B box (v1.17) | <https://www.youtube.com/watch?v=oLxt2kwRx0s> |
 | 23 | ≈2026-12-02 | ItzVexo | Super Power Training Simulator Has REVIVED... | 8:02 | Tier 1 reward 10; Starter Pack window (v1.18) | <https://www.youtube.com/watch?v=1sBa1ahf2Q8> |
 | 24 | 2026-12-03 | Olone | O SPTS TA VOLTANDO COM TUDO NO ROBLOX!! (Short) | Short | "Shard x40" from Scarface | <https://www.youtube.com/watch?v=2s23JGgbBqY> |
 | 26 | 2026-12-03 | Gamingwithgriff | #1 on The Leaderboard in Super Power Training Simulator | 23:13 | Old weekly quests; Tier 15 panel; OG Elite | <https://www.youtube.com/watch?v=4R_-g63xDUk> |
@@ -720,7 +720,7 @@ Findings this research established that no single source stated:
 | Zen Temple has 4 PP spots; Exclusive Shop sells wings | wiki Places page | Specific pages list 10 PP spots and no wings in the shop |
 | Weeklies "eleven … 432.5K" | wiki subtitle, S20 | 1.21 removed three 2.5K quests: 8 quests, 425K |
 | "SPTS abandoned", "SPTS 2 coming" | older blogs | Outdated since the 25 Nov 2026 relaunch |
-| Main Quest Tier 1 reward "–"; main-quest total 6,056.57K | wiki | 10 tokens per task on screen in two recordings (S30 #20, #23); total 6,056,590 |
+| Main Quest Tier 1 reward "–"; main-quest total 6,056.57K | wiki | 10 tokens per task on screen in a v1.18 recording (S30 #23); total 6,056,590 |
 
 *In this guide's drafts* (found by the completeness audit before release):
 
@@ -742,6 +742,36 @@ Findings this research established that no single source stated:
   as `<rank>` and `<stat>` were hidden by Markdown renderers; they now display.
 - Ch 4, Ch 6, Ch 7 and Ch 8: four diagrams were too wide to read and have been laid out again;
   static SVG copies are in `assets/diagrams/`.
+
+*In a second audit* (three reviewers, each checking a group of chapters against the research
+notes, the recordings and the wiki snapshot; every finding was re-checked before editing),
+38 items were fixed:
+
+- **Advice a player could not follow:** Ch 4 sent Tier 30 players to the Mind Moai (250Sx) and
+  Tier 26 players to the 10M TON (100M MS & JF, the tier's own target); Ch 6 suggested the 10 TON
+  at Tier 8 and the 10K TON at Tier 14 for the same reason. Chains are equipped, not bought.
+- **Numbers:** both drop passes give ≈1.78× Shards, not 1.6× (Ch 10). The Waterfall stretch takes
+  about 25 h at x16,384, not "days" (Ch 4). The defence rule said 1/10 of the attacker's FS where
+  full reflection needs 10× (Ch 12). A chain-safety ratio is 3.6–4×, not 3.7–4× (Ch 3). The price
+  exponent 1.107 is the ×10-per-×8 step, not a fit; a least-squares fit gives ≈1.08 (Ch 12).
+- **Contradictions between chapters:** the two longest PP walls are Tiers 29 and 30 (Ch 6,
+  Ch 11). Gang zones now sit in the walkthrough's stages (Ch 7, Ch 9). The gang sign's Total Power
+  is a guide, not a gate (Ch 6, Ch 12, Ch 13). Token buying now follows Ch 12's rule (Ch 2). The
+  dumbbell-in-a-pool combo is valued as in Ch 12 (Ch 3). Air punching in a BT pool has one label.
+- **Labels and citations:** armor per-piece values R, set bonuses C; squad rank limits and the
+  leader rule U, because they come from SPTS Classic's V1.80 log; Frost Feather confirms Tier 2
+  only; Frost Wraith's MS/JF bonus R (new open question A13); the fire and ice sides of Rogue and
+  Slayer U (new D6); Tier 1's reward rests on one recording, not two; "Train X" counting stat
+  gained is U in `tables/quests.md`; the Walk/Run and Punch unlocks are U; Weights V–VII
+  multipliers R+; the "OG Elite", pack-odds and Starter Pack step citations; quest-panel tiers.
+- **Patch numbers:** invisibility survives an auto rejoin since 1.17 (was 1.10); the training
+  guide stays visible while invisible since 1.08 (was 1.11); "Prevent Damage to Squad Members"
+  was renamed in 1.22 (was "1.21/1.22").
+- **Other:** Starter Pack 1 doubles with VIP; the unsupported "the defender takes the other half"
+  was removed; Ch 6 notes the wiki's Weights page, which gives weights when you *accept* Tier 6;
+  Tier 26 added to the FS quest list in Ch 2; Soul Attack named as the other way to farm gangs.
+- **Attribution:** 32 of the wiki's 59 pages are partly adapted from the Classic-era Fandom wikis.
+  The wiki entry above now says so, and the licence section credits those wikis (CC BY-SA 3.0).
 
 #### Information that remains unverified
 

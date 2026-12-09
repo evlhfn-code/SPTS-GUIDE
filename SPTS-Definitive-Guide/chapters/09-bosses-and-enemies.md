@@ -54,8 +54,8 @@ the only Roblox "event" on the experience is a pre-relaunch Classic Halloween ev
 | 4 | **Scarface** | Storm Island, near the Tornado | 7.8T | 8T | 800B | 5 | 40 | Berserker | R (loc. C) |
 | 5 | **The Bolt** | Old Runic, past the Tornado | 420T | 500T | 50T | 5 | 125 | Volt | R (loc. C) |
 | 6 | **Primal** | Sky Hideout, cloud high in the sky | 41.5Qa | 15Qa | 1.5Qa | 5 | 350 | Lion | R (loc. C) |
-| 7 | **Rogue** | Fire and Ice — fire side | 21.5Qi | 100Qi | 10Qi | 4 | 1,000 | Titan | C |
-| 8 | **Slayer** | Fire and Ice — ice side | 490Qi | 1.7Sx | 170Qi | 3 | 2,500 | Demon | C |
+| 7 | **Rogue** | Fire and Ice | 21.5Qi | 100Qi | 10Qi | 4 | 1,000 | Titan | C |
+| 8 | **Slayer** | Fire and Ice | 490Qi | 1.7Sx | 170Qi | 3 | 2,500 | Demon | C |
 | 9 | **Champion** | Volcano ("Volcano Cave") | 60Sx | 30Sx | 3Sx | 2 | 7,500 | Crystal | C |
 | 10 | **Overlord** | Volcano ("Volcano Cave") | 204Sp | 700Sx | 70Sx | 2 | 50,000 | Unknown | R |
 
@@ -133,7 +133,7 @@ Each card: where, what you need, what you get, and how to approach it.
 
 | Field | Detail |
 |---|---|
-| Where | **Fire and Ice** — camp at the edge of the sandbank, **fire side** |
+| Where | **Fire and Ice**, a camp at the edge of the sandbank. Which side (fire or ice) is not documented (U, open question D6). |
 | Group | 4 |
 | You need | Soul Attack **100Qi PP** (rec. 21.5Qi TP) |
 | Drops | 1,000 Shards (2,000); **Titan** set (+325 % HP, +1.5 % FS/BT/PP) |
@@ -143,7 +143,7 @@ Each card: where, what you need, what you get, and how to approach it.
 
 | Field | Detail |
 |---|---|
-| Where | **Fire and Ice**, **ice side** |
+| Where | **Fire and Ice**. Which side (fire or ice) is not documented (U, open question D6). |
 | Group | 3 |
 | You need | Soul Attack **1.7Sx PP** (rec. 490Qi TP) |
 | Drops | 2,500 Shards (5,000); **Demon** set (+450 % HP, **+2 %** FS/BT/PP) |

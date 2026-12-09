@@ -51,8 +51,8 @@ Attack PP (since 1.21), drop rates (Armor %, Shard %).
 | 4 | Scarface | Storm Island, near the Tornado | 7.8T | 8T | 5 | 40 | R |
 | 5 | The Bolt | Old Runic, island past the Tornado | 420T | 500T | 5 | 125 | R |
 | 6 | Primal | Sky Hideout, cloud high in the sky | 41.5Qa | 15Qa | 5 | 350 | R |
-| 7 | Rogue | Fire and Ice (camp at sandbank edge, fire side) | 21.5Qi | 100Qi | 4 | 1,000 | C |
-| 8 | Slayer | Fire and Ice (ice side) | 490Qi | 1.7Sx | 3 | 2,500 | C |
+| 7 | Rogue | Fire and Ice (camp at sandbank edge; side not documented) | 21.5Qi | 100Qi | 4 | 1,000 | C |
+| 8 | Slayer | Fire and Ice | 490Qi | 1.7Sx | 3 | 2,500 | C |
 | 9 | Champion | At the Volcano (zone sign "Volcano Cave", S20) | 60Sx | 30Sx | 2 | 7,500 | C |
 | 10 | Overlord | At the Volcano ("Volcano Cave") | 204Sp | 700Sx | 2 | 50,000 | R |
 

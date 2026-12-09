@@ -19,22 +19,21 @@
 
 **60 quests in 30 tiers**, given by **Sath** by the Rock next to the Safe Zone. One time per
 account; done in order; tokens per quest on completion, the unlock when the whole tier is done.
-VIP doubles the tokens. "Train X" means **gain** X of that stat. All rows **Confirmed** on the
+VIP doubles the tokens. "Train X" is assumed to mean **gain** X of that stat (U: open question B10; [Chapter 6](../chapters/06-quests-and-npcs.md#12-open-questions) Q-1). All rows **Confirmed** on the
 wiki (Tier 22's position "comes from other players"). [S15]
 
 **Tier 1 pays 10 tokens per task.** The wiki leaves Tier 1's reward blank ("–"), but the
-quest panel reads "Reward: 10" for both Tier 1 tasks in two separate recordings (v1.17 and
-v1.18) [S30 #20, #23]. Totals and the cumulative column are re-computed here (**D**) with those
+quest panel reads "Reward: 10" for both Tier 1 tasks in a v1.18 recording [S30 #23]. Totals and the cumulative column are re-computed here (**D**) with those
 20 tokens included, so they are 20 above the wiki's own total of 6,056.57K.
 
 | Tier | Quests | Tokens per quest (VIP) | Tier total | Cumulative | Unlock |
 |---|---|---|---|---|---|
-| 1 | Train 20 FS · Train 20 BT | 10 (20) — C [S30 #20, #23] | 20 | 20 | — |
+| 1 | Train 20 FS · Train 20 BT | 10 (20) — C [S30 #23] | 20 | 20 | — |
 | 2 | Train 20 MS · Train 20 JF | 10 (20) | 20 | 40 | Psychic Power tool |
 | 3 | Train 100 PP | 50 (100) | 50 | 90 | Invisibility; the Rock works (FS x10) |
 | 4 | Train 1K FS | 100 (200) | 100 | 190 | Energy Sphere Punch |
 | 5 | Train 1K BT | 100 (200) | 100 | 290 | Damage Reflection; key rebinding |
-| 6 | Train 1K MS · Train 1K PP | 100 (200) | 200 | 490 | Water Run; leg weights |
+| 6 | Train 1K MS · Train 1K PP | 100 (200) | 200 | 490 | Water Run; leg weights (wiki Weights page: given when you *accept* the tier) |
 | 7 | Train 1K JF | 100 (200) | 100 | 590 | Speed while AFK |
 | 8 | Train 10K MS | 250 (500) | 250 | 840 | Teleport |
 | 9 | Train 10K JF · Train 10K PP | 250 (500) | 500 | 1,340 | Fly |

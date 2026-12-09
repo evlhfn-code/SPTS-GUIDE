@@ -37,7 +37,7 @@ Read from the Roblox Badges API on 2026-12-09. [S04]
 > [!TIP]
 > The new badge is rare: 473 holders on 9 Dec 2026, against ~263 million visits. The route is
 > [Chapter 6 §4](06-quests-and-npcs.md#4-main-quests--tier-by-tier-walkthrough); the two
-> longest walls are Tier 25 (100Qa PP) and Tier 30 (24.99Sx PP).
+> longest walls are Tier 29 (1Sx PP) and Tier 30 (24.99Sx PP).
 
 ---
 
@@ -139,7 +139,7 @@ Players with an SPTS Classic save get the **Bloxy Trophy** and a title: **OG &lt
 Classic before 25 Nov 2026, engraved name + "Since &lt;year&gt;", minimum Veteran) or **Classic
 &lt;rank&gt;**. Trophy ranks: Veteran, Elite, Finest, Apex, Strongest (by tokens spent on Classic
 multipliers). Both "OG Veteran" and "OG Elite" are visible above players in recordings
-[S30 #26, #84]. Details: [Chapter 10 §11](10-items-and-economy.md#11-bloxy-trophy-and-og-status). [S16]
+[S30 #37, #84]. Details: [Chapter 10 §11](10-items-and-economy.md#11-bloxy-trophy-and-og-status). [S16]
 
 ---
 

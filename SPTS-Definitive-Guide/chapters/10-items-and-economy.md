@@ -309,7 +309,7 @@ by a second site. [S16, S20]
 | Magic | Mythic | **+250 % PP** | 5M Shards or 2,400 R$ |
 | Angel Light | Mythic | **+250 % BT** | 5M Shards or 2,400 R$ |
 | Hellfire | Legendary | +50 % FS, BT, PP | 400K Shards or 1,200 R$ |
-| Frost Wraith | Legendary | +50 % **BT, MS and JF** — the only aura that boosts MS/JF | "Coming soon" |
+| Frost Wraith | Legendary | +50 % **BT, MS and JF** — the only aura reported to boost MS/JF (R; the wiki also says every aura boosts FS/BT/PP only, open question A13) | "Coming soon" |
 
 ### 7.3 From a quest
 

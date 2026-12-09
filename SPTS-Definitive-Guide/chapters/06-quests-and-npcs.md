@@ -138,7 +138,7 @@ quests require gang kills (Bully at Tier 15, Rogue at Tier 28). Full stats are i
 | 3 | Train 100 PP | 50 (100) | **Invisibility** + the **Rock** works (FS x10) |
 | 4 | Train 1K FS | 100 (200) | **Energy Sphere Punch** |
 | 5 | Train 1K BT | 100 (200) | **Damage Reflection** + key rebinding |
-| 6 | Train 1K MS · Train 1K PP | 100 (200) | **Water Run** + leg **Weights** |
+| 6 | Train 1K MS · Train 1K PP | 100 (200) | **Water Run** + leg **Weights** ² |
 | 7 | Train 1K JF | 100 (200) | Speed while AFK |
 | 8 | Train 10K MS | 250 (500) | **Teleport** |
 | 9 | Train 10K JF · Train 10K PP | 250 (500) | **Fly** |
@@ -165,10 +165,13 @@ quests require gang kills (Bully at Tier 15, Rogue at Tier 28). Full stats are i
 | 30 | Train 400Qi FS · 2Sx BT · 24.99Sx PP | 433.3K (866.6K) | Badge **"Completed All Sath's Quests"** |
 | **Σ** | **60 quests** | **6,056,590 (12,113,180)** | totals re-computed here (D) |
 
-¹ The wiki leaves Tier 1's reward blank; the quest panel shows "Reward: 10" for both tasks in two
-recordings (v1.17, v1.18) [S30 #20, #23], so the total here is 20 tokens above the wiki's 6,056.57K.
+¹ The wiki leaves Tier 1's reward blank; the quest panel shows "Reward: 10" for both tasks in a
+v1.18 recording [S30 #23], so the total here is 20 tokens above the wiki's 6,056.57K.
 
-Sources: S15 (all rows), S04 (badge), S30 (Tier 1 reward; panels for Tiers 15, 22–24 and 27–30
+² The wiki's Weights and Movement Speed pages say weights come when you *accept* Tier 6; its quest
+list names only Water Run. Either way the first weight needs 500 JF, which comes in Tier 7.
+
+Sources: S15 (all rows), S04 (badge), S30 (Tier 1 reward; the panels for Tiers 4, 15, 22 (partly), 24, 28 and 30
 seen on screen match this table).
 
 ---
@@ -185,7 +188,7 @@ gain (see the [note above](#1-quest-system-overview)).
 
 | Tier | Objective | Step by step | Reward | Importance |
 |---|---|---|---|---|
-| 1 | 20 FS, 20 BT | 1) Equip the **FS tool** and click — 20 punches ≈ **14 s** (0.72 s/tick, D). 2) Equip the **BT tool** for push-ups — ≈ 14 s. You start inside the Safe Zone, so tokens don't tick yet. | — | Tutorial |
+| 1 | 20 FS, 20 BT | 1) Equip the **FS tool** and click — 20 punches ≈ **14 s** (0.72 s/tick, D). 2) Equip the **BT tool** for push-ups — ≈ 14 s. You start inside the Safe Zone, so tokens don't tick yet. | 10 tokens each | Tutorial |
 | 2 | 20 MS, 20 JF | 1) Run around (≈ 30 s at ~1.5 s/tick, D). 2) Jump repeatedly (≈ 20–23 s, D). | 10 tokens each; **Psychic Power tool** | Unlocks the fifth stat |
 | 3 | 100 PP | Equip the PP tool and **meditate** (x1, 1.51 s/tick) — 100 ticks ≈ **2.5 min** (D). Leave the Safe Zone so the 500 tokens/min starts. | 50; **Invisibility**; the **Rock** starts working | ★★★ — the Rock (x10 FS) is the first area |
 
@@ -197,7 +200,7 @@ gain (see the [note above](#1-quest-system-overview)).
 | 5 | 1K BT | Go to the **City Port** and sit in the **Ice Bath** (x5, pays from 5 BT, safe AFK ~400 BT) → **Fire Bath** (x10) once ~500 BT. | 100; **Damage Reflection**; key rebinding | ★★★ — BT areas + reflection |
 | 6 | 1K MS, 1K PP | MS: run (or Gym treadmill AFK). PP: meditate (still x1 until Fly). Spend early tokens on MS/PP multipliers if these feel slow. | 100 each; **Water Run**; **leg Weights** | ★★★ — weights multiply MS/JF |
 | 7 | 1K JF | Wear the **100 LB** weight (x2; needs 100 MS + 500 JF — "Too heavy!" otherwise) or jump in the Gym. | 100; Speed while AFK | ★ |
-| 8 | 10K MS | Step up the weights: **1 TON** (x5, 5K MS + 10K JF), then **10 TON** (x10). You need JF too, so alternate. | 250; **Teleport** | ★★ |
+| 8 | 10K MS | Step up to the **1 TON** (x5, 5K MS + 10K JF); the 10 TON needs 10K MS, this tier's target, so it only helps later. You need JF too, so alternate. | 250; **Teleport** | ★★ |
 | 9 | 10K JF, 10K PP | JF with weights; PP by meditating. **Use Water Run** to reach the Iceberg/Tornado for BT meanwhile. | 250 each; **Fly** | ★★★★★ — the key unlock |
 
 ### Tiers 10–14 — Developing (Fly → 1M → 50M)
@@ -208,7 +211,7 @@ gain (see the [note above](#1-quest-system-overview)).
 | 11 | 100K PP | **Meditate while flying** (x10). This is the only PP boost before 1M. | 500; **Soul Attack** | ★★★★ — first psychic attack |
 | 12 | 1M FS, 1M BT, 1M PP | FS: Crystal. BT: **Iceberg** (x20) → **Tornado** (x50, pays from 50K). PP: flying meditation until **1M**, then the **First Lawn** of the Floating Zen Temple (x100). | 2K each; **Conceal Aura** | ★★ — opens the Zen Temple |
 | 13 | 10M BT, 10M PP | BT: **Volcano** (x100, pays from 500K, requirement 10M). PP: First Lawn. | 4.25K each | ★★ |
-| 14 | 50M FS, 500K MS | FS: Crystal until 1B (God Stars need 1B). MS: weights **100 TON → 1K TON → 10K TON** as JF allows. | 5K each; **Dash** | ★★ |
+| 14 | 50M FS, 500K MS | FS: Crystal until 1B (God Stars need 1B). MS: weights **100 TON → 1K TON** (250K MS + 250K JF) as JF allows; the 10K TON needs 1M MS. | 5K each; **Dash** | ★★ |
 
 ### Tiers 15–20 — Mid game (gangs, Shards, wings)
 
@@ -237,13 +240,14 @@ gain (see the [note above](#1-quest-system-overview)).
 |---|---|---|---|---|
 | 26 | 250Qa FS, 2Qi PP, 100M MS, 100M JF | FS: Weight II. PP: **Spirit Lantern** at 100Qa (x2B). MS/JF: the **10M TON** weight needs 100M/100M — finish with 1M TON. MS/JF are easy to forget until here. | 107.5K each | ★★ |
 | 27 | 200Qa BT, 20Qi PP | BT: chains. PP: **Yin Yang Lawn** at 10Qi (x40B). | 225K each | ★★ |
-| 28 | 10Qi FS, 5Qi BT, **defeat 10 Rogue** | FS: **Weight III** at 3Qi (x13B). Rogue: Tier 7 gang at **Fire and Ice** (fire side, 4 per group). Soul Attack needs **100Qi PP** (recommended 21.5Qi TP). | 193.3K each | ★★★ — gated by PP for the kills |
+| 28 | 10Qi FS, 5Qi BT, **defeat 10 Rogue** | FS: **Weight III** at 3Qi (x13B). Rogue: Tier 7 gang at **Fire and Ice** (4 per group). Soul Attack needs **100Qi PP** (recommended 21.5Qi TP). | 193.3K each | ★★★ — gated by PP for the kills |
 | 29 | 250Qi BT, 1Sx PP | PP: **Life Tree** at 1Sx (x800B) once reached; Yin Yang until then. | 500K each; **Killing Intent** | ★★★ |
 | 30 | 400Qi FS, 2Sx BT, 24.99Sx PP | FS: **Weight IV** at 300Qi (x250B). PP: Life Tree until 250Sx (Mind Moai). | 433.3K each; badge | Prestige: 473 badge holders on 2026-12-09 |
 
 > [!TIP]
-> Tiers 28 and 30 are the two longest PP walls: 100Qi PP for comfortable Rogue kills, then
-> **24.99Sx** PP. Keep PP training running AFK on your best Zen spot whenever you're not playing
+> Tiers 29 and 30 are the two longest PP walls: **1Sx**, then **24.99Sx** PP
+> ([Chapter 12 §7](12-advanced-strategies.md#7-progression-bottlenecks-in-numbers)). Tier 28's Rogue kills also
+> go much easier with 100Qi PP. Keep PP training running AFK on your best Zen spot whenever you're not playing
 > actively.
 
 ---

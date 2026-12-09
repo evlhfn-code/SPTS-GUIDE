@@ -142,8 +142,8 @@ Signs show the **Recommended Total Power** and, since 1.21, the **PP needed for 
 | 4 | Scarface | Storm Island | 7.8T | 8T | R (loc. C) |
 | 5 | The Bolt | Old Runic | 420T | 500T | R (loc. C) |
 | 6 | Primal | Sky Hideout | 41.5Qa | 15Qa | R (loc. C) |
-| 7 | Rogue | Fire and Ice (fire side) | 21.5Qi | 100Qi | C |
-| 8 | Slayer | Fire and Ice (ice side) | 490Qi | 1.7Sx | C |
+| 7 | Rogue | Fire and Ice | 21.5Qi | 100Qi | C |
+| 8 | Slayer | Fire and Ice | 490Qi | 1.7Sx | C |
 | 9 | Champion | Volcano | 60Sx | 30Sx | C |
 | 10 | Overlord | Volcano | 204Sp | 700Sx | R |
 

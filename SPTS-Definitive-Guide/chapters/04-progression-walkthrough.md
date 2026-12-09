@@ -102,7 +102,7 @@ flowchart TB
 2. **BT:** push-ups to **100 BT**, then the **Ice Bath** (x5) at the **City Port** — Sath's
    early quests point you there. At **10K BT** switch to the **Fire Bath** (x10). Both already
    pay from 1/20 of their requirement (5 / 500 BT). [S12]
-3. **Tier 6** gives leg weights: wear **100 LB** (needs 100 MS + 500 JF, x2), then **1 TON**
+3. **Tier 6** gives leg weights (the wiki's Weights page says you get them when you *accept* the tier): wear **100 LB** (needs 100 MS + 500 JF, x2), then **1 TON**
    (5K MS + 10K JF, x5) when possible. [S12]
 4. **JF and PP to 10K** for Fly. Meditate on the ground (x1) with a decent PP multiplier, and
    jump with your heaviest usable weight (or use a Gym trampoline). [S12]
@@ -250,13 +250,13 @@ Red Acid Pool right at 10T (AFK needs ~2–4×).
 
 **Gangs:** The Bolt (Old Runic, 420T TP) → Primal (Sky Hideout, 41.5Qa TP). Shard drops jump to
 125 and 350 per kill. [S17]
-**Strategies:** buy Chain II as soon as you can wear it (30Qa BT) — but remember it gives
+**Strategies:** equip Chain II as soon as you can wear it (30Qa BT) — but remember it gives
 nothing until 60Qa (Ice Bath with Chain II). Don't swap chain ↔ dumbbell rapidly (patched;
 wait 2 s).
 **Common mistakes:** trying to death-train with a chain (no gain below requirement); expecting
 Hammer Strike to work on strong players (needs 100× their FS).
-**Bottleneck:** **100Qa PP** for Sword Array — Waterfall → Spirit Lantern is days at x16,384
-without bonus (D, [Chapter 3 §10.2](03-training-encyclopedia.md#102-how-long-each-area-lasts-d--illustrative)); presence bonuses matter a lot here.
+**Bottleneck:** **100Qa PP** for Sword Array — Waterfall → Spirit Lantern takes about **25 h** at
+x16,384 without bonus, and over two weeks at x1,024 (D, [Chapter 12 §7](12-advanced-strategies.md#7-progression-bottlenecks-in-numbers)); presence bonuses matter a lot here.
 **Move on when:** Tier 25 is done.
 
 ---
@@ -273,8 +273,8 @@ without bonus (D, [Chapter 3 §10.2](03-training-encyclopedia.md#102-how-long-ea
 | 29 | 250Qi BT + 1Sx PP | **Killing Intent** |
 | 30 | 400Qi FS + 2Sx BT + 24.99Sx PP | Badge **"Completed All Sath's Quests"** |
 
-- **Tier 26's 100M MS/JF** surprises many players: wear the 10M TON weight (needs 100M MS & JF
-  itself — use 1M TON until then) and AFK in the Gym.
+- **Tier 26's 100M MS/JF** surprises many players: wear the **1M TON** weight (25M MS + 25M JF)
+  and AFK in the Gym. The 10M TON needs 100M MS & JF, which is the target itself.
 - **Rogue** (Tier 7 gang) is at **Fire and Ice**, a camp at the edge of the sandbank;
   recommended TP **21.5Qi**, Soul Attack from **100Qi PP**; 4 per group; 1,000 Shards per drop. [S17]
 - Only **473 players** had the Tier-30 badge on 9 Dec 2026 at 04:49 UTC (131 of them earned it in the
@@ -293,7 +293,7 @@ without bonus (D, [Chapter 3 §10.2](03-training-encyclopedia.md#102-how-long-ea
 | Reputation | Savior of Worlds (+100,000) or Harbinger of Doom (−100,000) |
 
 **Bottleneck:** PP. Tier 30 asks for **24.99Sx PP** — 12.5× more than its BT requirement. The
-Life Tree (1Sx, x800B) and Mind Moai (250Sx, x60T) are where most of this is earned.
+Life Tree (1Sx, x800B) is where all of this is earned; the Mind Moai (250Sx) only comes after Tier 30.
 
 ---
 

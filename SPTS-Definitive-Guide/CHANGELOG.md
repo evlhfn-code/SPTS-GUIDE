@@ -77,6 +77,17 @@ Every release from launch to 1.23 is listed in
 - **Display fixes before release:**
   - Placeholders such as `<rank>` and `<stat>` were hidden by Markdown renderers; they now show.
   - Four diagrams were too wide to read and have been laid out again.
+- **A second audit** checked every chapter against the research notes, the recordings and the
+  wiki snapshot, and fixed 38 items. All of them are listed in
+  [Part XV](chapters/15-sources-and-changelog.md#corrected-inaccuracies). The most important:
+  - walkthrough advice that sent players to weights and a Zen spot their tier cannot use yet;
+  - the defence rule: full reflection needs 10× the attacker's FS, not 1/10;
+  - the Shard gain of both drop passes: ≈1.78×, not 1.6×;
+  - the two longest PP walls: Tiers 29 and 30;
+  - confidence labels for armor, squad ranks, wings, the Fire and Ice sides and two skills;
+  - three patch numbers.
+- **Attribution:** 32 of the wiki's 59 pages are partly adapted from Classic-era Fandom wikis. The
+  guide now says so and credits those wikis (CC BY-SA 3.0).
 
 ### Information that remains unverified
 

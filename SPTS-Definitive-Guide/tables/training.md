@@ -161,7 +161,7 @@ Token multiplier x1, no bonus (D) = multiplier × gains per minute. [S12, S13]
 | Combination | Works? | Source |
 |---|---|---|
 | Dumbbell in a BT pool → FS + BT at once | ✅ "still trains both" (1.21, unchanged) | S10 |
-| Air punching in a BT pool → FS + BT | ✅ "punching the air still works everywhere" (1.21) | S10 |
+| Air punching in a BT pool → FS + BT | ✅ "punching the air still works everywhere" (1.21); "You also gain the other stats in BT areas" (BT page); no separate test | S10, S11 |
 | Swapping chain ↔ dumbbell quickly | ❌ Patched 1.21 — wait 2 s between them | S10 |
 | Flying meditation + Zen spot | ❌ Doesn't stack | S12 |
 | Flying meditation + punching a God Star | ❌ Meditating sits you down | S11 |

@@ -663,7 +663,7 @@ The new SPTS keeps the five stat *names* from Classic, but every number below is
 
 | Stat | Short | Tick (s) | Best area / gear | Main uses | Defends | Conf. |
 |---|---|---|---|---|---|---|
-| Fist Strength | FS | 0.72 | Red God Star x800,000 → Dumbbell Weight VII x1.8Qa | Punch & energy attacks | — | C |
+| Fist Strength | FS | 0.72 | Red God Star x800,000 → Dumbbell Weight VII x1.8Qa | Punch & energy attacks | — | C (Weights V–VII multipliers R+) |
 | Body Toughness | BT | 0.72 (push-ups) / 1.27 (areas) | Red Acid Pool x800,000 → Chains I–IV | Max HP, damage reduction, reflection | FS attacks | C |
 | Movement Speed | MS | ~1.5 | 10M TON leg weight x1,000 | Run speed, Teleport distance | — | C/P |
 | Jump Force | JF | ~1.03–1.15 | 10M TON leg weight x1,000 | Jump height, flight speed | — | C/P |
@@ -687,9 +687,9 @@ Sources: S11, S12, S13.
 | **Requirements** | Rock: finish Main Quest Tier 3. Crystal: none, but you need Fly to reach it. Blue/Green/Red God Star: **1B / 100B / 10T FS**. Dumbbells: from Main Quest Tier 23; Weight I needs **250T FS**. [S12, S15] |
 | **Multipliers & bonuses** | Area or dumbbell × FS token multiplier × (1 + presence + Hunt Index + Collection bonus). Storm King presence aura gives +250 % FS gain. [S13, S16] |
 | **Combat applications** | Damage dealt by FS attacks is blocked by the target's BT; **FS ≥ 10× target BT** can one-shot. Hammer Strike needs your FS ≥ 100× the target's FS. Wings add % damage. [S11, S14] |
-| **Relationships** | Counters BT (and is countered by it). Needed with BT/PP in quest tiers 12, 18, 20–24, 28, 30. |
-| **Progression importance** | ★★★★★ — gates God Stars, Bullet Punch (100K), Dash (50M + 500K MS), and most late quests; required for farming gangs (you must out-FS their BT). |
-| **Efficient strategies** | Train at the Rock immediately after Tier 3; get Fly and move to the Crystal (10× better); buy FS token multipliers early because FS ticks fastest (0.72 s) — every doubling pays off quickly. Lift a dumbbell **while standing in a BT pool** to train FS and BT at the same time (confirmed still working in 1.21). [S10, S11] |
+| **Relationships** | Counters BT (and is countered by it). Needed with BT/PP in quest tiers 12, 18, 20–24, 26, 28, 30. |
+| **Progression importance** | ★★★★★ — gates God Stars, Bullet Punch (100K), Dash (50M + 500K MS), and most late quests; useful for farming gangs (out-FS their BT, or use Soul Attack with 10× their PP). |
+| **Efficient strategies** | Train at the Rock immediately after Tier 3; get Fly and move to the Crystal (10× better); buy token multipliers for the stat your next quest tier is waiting on, usually PP ([Chapter 12 §3](#3-spending-tokens)). Lift a dumbbell **while standing in a BT pool** to train FS and BT at the same time (confirmed still working in 1.21). [S10, S11] |
 | **Common mistakes** | Punching a God Star before its requirement (costs HP, gives nothing). Using the Punch skill (C) to train — it doesn't train FS. Training at the Rock with low BT (it's a PvP hotspot). [S11, S12] |
 | **Caps / limits** | No cap documented. Tick speed fixed at ~0.72 s (~83 per minute) regardless of area or dumbbell. [S13] |
 
@@ -710,7 +710,7 @@ Sources: S11, S12, S13.
 | **Training methods** | Push-ups x1 · Ice Bath x5 · Fire Bath x10 · Iceberg x20 · Tornado x50 · Volcano x100 · Hell Fire Pit x2,000 · Green Acid Pool x40,000 · Red Acid Pool x800,000 · Chains I–IV on top of any area. [S12] |
 | **Locations** | Ice & Fire Bath: City Port (brick warehouse in the city). Iceberg, Tornado, Volcano: islands in the sea. Hell Fire Pit, Green & Red Acid Pools: Devil's Secret Training Area (DST). |
 | **Requirements** | Ice Bath 100 · Fire Bath 10K · Iceberg 100K · Tornado 1M · Volcano 10M · Hell Fire Pit 1B · Green Acid 100B · Red Acid 10T. You already **gain from 1/20** of a requirement (while taking damage); you stop taking damage at about **4×** (2–4× with armor; ~7.87× with none). Chain I from Main Quest Tier 22 (25T BT). [S12] |
-| **Multipliers & bonuses** | Area × chain (if worn) × BT token multiplier × (1 + bonus %). Angel Light presence: +250 % BT gain; Frost Wraith presence: +50 % BT/MS/JF. Armor % HP increases survivability in areas. [S12, S16] |
+| **Multipliers & bonuses** | Area × chain (if worn) × BT token multiplier × (1 + bonus %). Angel Light presence: +250 % BT gain; Frost Wraith presence: +50 % BT/MS/JF (R; not yet sold; open question A13). Armor % HP increases survivability in areas. [S12, S16] |
 | **Combat applications** | Blocks FS attacks; **≥10× attacker's FS → 100 % reflected**, 5× → ~50 % reflected; an attacker with ≥10× your BT in FS can one-shot you. Armor HP stacks on top. [S11, S14] |
 | **Relationships** | Opposes FS. Paired with FS and PP in many quest tiers. BT alone is useless against Soul Attack / Sword Array / Killing Intent. |
 | **Progression importance** | ★★★★★ — survival everywhere outside the Safe Zone, AFK safety, chains (endgame), quest tiers 5, 12, 13, 15, 18, 20–24, 27–30. |
@@ -732,7 +732,7 @@ Sources: S11, S12, S13.
 | **Training methods** | Running x1 · leg weights x2 → x1,000 (9 weights) · Gym treadmill (x1 area; weight still applies). There are **no MS training areas**. [S12] |
 | **Locations** | Anywhere; the Gym (grey "GYM" building in the city) for AFK. |
 | **Requirements** | Leg weights from Main Quest Tier 6. Each weight needs both MS **and** JF (e.g. 10 TON: 10K MS + 20K JF). [S12] |
-| **Multipliers & bonuses** | Weight × MS token multiplier. Presence auras do **not** boost MS — except **Frost Wraith** (+50 % BT, MS, JF). [S13, S16] |
+| **Multipliers & bonuses** | Weight × MS token multiplier. Presence auras do **not** boost MS. The one reported exception is **Frost Wraith** (+50 % BT, MS, JF; R): it is not sold yet, and the wiki elsewhere says every aura boosts FS/BT/PP only (open question A13). [S13, S16] |
 | **Combat applications** | Running away/positioning; longer Teleports for escapes; Dash needs 500K MS (Tier 14). |
 | **Relationships** | Shares the weight system with JF. Teleport is shortened while wearing weights (reported). [S14] |
 | **Progression importance** | ★★★☆☆ — gates Water Run (1K), Teleport (10K), Dash (500K), Beginner Wings (1M), quest Tier 26 (100M) and weekly quests (100M). |
@@ -756,7 +756,7 @@ Sources: S11, S12, S13.
 | **Training methods** | Jumping x1 · leg weights x2 → x1,000 · Gym trampoline (x1 area). No JF areas. [S12] |
 | **Locations** | Anywhere; the Gym for AFK (trampolines give the steadiest ticks). |
 | **Requirements** | Same weight table as MS (each weight needs both). [S12] |
-| **Multipliers & bonuses** | Weight × JF token multiplier; Frost Wraith presence (+50 %) is the only aura bonus. |
+| **Multipliers & bonuses** | Weight × JF token multiplier; the only reported aura bonus is Frost Wraith's +50 % (R; not sold yet; open question A13). |
 | **Combat applications** | Chasing/escaping in the air; reaching sky areas quickly. |
 | **Relationships** | **Fly** needs 10K JF + 10K PP (Tier 9). Shares weights with MS. |
 | **Progression importance** | ★★★★☆ — Fly is the biggest early unlock; Speed while AFK (1K JF, Tier 7). |
@@ -806,7 +806,7 @@ Sources: S11, S12, S13.
 |---|---|---|
 | **Max HP** | Raised by BT; increased by armor (% HP per piece, up to +800 % for a full Overlord set; +100 % for top shop pieces). Exact BT→HP formula not published. | C / U (formula) |
 | **Damage bonus %** | Wings (+50 % … +900 %) + wing Collection (+1 %/pair) + Gangster set (+5 %). Multiplies punches and Soul Attack. | C |
-| **Training bonus %** | Presence aura + presence Collection (+1 %/aura) + Hunt Index set bonuses (+1 % … +3 %). FS/BT/PP only. | C |
+| **Training bonus %** | Presence aura + presence Collection (+1 %/aura) + Hunt Index set bonuses (+1 % … +3 %). FS/BT/PP only; Frost Wraith's reported MS/JF bonus would be the one exception (R, aura not sold yet). | C |
 | **Reputation** | Hero/villain score from PvP; 44 titles. | R |
 | **Alive time** | Time since your last death, outside the Safe Zone; used by ranks. | C |
 | **Skill level (LVL)** | Tier of Energy Sphere / Bullet Punch / Soul Attack from your stat; can be lowered manually in the menu. | C |
@@ -942,7 +942,7 @@ air or an FS object; standing on the Rock also counts. [S11, S12]
 | **Blue God Star** | sky, ~Zen Temple height, in a map corner (glows blue at night) | **1B FS** | x2,000 | 167K | 1B → 100B | C |
 | **Green God Star** | high above the Iceberg (ringed) | **100B FS** | x40,000 | 3.33M | 100B → 10T | C |
 | **Red God Star** | highest point, above the map centre; walkable | **10T FS** | x800,000 | 66.7M | 10T → 250T | C |
-| Dumbbells I–VII | anywhere (equipment) | Main Quest **Tier 23**; Weight I 250T FS | x35M → x1.8Qa | 2.9B → 150Qa | 250T+ | C/R |
+| Dumbbells I–VII | anywhere (equipment) | Main Quest **Tier 23**; Weight I 250T FS | x35M → x1.8Qa | 2.9B → 150Qa | 250T+ | C/R+ |
 
 \*Per minute **at token multiplier x1 and no bonus** = 83.3 × mult (D). Multiply by your token
 multiplier and (1 + bonus).
@@ -1017,7 +1017,7 @@ strongest BT area). Tested x2,000 / x40,000 / x800,000. [S12]
 
 - With **max armor**, ~**2.1×** was already safe (Fire Bath with Chain II at 340Qa vs 159Qa).
 - Red Acid Pool without a chain was safe at 20T (2× its 10T).
-- Ice Bath with Chain I needed 90–100T (3.7–4× of 25T); a lightly-armored player still died at 104.8T (4.2×).
+- Ice Bath with Chain I needed 90–100T (3.6–4× of 25T); a lightly-armored player still died at 104.8T (4.2×).
 - With **no armor at all**, one player measured ~**7.87×** (R).
 
 Armor's extra HP is the likely reason for the spread. If you still lose HP, train more before
@@ -1240,15 +1240,16 @@ Some Zen spots used to pay only base gain at the platform edge (fixed 1.08). [S1
 | Combination | Works? | Details | Source |
 |---|---|---|---|
 | **Dumbbell in a BT pool** → FS + BT at once | ✅ Yes (patch notes, T1-mirror) | "Lifting a dumbbell in a Body Toughness pool still trains both" (stated as unchanged in 1.21) | S10 |
-| **Air-punching in a BT pool** → FS + BT | ✅ Very likely (implied) | 1.21: "punching the air still works everywhere" — stated in the same breath as the dumbbell-in-pool rule, so the pool keeps ticking BT while you punch; not separately tested | S10 |
+| **Air-punching in a BT pool** → FS + BT | ✅ Yes (wiki and patch notes; no separate test) | The BT page says "You also gain the other stats in BT areas", and 1.21 says "punching the air still works everywhere" | S10, S11 |
 | Swapping chain ↔ dumbbell rapidly | ❌ Patched 1.21 | Now wait 2 s between them | S10 |
 | Fly-meditation + God Star punching | ❌ | Meditating sits you down; can't punch | S11 |
 | Fly-meditation + flying over a BT area | ❓ U | Plausible from the rules above but untested | — |
 | Flying x10 + Zen Temple spot | ❌ | Doesn't stack | S12 |
 | Weights on while doing other training | ✅ (MS/JF only train when moving) | Wearing a weight multiplies MS/JF gains when you run/jump | S12 |
 
-The **dumbbell-in-a-BT-pool** combo is the strongest legitimate time-saver in the late game:
-one session trains your two biggest stats.
+The **dumbbell-in-a-BT-pool** combo gives free BT: worth up to ~13 % of an hour of chain training
+right after Tier 23, and fading to noise by Chain II, because you can't wear a chain while lifting
+([Chapter 12 §6.1](#61-dumbbell-in-a-bt-pool-legal-confirmed)).
 
 ---
 
@@ -1311,7 +1312,7 @@ per tick. Even with deaths, it wins whenever the break-even in §8.2 holds.
 | **Endgame** (250T+) | **Dumbbells I–VII** | **Chains II–IV** | Spirit Lantern → Crescent Moon | Gym AFK with 10M TON |
 
 Combine with [§9](#9-training-combinations): from 250T FS on, lift dumbbells while standing
-in your BT/chain area.
+in the Red Acid Pool (no chain while lifting; see [Chapter 12 §6.1](#61-dumbbell-in-a-bt-pool-legal-confirmed)).
 
 ---
 
@@ -1467,7 +1468,7 @@ flowchart TB
 2. **BT:** push-ups to **100 BT**, then the **Ice Bath** (x5) at the **City Port** — Sath's
    early quests point you there. At **10K BT** switch to the **Fire Bath** (x10). Both already
    pay from 1/20 of their requirement (5 / 500 BT). [S12]
-3. **Tier 6** gives leg weights: wear **100 LB** (needs 100 MS + 500 JF, x2), then **1 TON**
+3. **Tier 6** gives leg weights (the wiki's Weights page says you get them when you *accept* the tier): wear **100 LB** (needs 100 MS + 500 JF, x2), then **1 TON**
    (5K MS + 10K JF, x5) when possible. [S12]
 4. **JF and PP to 10K** for Fly. Meditate on the ground (x1) with a decent PP multiplier, and
    jump with your heaviest usable weight (or use a Gym trampoline). [S12]
@@ -1615,13 +1616,13 @@ Red Acid Pool right at 10T (AFK needs ~2–4×).
 
 **Gangs:** The Bolt (Old Runic, 420T TP) → Primal (Sky Hideout, 41.5Qa TP). Shard drops jump to
 125 and 350 per kill. [S17]
-**Strategies:** buy Chain II as soon as you can wear it (30Qa BT) — but remember it gives
+**Strategies:** equip Chain II as soon as you can wear it (30Qa BT) — but remember it gives
 nothing until 60Qa (Ice Bath with Chain II). Don't swap chain ↔ dumbbell rapidly (patched;
 wait 2 s).
 **Common mistakes:** trying to death-train with a chain (no gain below requirement); expecting
 Hammer Strike to work on strong players (needs 100× their FS).
-**Bottleneck:** **100Qa PP** for Sword Array — Waterfall → Spirit Lantern is days at x16,384
-without bonus (D, [Chapter 3 §10.2](#102-how-long-each-area-lasts-d--illustrative)); presence bonuses matter a lot here.
+**Bottleneck:** **100Qa PP** for Sword Array — Waterfall → Spirit Lantern takes about **25 h** at
+x16,384 without bonus, and over two weeks at x1,024 (D, [Chapter 12 §7](#7-progression-bottlenecks-in-numbers)); presence bonuses matter a lot here.
 **Move on when:** Tier 25 is done.
 
 ---
@@ -1638,8 +1639,8 @@ without bonus (D, [Chapter 3 §10.2](#102-how-long-each-area-lasts-d--illustrati
 | 29 | 250Qi BT + 1Sx PP | **Killing Intent** |
 | 30 | 400Qi FS + 2Sx BT + 24.99Sx PP | Badge **"Completed All Sath's Quests"** |
 
-- **Tier 26's 100M MS/JF** surprises many players: wear the 10M TON weight (needs 100M MS & JF
-  itself — use 1M TON until then) and AFK in the Gym.
+- **Tier 26's 100M MS/JF** surprises many players: wear the **1M TON** weight (25M MS + 25M JF)
+  and AFK in the Gym. The 10M TON needs 100M MS & JF, which is the target itself.
 - **Rogue** (Tier 7 gang) is at **Fire and Ice**, a camp at the edge of the sandbank;
   recommended TP **21.5Qi**, Soul Attack from **100Qi PP**; 4 per group; 1,000 Shards per drop. [S17]
 - Only **473 players** had the Tier-30 badge on 9 Dec 2026 at 04:49 UTC (131 of them earned it in the
@@ -1658,7 +1659,7 @@ without bonus (D, [Chapter 3 §10.2](#102-how-long-each-area-lasts-d--illustrati
 | Reputation | Savior of Worlds (+100,000) or Harbinger of Doom (−100,000) |
 
 **Bottleneck:** PP. Tier 30 asks for **24.99Sx PP** — 12.5× more than its BT requirement. The
-Life Tree (1Sx, x800B) and Mind Moai (250Sx, x60T) are where most of this is earned.
+Life Tree (1Sx, x800B) is where all of this is earned; the Mind Moai (250Sx) only comes after Tier 30.
 
 ---
 
@@ -1721,8 +1722,8 @@ Tier 5**. [S14, S15]
 
 | # | Skill | Unlock (Sath tier) | Stat | Default key | Type | Cooldown | Conf. |
 |---|---|---|---|---|---|---|---|
-| 1 | Walk/Run | start | MS | Left Ctrl | movement toggle | — | C |
-| 2 | Punch | start | FS | C | melee attack | **1 s** (0.5 s with pass) | T1 |
+| 1 | Walk/Run | start (unlock U) | MS | Left Ctrl | movement toggle | — | C |
+| 2 | Punch | start (unlock U) | FS | C | melee attack | **1 s** (0.5 s with pass) | T1 |
 | 3 | Invisibility | T3 — 100 PP | PP | T | stealth | U | C |
 | 4 | Energy Sphere Punch | T4 — 1K FS | FS | R | projectile (multi-hit) | U | C |
 | 5 | Damage Reflection | T5 — 1K BT | BT | passive | defence | — | C |
@@ -1786,7 +1787,7 @@ information (R, unverified — open question [B13](#appendix-j--unresolved-quest
 | Field | Detail |
 |---|---|
 | Description | Hits other players (and monsters) with damage based on **Fist Strength**. Does **not** train FS. [S14] |
-| Unlock | Start. Key **C** (controller X). |
+| Unlock | Start (exact unlock undocumented, U). Key **C** (controller X). |
 | Damage & scaling | Scales with FS; reduced by target BT; **≥10× target BT ⇒ one hit** (R). Multiplied by your Wings DMG bonus. Exact formula **U**. |
 | Cooldown | **1 s** between punches; 0.5 s with Half Skill Cooldown (T1). |
 | Limitations | Reflected by high-BT targets (Damage Reflection). Can't attack right after respawning until you walk (1.23). |
@@ -2135,7 +2136,7 @@ quests require gang kills (Bully at Tier 15, Rogue at Tier 28). Full stats are i
 | 3 | Train 100 PP | 50 (100) | **Invisibility** + the **Rock** works (FS x10) |
 | 4 | Train 1K FS | 100 (200) | **Energy Sphere Punch** |
 | 5 | Train 1K BT | 100 (200) | **Damage Reflection** + key rebinding |
-| 6 | Train 1K MS · Train 1K PP | 100 (200) | **Water Run** + leg **Weights** |
+| 6 | Train 1K MS · Train 1K PP | 100 (200) | **Water Run** + leg **Weights** ² |
 | 7 | Train 1K JF | 100 (200) | Speed while AFK |
 | 8 | Train 10K MS | 250 (500) | **Teleport** |
 | 9 | Train 10K JF · Train 10K PP | 250 (500) | **Fly** |
@@ -2162,10 +2163,13 @@ quests require gang kills (Bully at Tier 15, Rogue at Tier 28). Full stats are i
 | 30 | Train 400Qi FS · 2Sx BT · 24.99Sx PP | 433.3K (866.6K) | Badge **"Completed All Sath's Quests"** |
 | **Σ** | **60 quests** | **6,056,590 (12,113,180)** | totals re-computed here (D) |
 
-¹ The wiki leaves Tier 1's reward blank; the quest panel shows "Reward: 10" for both tasks in two
-recordings (v1.17, v1.18) [S30 #20, #23], so the total here is 20 tokens above the wiki's 6,056.57K.
+¹ The wiki leaves Tier 1's reward blank; the quest panel shows "Reward: 10" for both tasks in a
+v1.18 recording [S30 #23], so the total here is 20 tokens above the wiki's 6,056.57K.
 
-Sources: S15 (all rows), S04 (badge), S30 (Tier 1 reward; panels for Tiers 15, 22–24 and 27–30
+² The wiki's Weights and Movement Speed pages say weights come when you *accept* Tier 6; its quest
+list names only Water Run. Either way the first weight needs 500 JF, which comes in Tier 7.
+
+Sources: S15 (all rows), S04 (badge), S30 (Tier 1 reward; the panels for Tiers 4, 15, 22 (partly), 24, 28 and 30
 seen on screen match this table).
 
 ---
@@ -2182,7 +2186,7 @@ gain (see the [note above](#1-quest-system-overview)).
 
 | Tier | Objective | Step by step | Reward | Importance |
 |---|---|---|---|---|
-| 1 | 20 FS, 20 BT | 1) Equip the **FS tool** and click — 20 punches ≈ **14 s** (0.72 s/tick, D). 2) Equip the **BT tool** for push-ups — ≈ 14 s. You start inside the Safe Zone, so tokens don't tick yet. | — | Tutorial |
+| 1 | 20 FS, 20 BT | 1) Equip the **FS tool** and click — 20 punches ≈ **14 s** (0.72 s/tick, D). 2) Equip the **BT tool** for push-ups — ≈ 14 s. You start inside the Safe Zone, so tokens don't tick yet. | 10 tokens each | Tutorial |
 | 2 | 20 MS, 20 JF | 1) Run around (≈ 30 s at ~1.5 s/tick, D). 2) Jump repeatedly (≈ 20–23 s, D). | 10 tokens each; **Psychic Power tool** | Unlocks the fifth stat |
 | 3 | 100 PP | Equip the PP tool and **meditate** (x1, 1.51 s/tick) — 100 ticks ≈ **2.5 min** (D). Leave the Safe Zone so the 500 tokens/min starts. | 50; **Invisibility**; the **Rock** starts working | ★★★ — the Rock (x10 FS) is the first area |
 
@@ -2194,7 +2198,7 @@ gain (see the [note above](#1-quest-system-overview)).
 | 5 | 1K BT | Go to the **City Port** and sit in the **Ice Bath** (x5, pays from 5 BT, safe AFK ~400 BT) → **Fire Bath** (x10) once ~500 BT. | 100; **Damage Reflection**; key rebinding | ★★★ — BT areas + reflection |
 | 6 | 1K MS, 1K PP | MS: run (or Gym treadmill AFK). PP: meditate (still x1 until Fly). Spend early tokens on MS/PP multipliers if these feel slow. | 100 each; **Water Run**; **leg Weights** | ★★★ — weights multiply MS/JF |
 | 7 | 1K JF | Wear the **100 LB** weight (x2; needs 100 MS + 500 JF — "Too heavy!" otherwise) or jump in the Gym. | 100; Speed while AFK | ★ |
-| 8 | 10K MS | Step up the weights: **1 TON** (x5, 5K MS + 10K JF), then **10 TON** (x10). You need JF too, so alternate. | 250; **Teleport** | ★★ |
+| 8 | 10K MS | Step up to the **1 TON** (x5, 5K MS + 10K JF); the 10 TON needs 10K MS, this tier's target, so it only helps later. You need JF too, so alternate. | 250; **Teleport** | ★★ |
 | 9 | 10K JF, 10K PP | JF with weights; PP by meditating. **Use Water Run** to reach the Iceberg/Tornado for BT meanwhile. | 250 each; **Fly** | ★★★★★ — the key unlock |
 
 ### Tiers 10–14 — Developing (Fly → 1M → 50M)
@@ -2205,7 +2209,7 @@ gain (see the [note above](#1-quest-system-overview)).
 | 11 | 100K PP | **Meditate while flying** (x10). This is the only PP boost before 1M. | 500; **Soul Attack** | ★★★★ — first psychic attack |
 | 12 | 1M FS, 1M BT, 1M PP | FS: Crystal. BT: **Iceberg** (x20) → **Tornado** (x50, pays from 50K). PP: flying meditation until **1M**, then the **First Lawn** of the Floating Zen Temple (x100). | 2K each; **Conceal Aura** | ★★ — opens the Zen Temple |
 | 13 | 10M BT, 10M PP | BT: **Volcano** (x100, pays from 500K, requirement 10M). PP: First Lawn. | 4.25K each | ★★ |
-| 14 | 50M FS, 500K MS | FS: Crystal until 1B (God Stars need 1B). MS: weights **100 TON → 1K TON → 10K TON** as JF allows. | 5K each; **Dash** | ★★ |
+| 14 | 50M FS, 500K MS | FS: Crystal until 1B (God Stars need 1B). MS: weights **100 TON → 1K TON** (250K MS + 250K JF) as JF allows; the 10K TON needs 1M MS. | 5K each; **Dash** | ★★ |
 
 ### Tiers 15–20 — Mid game (gangs, Shards, wings)
 
@@ -2234,13 +2238,14 @@ gain (see the [note above](#1-quest-system-overview)).
 |---|---|---|---|---|
 | 26 | 250Qa FS, 2Qi PP, 100M MS, 100M JF | FS: Weight II. PP: **Spirit Lantern** at 100Qa (x2B). MS/JF: the **10M TON** weight needs 100M/100M — finish with 1M TON. MS/JF are easy to forget until here. | 107.5K each | ★★ |
 | 27 | 200Qa BT, 20Qi PP | BT: chains. PP: **Yin Yang Lawn** at 10Qi (x40B). | 225K each | ★★ |
-| 28 | 10Qi FS, 5Qi BT, **defeat 10 Rogue** | FS: **Weight III** at 3Qi (x13B). Rogue: Tier 7 gang at **Fire and Ice** (fire side, 4 per group). Soul Attack needs **100Qi PP** (recommended 21.5Qi TP). | 193.3K each | ★★★ — gated by PP for the kills |
+| 28 | 10Qi FS, 5Qi BT, **defeat 10 Rogue** | FS: **Weight III** at 3Qi (x13B). Rogue: Tier 7 gang at **Fire and Ice** (4 per group). Soul Attack needs **100Qi PP** (recommended 21.5Qi TP). | 193.3K each | ★★★ — gated by PP for the kills |
 | 29 | 250Qi BT, 1Sx PP | PP: **Life Tree** at 1Sx (x800B) once reached; Yin Yang until then. | 500K each; **Killing Intent** | ★★★ |
 | 30 | 400Qi FS, 2Sx BT, 24.99Sx PP | FS: **Weight IV** at 300Qi (x250B). PP: Life Tree until 250Sx (Mind Moai). | 433.3K each; badge | Prestige: 473 badge holders on 2026-12-09 |
 
 > [!TIP]
-> Tiers 28 and 30 are the two longest PP walls: 100Qi PP for comfortable Rogue kills, then
-> **24.99Sx** PP. Keep PP training running AFK on your best Zen spot whenever you're not playing
+> Tiers 29 and 30 are the two longest PP walls: **1Sx**, then **24.99Sx** PP
+> ([Chapter 12 §7](#7-progression-bottlenecks-in-numbers)). Tier 28's Rogue kills also
+> go much easier with 100Qi PP. Keep PP training running AFK on your best Zen spot whenever you're not playing
 > actively.
 
 ---
@@ -2576,7 +2581,7 @@ Reachable by **Water Run** (Tier 6) before Fly; Fly (Tier 9) makes it quick. [S1
 | **Storm Island** | Small island **near the Tornado** | Water Run / Fly | — | — | **Tier 4 Scarface** (5) | Rec. 7.8T TP; Soul Attack 8T PP. | Late | R |
 | **Old Runic** | Island **past the Tornado** | Water Run / Fly | — | — | **Tier 5 The Bolt** (5) | Rec. 420T TP; Soul Attack 500T PP. | Advanced | R |
 | **Volcano** | Dark volcano with red lava; enter through a **gap in the rocks** | Water Run / Fly | — | **BT x100** (10M; from 500K) | **Tier 9 Champion** (2), **Tier 10 Overlord** (2) "at the Volcano" — their zone sign reads **"Volcano Cave"** (R) | Champion rec. 60Sx TP; Overlord rec. 204Sp TP. | Mid (BT) / Endgame (gangs) | C (BT) / R (gangs) |
-| **Fire and Ice** | Camp at the **edge of the sandbank**: a fire side and an ice side | Fly | — | — | **Tier 7 Rogue** (fire side, 4), **Tier 8 Slayer** (ice side, 3) | Main Quest Tier 28 Rogue kills. Rogue Soul Attack 100Qi PP. | Endgame | C |
+| **Fire and Ice** | Camp at the **edge of the sandbank**: a fire side and an ice side | Fly | — | — | **Tier 7 Rogue** (4), **Tier 8 Slayer** (3); which side each holds is not documented (U, open question D6) | Main Quest Tier 28 Rogue kills. Rogue Soul Attack 100Qi PP. | Endgame | C |
 | **NPC Island** | Snowy island (matte snow since 1.18); trees you can fly through (1.16) | Fly (probably) | — | — | U | Named only in patch notes; role **U** (D2). | — | T1-mirror |
 | **Monster islands** | "Coral Harbour, Stormwatch, Sunspire, Blighted Grove" (1.04) | — | — | — | Gangs | Which name belongs to which gang landmark is **U** (D1). A Tier 6 monster "no longer falls off its island" (1.21). | — | T1-mirror |
 
@@ -3064,8 +3069,8 @@ the only Roblox "event" on the experience is a pre-relaunch Classic Halloween ev
 | 4 | **Scarface** | Storm Island, near the Tornado | 7.8T | 8T | 800B | 5 | 40 | Berserker | R (loc. C) |
 | 5 | **The Bolt** | Old Runic, past the Tornado | 420T | 500T | 50T | 5 | 125 | Volt | R (loc. C) |
 | 6 | **Primal** | Sky Hideout, cloud high in the sky | 41.5Qa | 15Qa | 1.5Qa | 5 | 350 | Lion | R (loc. C) |
-| 7 | **Rogue** | Fire and Ice — fire side | 21.5Qi | 100Qi | 10Qi | 4 | 1,000 | Titan | C |
-| 8 | **Slayer** | Fire and Ice — ice side | 490Qi | 1.7Sx | 170Qi | 3 | 2,500 | Demon | C |
+| 7 | **Rogue** | Fire and Ice | 21.5Qi | 100Qi | 10Qi | 4 | 1,000 | Titan | C |
+| 8 | **Slayer** | Fire and Ice | 490Qi | 1.7Sx | 170Qi | 3 | 2,500 | Demon | C |
 | 9 | **Champion** | Volcano ("Volcano Cave") | 60Sx | 30Sx | 3Sx | 2 | 7,500 | Crystal | C |
 | 10 | **Overlord** | Volcano ("Volcano Cave") | 204Sp | 700Sx | 70Sx | 2 | 50,000 | Unknown | R |
 
@@ -3143,7 +3148,7 @@ Each card: where, what you need, what you get, and how to approach it.
 
 | Field | Detail |
 |---|---|
-| Where | **Fire and Ice** — camp at the edge of the sandbank, **fire side** |
+| Where | **Fire and Ice**, a camp at the edge of the sandbank. Which side (fire or ice) is not documented (U, open question D6). |
 | Group | 4 |
 | You need | Soul Attack **100Qi PP** (rec. 21.5Qi TP) |
 | Drops | 1,000 Shards (2,000); **Titan** set (+325 % HP, +1.5 % FS/BT/PP) |
@@ -3153,7 +3158,7 @@ Each card: where, what you need, what you get, and how to approach it.
 
 | Field | Detail |
 |---|---|
-| Where | **Fire and Ice**, **ice side** |
+| Where | **Fire and Ice**. Which side (fire or ice) is not documented (U, open question D6). |
 | Group | 3 |
 | You need | Soul Attack **1.7Sx PP** (rec. 490Qi TP) |
 | Drops | 2,500 Shards (5,000); **Demon** set (+450 % HP, **+2 %** FS/BT/PP) |
@@ -3647,7 +3652,7 @@ by a second site. [S16, S20]
 | Magic | Mythic | **+250 % PP** | 5M Shards or 2,400 R$ |
 | Angel Light | Mythic | **+250 % BT** | 5M Shards or 2,400 R$ |
 | Hellfire | Legendary | +50 % FS, BT, PP | 400K Shards or 1,200 R$ |
-| Frost Wraith | Legendary | +50 % **BT, MS and JF** — the only aura that boosts MS/JF | "Coming soon" |
+| Frost Wraith | Legendary | +50 % **BT, MS and JF** — the only aura reported to boost MS/JF (R; the wiki also says every aura boosts FS/BT/PP only, open question A13) | "Coming soon" |
 
 ### 7.3 From a quest
 
@@ -3875,7 +3880,7 @@ Read from the Roblox Badges API on 2026-12-09. [S04]
 > [!TIP]
 > The new badge is rare: 473 holders on 9 Dec 2026, against ~263 million visits. The route is
 > [Chapter 6 §4](#4-main-quests--tier-by-tier-walkthrough); the two
-> longest walls are Tier 25 (100Qa PP) and Tier 30 (24.99Sx PP).
+> longest walls are Tier 29 (1Sx PP) and Tier 30 (24.99Sx PP).
 
 ---
 
@@ -3977,7 +3982,7 @@ Players with an SPTS Classic save get the **Bloxy Trophy** and a title: **OG &lt
 Classic before 25 Nov 2026, engraved name + "Since &lt;year&gt;", minimum Veteran) or **Classic
 &lt;rank&gt;**. Trophy ranks: Veteran, Elite, Finest, Apex, Strongest (by tokens spent on Classic
 multipliers). Both "OG Veteran" and "OG Elite" are visible above players in recordings
-[S30 #26, #84]. Details: [Chapter 10 §11](#11-bloxy-trophy-and-og-status). [S16]
+[S30 #37, #84]. Details: [Chapter 10 §11](#11-bloxy-trophy-and-og-status). [S16]
 
 ---
 
@@ -4157,7 +4162,8 @@ PP ≈ 5.3 h. Both next upgrades cost 10M. BT saves ~9 min per 10M; PP saves ~16
 ### 3.2 How uneven should your multipliers be?
 
 The price ladder rises about ×10 for every ×8 of multiplier, so **cost ∝ multiplier^1.107**
-(D, fitted to all 40 prices [S13]). Minimising total time for a fixed budget gives (D, Lagrange
+(D, from the ×10-per-×8 steps; a least-squares fit to all 40 prices [S13] gives ≈1.08 and the same
+conclusions). Minimising total time for a fixed budget gives (D, Lagrange
 multiplier):
 
 ```
@@ -4190,7 +4196,8 @@ income) [S13]. For MS/JF that is nearly all you ever need:
 | MS | 116 h | 54 min | 6.8 min |
 | JF | 77 h | 36 min | 4.5 min |
 
-(D.) Bonus % does not apply to MS/JF, so multipliers are their only lever.
+(D.) Bonus % does not apply to MS/JF (Frost Wraith's reported +50 % would be the one exception, but it
+is not sold yet; open question A13), so multipliers are their only lever.
 
 ### 3.4 What free-to-play income buys
 
@@ -4269,7 +4276,7 @@ scripts are **not** part of this guide (§13).
 
 ### 5.3 Staying alive while AFK
 
-- **Invisibility** hides you from players with less PP, and it stays on after an auto rejoin (1.10) [S10]. High PP makes you invisible to most of a server.
+- **Invisibility** hides you from players with less PP, and it stays on after an auto rejoin (1.17) [S10]. High PP makes you invisible to most of a server.
 - The **10× rules** (§9): BT ≥ 10× an attacker's FS reflects all their damage (R), and a Soul Attack needs 10× **your** PP (C).
 - Monsters don't see invisible players with much more PP (1.19) [S10].
 - If you're **nudged** off your spot you are put back (1.18, 1.23); **auto rejoin** after 15 minutes idle (1.22) keeps you in the server; if you leave alive you return to the same spot (1.04, 1.22) [S10].
@@ -4324,7 +4331,8 @@ death training never works [S12, C]. *k* per area is not measured — see test B
 
 ### 6.4 Air punching in a pool (early game only)
 
-Punching the air "still works everywhere" (1.21) [S10], so punching in a BT pool trains both.
+Punching the air "still works everywhere" (1.21) [S10], and the wiki's BT page says you "also gain
+the other stats in BT areas" [S11], so punching in a BT pool trains both (no separate test yet).
 But air is x1 against the Rock's x10 or the Crystal's x100: you trade 90–99 % of your FS rate
 for BT. Use it only when BT is what you need (D).
 
@@ -4376,8 +4384,8 @@ Hours of training for each wall (D). Late walls show **no bonus / +560 % bonus**
 
 > [!NOTE]
 > Starter Packs 2 and 3 include 4 days and 1 week of VIP (19 R$ and 49 R$) [S08]. Timing
-> them with a burst of big quest completions doubles those rewards too (D). A second site
-> says the packs unlock in order (R).
+> them with a burst of big quest completions doubles those rewards too (D). They unlock in
+> order (C, on screen in a v1.18 recording [S30 #23]).
 
 ---
 
@@ -4396,8 +4404,8 @@ Hours of training for each wall (D). Late walls show **no bonus / +560 % bonus**
 
 Sources: [S11, S14, S10]; details in [Chapter 8 §3](#3-the-damage-rules).
 
-**Why defence is cheap (D):** to be **safe** you need only 1/10 of an attacker's FS in BT (full
-reflection) and just over 1/10 of their PP to block Soul Attack. Since PP is also your biggest
+**Why defence is cheap (D):** to avoid being **one-hit** you need just over 1/10 of an attacker's FS in
+BT (full reflection needs 10× their FS), and just over 1/10 of their PP to block Soul Attack. Since PP is also your biggest
 training stat (§2), training PP for progress makes you hard to kill, invisible to most players
 and a stronger gang farmer — all at once.
 
@@ -4416,7 +4424,7 @@ and a stronger gang farmer — all at once.
 
 | Ability | Advanced use | Source |
 |---|---|---|
-| Invisibility | AFK shield against lower-PP players; stays on after auto rejoin | S10 (1.10, 1.21) |
+| Invisibility | AFK shield against lower-PP players; stays on after auto rejoin | S10 (1.17, 1.21) |
 | Conceal Aura | Hides your aura so others can't judge your strength | S14 |
 | Teleport / Dash / Fly | Short walk-back after a death (death training, §6.2) | S14 |
 | Soul Attack | Kills BT tanks — psychic attacks ignore BT | S11, S14 |
@@ -5714,7 +5722,7 @@ about one request per second, TLS on, nothing executed. The full audit is in
 
 | Finding | Evidence | Effect on the guide |
 |---|---|---|
-| Main Quest **Tier 1 pays 10 tokens per task** | Quest panel in two videos (v1.17, v1.18) | Totals corrected to 6,056,590 (VIP 12,113,180); Ch 6, `tables/quests.md` |
+| Main Quest **Tier 1 pays 10 tokens per task** | Quest panel in a v1.18 video | Totals corrected to 6,056,590 (VIP 12,113,180); Ch 6, `tables/quests.md` |
 | **Sword Array is on J** and works on monsters | The game's unlock tip (v1.22) | Ch 5, Ch 14, `tables/powers.md`; open question B13 partly answered |
 | **Starter Packs unlock in order**; Pack 2 lists the VIP perks | Shop window "Step 2 of 3", "Unlocks after Pack 2" (v1.18) | Upgraded from R to C; Ch 10 §4.3, `tables/items.md` |
 | **Frost Feather wing Tier 2** +160 % (tiers I and IV match the wiki; tier III is cut off) | Collection tooltip in a recording uploaded 3 Dec | T2 for that family upgraded to C; T3 stays R; open question A6 partly answered |
@@ -5724,8 +5732,8 @@ about one request per second, TLS on, nothing executed. The full audit is in
 
 **What the videos confirmed** (no change needed): Ice Bath "Require: 100+ Body Toughness",
 Red God Star "10T+ Fist Strength", Life Tree "1Sx+ Psychic Power"; chain minimums 25T, 20.77Qi
-and 55.06Qi and the Ice Bath chain selector; quest panels for Tiers 15, 22–24 and 26–30 and daily
-Tier 1; Mystery Merchant odds of packs 1, 2 and 6 and prices of packs 1, 2, 5 and 6; Shard
+and 55.06Qi and the Ice Bath chain selector; quest panels for Tiers 4, 15, 22 (partly), 24, 28 and 30 and
+daily Tier 1; Mystery Merchant odds of packs 1, 2 and 6 and prices of packs 1, 2, 5 and 6; Shard
 drops ("Shard x40" from Scarface; "Shard x700" and an auto-dismantled "Shard x1400" from Primal
 with the X2 Shard Drop pass); the Safe Zone banner "Step outside to earn tokens" and a token
 counter moving in steps of 500; Sath's "x2 → x4, x4 → x8 … and so on" and a 50M-token price for
@@ -5745,7 +5753,7 @@ which is recorded only as unauthorized automation in
 | 4 | 2026-11-27 | Matridox RBLX | First Time Playing the NEW Super Power Training Simulator!! | 25:39 | Ice Bath sign; Invisibility on T; "E-Class Rank Emblem" | <https://www.youtube.com/watch?v=G7y3ju2s8Ic> |
 | 7 | 2026-11-29 | Drello | The greatest Roblox game of all time has just been revived... | 6:46 | Token multiplier x4,096 → x8,192; the most-viewed relaunch video (324,639 views on 9 Dec) | <https://www.youtube.com/watch?v=xIZ9f6APlpE> |
 | 8 | 2026-11-29 | Godenot | LANÇOU O NOVO SUPER POWER TRAINING SIMULATOR! | 23:46 | Sath's doubling rule for multipliers | <https://www.youtube.com/watch?v=hRuq0PrMJPk> |
-| 20 | 2026-12-02 | JARLISBLOX | SUPER POWER TRAINING SIMULATOR VOLTOU | 13:35 | Tier 1 reward 10; rank B box (v1.17) | <https://www.youtube.com/watch?v=oLxt2kwRx0s> |
+| 20 | 2026-12-02 | JARLISBLOX | SUPER POWER TRAINING SIMULATOR VOLTOU | 13:35 | Rank B box (v1.17) | <https://www.youtube.com/watch?v=oLxt2kwRx0s> |
 | 23 | ≈2026-12-02 | ItzVexo | Super Power Training Simulator Has REVIVED... | 8:02 | Tier 1 reward 10; Starter Pack window (v1.18) | <https://www.youtube.com/watch?v=1sBa1ahf2Q8> |
 | 24 | 2026-12-03 | Olone | O SPTS TA VOLTANDO COM TUDO NO ROBLOX!! (Short) | Short | "Shard x40" from Scarface | <https://www.youtube.com/watch?v=2s23JGgbBqY> |
 | 26 | 2026-12-03 | Gamingwithgriff | #1 on The Leaderboard in Super Power Training Simulator | 23:13 | Old weekly quests; Tier 15 panel; OG Elite | <https://www.youtube.com/watch?v=4R_-g63xDUk> |
@@ -5922,7 +5930,7 @@ Findings this research established that no single source stated:
 | Zen Temple has 4 PP spots; Exclusive Shop sells wings | wiki Places page | Specific pages list 10 PP spots and no wings in the shop |
 | Weeklies "eleven … 432.5K" | wiki subtitle, S20 | 1.21 removed three 2.5K quests: 8 quests, 425K |
 | "SPTS abandoned", "SPTS 2 coming" | older blogs | Outdated since the 25 Nov 2026 relaunch |
-| Main Quest Tier 1 reward "–"; main-quest total 6,056.57K | wiki | 10 tokens per task on screen in two recordings (S30 #20, #23); total 6,056,590 |
+| Main Quest Tier 1 reward "–"; main-quest total 6,056.57K | wiki | 10 tokens per task on screen in a v1.18 recording (S30 #23); total 6,056,590 |
 
 *In this guide's drafts* (found by the completeness audit before release):
 
@@ -5944,6 +5952,36 @@ Findings this research established that no single source stated:
   as `<rank>` and `<stat>` were hidden by Markdown renderers; they now display.
 - Ch 4, Ch 6, Ch 7 and Ch 8: four diagrams were too wide to read and have been laid out again;
   static SVG copies are in `assets/diagrams/`.
+
+*In a second audit* (three reviewers, each checking a group of chapters against the research
+notes, the recordings and the wiki snapshot; every finding was re-checked before editing),
+38 items were fixed:
+
+- **Advice a player could not follow:** Ch 4 sent Tier 30 players to the Mind Moai (250Sx) and
+  Tier 26 players to the 10M TON (100M MS & JF, the tier's own target); Ch 6 suggested the 10 TON
+  at Tier 8 and the 10K TON at Tier 14 for the same reason. Chains are equipped, not bought.
+- **Numbers:** both drop passes give ≈1.78× Shards, not 1.6× (Ch 10). The Waterfall stretch takes
+  about 25 h at x16,384, not "days" (Ch 4). The defence rule said 1/10 of the attacker's FS where
+  full reflection needs 10× (Ch 12). A chain-safety ratio is 3.6–4×, not 3.7–4× (Ch 3). The price
+  exponent 1.107 is the ×10-per-×8 step, not a fit; a least-squares fit gives ≈1.08 (Ch 12).
+- **Contradictions between chapters:** the two longest PP walls are Tiers 29 and 30 (Ch 6,
+  Ch 11). Gang zones now sit in the walkthrough's stages (Ch 7, Ch 9). The gang sign's Total Power
+  is a guide, not a gate (Ch 6, Ch 12, Ch 13). Token buying now follows Ch 12's rule (Ch 2). The
+  dumbbell-in-a-pool combo is valued as in Ch 12 (Ch 3). Air punching in a BT pool has one label.
+- **Labels and citations:** armor per-piece values R, set bonuses C; squad rank limits and the
+  leader rule U, because they come from SPTS Classic's V1.80 log; Frost Feather confirms Tier 2
+  only; Frost Wraith's MS/JF bonus R (new open question A13); the fire and ice sides of Rogue and
+  Slayer U (new D6); Tier 1's reward rests on one recording, not two; "Train X" counting stat
+  gained is U in `tables/quests.md`; the Walk/Run and Punch unlocks are U; Weights V–VII
+  multipliers R+; the "OG Elite", pack-odds and Starter Pack step citations; quest-panel tiers.
+- **Patch numbers:** invisibility survives an auto rejoin since 1.17 (was 1.10); the training
+  guide stays visible while invisible since 1.08 (was 1.11); "Prevent Damage to Squad Members"
+  was renamed in 1.22 (was "1.21/1.22").
+- **Other:** Starter Pack 1 doubles with VIP; the unsupported "the defender takes the other half"
+  was removed; Ch 6 notes the wiki's Weights page, which gives weights when you *accept* Tier 6;
+  Tier 26 added to the FS quest list in Ch 2; Soul Attack named as the other way to farm gangs.
+- **Attribution:** 32 of the wiki's 59 pages are partly adapted from the Classic-era Fandom wikis.
+  The wiki entry above now says so, and the licence section credits those wikis (CC BY-SA 3.0).
 
 #### Information that remains unverified
 
@@ -6300,7 +6338,7 @@ Token multiplier x1, no bonus (D) = multiplier × gains per minute. [S12, S13]
 | Combination | Works? | Source |
 |---|---|---|
 | Dumbbell in a BT pool → FS + BT at once | ✅ "still trains both" (1.21, unchanged) | S10 |
-| Air punching in a BT pool → FS + BT | ✅ "punching the air still works everywhere" (1.21) | S10 |
+| Air punching in a BT pool → FS + BT | ✅ "punching the air still works everywhere" (1.21); "You also gain the other stats in BT areas" (BT page); no separate test | S10, S11 |
 | Swapping chain ↔ dumbbell quickly | ❌ Patched 1.21 — wait 2 s between them | S10 |
 | Flying meditation + Zen spot | ❌ Doesn't stack | S12 |
 | Flying meditation + punching a God Star | ❌ Meditating sits you down | S11 |
@@ -6370,7 +6408,7 @@ Reach with **Water Run** (Tier 6) or **Fly** (Tier 9).
 | **Storm Island** | Small island near the Tornado | Tier 4 gang: Scarface | C |
 | **Old Runic** | Island past the Tornado | Tier 5 gang: The Bolt | C |
 | **Volcano** | Dark volcano with red lava; enter through a gap in the rocks | BT x100 (10M); zone sign "Volcano Cave" (R) with Tier 9 Champion and Tier 10 Overlord | C |
-| **Fire and Ice** | Camp at the edge of a sandbank; fire side and ice side (reach by Fly) | Tier 7 Rogue (fire), Tier 8 Slayer (ice) | C |
+| **Fire and Ice** | Camp at the edge of a sandbank; fire side and ice side (reach by Fly) | Tier 7 Rogue, Tier 8 Slayer (which side each holds: U) | C |
 
 ## Sky
 
@@ -6427,7 +6465,8 @@ All need **Fly** (Tier 9).
 > Part of the [reference database](#part-xiii--complete-reference-database). Full skill cards:
 > [Chapter 5](#part-v--powers-abilities-and-skills); combat use: [Chapter 8](#part-viii--combat-and-pvp).
 
-All skills come from **Sath's main quests**; unlocking a skill equips it. Keys can be rebound
+Thirteen skills come from **Sath's main quests** (unlocking a skill equips it); Walk/Run and Punch
+are available from the start, though how they unlock is not documented (U). Keys can be rebound
 after Tier 5 (Menu → Skills). [S14, S15]
 
 **Contents**
@@ -6444,8 +6483,8 @@ after Tier 5 (Menu → Skills). [S14, S15]
 
 | # | Skill | Unlock (tier — stats) | Stat | Key | Type | Cooldown | Conf. |
 |---|---|---|---|---|---|---|---|
-| 1 | Walk/Run | Start | MS | Left Ctrl | Movement toggle | — | C |
-| 2 | Punch | Start | FS | C | Melee attack (does **not** train) | **1 s** (0.5 s with Half Skill Cooldown) | T1 |
+| 1 | Walk/Run | Start (unlock U) | MS | Left Ctrl | Movement toggle | — | C |
+| 2 | Punch | Start (unlock U) | FS | C | Melee attack (does **not** train) | **1 s** (0.5 s with Half Skill Cooldown) | T1 |
 | 3 | Invisibility | T3 — 100 PP | PP | T | Stealth | U | C |
 | 4 | Energy Sphere Punch | T4 — 1K FS | FS | R | Projectile, hits several | U | C |
 | 5 | Damage Reflection | T5 — 1K BT | BT | Passive | Defence | — | C |
@@ -6473,7 +6512,7 @@ Y = Teleport · click left stick = Walk/Run · D-pad left/right = choose skill �
 | Skill | Works when | Notes | Conf. |
 |---|---|---|---|
 | Punch | Always; one-hit kill if your FS ≥ 10× their BT | Reduced by the target's BT | R / C |
-| Invisibility | Hides you from players with **less PP** | Silent footsteps (1.19); monsters with much less PP don't see you (1.19); stays on after auto rejoin (1.10); raising the Bloxy Trophy or attacking ends it | C / T1-mirror |
+| Invisibility | Hides you from players with **less PP** | Silent footsteps (1.19); monsters with much less PP don't see you (1.19); stays on after auto rejoin (1.17); raising the Bloxy Trophy or attacking ends it | C / T1-mirror |
 | Damage Reflection | ~10 % reflected per 1× your BT exceeds their FS | 5× → 50 %, ≥10× → 100 % | R |
 | Teleport | — | Distance grows with MS; weights shorten it | R |
 | Fly | — | JF sets speed; meditating while flying = x10 PP | C |
@@ -6540,22 +6579,21 @@ you can lower a level in the menu and it stays there (1.15). Thresholds:
 
 **60 quests in 30 tiers**, given by **Sath** by the Rock next to the Safe Zone. One time per
 account; done in order; tokens per quest on completion, the unlock when the whole tier is done.
-VIP doubles the tokens. "Train X" means **gain** X of that stat. All rows **Confirmed** on the
+VIP doubles the tokens. "Train X" is assumed to mean **gain** X of that stat (U: open question B10; [Chapter 6](#12-open-questions) Q-1). All rows **Confirmed** on the
 wiki (Tier 22's position "comes from other players"). [S15]
 
 **Tier 1 pays 10 tokens per task.** The wiki leaves Tier 1's reward blank ("–"), but the
-quest panel reads "Reward: 10" for both Tier 1 tasks in two separate recordings (v1.17 and
-v1.18) [S30 #20, #23]. Totals and the cumulative column are re-computed here (**D**) with those
+quest panel reads "Reward: 10" for both Tier 1 tasks in a v1.18 recording [S30 #23]. Totals and the cumulative column are re-computed here (**D**) with those
 20 tokens included, so they are 20 above the wiki's own total of 6,056.57K.
 
 | Tier | Quests | Tokens per quest (VIP) | Tier total | Cumulative | Unlock |
 |---|---|---|---|---|---|
-| 1 | Train 20 FS · Train 20 BT | 10 (20) — C [S30 #20, #23] | 20 | 20 | — |
+| 1 | Train 20 FS · Train 20 BT | 10 (20) — C [S30 #23] | 20 | 20 | — |
 | 2 | Train 20 MS · Train 20 JF | 10 (20) | 20 | 40 | Psychic Power tool |
 | 3 | Train 100 PP | 50 (100) | 50 | 90 | Invisibility; the Rock works (FS x10) |
 | 4 | Train 1K FS | 100 (200) | 100 | 190 | Energy Sphere Punch |
 | 5 | Train 1K BT | 100 (200) | 100 | 290 | Damage Reflection; key rebinding |
-| 6 | Train 1K MS · Train 1K PP | 100 (200) | 200 | 490 | Water Run; leg weights |
+| 6 | Train 1K MS · Train 1K PP | 100 (200) | 200 | 490 | Water Run; leg weights (wiki Weights page: given when you *accept* the tier) |
 | 7 | Train 1K JF | 100 (200) | 100 | 590 | Speed while AFK |
 | 8 | Train 10K MS | 250 (500) | 250 | 840 | Teleport |
 | 9 | Train 10K JF · Train 10K PP | 250 (500) | 500 | 1,340 | Fly |
@@ -7024,8 +7062,8 @@ Signs show the **Recommended Total Power** and, since 1.21, the **PP needed for 
 | 4 | Scarface | Storm Island | 7.8T | 8T | R (loc. C) |
 | 5 | The Bolt | Old Runic | 420T | 500T | R (loc. C) |
 | 6 | Primal | Sky Hideout | 41.5Qa | 15Qa | R (loc. C) |
-| 7 | Rogue | Fire and Ice (fire side) | 21.5Qi | 100Qi | C |
-| 8 | Slayer | Fire and Ice (ice side) | 490Qi | 1.7Sx | C |
+| 7 | Rogue | Fire and Ice | 21.5Qi | 100Qi | C |
+| 8 | Slayer | Fire and Ice | 490Qi | 1.7Sx | C |
 | 9 | Champion | Volcano | 60Sx | 30Sx | C |
 | 10 | Overlord | Volcano | 204Sp | 700Sx | R |
 
@@ -7541,6 +7579,7 @@ Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for histor
 | A10 | Whether gang-kill Shards scale with anything besides tier/pass | 🔴 | — | Compare drops with/without VIP, squads |
 | A11 | What the unreleased developer product **"Demon Pact Contract"** (created 2026-12-08, not for sale) will be | 🔴 | Name only [S08] | Watch patch notes after 1.23 |
 | A12 | Why community-reported Exclusive Shop Robux prices are 80 % of the official "Exclusive Item Tier" prices | 🔴 | Ratio 0.80 at all four price points (D) | Compare prices on a Premium and a non-Premium account |
+| A13 | Does the **Frost Wraith** presence aura boost MS and JF? | 🔴 | The wiki's aura table says "+50% BT, MS and JF gain" (community info), but the same page says every presence aura boosts FS, BT and PP, and its Multipliers page says bonus % is for FS, BT and PP only. The aura is not sold yet | Once it is sold, compare MS gain per tick with and without it |
 
 ## B. Training
 
@@ -7580,6 +7619,7 @@ Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for histor
 | D3 | Exact map coordinates / a reliable full map | 🔴 | Only relative descriptions | Community map project |
 | D4 | Whether the "space" area contains anything beyond the God Stars | 🔴 | "clouds and space" mention | Fly up past the Red God Star |
 | D5 | Why busy public servers stop at ~20 of 30 players | 🟡 | Observed in 800 servers (max 24) [S09]; matchmaking reserve for friends is an inference | Join via a friend into a 20-player server and see if it goes above 20 |
+| D6 | Which side of **Fire and Ice** each gang holds (Rogue, Slayer) | 🔴 | The wiki says only "a fire side and an ice side". Recordings hint the opposite of the obvious guess: the Tier 28 Rogue quest on a snowy island with red trees, and the Slayer sign in a dark red volcanic zone [S30 #54, #67, #85] | Fly to Fire and Ice and read the gang signs on each side |
 
 ## E. Systems
 

@@ -87,7 +87,7 @@ air or an FS object; standing on the Rock also counts. [S11, S12]
 | **Blue God Star** | sky, ~Zen Temple height, in a map corner (glows blue at night) | **1B FS** | x2,000 | 167K | 1B → 100B | C |
 | **Green God Star** | high above the Iceberg (ringed) | **100B FS** | x40,000 | 3.33M | 100B → 10T | C |
 | **Red God Star** | highest point, above the map centre; walkable | **10T FS** | x800,000 | 66.7M | 10T → 250T | C |
-| Dumbbells I–VII | anywhere (equipment) | Main Quest **Tier 23**; Weight I 250T FS | x35M → x1.8Qa | 2.9B → 150Qa | 250T+ | C/R |
+| Dumbbells I–VII | anywhere (equipment) | Main Quest **Tier 23**; Weight I 250T FS | x35M → x1.8Qa | 2.9B → 150Qa | 250T+ | C/R+ |
 
 \*Per minute **at token multiplier x1 and no bonus** = 83.3 × mult (D). Multiply by your token
 multiplier and (1 + bonus).
@@ -162,7 +162,7 @@ strongest BT area). Tested x2,000 / x40,000 / x800,000. [S12]
 
 - With **max armor**, ~**2.1×** was already safe (Fire Bath with Chain II at 340Qa vs 159Qa).
 - Red Acid Pool without a chain was safe at 20T (2× its 10T).
-- Ice Bath with Chain I needed 90–100T (3.7–4× of 25T); a lightly-armored player still died at 104.8T (4.2×).
+- Ice Bath with Chain I needed 90–100T (3.6–4× of 25T); a lightly-armored player still died at 104.8T (4.2×).
 - With **no armor at all**, one player measured ~**7.87×** (R).
 
 Armor's extra HP is the likely reason for the spread. If you still lose HP, train more before
@@ -385,15 +385,16 @@ Some Zen spots used to pay only base gain at the platform edge (fixed 1.08). [S1
 | Combination | Works? | Details | Source |
 |---|---|---|---|
 | **Dumbbell in a BT pool** → FS + BT at once | ✅ Yes (patch notes, T1-mirror) | "Lifting a dumbbell in a Body Toughness pool still trains both" (stated as unchanged in 1.21) | S10 |
-| **Air-punching in a BT pool** → FS + BT | ✅ Very likely (implied) | 1.21: "punching the air still works everywhere" — stated in the same breath as the dumbbell-in-pool rule, so the pool keeps ticking BT while you punch; not separately tested | S10 |
+| **Air-punching in a BT pool** → FS + BT | ✅ Yes (wiki and patch notes; no separate test) | The BT page says "You also gain the other stats in BT areas", and 1.21 says "punching the air still works everywhere" | S10, S11 |
 | Swapping chain ↔ dumbbell rapidly | ❌ Patched 1.21 | Now wait 2 s between them | S10 |
 | Fly-meditation + God Star punching | ❌ | Meditating sits you down; can't punch | S11 |
 | Fly-meditation + flying over a BT area | ❓ U | Plausible from the rules above but untested | — |
 | Flying x10 + Zen Temple spot | ❌ | Doesn't stack | S12 |
 | Weights on while doing other training | ✅ (MS/JF only train when moving) | Wearing a weight multiplies MS/JF gains when you run/jump | S12 |
 
-The **dumbbell-in-a-BT-pool** combo is the strongest legitimate time-saver in the late game:
-one session trains your two biggest stats.
+The **dumbbell-in-a-BT-pool** combo gives free BT: worth up to ~13 % of an hour of chain training
+right after Tier 23, and fading to noise by Chain II, because you can't wear a chain while lifting
+([Chapter 12 §6.1](12-advanced-strategies.md#61-dumbbell-in-a-bt-pool-legal-confirmed)).
 
 ---
 
@@ -456,7 +457,7 @@ per tick. Even with deaths, it wins whenever the break-even in §8.2 holds.
 | **Endgame** (250T+) | **Dumbbells I–VII** | **Chains II–IV** | Spirit Lantern → Crescent Moon | Gym AFK with 10M TON |
 
 Combine with [§9](#9-training-combinations): from 250T FS on, lift dumbbells while standing
-in your BT/chain area.
+in the Red Acid Pool (no chain while lifting; see [Chapter 12 §6.1](12-advanced-strategies.md#61-dumbbell-in-a-bt-pool-legal-confirmed)).
 
 ---
 

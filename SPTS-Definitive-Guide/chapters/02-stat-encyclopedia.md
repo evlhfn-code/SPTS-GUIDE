@@ -26,7 +26,7 @@ The new SPTS keeps the five stat *names* from Classic, but every number below is
 
 | Stat | Short | Tick (s) | Best area / gear | Main uses | Defends | Conf. |
 |---|---|---|---|---|---|---|
-| Fist Strength | FS | 0.72 | Red God Star x800,000 → Dumbbell Weight VII x1.8Qa | Punch & energy attacks | — | C |
+| Fist Strength | FS | 0.72 | Red God Star x800,000 → Dumbbell Weight VII x1.8Qa | Punch & energy attacks | — | C (Weights V–VII multipliers R+) |
 | Body Toughness | BT | 0.72 (push-ups) / 1.27 (areas) | Red Acid Pool x800,000 → Chains I–IV | Max HP, damage reduction, reflection | FS attacks | C |
 | Movement Speed | MS | ~1.5 | 10M TON leg weight x1,000 | Run speed, Teleport distance | — | C/P |
 | Jump Force | JF | ~1.03–1.15 | 10M TON leg weight x1,000 | Jump height, flight speed | — | C/P |
@@ -50,9 +50,9 @@ Sources: S11, S12, S13.
 | **Requirements** | Rock: finish Main Quest Tier 3. Crystal: none, but you need Fly to reach it. Blue/Green/Red God Star: **1B / 100B / 10T FS**. Dumbbells: from Main Quest Tier 23; Weight I needs **250T FS**. [S12, S15] |
 | **Multipliers & bonuses** | Area or dumbbell × FS token multiplier × (1 + presence + Hunt Index + Collection bonus). Storm King presence aura gives +250 % FS gain. [S13, S16] |
 | **Combat applications** | Damage dealt by FS attacks is blocked by the target's BT; **FS ≥ 10× target BT** can one-shot. Hammer Strike needs your FS ≥ 100× the target's FS. Wings add % damage. [S11, S14] |
-| **Relationships** | Counters BT (and is countered by it). Needed with BT/PP in quest tiers 12, 18, 20–24, 28, 30. |
-| **Progression importance** | ★★★★★ — gates God Stars, Bullet Punch (100K), Dash (50M + 500K MS), and most late quests; required for farming gangs (you must out-FS their BT). |
-| **Efficient strategies** | Train at the Rock immediately after Tier 3; get Fly and move to the Crystal (10× better); buy FS token multipliers early because FS ticks fastest (0.72 s) — every doubling pays off quickly. Lift a dumbbell **while standing in a BT pool** to train FS and BT at the same time (confirmed still working in 1.21). [S10, S11] |
+| **Relationships** | Counters BT (and is countered by it). Needed with BT/PP in quest tiers 12, 18, 20–24, 26, 28, 30. |
+| **Progression importance** | ★★★★★ — gates God Stars, Bullet Punch (100K), Dash (50M + 500K MS), and most late quests; useful for farming gangs (out-FS their BT, or use Soul Attack with 10× their PP). |
+| **Efficient strategies** | Train at the Rock immediately after Tier 3; get Fly and move to the Crystal (10× better); buy token multipliers for the stat your next quest tier is waiting on, usually PP ([Chapter 12 §3](12-advanced-strategies.md#3-spending-tokens)). Lift a dumbbell **while standing in a BT pool** to train FS and BT at the same time (confirmed still working in 1.21). [S10, S11] |
 | **Common mistakes** | Punching a God Star before its requirement (costs HP, gives nothing). Using the Punch skill (C) to train — it doesn't train FS. Training at the Rock with low BT (it's a PvP hotspot). [S11, S12] |
 | **Caps / limits** | No cap documented. Tick speed fixed at ~0.72 s (~83 per minute) regardless of area or dumbbell. [S13] |
 
@@ -73,7 +73,7 @@ Sources: S11, S12, S13.
 | **Training methods** | Push-ups x1 · Ice Bath x5 · Fire Bath x10 · Iceberg x20 · Tornado x50 · Volcano x100 · Hell Fire Pit x2,000 · Green Acid Pool x40,000 · Red Acid Pool x800,000 · Chains I–IV on top of any area. [S12] |
 | **Locations** | Ice & Fire Bath: City Port (brick warehouse in the city). Iceberg, Tornado, Volcano: islands in the sea. Hell Fire Pit, Green & Red Acid Pools: Devil's Secret Training Area (DST). |
 | **Requirements** | Ice Bath 100 · Fire Bath 10K · Iceberg 100K · Tornado 1M · Volcano 10M · Hell Fire Pit 1B · Green Acid 100B · Red Acid 10T. You already **gain from 1/20** of a requirement (while taking damage); you stop taking damage at about **4×** (2–4× with armor; ~7.87× with none). Chain I from Main Quest Tier 22 (25T BT). [S12] |
-| **Multipliers & bonuses** | Area × chain (if worn) × BT token multiplier × (1 + bonus %). Angel Light presence: +250 % BT gain; Frost Wraith presence: +50 % BT/MS/JF. Armor % HP increases survivability in areas. [S12, S16] |
+| **Multipliers & bonuses** | Area × chain (if worn) × BT token multiplier × (1 + bonus %). Angel Light presence: +250 % BT gain; Frost Wraith presence: +50 % BT/MS/JF (R; not yet sold; open question A13). Armor % HP increases survivability in areas. [S12, S16] |
 | **Combat applications** | Blocks FS attacks; **≥10× attacker's FS → 100 % reflected**, 5× → ~50 % reflected; an attacker with ≥10× your BT in FS can one-shot you. Armor HP stacks on top. [S11, S14] |
 | **Relationships** | Opposes FS. Paired with FS and PP in many quest tiers. BT alone is useless against Soul Attack / Sword Array / Killing Intent. |
 | **Progression importance** | ★★★★★ — survival everywhere outside the Safe Zone, AFK safety, chains (endgame), quest tiers 5, 12, 13, 15, 18, 20–24, 27–30. |
@@ -95,7 +95,7 @@ Sources: S11, S12, S13.
 | **Training methods** | Running x1 · leg weights x2 → x1,000 (9 weights) · Gym treadmill (x1 area; weight still applies). There are **no MS training areas**. [S12] |
 | **Locations** | Anywhere; the Gym (grey "GYM" building in the city) for AFK. |
 | **Requirements** | Leg weights from Main Quest Tier 6. Each weight needs both MS **and** JF (e.g. 10 TON: 10K MS + 20K JF). [S12] |
-| **Multipliers & bonuses** | Weight × MS token multiplier. Presence auras do **not** boost MS — except **Frost Wraith** (+50 % BT, MS, JF). [S13, S16] |
+| **Multipliers & bonuses** | Weight × MS token multiplier. Presence auras do **not** boost MS. The one reported exception is **Frost Wraith** (+50 % BT, MS, JF; R): it is not sold yet, and the wiki elsewhere says every aura boosts FS/BT/PP only (open question A13). [S13, S16] |
 | **Combat applications** | Running away/positioning; longer Teleports for escapes; Dash needs 500K MS (Tier 14). |
 | **Relationships** | Shares the weight system with JF. Teleport is shortened while wearing weights (reported). [S14] |
 | **Progression importance** | ★★★☆☆ — gates Water Run (1K), Teleport (10K), Dash (500K), Beginner Wings (1M), quest Tier 26 (100M) and weekly quests (100M). |
@@ -119,7 +119,7 @@ Sources: S11, S12, S13.
 | **Training methods** | Jumping x1 · leg weights x2 → x1,000 · Gym trampoline (x1 area). No JF areas. [S12] |
 | **Locations** | Anywhere; the Gym for AFK (trampolines give the steadiest ticks). |
 | **Requirements** | Same weight table as MS (each weight needs both). [S12] |
-| **Multipliers & bonuses** | Weight × JF token multiplier; Frost Wraith presence (+50 %) is the only aura bonus. |
+| **Multipliers & bonuses** | Weight × JF token multiplier; the only reported aura bonus is Frost Wraith's +50 % (R; not sold yet; open question A13). |
 | **Combat applications** | Chasing/escaping in the air; reaching sky areas quickly. |
 | **Relationships** | **Fly** needs 10K JF + 10K PP (Tier 9). Shares weights with MS. |
 | **Progression importance** | ★★★★☆ — Fly is the biggest early unlock; Speed while AFK (1K JF, Tier 7). |
@@ -169,7 +169,7 @@ Sources: S11, S12, S13.
 |---|---|---|
 | **Max HP** | Raised by BT; increased by armor (% HP per piece, up to +800 % for a full Overlord set; +100 % for top shop pieces). Exact BT→HP formula not published. | C / U (formula) |
 | **Damage bonus %** | Wings (+50 % … +900 %) + wing Collection (+1 %/pair) + Gangster set (+5 %). Multiplies punches and Soul Attack. | C |
-| **Training bonus %** | Presence aura + presence Collection (+1 %/aura) + Hunt Index set bonuses (+1 % … +3 %). FS/BT/PP only. | C |
+| **Training bonus %** | Presence aura + presence Collection (+1 %/aura) + Hunt Index set bonuses (+1 % … +3 %). FS/BT/PP only; Frost Wraith's reported MS/JF bonus would be the one exception (R, aura not sold yet). | C |
 | **Reputation** | Hero/villain score from PvP; 44 titles. | R |
 | **Alive time** | Time since your last death, outside the Safe Zone; used by ranks. | C |
 | **Skill level (LVL)** | Tier of Energy Sphere / Bullet Punch / Soul Attack from your stat; can be lowered manually in the menu. | C |
