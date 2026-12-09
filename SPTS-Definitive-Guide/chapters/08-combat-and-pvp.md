@@ -90,7 +90,7 @@ enemy's; **Hard** = 10–100 % of each punch lands; **Extreme** = 1–10 %; **Im
 ## 4. Ratio decision chart
 
 ```mermaid
-flowchart TD
+flowchart LR
   A[You attack a player] --> B{Attack type?}
   B -- "Punch / Sphere / Beam (FS)" --> C{"Your FS ÷ their BT"}
   C -- "≥ 10" --> C1["One hit can kill (R2)"]
@@ -107,6 +107,8 @@ flowchart TD
   P -- "≥ 10" --> P3["Soul Attack works; BT irrelevant (R4, R5)"]
   P -- "< 10" --> P4["Psychic attacks fail"]
 ```
+
+*Figure 8.1 — Which attack works, by stat ratio. Rule numbers R2–R8 are the rules in [§3](#3-the-damage-rules). Static image: [combat-ratio-chart.svg](../assets/diagrams/combat-ratio-chart.svg).*
 
 ---
 

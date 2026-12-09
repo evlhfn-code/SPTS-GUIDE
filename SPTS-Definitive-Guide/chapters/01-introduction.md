@@ -285,9 +285,11 @@ Every number in this guide carries one of these labels (in a **Conf.** column or
 | Label | Meaning |
 |---|---|
 | **T1** | Official / first-party: Roblox data for place 2202352383, store text, developer patch notes |
+| **T1-mirror** | Official text read from a copy: the developer's patch notes as copied onto the wiki's Game Updates page |
 | **C** | Confirmed — tested twice in game by the community wiki team, or measured from recordings |
 | **P** | Partially tested — one tester so far |
 | **R** | Reported — sent in by players, not yet tested by a second person |
+| **R+** | Reported, with an independent check — a second site measured or checked the value in game |
 | **D** | Derived — calculated in this guide (formula shown) |
 | **U** | Unverified — conflicting, unknown, or carried over from Classic |
 

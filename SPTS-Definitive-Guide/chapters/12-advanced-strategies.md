@@ -439,7 +439,7 @@ toward several rank-ups is not confirmed (Ch11 §2).
 | Soul Attack stopped just before the kill | Fixed 1.21 (casts now last 12 s) | Bug — patched | S10 |
 | Zen spot edges paid only base gain | Fixed 1.08 | Bug — patched | S10 |
 | Singularity aura gives ×2.42 instead of ×2.5 | Open, unexplained | Possible bug (**R**) | S16 |
-| Macro / auto-clicker shard farming (AutoHotkey or TinyTask scripts that keep attacking while you are away) | Shown in several creator videos | **Unauthorized automation** — third-party software, not the game's own Auto Train; may break Roblox's rules; not recommended and not described here | S30 #64, #72 |
+| Macro / auto-clicker shard farming (third-party software that keeps attacking while you are away) | Shown in several creator videos | **Unauthorized automation** — third-party software, not the game's own Auto Train; may break Roblox's rules; not recommended and not described here | S30 #64, #72 |
 | **Dumbbell in a BT pool trains FS and BT** | Listed as "unchanged" in 1.21 | **Intended** — not a bug | S10 |
 | **Air punching works everywhere** | Listed as "unchanged" in 1.21 | **Intended** | S10 |
 | **Death training** | Slowed on purpose in 1.16 | **Legitimate**, nerfed by design | S10 |

@@ -6,8 +6,8 @@
 > new-game fan wiki (superpowertrainingsimulator.wiki), the Classic-era Fandom wikis, SPTS
 > Classic content, and the separate spin-off games. The one exception is §3.5, which quotes
 > a few patch notes the new-game fan wiki mirrors. They are labelled as second-hand.
-> **Raw responses** (JSON/HTML) are in the session scratchpad
-> (`/tmp/claude-0/s/330924532265/scratchpad/community/dl/`). They are not committed.
+> **Raw responses** (JSON/HTML) stayed in the research working folder and are not part of
+> this repository. The access log in §1 lists every URL that was queried.
 >
 > **Tiers** (same scale as `game-identification.md`): **1** = Roblox/Discord platform data or the
 > developer's own words · **2** = direct observation by a community tool or by us ·

@@ -224,8 +224,8 @@ Game passes (Roblox API, 2026-12-09) [T1]:
   (14 studs) / fall over (18) / kneel (22) / bow (30).
 - Fails on equal/higher trophy ranks, on players who attacked in the last 10 s, and on players
   >1,000× your TP ("Trophy failed!"; may bounce back).
-- **OG** = played Classic before 25 Nov 2026 → "OG <rank>" title, engraved name + "Since <year>",
-  minimum Veteran. Display bug fixed 1.07. Others get "Classic <rank>".
+- **OG** = played Classic before 25 Nov 2026 → "OG &lt;rank&gt;" title, engraved name + "Since &lt;year&gt;",
+  minimum Veteran. Display bug fixed 1.07. Others get "Classic &lt;rank&gt;".
 - Rank re-checked on every join; never goes down.
 
 ## 10. Trading

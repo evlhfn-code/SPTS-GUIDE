@@ -49,8 +49,24 @@ def slugify(text: str) -> str:
     return "".join(out).replace(" ", "-")
 
 
+class Slugger:
+    """GitHub's de-duplication of heading anchors (github-slugger): the second
+    "Sources" becomes "sources-1", skipping any slug that is already taken."""
+
+    def __init__(self) -> None:
+        self.occurrences: dict[str, int] = {}
+
+    def slug(self, heading: str) -> str:
+        original = result = slugify(heading)
+        while result in self.occurrences:
+            self.occurrences[original] += 1
+            result = f"{original}-{self.occurrences[original]}"
+        self.occurrences[result] = 0
+        return result
+
+
 def anchors_of(path: Path) -> set[str]:
-    seen: dict[str, int] = {}
+    slugger = Slugger()
     result: set[str] = set()
     in_fence = False
     for line in path.read_text(encoding="utf-8").splitlines():
@@ -62,12 +78,8 @@ def anchors_of(path: Path) -> set[str]:
         for a in ANCHOR_RE.findall(line):
             result.add(a)
         m = HEADING_RE.match(line)
-        if not m:
-            continue
-        base = slugify(m.group(2))
-        n = seen.get(base, 0)
-        result.add(base if n == 0 else f"{base}-{n}")
-        seen[base] = n + 1
+        if m:
+            result.add(slugger.slug(m.group(2)))
     return result
 
 

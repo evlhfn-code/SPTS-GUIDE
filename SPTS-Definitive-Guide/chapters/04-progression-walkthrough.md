@@ -21,20 +21,23 @@ stages are defined by **real unlock gates** in the game, not by arbitrary number
 | 6 | [Endgame](#stage-6--endgame-tier-26-and-beyond) | Tier 26 | Tier 30 badge → open-ended | 26–30 |
 
 ```mermaid
-flowchart LR
-  A[Join] --> B[T1-T3: 20 FS/BT, 20 MS/JF, 100 PP]
-  B -->|Rock x10, Invisibility| C[T4-T8: 1K stats, Weights, Teleport]
-  C -->|10K JF + 10K PP| D((FLY - T9))
-  D --> E[Crystal x100, fly-meditate x10]
-  E --> F[1M: First Lawn, Volcano, T12 Conceal Aura]
-  F --> G[1B: Blue God Star, Hell Fire Pit, Second Lawn, Presence auras]
-  G --> H[10T: Red God Star, Red Acid Pool, Bridge 1T PP]
-  H -->|25T BT| I((CHAINS - T22))
-  I -->|250T FS| J((DUMBBELLS - T23))
-  J --> K[T24-T25: Hammer Strike, Sword Array]
-  K --> L[T26-T30: Qi-Sx stats, 10 Rogue]
-  L --> M((Badge: Completed All Sath's Quests))
+flowchart TB
+  subgraph R1["Stages 0–1 · join to Fly"]
+    direction LR
+    A["Join"] --> B["T1–T3<br/>20 FS/BT · 20 MS/JF · 100 PP"] -->|"Rock x10 · Invisibility"| C["T4–T8<br/>1K stats · Weights · Teleport"] -->|"10K JF + 10K PP"| D(("FLY<br/>T9"))
+  end
+  subgraph R2["Stages 2–4 · Fly to Chains"]
+    direction LR
+    E["Crystal x100<br/>fly-meditate x10"] --> F["1M<br/>First Lawn · Volcano<br/>T12 Conceal Aura"] --> G["1B<br/>Blue God Star · Hell Fire Pit<br/>Second Lawn · Presence auras"] --> H["10T<br/>Red God Star · Red Acid Pool<br/>Bridge (1T PP)"]
+  end
+  subgraph R3["Stages 5–6 · Chains to the badge"]
+    direction LR
+    I(("CHAINS<br/>T22")) -->|"250T FS"| J(("DUMBBELLS<br/>T23")) --> K["T24–T25<br/>Hammer Strike · Sword Array"] --> L["T26–T30<br/>Qi–Sx stats · 10 Rogue"] --> M(("Badge<br/>Completed All<br/>Sath's Quests"))
+  end
+  R1 -->|"Fly opens the sky"| R2 -->|"25T BT"| R3
 ```
+
+*Figure 4.1 — The road from joining to the badge, by stage. Circles are the big unlock gates; arrow labels are the stat each gate needs. Static image: [progression-stages.svg](../assets/diagrams/progression-stages.svg).*
 
 ---
 

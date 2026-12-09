@@ -1,0 +1,118 @@
+# Changelog
+
+Every release of this guide, newest first. Each entry has the same fields: guide version, last
+research date, game version documented, changes to documented mechanics, newly discovered
+information, corrected inaccuracies, and information that remains unverified.
+
+The complete record, with a row for every game patch the guide covers, is in
+[Part XV — Changelog](chapters/15-sources-and-changelog.md#changelog). This file is the summary.
+
+---
+
+## Version 1.0 — 9 December 2026
+
+| Field | Value |
+|---|---|
+| Guide version | **1.0**, first complete release |
+| Last research date | **9 December 2026** (research closed about 05:40 UTC) |
+| Game version documented | **1.23** (8 December 2026). The place was published twice more on 9 December (03:52 and 05:09 UTC) without patch notes; those builds are not covered. |
+| Scope | The rebuilt *Super Power Training Simulator*, place 2202352383, relaunched 25 November 2026. SPTS Classic and the spin-offs are out of scope. |
+
+### Changes to documented mechanics
+
+The guide describes the game as it stood at **1.23**. These patches changed play the most:
+
+- **1.16** (28 Nov): death no longer returns you to AFK training or to your last area, so death
+  training ("suicide farming") is much slower.
+  See [Ch 3 §8.2](chapters/03-training-encyclopedia.md#82-death-training-after-update-116).
+- **1.21** (6 Dec): wings multiply Soul Attack damage; armor's Max HP bonus reduces Soul Attack
+  damage; a cast lasts up to 12 s. Every rank-up needs alive time, and ranks above X reset to X.
+  The chain/dumbbell swap exploit was fixed. Three 2.5K weekly quests were removed.
+- **1.23** (8 Dec): Top Squads; the Energy Sphere exploit was fixed; Bloxy Trophy thresholds became
+  **Apex 5M** and **Strongest 10M** tokens (they were 20M and 200M).
+
+Every release from launch to 1.23 is listed in
+[Part XV — Changelog](chapters/15-sources-and-changelog.md#changelog).
+
+### Newly discovered information
+
+- The new game **is** place 2202352383. Classic moved into a sub-place created on 4 November 2026.
+- The Halloween event ran from 24 October to 15 November 2026, before the relaunch.
+- Busy servers fill to about 20 of 30 players (open question D5).
+- Release build-out dates come from Roblox records: game passes, the badge, token packs, Starter
+  Packs, gift products and an unreleased "Demon Pact Contract".
+- The official Discord is `discord.gg/spts`.
+- Community Exclusive Shop prices are exactly 80 % of the official product prices (**D**).
+- On-screen text in recordings shows these:
+  - Main Quest Tier 1 pays 10 tokens per task.
+  - Sword Array is on **J** and hits monsters as well as players.
+  - Starter Packs unlock in order.
+  - Frost Feather's full damage ladder.
+  - The tasks of the three weekly quests removed in 1.21.
+- Strategy maths, all **D**: how token prices grow; the best split of multipliers between stats;
+  a buying rule; when death training pays; the free-to-play ceiling.
+  See [Part XII](chapters/12-advanced-strategies.md).
+
+### Corrected inaccuracies
+
+- **In other sources:** nine claims were corrected, including:
+  - "no Discord for the main game";
+  - "the Halloween event is current";
+  - "2202352383 is SPTS Classic";
+  - "build alive time in a private server" (private servers are disabled);
+  - the wiki's main-quest total. The correct total is **6,056,590** tokens (VIP 12,113,180),
+    because Tier 1 pays 10 per task.
+
+  The table is in [Part XV](chapters/15-sources-and-changelog.md#changelog). Each conflict is
+  kept as F1–F8 in [research/unresolved-questions.md](research/unresolved-questions.md).
+- **In this guide's drafts**, the audit before release fixed these:
+  - a wrong Tier 30 training target;
+  - re-run strategy figures;
+  - the Bloxy Trophy condition;
+  - exact armor fractions;
+  - a misleading location count;
+  - a badge link to the wrong game;
+  - a stale anchor;
+  - main-quest totals.
+- **Display fixes before release:**
+  - Placeholders such as `<rank>` and `<stat>` were hidden by Markdown renderers; they now show.
+  - Four diagrams were too wide to read and have been laid out again.
+
+### Information that remains unverified
+
+All of these have a test any player can run, in
+[research/unresolved-questions.md](research/unresolved-questions.md). The ones that matter most:
+
+| # | Open question |
+|---|---|
+| A1 | Does VIP double the passive 500 tokens a minute? (leaning **no**) |
+| B1 | Does a dumbbell stack with an FS training area? |
+| B2 | The exact AFK-safe BT ratio for each area |
+| B8 | Jump Force tick: 1.03 s or 1.15 s? |
+| B12 | The FS aura ladder |
+| C1–C4 | Base damage and HP formulas; Energy Sphere and Bullet Punch damage; cooldowns |
+| D1–D4 | Which island is which; a full map |
+| E2 | When the weekly quests reset |
+| A4, A11 | Prices of shop-only presence auras; what "Demon Pact Contract" is |
+| E9 | Rank B's alive time: 30 min (wiki) or 10 min (v1.17 recording)? |
+
+### Added in this release
+
+- Fifteen chapters (Parts I–XV) and seven reference tables.
+- Research notes, the [source register](research/source-directory.md) and the
+  [research index](research/research-index.md).
+- [MASTER-TOC.md](MASTER-TOC.md), [MASTER-GUIDE.md](MASTER-GUIDE.md) and the searchable
+  [HTML edition](html/index.html). All three are generated by `tools/build_guide.py`.
+- Five diagrams as static SVG in [assets/diagrams](assets/diagrams/README.md), re-rendered from
+  the chapters by `tools/render_diagrams.py`.
+- `tools/strategy_math.py`, which recomputes every derived number in Part XII.
+- `tools/check_links.py`, which checks every link and anchor.
+
+---
+
+## How to record a new version
+
+1. Add a section above this one with the same fields.
+2. Add the full entry to [Part XV — Changelog](chapters/15-sources-and-changelog.md#changelog).
+3. Update the version line in [README.md](README.md) and `GUIDE` in `tools/build_guide.py`.
+4. Run `python3 tools/build_guide.py` and `python3 tools/check_links.py`.

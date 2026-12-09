@@ -3,7 +3,7 @@
 > **Compiled 2026-12-09** (listings read about 04:30–05:00 UTC).
 > **Scope:** YouTube videos about the **new** Super Power Training Simulator (place 2202352383, universe 767752328), relaunched 25 Nov 2026, uploaded on or after 2026-11-20. Excluded: SPTS Classic (sub-place 117251918330975), anything about the pre-relaunch game, and separate SPTS-named games (see §3).
 > **Result:** 87 qualifying videos from 33 channels (§2), and the rejected candidates (§3). Every fact in §4 has a source label; §5 groups them as new, differing, or confirming.
-> **Raw downloads** (RSS, listings, thumbnails, frame crops) are in the session scratchpad (`/tmp/claude-0/s/330924532265/scratchpad/yt/`). They are not committed.
+> **Raw downloads** (RSS, listings, thumbnails, frame crops) stayed in the research working folder. They are not part of this repository; §2 lists every video with its link.
 
 ## 0. Bottom line
 
@@ -164,15 +164,11 @@ Sorted by upload date (UTC). By type: Video 65, Short 11, Stream (VOD) 8, Live/u
 | Matridox RBLX stat updates 2020-2022 (e.g. [gyZ3PfmY7PA](https://www.youtube.com/watch?v=gyZ3PfmY7PA), [QrupFT1DRik](https://www.youtube.com/watch?v=QrupFT1DRik) "SPTS: Origin") | Matridox RBLX | 2020-11 to 2022-10 | Old game / SPTS Origin. The channel's 2026-11-27 video is included in §2. |
 | carcinatee "Roblox SPTS Origin stat update" videos (e.g. [ASxjOlUhERo](https://www.youtube.com/watch?v=ASxjOlUhERo), [Y_qV_sR6nJg](https://www.youtube.com/watch?v=Y_qV_sR6nJg)) | carcinatee | 2022-10 to 2022-11 | SPTS Origin (separate game). |
 
-**Script and exploit advertisements** about the new game were deliberately **not used as fact sources**. They promote cheating tools rather than document gameplay:
-- [8VkisO0BgQM](https://www.youtube.com/watch?v=8VkisO0BgQM) (Asaiya);
-- [Ox6SYalrwcQ](https://www.youtube.com/watch?v=Ox6SYalrwcQ) (Frost Hub);
-- [5P_xVBE3CrY](https://www.youtube.com/watch?v=5P_xVBE3CrY) (Syntax);
-- [lZ1bsQF-u8Q](https://www.youtube.com/watch?v=lZ1bsQF-u8Q) (LysxDev);
-- [GG1INO8OW98](https://www.youtube.com/watch?v=GG1INO8OW98) (SaveAki);
-- [PZIJJ1w7_HI](https://www.youtube.com/watch?v=PZIJJ1w7_HI) (Vyrux).
+**Script and exploit advertisements** were deliberately **excluded and are not linked**: six
+videos advertising cheat scripts for the new game and two for SPTS Classic. They promote
+cheating tools rather than document gameplay, and this guide does not point readers to them.
 
-Two SPTS **Classic** script videos ([bSY2IePtRM0](https://www.youtube.com/watch?v=bSY2IePtRM0), [9b0WYHyt-7k](https://www.youtube.com/watch?v=9b0WYHyt-7k)) were also dropped. Search results for other SPTS-named games (Reimagined, RNG, Legends, Origin, Endless, etc.) were filtered out during discovery and are not listed.
+Search results for other SPTS-named games (Reimagined, RNG, Legends, Origin, Endless, etc.) were filtered out during discovery and are not listed.
 
 
 ## 4. Per-video facts
@@ -641,7 +637,7 @@ Same order and numbers as the table in §2. Labels: [D] in description · [T] fr
 ### 64. The BEST way to AFK GRIND SHARDS in SPTS
 - **URL:** https://www.youtube.com/watch?v=xRbcrABhYk4
 - **Channel:** Drello · **Uploaded:** 2026-12-07 02:12 · **Views (2026-12-09):** 9,464 · **Length:** 7:05 · **Type:** Video
-- [D] An AutoHotkey (PC) script that sends the R key every 100 ms while Roblox is the active window (F7 toggles it, F8 exits). Claims "MILLIONS of shards overnight".
+- [D] Describes a third-party PC macro for AFK shard farming and claims "MILLIONS of shards overnight". **Unauthorized automation** — not the game's own Auto Train; details deliberately omitted.
 - [T] Thumbnail: "200K+ SHARDS/HR". The search title differs: "How to get the BEST presences from AFK GRINDING SHARDS in SPTS".
 - [F] Player "flyingfoxie999" with the "OG Elite" title; aerial view of the bridge and city.
 
@@ -694,7 +690,7 @@ Same order and numbers as the table in §2. Labels: [D] in description · [T] fr
 ### 72. How to get the MOST Shards in Roblox SPTS | Pc & Mobile
 - **URL:** https://www.youtube.com/watch?v=ASG2m1RALow
 - **Channel:** SirUsefull · **Uploaded:** 2026-12-07 16:49 · **Views (2026-12-09):** 5,353 · **Length:** 6:02 · **Type:** Video
-- [D] The best PC and mobile methods to get shards; recommends TinyTask (a macro recorder) and credits AuroTricks.
+- [D] The best PC and mobile methods to get shards; recommends a third-party macro recorder (**unauthorized automation**; not used) and credits AuroTricks.
 - [T] Thumbnail: "999M+" shards; Roblox game tile "74% - 8.6K".
 - [F] Version label 1.19; "[Leader] Oblivion / SirUsefull" on the bridge; a black sphere among sea islands.
 
@@ -819,7 +815,7 @@ Same order and numbers as the table in §2. Labels: [D] in description · [T] fr
 - **Collection:**
   - Tooltip format "DMG by tier: I +120% / II +160% / III ... / IV +270% - Max tier (IV)" - [KeRdbmOIzHE](https://www.youtube.com/watch?v=KeRdbmOIzHE).
   - The creator states that "Collection and Hunt index can also boost certain things like training, DMG, and total health".
-- **Rank display names** use "<letter> - Class": Sath's "E-Class Rank Emblem" ([G7y3ju2s8Ic](https://www.youtube.com/watch?v=G7y3ju2s8Ic)), "C-Classe" ([SQSCl0PFlKA](https://www.youtube.com/watch?v=SQSCl0PFlKA)), "A - Class" ([3KEogPhR3N4](https://www.youtube.com/watch?v=3KEogPhR3N4), [IdE5YgQTy7g](https://www.youtube.com/watch?v=IdE5YgQTy7g)), "S - Class" ([IUWebmosEWc](https://www.youtube.com/watch?v=IUWebmosEWc)).
+- **Rank display names** use "&lt;letter&gt; - Class": Sath's "E-Class Rank Emblem" ([G7y3ju2s8Ic](https://www.youtube.com/watch?v=G7y3ju2s8Ic)), "C-Classe" ([SQSCl0PFlKA](https://www.youtube.com/watch?v=SQSCl0PFlKA)), "A - Class" ([3KEogPhR3N4](https://www.youtube.com/watch?v=3KEogPhR3N4), [IdE5YgQTy7g](https://www.youtube.com/watch?v=IdE5YgQTy7g)), "S - Class" ([IUWebmosEWc](https://www.youtube.com/watch?v=IUWebmosEWc)).
 - **Player cards** show Name, Rank, Status (e.g. Innocent), Reputation, and Innocents / Villains / Heroes Killed ([IdE5YgQTy7g](https://www.youtube.com/watch?v=IdE5YgQTy7g), [IUWebmosEWc](https://www.youtube.com/watch?v=IUWebmosEWc)). The stats panel has a "Click Here to Upgrade And Train Faster!!!" prompt next to the multipliers.
 - **Landmarks and boards:**
   - "100 Most Famous Superheroes" (REP) board - [4R_-g63xDUk](https://www.youtube.com/watch?v=4R_-g63xDUk), [_sepit_ni9E](https://www.youtube.com/watch?v=_sepit_ni9E);
@@ -855,8 +851,7 @@ Same order and numbers as the table in §2. Labels: [D] in description · [T] fr
   - VIP/private servers "need to come back", so they were not available on 2026-12-08 ([kjnylOE8Al4](https://www.youtube.com/watch?v=kjnylOE8Al4));
   - one punch from a strong player sends you back to the Safe Zone ([3R_bVe-pI7o](https://www.youtube.com/watch?v=3R_bVe-pI7o), low-confidence source).
 - **AFK shard farming** (reported, not endorsed; macros may break game rules):
-  - Drello's AutoHotkey script taps R every 100 ms ([xRbcrABhYk4](https://www.youtube.com/watch?v=xRbcrABhYk4));
-  - SirUsefull uses TinyTask ([ASG2m1RALow](https://www.youtube.com/watch?v=ASG2m1RALow));
+  - two creators show third-party macro software that keeps attacking while they are away ([xRbcrABhYk4](https://www.youtube.com/watch?v=xRbcrABhYk4), [ASG2m1RALow](https://www.youtube.com/watch?v=ASG2m1RALow)); this is unauthorized automation and the details are omitted;
   - AuroTricks' thumbnail points at the "[TIER: 4] Scarface" gang ([qpv2s3eg9yg](https://www.youtube.com/watch?v=qpv2s3eg9yg)).
   - Shard totals claimed in thumbnails: 1.023M+, 200K+/hour, 600,000, 6.795M, 999M+.
 - **Whale spending (creator claims):** 10,000 Robux + $100 bought 15M tokens (the thumbnail counter shows 15,764,865) - [PT_mvYuXYSQ](https://www.youtube.com/watch?v=PT_mvYuXYSQ); "$400.000 SPENT!" - [8mQoxC069VA](https://www.youtube.com/watch?v=8mQoxC069VA).

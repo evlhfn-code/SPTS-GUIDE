@@ -39,7 +39,7 @@ Rules that apply to every quest:
 - **VIP doubles every token reward** (main, daily and weekly). [S15, S18]
 - Main quests are grouped in **tiers**: finish *every* quest of a tier to receive the tier's
   unlock and to open the next tier. [S15]
-- Almost every quest is **"Train X <stat>"**. Only two quests ask you to defeat enemies
+- Almost every quest is **"Train X &lt;stat&gt;"**. Only two quests ask you to defeat enemies
   (Tier 15 and Tier 28). [S15]
 - Daily and weekly quests also give **Squad Points** to your squad: **15 per daily, 60 per
   weekly** (see [Chapter 10](10-items-and-economy.md)). [S16]
@@ -319,16 +319,31 @@ patch notes in the in-game *Game Updates* panel.
 ## 8. Quest dependencies
 
 ```mermaid
-flowchart LR
-  T1[T1 20 FS/BT] --> T2[T2 PP tool] --> T3[T3 Invisibility + Rock]
-  T3 --> T4[T4 Energy Sphere] --> T5[T5 Reflection] --> T6[T6 Water Run + Weights]
-  T6 --> T7[T7 AFK speed] --> T8[T8 Teleport] --> T9[T9 FLY]
-  T9 --> T10[T10 Bullet Punch] --> T11[T11 Soul Attack] --> T12[T12 Conceal Aura]
-  T12 --> T13 --> T14[T14 Dash] --> T15[T15 Bullies + 150 Shards]
-  T15 --> T16 --> T17[T17 Wings] --> T18 --> T19[T19 Disciple Presence] --> T20
-  T20 --> T21 --> T22[T22 CHAINS] --> T23[T23 DUMBBELLS] --> T24[T24 Hammer Strike]
-  T24 --> T25[T25 Sword Array] --> T26 --> T27 --> T28[T28 Rogue x10] --> T29[T29 Killing Intent] --> T30[T30 Badge]
+flowchart TB
+  subgraph R1["Tiers 1–6 · first hour"]
+    direction LR
+    T1["T1 · start"] --> T2["T2 · PP tool"] --> T3["T3 · Invisibility + Rock"] --> T4["T4 · Energy Sphere"] --> T5["T5 · Reflection + keys"] --> T6["T6 · Water Run + weights"]
+  end
+  subgraph R2["Tiers 7–12"]
+    direction LR
+    T7["T7 · AFK speed"] --> T8["T8 · Teleport"] --> T9["T9 · FLY"] --> T10["T10 · Bullet Punch"] --> T11["T11 · Soul Attack"] --> T12["T12 · Conceal Aura"]
+  end
+  subgraph R3["Tiers 13–18"]
+    direction LR
+    T13["T13 · tokens"] --> T14["T14 · Dash"] --> T15["T15 · Bullies + 150 Shards"] --> T16["T16 · Collection reward"] --> T17["T17 · Beginner Wings"] --> T18["T18 · Hide Wings"]
+  end
+  subgraph R4["Tiers 19–24"]
+    direction LR
+    T19["T19 · Disciple Presence"] --> T20["T20 · Hide Presence"] --> T21["T21 · chains explained"] --> T22["T22 · CHAINS"] --> T23["T23 · DUMBBELLS"] --> T24["T24 · Hammer Strike"]
+  end
+  subgraph R5["Tiers 25–30 · endgame"]
+    direction LR
+    T25["T25 · Sword Array"] --> T26["T26 · tokens"] --> T27["T27 · tokens"] --> T28["T28 · Rogue ×10"] --> T29["T29 · Killing Intent"] --> T30["T30 · Badge"]
+  end
+  R1 --> R2 --> R3 --> R4 --> R5
 ```
+
+*Figure 6.1 — What each of Sath's 30 tiers unlocks, in order. Static image: [quest-dependencies.svg](../assets/diagrams/quest-dependencies.svg).*
 
 **Hidden dependencies** — things a tier needs that the tier text doesn't say (D, from the
 area and gang tables):

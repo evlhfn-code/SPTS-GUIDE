@@ -8,9 +8,11 @@ Source IDs refer to [source-directory.md](source-directory.md).
 | Label | Meaning |
 |---|---|
 | **T1** | Official / first-party: Roblox API data for place 2202352383, official store text, developer patch notes |
+| **T1-mirror** | Official text read from a copy: the developer's patch notes as copied onto the wiki's Game Updates page |
 | **C** | *Confirmed* — tested twice in game by the fan-wiki team (Wiki Tester + Senior Wiki Tester) or measured from recordings |
 | **P** | *Partially tested* — wiki "Stage 1 · Wiki Tester" or "Stage 2 · Senior Wiki Tester" |
 | **R** | *Reported* — community-submitted ("Community info"), not yet tested by a second party |
+| **R+** | *Reported, independently checked* — a community value that a second site measured or checked in game |
 | **D** | *Derived* — calculated in this guide from other values (formula shown) |
 | **U** | *Unverified / Classic carry-over / conflicting* — do not rely on it |
 

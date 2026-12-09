@@ -76,7 +76,7 @@ switching servers; ranks above X were reset to X in 1.21. [S16, S10]
 ¹ A v1.17 recording shows the box at rank C asking 100K Total Power and **10 min** alive for B
 [S30 #20]; the rules changed in 1.21, so this may be the old value (open question E9).
 
-- In game, ranks read "<letter> - Class" ("E-Class Rank Emblem", "A - Class", "S - Class") [S30].
+- In game, ranks read "&lt;letter&gt; - Class" ("E-Class Rank Emblem", "A - Class", "S - Class") [S30].
 - The patch notes call the 2 d 6 h rank "X - Class"; a 1.21 screenshot shows it is X+. [S16]
 - Rank Y+ emblems shine (1.22); the shine is **always on** since 1.23 (*Hide Rank Effects* removed).
 - **Strategy (C):** get the Total Power first and the alive time last — dying resets the timer.
@@ -135,9 +135,9 @@ Combined** shows them together. [S16]
 
 ## 6. Classic-veteran titles
 
-Players with an SPTS Classic save get the **Bloxy Trophy** and a title: **OG <rank>** (played
-Classic before 25 Nov 2026, engraved name + "Since <year>", minimum Veteran) or **Classic
-<rank>**. Trophy ranks: Veteran, Elite, Finest, Apex, Strongest (by tokens spent on Classic
+Players with an SPTS Classic save get the **Bloxy Trophy** and a title: **OG &lt;rank&gt;** (played
+Classic before 25 Nov 2026, engraved name + "Since &lt;year&gt;", minimum Veteran) or **Classic
+&lt;rank&gt;**. Trophy ranks: Veteran, Elite, Finest, Apex, Strongest (by tokens spent on Classic
 multipliers). Both "OG Veteran" and "OG Elite" are visible above players in recordings
 [S30 #26, #84]. Details: [Chapter 10 §11](10-items-and-economy.md#11-bloxy-trophy-and-og-status). [S16]
 

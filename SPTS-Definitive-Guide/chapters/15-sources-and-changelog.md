@@ -1,4 +1,4 @@
-# Chapter 15 — Sources, Limitations and Changelog
+# Part XV — Source Directory, Limitations and Changelog
 
 > **Guide version 1.0** · research closed **9 December 2026** · game version documented: **1.23**
 > (8 Dec 2026) of *Super Power Training Simulator*, place 2202352383.
@@ -513,7 +513,7 @@ about one request per second, TLS on, nothing executed. The full audit is in
 | **Frost Feather wing ladder** +120 / +160 / +210 / +270 % | Collection tooltip (v1.18) | T2/T3 for that family upgraded to C; open question A6 partly answered |
 | The three removed 2.5K weeklies were **1B FS, 500M BT, 100M PP** | Weekly panel (v1.17) | Ch 6 §6 |
 | Rank B asked **10 min** alive in v1.17 (wiki: 30 min) | "Next Rank Req." box | Flagged as a conflict; new open question E9 |
-| "OG Elite" and "OG Veteran" titles; ranks shown as "<letter> - Class" | Name tags and rank cards | Ch 11 §2 and §6 |
+| "OG Elite" and "OG Veteran" titles; ranks shown as "&lt;letter&gt; - Class" | Name tags and rank cards | Ch 11 §2 and §6 |
 
 **What the videos confirmed** (no change needed): Ice Bath "Require: 100+ Body Toughness",
 Red God Star "10T+ Fist Strength", Life Tree "1Sx+ Psychic Power"; chain minimums 25T, 20.77Qi
@@ -732,6 +732,10 @@ Findings this research established that no single source stated:
 - Ch 11: the Ice Bath / Red Acid secret now states it needs Chain I and shows the arithmetic.
 - Ch 6, Ch 10, Ch 12, Ch 13 and `tables/quests.md`: main-quest totals updated from the wiki's
   6,056,570 to 6,056,590 (VIP 12,113,180) after the video review settled Tier 1's reward.
+- Ch 6, Ch 10, Ch 11, Ch 15, `tables/requirements.md` and two research notes: placeholders such
+  as `<rank>` and `<stat>` were hidden by Markdown renderers; they now display.
+- Ch 4, Ch 6, Ch 7 and Ch 8: four diagrams were too wide to read and have been laid out again;
+  static SVG copies are in `assets/diagrams/`.
 
 #### Information that remains unverified
 

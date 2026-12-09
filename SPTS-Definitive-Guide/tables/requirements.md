@@ -181,7 +181,7 @@ Cosmetic. Every rank-up needs Total Power **and** unbroken alive time outside th
 
 ¹ A v1.17 recording shows the "Next Rank Req." box at rank C asking **100K Total Power and 10 min
 alive** [S30 #20]. Rank rules changed in 1.21, so both values may have been right at different
-times (open question E9). Ranks display as "<letter> - Class" in game ("E-Class Rank Emblem",
+times (open question E9). Ranks display as "&lt;letter&gt; - Class" in game ("E-Class Rank Emblem",
 "A - Class").
 
 ---

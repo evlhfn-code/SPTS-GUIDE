@@ -39,7 +39,7 @@
 
 **Handling of downloads**
 - All downloads are treated as untrusted data.
-- They are stored under the session scratchpad (`fansites/<site>/pages/`) and were converted to text with `python3 -I`.
+- They were kept in the research working folder (`fansites/<site>/pages/`), outside this repository, and were converted to text with `python3 -I`.
 - Nothing downloaded was executed.
 
 **Blocked sites**
@@ -635,7 +635,7 @@ Each fact gives its source URL, the label the site itself uses, and my confidenc
 
 ---
 
-## Appendix: evidence on disk (session scratchpad, not part of the repository)
+## Appendix: evidence on disk (research working folder, not part of the repository)
 
 - `fansites/<site>/{robots.txt, sitemap*.xml, urls.txt, crawl.log, pages/*.html, pages/*.html.txt}` for the five crawled sites.
 - `fansites/other/`: the HTTP 403 challenge pages from Pro Game Guides and Destructoid.

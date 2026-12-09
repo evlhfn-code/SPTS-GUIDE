@@ -50,49 +50,29 @@ Every location card below uses these fields: **look** (how to recognise it), **h
 *Figure 7.1 — Side view of the world by height, from text descriptions. Not to scale.*
 
 ```mermaid
-flowchart TB
-  subgraph SKY["Sky (Fly)"]
-    RGS["Red God Star — FS x800,000<br/>highest, above map centre"]
-    GGS["Green God Star — FS x40,000<br/>above the Iceberg"]
-    BGS["Blue God Star — FS x2,000<br/>~Zen Temple height, map corner"]
-    ZEN["Floating Zen Temple — 10 PP spots"]
-    MOON["Crescent Moon — PP x400Qa"]
-    SKYH["Sky Hideout — T6 Primal"]
-    CRY["Crystal — FS x100<br/>cloud above the Tornado"]
+flowchart BT
+  subgraph CITY["City Island · walk"]
+    direction LR
+    SAFE["Safe Zone<br/>(spawn)"] --- SATH["Sath"] --- ROCK["The Rock<br/>FS x10"] ~~~ PORT["City Port<br/>Ice Bath x5 · Fire Bath x10"] ~~~ GYM["Gym<br/>AFK MS / JF"]
+    SHOP["Exclusive Shop"] --- PARK["Park<br/>Shard Collector"] ~~~ DM["Diamond Motor<br/>T1 Bully"] ~~~ CS["Construction Site<br/>T2 Gangster"] ~~~ DST["DST entrance<br/>BT x2,000 → x800,000"]
   end
-  subgraph SEA["Sea (Water Run / Fly)"]
-    ICE["Iceberg — BT x20"]
-    TOR["Tornado — BT x50"]
-    STORM["Storm Island — T4 Scarface"]
-    RUNIC["Old Runic — T5 The Bolt"]
-    CAMP["Campfire — T3 Crusher"]
-    VOL["Volcano — BT x100<br/>T9 Champion, T10 Overlord"]
-    FAI["Fire and Ice — T7 Rogue / T8 Slayer"]
-    NPCI["NPC Island (role unknown)"]
+  subgraph SEA["Sea · Water Run (T6) or Fly (T9)"]
+    direction LR
+    ICE["Iceberg<br/>BT x20"] ~~~ STORM["Storm Island<br/>T4 Scarface"] --- TOR["Tornado<br/>BT x50"] -->|"past the Tornado"| RUNIC["Old Runic<br/>T5 The Bolt"]
+    CAMP["Campfire · T3 Crusher<br/>just past the city"] ~~~ VOL["Volcano · BT x100<br/>T9 Champion · T10 Overlord"] ~~~ FAI["Fire and Ice<br/>T7 Rogue · T8 Slayer"] ~~~ NPCI["NPC Island<br/>role unknown"]
   end
-  subgraph CITY["City Island (walk)"]
-    SAFE["Safe Zone (spawn)"]
-    SATH["Sath"]
-    ROCK["The Rock — FS x10"]
-    PORT["City Port — Ice Bath x5 / Fire Bath x10"]
-    GYM["Gym — AFK MS/JF"]
-    SHOP["Exclusive Shop"]
-    PARK["Park — Shard Collector"]
-    DM["Diamond Motor — T1 Bully"]
-    CS["Construction Site — T2 Gangster"]
-    DST["DST entrance — BT x2,000 → x800,000"]
+  subgraph SKY["Sky · Fly (T9)"]
+    direction LR
+    CRY["Crystal · FS x100<br/>cloud above the Tornado"] ~~~ BGS["Blue God Star · FS x2,000<br/>Zen Temple height, map corner"] ~~~ GGS["Green God Star · FS x40,000<br/>high above the Iceberg"] ~~~ RGS["Red God Star · FS x800,000<br/>highest point, above the centre"]
+    SKYH["Sky Hideout<br/>T6 Primal"] ~~~ ZEN["Floating Zen Temple<br/>10 PP spots"] -.- MOON["Crescent Moon · PP x400Qa<br/>behind and above the<br/>temple's Spirit Gate"]
   end
-  SAFE --- SATH --- ROCK
-  SHOP --- PARK
-  CITY -->|"just past the city"| CAMP
-  TOR --- STORM
-  TOR -->|"past the Tornado"| RUNIC
-  CRY -.->|"above"| TOR
-  GGS -.->|"above"| ICE
-  MOON -.->|"behind & above the Spirit Gate"| ZEN
+  CITY -->|"Water Run or Fly"| SEA -->|"Fly"| SKY
 ```
 
-*Figure 7.2 — Relationship map. Solid lines: "next to / near". Dotted arrows: "above".*
+*Figure 7.2 — Relationship map, from the city (bottom) up to the sky (top). Solid lines join
+places that are next to each other; the arrow means "past"; the dotted line joins the Zen Temple
+to the Crescent Moon behind and above it. Where a place sits relative to another layer is written
+in its box. Not to scale. Static image: [world-layers.svg](../assets/diagrams/world-layers.svg).*
 
 ---
 

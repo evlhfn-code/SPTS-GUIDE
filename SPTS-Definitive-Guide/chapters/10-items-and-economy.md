@@ -47,6 +47,8 @@ flowchart LR
   G2["Gang kills (10 % armor)"] --> A["Armor sets → HP, set bonuses"]
 ```
 
+*Figure 10.1 — Where each currency comes from and what it buys. Static image: [economy-flow.svg](../assets/diagrams/economy-flow.svg).*
+
 | Currency | Earned from | Spent on | Tradeable | Conf. |
 |---|---|---|---|---|
 | **Tokens** | 500/min outside the Safe Zone; quests; Robux | **Token multipliers** | Gift (Robux only) | C / T1 |
@@ -393,7 +395,7 @@ For players who had **SPTS Classic** saves. [S16]
 | **Bloxy Trophy** | Cosmetic hotbar item; 8 s cooldown. Raise it to make lower-ranked players near you shield their eyes (14 studs), fall over (18), kneel (22) or bow (30). |
 | Trophy rank | From tokens you spent on Classic multipliers: **Veteran 20K · Elite 200K · Finest 2M · Apex 5M · Strongest 10M** (Apex/Strongest lowered from 20M/200M in 1.23) |
 | Fails when | Target has an equal/higher trophy rank, attacked within 10 s, or has >1,000× your TP ("Trophy failed!") |
-| **OG** | Played Classic before 25 Nov 2026 → "OG <rank>" title, engraved name + "Since <year>", minimum Veteran; others get "Classic <rank>" |
+| **OG** | Played Classic before 25 Nov 2026 → "OG &lt;rank&gt;" title, engraved name + "Since &lt;year&gt;", minimum Veteran; others get "Classic &lt;rank&gt;" |
 | Rank check | On every join; never goes down |
 
 Classic **stats do not carry over**; the trophy and title are the migration rewards. [S16]
