@@ -31,9 +31,13 @@
   <a class="brand" href="#{{HOME_ID}}"><span class="brand-full">{{SHORT_TITLE}}</span><span class="brand-short">SPTS</span> <span class="ver">v{{VERSION}}</span></a>
   <div class="search" role="search">
     <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-    <input id="q" type="search" placeholder="Search the guide" autocomplete="off" spellcheck="false" aria-label="Search the guide" aria-controls="results" aria-expanded="false">
+    <input id="q" type="search" role="combobox" placeholder="Search the guide" autocomplete="off" spellcheck="false" aria-label="Search the guide" aria-autocomplete="list" aria-controls="results-list" aria-expanded="false">
     <kbd class="search-key" aria-hidden="true">/</kbd>
-    <div id="results" class="results" role="listbox" aria-label="Search results"></div>
+    <div id="results" class="results">
+      <div class="count" aria-hidden="true"></div>
+      <div id="results-list" role="listbox" aria-label="Search results"></div>
+    </div>
+    <div id="search-status" class="vh" role="status"></div>
   </div>
   <div class="tools">
     <button class="icon-btn" id="expand-all" type="button" title="Expand all sections" aria-label="Expand all sections">

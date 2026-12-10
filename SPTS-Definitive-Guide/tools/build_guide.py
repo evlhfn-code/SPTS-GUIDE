@@ -541,7 +541,11 @@ def build_nav(docs: dict[str, list[Doc]]) -> str:
             if subs:
                 items = "".join(f'<li><a href="#{d.html_id(h.local)}">{html.escape(plain_text(h.text))}</a></li>'
                                 for h in subs)
-                out.append(f"<li><details><summary>{top}</summary><ul>{items}</ul></details></li>")
+                # The link stays out of <summary>: a link inside the toggle is a control inside a
+                # control, which screen readers and keyboards handle badly (axe: nested-interactive).
+                name = html.escape("Home" if key == "home" else d.title)
+                out.append(f'<li class="has-sub">{top}<details><summary><span class="vh">Sections of {name}'
+                           f"</span></summary><ul>{items}</ul></details></li>")
             else:
                 out.append(f"<li>{top}</li>")
         out.append("</ul></div>")
