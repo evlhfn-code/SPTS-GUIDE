@@ -1,6 +1,6 @@
 # Part XI — Achievements, Badges, Ranks and Secrets
 
-> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](01-introduction.md#15-how-to-read-this-guide-confidence-labels).
 
 The new SPTS has **no in-game achievement list**. Its "achievements" are a **Roblox badge**,
@@ -138,9 +138,10 @@ Combined** shows them together. [S16]
 
 ## 6. Classic-veteran titles
 
-Players with an SPTS Classic save get the **Bloxy Trophy** and a title: **OG &lt;rank&gt;** (played
-Classic before 25 Nov 2026, engraved name + "Since &lt;year&gt;", minimum Veteran) or **Classic
-&lt;rank&gt;**. Trophy ranks: Veteran, Elite, Finest, Apex, Strongest (by tokens spent on Classic
+Players with an SPTS Classic save get the **Bloxy Trophy** and a title: **OG &lt;rank&gt;** (since
+1.25 for players who started Classic before 2020; before, for everyone who played Classic before
+25 Nov 2026; engraved name + "Since &lt;year&gt;", minimum Veteran) or **Classic &lt;rank&gt;**.
+Everyone kept their trophy when 1.25 changed the rule [S10]. Trophy ranks: Veteran, Elite, Finest, Apex, Strongest (by tokens spent on Classic
 multipliers). Both "OG Veteran" and "OG Elite" are visible above players in recordings
 [S30 #37, #84]. Details: [Chapter 10 §11](10-items-and-economy.md#11-bloxy-trophy-and-og-status). [S16]
 

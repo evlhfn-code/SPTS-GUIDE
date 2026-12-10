@@ -1,6 +1,6 @@
 # Part X — Currencies, Items, Equipment and Economy
 
-> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](01-introduction.md#15-how-to-read-this-guide-confidence-labels).
 
 > [!IMPORTANT]
@@ -136,8 +136,8 @@ stats. What it does: [Chapter 8 §10.1](08-combat-and-pvp.md#101-defeat-log-and-
 | Main Quest Tier 15 | **150 Shards** | C |
 | X2 Shard Drop pass | Doubles every gang drop | T1 |
 
-Spend Shards at the **Shard Collector** (Mystery Merchant packs) or the **Shop Keeper**
-(Exclusive Shop). Per-gang Shard tables and farming math: [Chapter 9](09-bosses-and-enemies.md#6-farming-math).
+Since 1.25 your Shards show next to your Tokens on screen all the time. [S10] Spend Shards at
+the **Shard Collector** (Mystery Merchant packs) or the **Shop Keeper** (Exclusive Shop). Per-gang Shard tables and farming math: [Chapter 9](09-bosses-and-enemies.md#6-farming-math).
 
 ---
 
@@ -169,9 +169,15 @@ which are still sold (for Classic). [S08, S18]
 | 3 months | 1,500 R\$ |
 
 **VIP gives:** double tokens from **quest rewards** and **token purchases**; a VIP cape; a VIP
-name and chat tag. [S18] Separate **"(Classic)"** VIP products exist for SPTS Classic (created on
-launch day). Launch gift: 1 day of VIP in Classic for playing the new game in its first 14 days
-(T1-mirror). [S08, S10]
+name and chat tag. [S18] Since 1.25 the quest panels say **VIP x2** in their titles, and the Token
+amounts on them already include the VIP bonus (T1-mirror). Separate **"(Classic)"** VIP products
+exist for SPTS Classic (created on launch day). Launch gift: 1 day of VIP in Classic for playing the
+new game in its first 14 days (T1-mirror). [S08, S10]
+
+**Classic VIP counts here (1.25):** VIP you held in SPTS Classic on 10 December 2026 also counts
+in this game. What is left of it is added once, on your next visit before the end of 2026. Your
+VIP in Classic stays as it is, and VIP bought there after 10 December is not added (T1-mirror,
+and the wiki's Bloxy Trophy page). [S10, S16]
 
 ### 4.3 Starter Packs (added 1.18)
 
@@ -344,6 +350,8 @@ pack aura, and count Disciple Presence for its Collection bonus (D). [S16]
   Singularity. [S16]
 - **Turning it off:** *Disable Presence* (after Tier 19) and *Hide Presence* (after Tier 20) —
   whether these are one setting is unresolved (E3).
+- **Equip Best (1.25):** picks the presence aura that helps the stat you are training right now.
+  When you are not training, it picks the one with the highest total, as before. [S10]
 
 ---
 
@@ -351,8 +359,9 @@ pack aura, and count Disciple Presence for its Collection bonus (D). [S16]
 
 ### 8.1 Gang armor (drops)
 
-Ten sets of five pieces (Helmet, Pauldron, Chest, Glove, Leg Guard), **+25 % → +800 % HP** per full
-set, with Hunt Index set bonuses. Full tables and drop maths: [Chapter 9 §5](09-bosses-and-enemies.md#5-armor-sets-by-gang).
+Ten sets of five pieces (Helmet, Pauldron, Chest, Glove, Leg Guard), **+25 % → +910 % HP** per full
+set, with Hunt Index set bonuses. The top set, Overlord's, gives **+910 %** since 1.25 (it was
++800 %). [S10, S16] Full tables and drop maths: [Chapter 9 §5](09-bosses-and-enemies.md#5-armor-sets-by-gang).
 
 ### 8.2 Shop armor (Exclusive Shop — Shop Only)
 
@@ -390,7 +399,8 @@ wear the look of another. Pick an item you own and press **Use as Skin**. A skin
 stats**, and it needs the same requirement as equipping the item. *Hide Equipment*, *Hide Wings*
 and *Hide Presence* hide the look whichever slot it comes from. On phones and tablets the
 Inventory has a layout of its own: a bigger item list, and a tap on an item opens it as a card
-with large buttons. [S10, S16]
+with large buttons. Since 1.25 an **Unequip Skins** button in the Inventory takes all your skins
+off at once. [S10, S16]
 
 ---
 
@@ -426,7 +436,8 @@ For players who had **SPTS Classic** saves. [S16]
 | **Bloxy Trophy** | Cosmetic hotbar item; 8 s cooldown. Raise it to make lower-ranked players near you shield their eyes (14 studs), fall over (18), kneel (22) or bow (30). |
 | Trophy rank | From tokens you spent on Classic multipliers: **Veteran 20K · Elite 200K · Finest 2M · Apex 5M · Strongest 10M** (Apex/Strongest lowered from 20M/200M in 1.23) |
 | Fails when | Target has an equal/higher trophy rank, attacked within 10 s, or has >1,000× your TP ("Trophy failed!") |
-| **OG** | Played Classic before 25 Nov 2026 → "OG &lt;rank&gt;" title, engraved name + "Since &lt;year&gt;", minimum Veteran; others get "Classic &lt;rank&gt;" |
+| **OG** | Since 1.25: started Classic **before 2020** → "OG &lt;rank&gt;" title, engraved name + "Since &lt;year&gt;", minimum Veteran; other Classic players show as "Classic &lt;rank&gt;". Everyone kept their trophy. Before 1.25, OG went to everyone who played Classic before 25 Nov 2026 |
+| **Classic VIP** (1.25) | VIP held in Classic on 10 Dec 2026 is added once in this game, on your next visit before the end of 2026 ([§4.2](#42-vip-t1-prices)) |
 | Rank check | On every join; never goes down |
 
 Classic **stats do not carry over**; the trophy and title are the migration rewards. [S16]
@@ -441,7 +452,7 @@ Classic **stats do not carry over**; the trophy and title are the migration rewa
 | Create | **1Qa Total Power** | C |
 | Size | Up to 100 | C |
 | Ranks | Leader (1), Vice (2), Officer (3), Recruiter (4), Member (unlimited). What each rank can do was checked in game; the limits come from the SPTS Classic V1.80 squad log | C (permissions) / U (limits) |
-| Invite | Same server only; kick/promote/demote from any server | C |
+| Invite | Same server only; kick/promote/demote from any server. Since 1.25 Kick asks first: "Kick NAME from your squad?" | C / T1-mirror |
 | Friendly fire | Settings → Prevent Damage to Squad Members; since 1.24 also Prevent Damage to Ally Squads (off by default) | C / T1-mirror |
 | Leader leaves | Highest rank takes over (SPTS Classic V1.80 rules, not checked in the new game) | U |
 
@@ -462,14 +473,18 @@ other squads asking yours for an alliance. [S10, S16]
 
 | List | How many | How it works | Conf. |
 |---|---|---|---|
-| Allies | Up to 3 squads | Ask a squad by name; it starts when they accept, and either side can end it | C |
-| Enemies | Up to 5 squads | Your squad's own list; the other squad is not asked | C |
+| Allies | Up to **10** squads (3 before 1.25) | Ask a squad by name; it starts when they accept, and either side can end it | C |
+| Enemies | Up to **20** squads (5 before 1.25) | Your squad's own list; the other squad is not asked | C |
 
 Members of those squads near you get a small ALLY or ENEMY tag, and you get a chat line when you
 join a server with players from your enemy list; only your squad sees them (T1-mirror). With
 *Prevent Damage to Ally Squads* on (Settings, off by default) your attacks no longer hurt members
 of allied squads. When a squadmate is defeated by a player outside your squad, your squad in that
 server is told and can take revenge for them ([Chapter 8 §10.1](08-combat-and-pvp.md#101-defeat-log-and-revenge-124)).
+
+**Fixed in 1.25:** a press on a page or on the large text box could reach buttons hidden under it,
+so a squad member could be kicked by accident; and an officer could not be demoted while the squad
+had 4 recruiters ("ERROR(69)"). [S10]
 
 Derived (D): a member can add at most 7 × 400 = **2,800 points/week**; a full squad at most 280,000.
 

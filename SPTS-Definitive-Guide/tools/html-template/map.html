@@ -45,7 +45,16 @@
     <div class="map-labels" id="labels" aria-hidden="true"></div>
     <div class="map-arrows" id="arrows"></div>
 
+    <div class="map-find" id="find" role="search" aria-label="Find a place" hidden>
+      <label class="vh" for="find-q">Find a place on the map</label>
+      <svg class="find-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="find-q" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="find-list" autocomplete="off" spellcheck="false" enterkeyhint="go" placeholder="Find a place">
+      <kbd class="find-key" aria-hidden="true">/</kbd>
+      <ul class="find-list" id="find-list" role="listbox" aria-label="Matching places" hidden></ul>
+    </div>
+
     <div class="map-ctrl" id="ctrl" hidden>
+      <div class="ctrl-col">
       <div class="ctrl-group" role="group" aria-label="Zoom">
         <button type="button" class="ctrl-btn" data-act="zoom-in" title="Zoom in (+)" aria-label="Zoom in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
         <button type="button" class="ctrl-btn" data-act="zoom-out" title="Zoom out (−)" aria-label="Zoom out"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button>
@@ -56,11 +65,17 @@
         <button type="button" class="ctrl-btn" data-act="turn-right" title="Turn right (E)" aria-label="Turn right"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6M20 4v5h-5"/></svg></button>
         <button type="button" class="ctrl-btn" data-act="tilt" id="tilt-btn" title="Tilt to 3D or back to straight down (W/S)" aria-label="Tilt the map" aria-pressed="false"><span class="ctrl-txt">3D</span></button>
       </div>
+      </div>
+      <div class="ctrl-col">
       <div class="ctrl-group" role="group" aria-label="View">
         <button type="button" class="ctrl-btn" data-act="street" id="street-btn" title="Street view: drag the figure onto the map, or press to start at the nearest spot" aria-label="Street view"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2.6"/><path d="M8.5 21v-6H7v-4.2A2.8 2.8 0 0 1 9.8 8h4.4A2.8 2.8 0 0 1 17 10.8V15h-1.5v6"/></svg></button>
         <button type="button" class="ctrl-btn" data-act="night" id="night-btn" title="Day or night" aria-label="Night" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13.5A8 8 0 1 1 10.5 4a6.3 6.3 0 0 0 9.5 9.5z"/></svg></button>
         <button type="button" class="ctrl-btn" data-act="labels" id="labels-btn" title="Show or hide names (L)" aria-label="Names" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h10M4 17h13"/></svg></button>
         <button type="button" class="ctrl-btn" data-act="full" id="full-btn" title="Full screen (F)" aria-label="Full screen" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+      </div>
+      <div class="ctrl-group">
+        <button type="button" class="ctrl-btn" data-act="help" id="help-btn" title="Help and settings (?)" aria-label="Help and settings" aria-haspopup="dialog"><span class="ctrl-txt ctrl-q" aria-hidden="true">?</span></button>
+      </div>
       </div>
     </div>
 
@@ -82,10 +97,66 @@
     <p class="map-hint" id="map-hint" hidden></p>
     <p class="vh" id="map-live" aria-live="polite"></p>
   </div>
-  <p class="vh" id="map-keys">Drag to move the map, use the mouse wheel or pinch to zoom, and right-drag
-  or drag with Control held to turn and tilt. With the map focused: arrow keys move, plus and minus
-  zoom, Q and E turn, W and S tilt, T looks straight down. In street view the arrow keys look around.
-  The list of places below has the same places as buttons.</p>
+  <p class="vh" id="map-keys">Arrow keys move the map, plus and minus zoom, Q and E turn, W and S tilt,
+  T looks straight down and Home shows the whole map. N and Shift+N go to the next and previous place,
+  Enter opens the chosen place, and slash finds a place by name. Question mark lists every key and the
+  settings. In street view the arrow keys look around and Enter walks the way you face. The list of
+  places beside the map has every place and works without it.</p>
+
+  <dialog class="map-help" id="map-help" aria-labelledby="help-h">
+    <div class="help-head">
+      <h2 id="help-h">Help and settings</h2>
+      <button type="button" class="help-x" id="help-x" aria-label="Close">×</button>
+    </div>
+    <fieldset class="help-sets">
+      <legend>Settings</legend>
+      <label class="help-set"><input type="checkbox" id="set-big"> <span><strong>Larger names</strong>
+      Bigger labels on the map. Fewer fit, so zoom in to see more.</span></label>
+      <label class="help-set"><input type="checkbox" id="set-still"> <span><strong>Pause motion</strong>
+      The water, clouds and spinning things stop, and the map jumps instead of flying. On already if
+      your device asks for reduced motion. Key: P.</span></label>
+    </fieldset>
+    <h3>Mouse</h3>
+    <ul class="help-list">
+      <li>Drag to move, and scroll to zoom. Double-click zooms in.</li>
+      <li>Right-drag, or drag with Ctrl or Shift held, to turn and tilt.</li>
+      <li>Click a place or its name to pick it. Drag the figure button onto the map for street view.</li>
+    </ul>
+    <h3>Touch</h3>
+    <ul class="help-list">
+      <li>Drag with one finger to move, and pinch to zoom.</li>
+      <li>Twist two fingers to turn, and drag two fingers up or down to tilt.</li>
+      <li>Every gesture also has a button: zoom, turn, tilt, and the compass to face north again.</li>
+    </ul>
+    <h3>Keyboard</h3>
+    <p class="help-note">Click the map or tab to it first: the keys work while it has a frame around it.</p>
+    <table class="help-keys">
+      <caption class="vh">Keys on the map</caption>
+      <tbody>
+        <tr><th scope="row"><kbd>←</kbd> <kbd>↑</kbd> <kbd>→</kbd> <kbd>↓</kbd></th><td>Move the map</td></tr>
+        <tr><th scope="row"><kbd>+</kbd> <kbd>−</kbd></th><td>Zoom in and out</td></tr>
+        <tr><th scope="row"><kbd>Q</kbd> <kbd>E</kbd></th><td>Turn left and right</td></tr>
+        <tr><th scope="row"><kbd>W</kbd> <kbd>S</kbd></th><td>Tilt up and down</td></tr>
+        <tr><th scope="row"><kbd>T</kbd></th><td>Face north and look straight down</td></tr>
+        <tr><th scope="row"><kbd>Home</kbd></th><td>The whole map</td></tr>
+        <tr><th scope="row"><kbd>N</kbd> <kbd>Shift</kbd>+<kbd>N</kbd></th><td>Next and previous place</td></tr>
+        <tr><th scope="row"><kbd>Enter</kbd></th><td>Open the chosen place's details (with nothing chosen: pick the place nearest the middle)</td></tr>
+        <tr><th scope="row"><kbd>Esc</kbd></th><td>Clear the choice</td></tr>
+        <tr><th scope="row"><kbd>/</kbd></th><td>Find a place by name</td></tr>
+        <tr><th scope="row"><kbd>L</kbd> <kbd>F</kbd> <kbd>P</kbd></th><td>Names on or off, full screen, pause motion</td></tr>
+        <tr><th scope="row"><kbd>?</kbd></th><td>This help</td></tr>
+      </tbody>
+    </table>
+    <h3>Street view</h3>
+    <ul class="help-list">
+      <li>Drag, or use the arrow keys, to look around; the plus and minus keys zoom.</li>
+      <li>Press an arrow on the ground, or <kbd>Enter</kbd>, to walk the way you face. <kbd>Esc</kbd> goes back to the map.</li>
+      <li>"Jump to" goes straight to any spot.</li>
+    </ul>
+    <h3>Screen readers</h3>
+    <p class="help-note">The map says where it is after each move. Every place, with all its details, is also in
+    <a href="#places-h" id="help-places">the list of places</a>, which works without the map.</p>
+  </dialog>
 </section>
 
 <aside class="map-side" id="side" aria-labelledby="map-title">

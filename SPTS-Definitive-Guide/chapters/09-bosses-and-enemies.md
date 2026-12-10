@@ -1,11 +1,11 @@
 # Part IX — Bosses and Enemies
 
-> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](01-introduction.md#15-how-to-read-this-guide-confidence-labels).
 
 The new SPTS's PvE content is **ten gangs of enemy NPCs**, from **Tier 1 Bully** to
 **Tier 10 Overlord**. They drop **Shards** (the currency for wings and presence auras) and
-**armor**. **There are no bosses, raids or world events** in v1.24: no source mentions one, and
+**armor**. **There are no bosses, raids or world events** in v1.25: no source mentions one, and
 the only Roblox "event" on the experience is a pre-relaunch Classic Halloween event. [S17, S09]
 
 **In this chapter**
@@ -38,6 +38,8 @@ the only Roblox "event" on the experience is a pre-relaunch Classic Halloween ev
 | **Impossible** | You do no damage at all |
 
 - "**Too weak!**" appears when your hit does less than 1 % of a monster's HP (1.22). [S10]
+- **Monster guide (1.25):** a button in the guide row, the red skull, points you to the strongest
+  monsters you can beat comfortably. With no easy monsters yet, it shows the weakest ones. [S10]
 - The **recommended TP** is a guideline only; the label reads your real stats. A high-BT,
   low-FS player used to see "Easy" and still couldn't hurt anything — that's why 1.15 changed
   it. [S10]
@@ -164,8 +166,8 @@ Each card: where, what you need, what you get, and how to approach it.
 | Where | **At the Volcano** ("Volcano Cave"), inside it through a hole in its side (R) |
 | Group | 2 |
 | You need | Soul Attack **700Sx PP** (rec. **204Sp** TP) |
-| Drops | **50,000 Shards** (100,000) — community info; set name **Unknown** in the Hunt Index (one site says "Overlord set"); +800 % HP, **+3 %** FS/BT/PP |
-| Note | The strongest enemy in the game as of game version 1.24. |
+| Drops | **50,000 Shards** (100,000) — community info; set name **Unknown** in the Hunt Index (one site says "Overlord set"); **+910 % HP** since 1.25 (+800 % before, T1-mirror), **+3 %** FS/BT/PP |
+| Note | The strongest enemy in the game as of game version 1.25 (1.25 added no enemies). |
 
 Sources: S17 (gangs, shard collector), S16 (armor).
 
@@ -206,9 +208,11 @@ Sources: S17 (gangs, shard collector), S16 (armor).
 | 7 | Titan | +91 % | +65 % | +81 % | +39 % | +49 % | **+325 %** | +1.5 % |
 | 8 | Demon | +126 % | +90 % | +112 % | +54 % | +68 % | **+450 %** | +2 % |
 | 9 | Crystal | +168 % | +120 % | +150 % | +72 % | +90 % | **+600 %** | +2 % |
-| 10 | Unknown | +224 % | +160 % | +200 % | +96 % | +120 % | **+800 %** | +3 % |
+| 10 | Unknown | +224 % | +160 % | +200 % | +96 % | +120 % | **+910 %** (1.25) | +3 % |
 
-Per-piece values R; "Full set HP" re-added here (D ✓, every row sums correctly). A complete
+Per-piece values R; "Full set HP" re-added here (D ✓, every row sums correctly except Tier 10).
+**Tier 10 since 1.25:** the patch notes raised the full set from +800 % to **+910 %** (T1-mirror).
+The pieces above still add up to the old +800 %; their values after 1.25 are not published (U). A complete
 set is **Activated** in the **Hunt Index**, which turns on the set bonus. All ten bonuses
 together: **+13 % FS/BT/PP gain**, +5 % HP and +5 % damage (D). [S16]
 
@@ -272,13 +276,14 @@ The helmet alone needs 100 kills on average (50 with the pass). What duplicate p
 | Wings DMG multiplies Soul Attack vs monsters | 1.21 | T1-mirror |
 | A Tier 6 monster no longer falls off its island | 1.21 | T1-mirror |
 | Flickering ground fixed on the monster islands (Coral Harbour, Stormwatch, Sunspire, Blighted Grove) | 1.04 | T1-mirror |
+| Damage numbers on monsters look like the ones on players | 1.25 | T1-mirror |
 | Respawn time of a group, monster HP and damage | — | **U** |
 
 ---
 
 ## 8. Bosses, raids and events
 
-| Content | Status in v1.24 |
+| Content | Status in v1.25 |
 |---|---|
 | Boss fights | **None documented** |
 | Raids / dungeons | **None documented** |

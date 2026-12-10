@@ -81,6 +81,19 @@ a.icon-btn:hover { text-decoration: none; }
 .icon-btn svg, .search-icon, .to-top svg { width: 1.15rem; height: 1.15rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .menu-btn { display: none; }
 .tools { display: flex; gap: .15rem; margin-left: auto; }
+/* World map and Player tools: an icon with its name, the name read aloud even where only the icon shows */
+.btn-lbl { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
+@media (min-width: 1240px) {
+  .icon-btn.has-lbl { width: auto; grid-auto-flow: column; gap: .4rem; padding: 0 .65rem 0 .55rem; color: var(--fg); border-color: var(--border); }
+  .icon-btn.has-lbl .btn-lbl { position: static; width: auto; height: auto; margin: 0; overflow: visible; clip: auto; clip-path: none; font-size: .86rem; font-weight: 600; }
+}
+/* A pin after each place in Chapter 7's tables: opens it on the 3D map */
+.map-pin {
+  display: inline-grid; place-items: center; width: 1.6rem; height: 1.6rem; margin-left: .2rem; vertical-align: -.45rem;
+  border-radius: 6px; color: var(--accent);
+}
+.map-pin:hover { background: var(--accent-soft); }
+.map-pin svg { width: 1.05rem; height: 1.05rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 
 /* Search */
 .search { position: relative; flex: 1; max-width: 34rem; margin-left: 1rem; }
@@ -294,7 +307,7 @@ figure.diagram svg { display: block; min-width: 40rem; margin: 0 auto; height: a
 }
 
 @media print {
-  header.top, nav.side, .scrim, .to-top, .sec-toggle, .table-tools, .anchor, .skip { display: none !important; }
+  header.top, nav.side, .scrim, .to-top, .sec-toggle, .table-tools, .anchor, .skip, .map-pin { display: none !important; }
   main { margin: 0; padding: 0; }
   .sec.collapsed > .sec-body { display: block !important; }
   .sec.collapsed > h2::after { display: none; }

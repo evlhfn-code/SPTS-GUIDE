@@ -25,7 +25,7 @@ Home
  | 7 | Rogue | Titan | Fire and Ice | +325% HP | +1.5% FS, BT and PP | Community info 
  | 8 | Slayer | Demon | Fire and Ice | +450% HP | +2% FS, BT and PP | Community info 
  | 9 | Champion | Crystal | Inside the Volcano (hole in the side) | +600% HP | +2% FS, BT and PP | Community info 
- | 10 | Overlord | Unknown | Inside the Volcano (hole in the side) | +800% HP | +3% FS, BT and PP | Community info 
+ | 10 | Overlord | Unknown | Inside the Volcano (hole in the side) | +910% HP (+800% before update 1.25 ) | +3% FS, BT and PP | Community info 
  HP per piece. The first row is your chance to get that piece per defeated enemy (from the Hunt Index); the 5 chances add up to the 10% armor drop chance.
  | | Tier | Gang | Helmet | Pauldron | Chest | Glove | Leg Guard | Status 
  | | Chance | 1 in 100 | 1 in 50 | 1 in 67 | 1 in 33 | 1 in 40 | Community info 
@@ -116,7 +116,7 @@ Home
  The Infernal set is the only full set in the shop (all 5 pieces): together +360% HP for 325K Shards. The strongest single pieces are the Infernal Helm and the Frost Wraith Crown : +100% HP each.
  Skin slots
  Since update 1.24 every equipment slot in the Inventory has a skin slot next to it: keep the stats of one item and wear the look of another. Pick an item you own and press Use as Skin . A skin gives no stats , and it needs the same requirement as equipping the item. Hide Equipment / Wings / Presence hide the look, whichever slot it comes from.
- Last updated 9 Dec 2026, 22:32 by DeGamingLionNL.
+ Last updated 10 Dec 2026, 14:51 by DeGamingLionNL.
  Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
  More in Progression
  Tokens 

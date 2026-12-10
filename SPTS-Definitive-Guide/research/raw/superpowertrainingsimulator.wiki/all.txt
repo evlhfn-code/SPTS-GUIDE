@@ -4,7 +4,7 @@ All pages
  | Armor 
  | Progression 
  | 3% confirmed 
- | 9 Dec 2026, 22:32 
+ | 10 Dec 2026, 14:51 
  | Auras 
  | Progression 
  | 83% confirmed 
@@ -16,7 +16,7 @@ All pages
  | Bloxy Trophy 
  | Progression 
  | 0% confirmed 
- | 8 Dec 2026, 18:05 
+ | 10 Dec 2026, 14:51 
  | Body Toughness 
  | Stats 
  | 80% confirmed 
@@ -60,7 +60,7 @@ All pages
  | FAQ 
  | Guides 
  | – 
- | 2 Dec 2026, 20:32 
+ | 10 Dec 2026, 14:51 
  | Fist Strength 
  | Stats 
  | 100% confirmed 
@@ -160,7 +160,7 @@ All pages
  | Reputation 
  | Progression 
  | 23% confirmed 
- | 9 Dec 2026, 21:53 
+ | 10 Dec 2026, 14:51 
  | Robux Shop 
  | Shop 
  | 100% confirmed 
@@ -196,7 +196,7 @@ All pages
  | Squads 
  | Progression 
  | 92% confirmed 
- | 9 Dec 2026, 21:53 
+ | 10 Dec 2026, 14:51 
  | Stats 
  | Stats 
  | 67% confirmed 

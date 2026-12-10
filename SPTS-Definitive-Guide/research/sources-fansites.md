@@ -290,7 +290,7 @@ The baseline is more credible unless the note says otherwise.
 | Squad leaderboard reward | Since 1.23 the top 100 squads of each board (Most Active and Strongest) wear their place. Before 1.23 only the top 3 got a gold, silver or bronze line (`/wiki/squads`). | Only the top 3, with a gold, silver or bronze line: https://superpowertrainingsimulator.com/wiki/new/squads | **Baseline.** .com predates 1.23. |
 | Rank-shine toggle | Since 1.23 the shine is always shown, and the Hide Rank Effects switch is gone (`/wiki/ranks`). | "Settings › Hide Rank Effects turns it off": https://superpowertrainingsimulator.com/wiki/new/squads | **Baseline.** .com predates 1.23. |
 | Does dying cost reputation? | Reputation changes when you attack or kill innocents, heroes or villains (`/wiki/reputation`). Dying resets your alive time (`/wiki/ranks`). | "dying resets your alive time and costs reputation": https://superpowertrainingsimulator.org/stats/body-toughness/ | **Baseline.** No source shows that dying itself costs reputation. |
-| OG status | OG status goes to anyone who played Classic before 25 Nov 2026, and every OG gets at least Veteran (`/wiki/bloxy-trophy`). | "long-time players received an OG title": https://spts.run/classic/ | **Baseline.** It states the exact rule; spts.run's paraphrase is vaguer. |
+| OG status | OG status goes to anyone who played Classic before 25 Nov 2026, and every OG gets at least Veteran (`/wiki/bloxy-trophy`). **Update 2026-12-10 (1.25):** since 1.25 OG is for players who started Classic before 2020. | "long-time players received an OG title": https://spts.run/classic/ | **Baseline.** It states the exact rule; spts.run's paraphrase is vaguer. |
 
 ### Skills, keys and flight
 

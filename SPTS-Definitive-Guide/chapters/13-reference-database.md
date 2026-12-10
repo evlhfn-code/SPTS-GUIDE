@@ -1,6 +1,6 @@
 # Part XIII — Complete Reference Database
 
-> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](01-introduction.md#15-how-to-read-this-guide-confidence-labels).
 
 This chapter is the **index to every reference table** in the guide, plus short lookup tables
@@ -133,7 +133,7 @@ Keys, cooldowns and thresholds: [tables/powers.md](../tables/powers.md).
 | Rec. TP | 65M | 12B | 1.03T | 7.8T | 420T | 41.5Qa | 21.5Qi | 490Qi | 60Sx | 204Sp |
 | Soul Attack PP | 50M | 40B | 300B | 8T | 500T | 15Qa | 100Qi | 1.7Sx | 30Sx | 700Sx |
 
-There are **no bosses, raids or NPC shops** beyond these (v1.24). [S17]
+There are **no bosses, raids or NPC shops** beyond these (v1.25). [S17]
 
 ---
 
@@ -223,10 +223,10 @@ Menu → **Settings**. The full list with unlocks is in
 
 | Group | Settings |
 |---|---|
-| Display | Short +Xp Text · Scientific Numbers · Hide Tutorial |
+| Display | Short +Xp Text · Scientific Numbers · Number Format (1.25: Suffix 1.5Qi, Scientific 1.5e18 or Letters 1.5f) · Hide Tutorial |
 | Hide your gear | Hide Equipment (T16) · Hide Wings (T18) · Hide Presence (T20) · Disable Presence (after T19, **U**). Since 1.24 they also hide skins |
 | Others' visuals | Hide Other Players' Auras (1.23) |
-| Combat | Prevent Damage to Squad Members · Prevent Damage to Ally Squads (1.24, off by default) · damage only villains |
+| Combat | Prevent Damage to Squad Members · Prevent Damage to Ally Squads (1.24, off by default) · Damage Heroes · Damage Villains · Damage Innocents (1.25, all on by default; they replace the two old damage settings, such as "only damage villains") |
 | Squads and trophy | Hide My Most Active / Strongest Squad Rank (1.23) · Show Classic Rank Under Name |
 | Controls | Hide Touch Buttons (1.21); key rebinding in Menu → Skills (T5) |
 | Removed | Hide Rank Effects (added 1.22, removed 1.23) |
@@ -243,7 +243,7 @@ Terms as players use them in SPTS. Adapted in part from the fan wiki's glossary 
 | **AFK** | Away from keyboard — training while you don't play. Official "Auto Train" / "Auto Rejoin" features support it |
 | **AFK requirement** | The BT at which a pool stops hurting you: ~2–4× its requirement with armor, ~7.87× without (R) |
 | **Alive time** | Time since your last death, counted only outside the Safe Zone. Needed for ranks |
-| **Allies & Enemies** | A squad's lists (1.24): up to 3 allied squads, which must accept, and up to 5 enemy squads, which are not asked |
+| **Allies & Enemies** | A squad's lists (1.24): up to 10 allied squads, which must accept, and up to 20 enemy squads, which are not asked (3 and 5 before 1.25) |
 | **Area** | A training spot with a multiplier (pool, star, lawn …). No area = x1 |
 | **Aura** | Cosmetic glow that shows a stat's tier (12 tiers). Not the same as a presence aura |
 | **Black List** | Up to 100 players saved from your Defeat Log; you are told when one is in your server (1.24) |
@@ -271,7 +271,7 @@ Terms as players use them in SPTS. Adapted in part from the fan wiki's glossary 
 | **MS** | Movement Speed |
 | **Multi** / **token multiplier** | The per-stat multiplier you buy with tokens |
 | **Mystery Merchant** | The Shard Collector's 10 Shard packs |
-| **OG** | Title for players who played Classic before 25 Nov 2026 |
+| **OG** | Title for players who started SPTS Classic before 2020 (since 1.25; before, everyone who played Classic before 25 Nov 2026) |
 | **Pack** | A Mystery Merchant pack; one roll = one item |
 | **PP** / **psy** | Psychic Power |
 | **Presence aura** | Item in the Presence slot that boosts FS/BT/PP gain; needs 1B PP to wear |
@@ -279,7 +279,7 @@ Terms as players use them in SPTS. Adapted in part from the fan wiki's glossary 
 | **Recommended TP** | The Total Power a gang sign suggests |
 | **Reputation** | Hero/villain score from PvP; gives titles |
 | **Requirement** | The stat a spot or item needs before it works |
-| **Revenge** | A hit on a player who defeated you that never costs reputation: free for 24 h (up to 3 on one player) or bought with Tokens (1.24) |
+| **Revenge** | A hit on a player who defeated you: free for 24 h (up to 3 on one player) or bought with Tokens (1.24). Since 1.25 it follows the normal reputation rules (in 1.24 it never cost reputation) |
 | **Safe Zone** | Starter street at spawn; no damage, but no tokens, alive time or Squad Points |
 | **Sath** | The quest NPC, named after the creator Sathopian |
 | **Shards** | Currency from gang drops; spent at the Mystery Merchant and Exclusive Shop |
@@ -291,7 +291,7 @@ Terms as players use them in SPTS. Adapted in part from the fan wiki's glossary 
 | **Tokens** | Main currency: 500 per minute outside the Safe Zone; buys token multipliers |
 | **"Too heavy!"** | Message when a leg weight needs more MS/JF than you have |
 | **"Too weak!"** | Message when your hit does under 1 % of a monster's HP (1.22) |
-| **VIP** | Paid perk: doubles quest and purchased tokens |
+| **VIP** | Paid perk: doubles quest and purchased tokens. Since 1.25 the quest panels say "VIP x2", and VIP held in Classic on 10 Dec 2026 is added once |
 | **Work** | In Chapter 12: minutes of training needed at token x1 with no bonus |
 | **Zen Temple** | The Floating Zen Temple in the sky with the 10 PP spots |
 

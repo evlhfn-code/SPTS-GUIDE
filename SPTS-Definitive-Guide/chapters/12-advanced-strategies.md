@@ -1,6 +1,6 @@
 # Part XII — Optimization and Advanced Strategies
 
-> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](01-introduction.md#15-how-to-read-this-guide-confidence-labels).
 
 This chapter is for experienced players. It explains **why** each strategy works, with the
@@ -444,6 +444,10 @@ toward several rank-ups is not confirmed (Ch11 §2).
 | Other players could push you off your AFK spot | Fixed 1.18 / 1.23 | Bug — patched | S10 |
 | Tokens bought just before switching servers could be lost | Fixed 1.18 (save after every purchase) | Bug — patched | S10 |
 | Leg weights locked your speed at the minimum | Fixed 1.17 | Bug — patched | S10 |
+| Leg weights stayed in effect with nothing on your legs after a rejoin, and Unequip did nothing | **Fixed 1.25** | Bug — patched | S10 |
+| Attacked under a revenge, a player whose reflected damage defeated the attacker could turn Lawbreaker and get "Innocents Killed" | **Fixed 1.25** | Bug — patched | S10 |
+| A press on a page could reach buttons hidden under it, so a squad member could be kicked by accident | **Fixed 1.25** | Bug — patched | S10 |
+| Flying far away from the map, or sitting under it | **No longer possible since 1.25**: the world has an edge | Changed by the developer | S10 |
 | Soul Attack stopped just before the kill | Fixed 1.21 (casts now last 12 s) | Bug — patched | S10 |
 | Zen spot edges paid only base gain | Fixed 1.08 | Bug — patched | S10 |
 | Singularity aura gives ×2.42 instead of ×2.5 | Open, unexplained | Possible bug (**R**) | S16 |

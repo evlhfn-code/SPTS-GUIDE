@@ -1,6 +1,6 @@
 # Part III — Complete Training Encyclopedia
 
-> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
 > Labels: **T1** official · **C** confirmed · **P** partly tested · **R** reported ·
 > **D** derived (calculated here) · **U** unverified.
 
@@ -334,7 +334,7 @@ patch notes use it for all four chains (T1-mirror) [S10].
 The store page advertises **"Auto Train and keep progressing with less effort"** and
 **"Auto Rejoin and jump straight back into training"**. [S01, T1]
 
-| Mechanic | How it behaves (v1.24) | Source |
+| Mechanic | How it behaves (v1.25) | Source |
 |---|---|---|
 | AFK in an area | You keep training while idle as long as you don't die; BT needs the AFK-safe level | S12 |
 | Put back on your spot | If you're nudged/pushed off while AFK, you're put back (1.18, 1.23) | S10 |
@@ -508,6 +508,7 @@ in the Red Acid Pool (no chain while lifting; see [Chapter 12 §6.1](12-advanced
 | 1.21 (6 Dec) | Chain ↔ dumbbell swap no longer trains both (2 s wait); dumbbell-in-pool still works |
 | 1.22 (7 Dec) | Chain-too-heavy-for-area warning; auto-rejoin after 15 min idle; rejoin no longer refills HP |
 | 1.23 (8 Dec) | AFK players can't be moved off their spot; too-heavy warning keeps showing MS/JF needed |
+| 1.25 (10 Dec) | Leg weights could stay in effect with nothing on your legs after a rejoin, and Unequip did nothing; Unequip always works now. Leg armor put on while meditating or sitting no longer turns the wrong way |
 
 Source: S10.
 

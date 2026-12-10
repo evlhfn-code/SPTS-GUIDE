@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Player tools: progress checklist and token calculator — The Definitive SPTS Encyclopedia</title>
-<meta name="description" content="Tick off quests, ranks, gangs, gear, wings and auras in the rebuilt Super Power Training Simulator on Roblox, and work out what token multipliers and revenges cost (game version 1.24).">
+<meta name="description" content="Tick off quests, ranks, gangs, gear, wings and auras in the rebuilt Super Power Training Simulator on Roblox, and work out what token multipliers and revenges cost (game version 1.25).">
 <link rel="canonical" href="https://evlhfn-code.github.io/SPTS-GUIDE/SPTS-Definitive-Guide/html/tools.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Definitive SPTS Encyclopedia">
 <meta property="og:title" content="Player tools: progress checklist and token calculator — The Definitive SPTS Encyclopedia">
-<meta property="og:description" content="Tick off quests, ranks, gangs, gear, wings and auras in the rebuilt Super Power Training Simulator on Roblox, and work out what token multipliers and revenges cost (game version 1.24).">
+<meta property="og:description" content="Tick off quests, ranks, gangs, gear, wings and auras in the rebuilt Super Power Training Simulator on Roblox, and work out what token multipliers and revenges cost (game version 1.25).">
 <meta property="og:url" content="https://evlhfn-code.github.io/SPTS-GUIDE/SPTS-Definitive-Guide/html/tools.html">
 <meta property="og:image" content="https://evlhfn-code.github.io/SPTS-GUIDE/SPTS-Definitive-Guide/assets/social-card.png">
 <meta property="og:image:width" content="1200">
@@ -17,7 +17,7 @@
 <meta property="og:image:alt" content="The Definitive Super Power Training Simulator Encyclopedia, an unofficial fan guide to the rebuilt Roblox game">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="generator" content="tools/build_guide.py">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Player tools: progress checklist and token calculator — The Definitive SPTS Encyclopedia","description":"Tick off quests, ranks, gangs, gear, wings and auras in the rebuilt Super Power Training Simulator on Roblox, and work out what token multipliers and revenges cost (game version 1.24).","url":"https://evlhfn-code.github.io/SPTS-GUIDE/SPTS-Definitive-Guide/html/tools.html","inLanguage":"en","isAccessibleForFree":true,"dateModified":"2026-12-10","about":{"@type":"VideoGame","name":"Super Power Training Simulator","gamePlatform":"Roblox","url":"https://www.roblox.com/games/2202352383/Super-Power-Training-Simulator"},"isPartOf":{"@id":"https://evlhfn-code.github.io/SPTS-GUIDE/SPTS-Definitive-Guide/html/index.html#guide"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Player tools: progress checklist and token calculator — The Definitive SPTS Encyclopedia","description":"Tick off quests, ranks, gangs, gear, wings and auras in the rebuilt Super Power Training Simulator on Roblox, and work out what token multipliers and revenges cost (game version 1.25).","url":"https://evlhfn-code.github.io/SPTS-GUIDE/SPTS-Definitive-Guide/html/tools.html","inLanguage":"en","isAccessibleForFree":true,"dateModified":"2026-12-10","about":{"@type":"VideoGame","name":"Super Power Training Simulator","gamePlatform":"Roblox","url":"https://www.roblox.com/games/2202352383/Super-Power-Training-Simulator"},"isPartOf":{"@id":"https://evlhfn-code.github.io/SPTS-GUIDE/SPTS-Definitive-Guide/html/index.html#guide"}}</script>
 <script>(function(){var t=null;try{t=localStorage.getItem('spts-theme')}catch(e){}if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)t='dark';if(t)document.documentElement.setAttribute('data-theme',t)})();</script>
 <style>
 /* The Definitive SPTS Encyclopedia: HTML edition styles. */
@@ -103,6 +103,19 @@ a.icon-btn:hover { text-decoration: none; }
 .icon-btn svg, .search-icon, .to-top svg { width: 1.15rem; height: 1.15rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .menu-btn { display: none; }
 .tools { display: flex; gap: .15rem; margin-left: auto; }
+/* World map and Player tools: an icon with its name, the name read aloud even where only the icon shows */
+.btn-lbl { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
+@media (min-width: 1240px) {
+  .icon-btn.has-lbl { width: auto; grid-auto-flow: column; gap: .4rem; padding: 0 .65rem 0 .55rem; color: var(--fg); border-color: var(--border); }
+  .icon-btn.has-lbl .btn-lbl { position: static; width: auto; height: auto; margin: 0; overflow: visible; clip: auto; clip-path: none; font-size: .86rem; font-weight: 600; }
+}
+/* A pin after each place in Chapter 7's tables: opens it on the 3D map */
+.map-pin {
+  display: inline-grid; place-items: center; width: 1.6rem; height: 1.6rem; margin-left: .2rem; vertical-align: -.45rem;
+  border-radius: 6px; color: var(--accent);
+}
+.map-pin:hover { background: var(--accent-soft); }
+.map-pin svg { width: 1.05rem; height: 1.05rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 
 /* Search */
 .search { position: relative; flex: 1; max-width: 34rem; margin-left: 1rem; }
@@ -316,7 +329,7 @@ figure.diagram svg { display: block; min-width: 40rem; margin: 0 auto; height: a
 }
 
 @media print {
-  header.top, nav.side, .scrim, .to-top, .sec-toggle, .table-tools, .anchor, .skip { display: none !important; }
+  header.top, nav.side, .scrim, .to-top, .sec-toggle, .table-tools, .anchor, .skip, .map-pin { display: none !important; }
   main { margin: 0; padding: 0; }
   .sec.collapsed > .sec-body { display: block !important; }
   .sec.collapsed > h2::after { display: none; }
@@ -396,7 +409,7 @@ body.tools-page main { margin-left: 0; }
 <body class="tools-page">
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
-  <a class="brand" href="index.html"><span class="brand-full">The Definitive SPTS Encyclopedia</span><span class="brand-short">SPTS</span> <span class="ver">v1.2</span></a>
+  <a class="brand" href="index.html"><span class="brand-full">The Definitive SPTS Encyclopedia</span><span class="brand-short">SPTS</span> <span class="ver">v1.3</span></a>
   <nav class="page-links" aria-label="Pages">
     <a href="index.html">Guide</a>
     <a href="tools.html" aria-current="page">Player tools</a>
@@ -413,7 +426,7 @@ body.tools-page main { margin-left: 0; }
 <h1>Player tools</h1>
 <p class="lead">A checklist for your progress and a calculator for tokens. Every item and price
 on this page comes from the guide's own tables, and the page is rebuilt with them, so it
-changes when they do. It documents game version 1.24.</p>
+changes when they do. It documents game version 1.25.</p>
 <ul class="tools-notes">
 <li>The labels are the guide's (C confirmed, P partly tested, R reported, R+ reported and checked
 on a second site, D derived here); hover a label for its meaning. Everything the calculator
@@ -663,7 +676,7 @@ browser, make a code here, copy it, paste it on the other one and load it.</p>
 </section>
 </article>
 <footer class="foot">
-<p>The Definitive Super Power Training Simulator Encyclopedia · guide v1.2 · research closed 10 December 2026 · documents game version 1.24. Generated from the Markdown sources by <code>tools/build_guide.py</code>.</p>
+<p>The Definitive Super Power Training Simulator Encyclopedia · guide v1.3 · research closed 10 December 2026 · documents game version 1.25. Generated from the Markdown sources by <code>tools/build_guide.py</code>.</p>
 <p>Also here: <a href="tools.html">player tools</a> (a progress checklist and a token calculator), <a href="map.html">a 3D world map</a> and <a href="https://evlhfn-code.github.io/SPTS-GUIDE/SPTS-Definitive-Guide/pdf/The-Definitive-SPTS-Encyclopedia.pdf">the PDF edition</a>.</p>
 <p>Text: CC BY-SA 4.0, much of it adapted from the Super Power Training Simulator Wiki. Unofficial fan guide, not affiliated with the game's developers or with Roblox.</p>
 </footer>

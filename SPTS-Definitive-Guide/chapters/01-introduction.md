@@ -2,7 +2,7 @@
 
 > **Applies to:** the new / reworked **Super Power Training Simulator** (Roblox place
 > [2202352383](https://www.roblox.com/games/2202352383/Super-Power-Training-Simulator)),
-> relaunched **25 November 2026**. Game version at research cut-off: **1.24 (9 Dec 2026)**.
+> relaunched **25 November 2026**. Game version at research cut-off: **1.25 (10 Dec 2026)**.
 > Researched 2026-12-10. **Not** for SPTS Classic.
 
 **In this chapter**
@@ -147,9 +147,9 @@ The following elements are documented in patch notes and the fan wiki. [S10, S13
 | **Hotbar** (toolbar) | bottom of screen | Training tools: **training punch** (slot 1, trains FS), **push-ups** (BT), **Psychic Power tool** (meditate, from Tier 2), dumbbell/chain when unlocked, **Bloxy Trophy** (Classic players). On phones only 3 tools fit; others go to the backpack. |
 | **Weight buttons** | on screen after Tier 6 | Choose a leg weight (100 LB … 10M TON). |
 | **Menu** (yellow button, bottom right) | bottom right | Your current multipliers are shown under it. Opens the tabs below. |
-| Menu → **Quests** | tab, 3 pages | Page 1 main quests, page 2 daily, page 3 weekly. |
+| Menu → **Quests** | tab, 3 pages | Page 1 main quests, page 2 daily, page 3 weekly. Since 1.25 the panel titles say **VIP x2** for VIP players, and the Token amounts shown already include the bonus. |
 | Menu → **Skills** | tab | Skill list, levels (LVL), key bindings (rebind after Tier 5), controller buttons. |
-| Menu → **Inventory** | tab | Your equipment. Since 1.24 each equipment slot has a skin slot next to it ([Chapter 10 §8.3](10-items-and-economy.md#83-skin-slots-124)). |
+| Menu → **Inventory** | tab | Your equipment. Since 1.24 each equipment slot has a skin slot next to it ([Chapter 10 §8.3](10-items-and-economy.md#83-skin-slots-124)); since 1.25 **Unequip Skins** takes them all off at once. |
 | Menu → **Inventory → Bonus Detail** | tab | Your total bonus % (presence + Hunt Index + Collection). |
 | Menu → **Collection** | tab | Every wing and presence aura you've ever obtained (+1 % each). |
 | Menu → **Hunt Index** | tab | Gang drop tables; full armor sets show "Activated". |
@@ -158,13 +158,16 @@ The following elements are documented in patch notes and the fan wiki. [S10, S13
 | Menu → **Defeat Log** | tab (1.24) | The players who defeated you, your revenges and your Black List ([Chapter 8 §10.1](08-combat-and-pvp.md#101-defeat-log-and-revenge-124)). |
 | Menu → **Info** | tab | Shows your rank emblem and rank name; from Y - Class up with the rank's light (1.24). |
 | Menu → **Special** | tab | Robux shop: Token, VIP and Game Passes buttons; Starter Packs. |
-| Menu → **Settings** | tab | Number format, hide options, PvP options (full list in [Chapter 13](13-reference-database.md)). |
+| Menu → **Settings** | tab | Number format (since 1.25: Suffix 1.5Qi, Scientific 1.5e18 or Letters 1.5f), hide options, PvP options such as the 1.25 switches Damage Heroes, Damage Villains and Damage Innocents (full list in [Chapter 13](13-reference-database.md)). |
 | **Send Gifts** | window | Gift tokens or game passes to a player in your server. |
 | **Rank icon** | bottom left | Pick which unlocked rank to display; "Next Rank Req." box. |
 | **SPTS CLASSIC** button | top of screen | Teleports you to SPTS Classic. |
 | **+Xp text** | above you while training | e.g. `+464.5Qa (52.42Qa+412.0Qa)`: total (base + bonus part). |
 | **World signs** | at areas and gangs | Area requirements; gang tier, difficulty, recommended TP, Soul Attack PP, drop rates. |
 | **Training guide lines / tutorial arrows** | in the world | Point to the next training spot; can be hidden with *Hide Tutorial*. Since 1.24 they no longer disappear in first person. |
+| **Guide buttons** | on screen | The training guide buttons (they work with a controller since 1.21). Since 1.25 the row also has a **Monster guide** button, a red skull, that points you to the strongest monsters you can beat comfortably ([Chapter 9 §1](09-bosses-and-enemies.md#1-how-gangs-work)), and an arrow next to the buttons puts the row away. |
+| **Tokens and Shards** | on screen | Your Tokens; since 1.25 your Shards show next to them all the time. |
+| **Low health warning** | screen edges | Since 1.25 the edges glow red under 20 % health and blink faster under 10 %. |
 
 On phones and tablets the menu is larger since 1.24, and the Inventory has a layout of its own
 there: a bigger item list, and a tap on an item opens it as a card with large buttons. Small rule
@@ -267,7 +270,7 @@ Details: [Chapter 10](10-items-and-economy.md).
 | Presence aura | Equippable aura that boosts FS/BT/PP training |
 | Hunt Index | Menu tab tracking gang drops and armor sets |
 | Collection | Menu tab counting every wing/presence aura you've obtained |
-| OG | Player who played Classic before 25 Nov 2026 |
+| OG | Player who started SPTS Classic before 2020 (since 1.25; before, anyone who played Classic before 25 Nov 2026) |
 | K, M, B, T, Qa, Qi, Sx, Sp, Oc, No | 10³, 10⁶, 10⁹, 10¹², 10¹⁵, 10¹⁸, 10²¹, 10²⁴, 10²⁷, 10³⁰ |
 
 Full glossary: [Chapter 13 §Glossary](13-reference-database.md#glossary).

@@ -1,6 +1,6 @@
 # The Definitive Super Power Training Simulator Encyclopedia
 
-**Guide v1.2** · research closed **10 December 2026** · documents game version **1.24** ·
+**Guide v1.3** · research closed **10 December 2026** · documents game version **1.25** ·
 unofficial fan guide
 
 A complete, sourced guide to the **rebuilt** *Super Power Training Simulator* on Roblox
@@ -27,7 +27,7 @@ confidence label on every number.
 | Answer a specific question | [Part XIV — FAQ](chapters/14-faq.md) |
 | Check where a fact comes from | [Part XV — Sources, limitations and changelog](chapters/15-sources-and-changelog.md) |
 | Read everything on one page | [MASTER-GUIDE.md](MASTER-GUIDE.md), the searchable [HTML edition](html/index.html) or the [PDF edition](pdf/The-Definitive-SPTS-Encyclopedia.pdf) |
-| See where things are | The [3D world map](https://evlhfn-code.github.io/SPTS-GUIDE/SPTS-Definitive-Guide/html/map.html): top-down, tilted or in street view |
+| See where things are | The [3D world map](https://evlhfn-code.github.io/SPTS-GUIDE/SPTS-Definitive-Guide/html/map.html): top-down, tilted or in street view; find a place by name, and use it all from the keyboard or with a screen reader |
 | Track your progress, plan token spending | The [player tools](https://evlhfn-code.github.io/SPTS-GUIDE/SPTS-Definitive-Guide/html/tools.html): a progress checklist and a token calculator |
 
 The [master table of contents](MASTER-TOC.md) links every section of every chapter. The folder
@@ -108,8 +108,8 @@ Big numbers use the game's suffixes (K, M, B, T, Qa, Qi, Sx, Sp, Oc, No …); se
 - **Not readable:** the official Discord's channels (membership needed) and Reddit (blocked).
   YouTube videos could not be played, so only their titles, descriptions and automatic stills
   were used.
-- **The game changes fast:** 25 releases in its first 15 days. Anything after version 1.24
-  (9 Dec 2026) is not covered; `tools/check_updates.py` says when a newer patch is out.
+- **The game changes fast:** 26 releases in its first 16 days. Anything after version 1.25
+  (10 Dec 2026) is not covered; `tools/check_updates.py` says when a newer patch is out.
 - Every open question has a test any player can run:
   [research/unresolved-questions.md](research/unresolved-questions.md).
 

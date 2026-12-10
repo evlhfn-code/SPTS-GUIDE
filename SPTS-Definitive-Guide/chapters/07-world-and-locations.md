@@ -1,6 +1,6 @@
 # Part VII — World and Locations
 
-> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](01-introduction.md#15-how-to-read-this-guide-confidence-labels).
 
 The launch notes promise **"a remastered city with a day and night cycle"**, and the store page
@@ -50,7 +50,10 @@ Every location card below uses these fields: **look** (how to recognise it), **h
 
 **Interactive 3D map:** [open the world map](https://evlhfn-code.github.io/SPTS-GUIDE/SPTS-Definitive-Guide/html/map.html). Look straight down, tilt and turn it like an
 online map, or drop into a street view at spots around the world. Each place says how sure its
-position is and which pictures it comes from.
+position is and which pictures it comes from. Type a name, or what you want to train, into
+*Find a place*; every control also works from the keyboard (press **?** on the map for the
+keys), and *Pause motion* stops everything that moves by itself. In the HTML edition, the pin
+after each place in the tables below opens it on the map.
 
 ![Schematic world map (not to scale)](../assets/maps/world-schematic.svg)
 
@@ -210,14 +213,17 @@ Sources: S01, S02.
 | **Teleport** | Tier 8 | Short hop where you look; **longer with more MS**, **shorter with weights** (R) |
 | **Fly** | Tier 9 | Everything; speed from **Jump Force** (capped). Double-jump to start |
 | **Dash** | Tier 14 | Quick burst for combat or escapes |
-| **Training location guide** | Start | Guide lines/arrows point to training spots; the "three training guide buttons" also work with a controller (1.21). Visible to you even while invisible (1.08) |
+| **Training location guide** | Start | Guide lines/arrows point to training spots; the "three training guide buttons" also work with a controller (1.21). Visible to you even while invisible (1.08). Since 1.25 a **Monster guide** button (red skull) points to monsters you can beat ([Chapter 9 §1](09-bosses-and-enemies.md#1-how-gangs-work)) |
 
 Practical tips (sources S10, S12, S19):
 
 - **Night helps** find the Blue God Star: it glows blue at night.
 - Aim **up**: the fog thins with altitude (1.05).
 - Signs show the requirement of each training area and the recommended power of each monster
-  zone, in your chosen number format (1.05).
+  zone, in your chosen number format (1.05; since 1.25 Settings → Number Format offers Suffix,
+  Scientific or Letters).
+- **The world has an edge (1.25):** you can no longer fly far away from the map or sit under it.
+  The notes don't say where the edge runs. [S10]
 - If you're killed, you respawn in the **city** — since 1.16 you are not put back on your AFK
   spot, so plan the walk/flight back.
 
@@ -263,7 +269,7 @@ back). Since 1.23 a respawned player **must walk before attacking** players. [S1
 | **Walkable Red God Star** — you can stand on it | C |
 | **"Space"** — named on the wiki's Places page; anything beyond the God Stars is **U** (D4) | U |
 | **NPC Island** — exists in patch notes; purpose **U** | U |
-| Hidden quests, easter eggs | **None documented** as of game version 1.24 |
+| Hidden quests, easter eggs | **None documented** as of game version 1.25 |
 
 ---
 
@@ -280,6 +286,7 @@ back). Since 1.23 a respawned player **must walk before attacking** players. [S1
 | 1.18 | NPC Island ground changed to matte snow |
 | 1.19 | Waterfall requirement sign centred; monsters attack players flying just above them |
 | 1.21 | A Tier 6 monster no longer falls off its island; training guide buttons work with a controller; alive time paused in the Safe Zone |
+| 1.25 | The world has an edge: you can no longer fly far away from the map or sit under it |
 
 "T1-mirror" for all rows: the developer's notes as copied on the wiki's Game Updates page. [S10]
 

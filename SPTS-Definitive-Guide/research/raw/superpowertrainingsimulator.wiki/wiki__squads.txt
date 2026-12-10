@@ -29,7 +29,7 @@ Home
  Since update 1.23 your rank shows as a small coloured word in front of your squad's name above your head: LEADER , VICE , OFFICER , RECRUITER or MEMBER .
  How it works
  Inviting: the player you invite must be in the same server as you.
- Kicking, promoting and demoting work from any server : the other player doesn't have to be in your server.
+ Kicking, promoting and demoting work from any server : the other player doesn't have to be in your server. Since update 1.25 Kick asks first: "Kick NAME from your squad?"
  Squad activity log: changes can take up to 10 minutes to show (usually about 1 minute).
  Friendly fire: turn it off with Prevent Damage to Squad Members in the Settings menu (called that since update 1.22).
  Top Squads
@@ -54,8 +54,8 @@ Home
  Allies & Enemies
  Since update 1.24 : Menu > Squad > Allies & Enemies . The Leader, Vices and Officers manage the lists; every member can read them.
  | | List | How many | How it works | Status 
- | Allies | Up to 3 squads | Ask a squad by name; it starts when they accept, and either side can end it | Confirmed 
- | Enemies | Up to 5 squads | Your squad's own list; the other squad is not asked | Confirmed 
+ | Allies | Up to 10 squads (3 before update 1.25 ) | Ask a squad by name; it starts when they accept, and either side can end it | Confirmed 
+ | Enemies | Up to 20 squads (5 before update 1.25) | Your squad's own list; the other squad is not asked | Confirmed 
  REQUESTS: ON / OFF on that page: turn it off and no squad can ask yours for an alliance.
  Members of those squads near you get a small ALLY or ENEMY tag, and you get a chat line when you join a server with players from your enemy list. Only your squad sees them.
  Settings > Prevent Damage to Ally Squads (off by default): your attacks no longer hurt members of allied squads.
@@ -66,7 +66,7 @@ Home
  With two Vices , one of them is picked at random . Want a certain Vice to take over? Make sure only that Vice is left before the Leader leaves.
  Where this comes from
  Join and create requirements, squad size and what each rank can do were checked in game. The rank limits, the Leader rules and the other details come from the squad update log of SPTS Classic (V1.80) , which uses the same squad system. That log also says bigger features (squad upgrades, owning a server, squad raids) are planned for later, and that a "Total Squad Power" feature was left out. Something different in the new game? Send it in .
- Last updated 9 Dec 2026, 21:53 by DeGamingLionNL.
+ Last updated 10 Dec 2026, 14:51 by DeGamingLionNL.
  Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
  More in Progression
  Tokens 

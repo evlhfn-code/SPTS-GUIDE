@@ -1,11 +1,11 @@
 # Part VI — Quests and NPCs
 
-> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](01-introduction.md#15-how-to-read-this-guide-confidence-labels).
 
 The new SPTS has a **small cast of NPCs** and a **linear quest story** told by one quest giver,
 **Sath**. There are no branching storylines, no hidden quest givers and no special quests in
-v1.24. This chapter documents every NPC, all **60 main quests**, the **8 daily** and **8 weekly**
+v1.25. This chapter documents every NPC, all **60 main quests**, the **8 daily** and **8 weekly**
 quests, their dependencies and the fastest way through them.
 
 **In this chapter**
@@ -36,7 +36,9 @@ quests, their dependencies and the fastest way through them.
 
 Rules that apply to every quest:
 
-- **VIP doubles every token reward** (main, daily and weekly). [S15, S18]
+- **VIP doubles every token reward** (main, daily and weekly). [S15, S18] Since 1.25 the quest
+  panels say **VIP x2** in their titles, and the amounts a VIP player sees there already include
+  the bonus. [S10]
 - Main quests are grouped in **tiers**: finish *every* quest of a tier to receive the tier's
   unlock and to open the next tier. [S15]
 - Almost every quest is **"Train X &lt;stat&gt;"**. Only two quests ask you to defeat enemies
@@ -309,7 +311,7 @@ Sources: S15.
 
 - **Special quests: none.** The wiki's Special Quests page reads "No Special Quests Currently
   Exist in the game" (27 Nov 2026). [S15]
-- **Hidden quests: none documented** in any source reviewed up to v1.24.
+- **Hidden quests: none documented** in any source reviewed up to v1.25.
 - Classic's Grim Reaper (Soul Reap) and Ghost Rider (Hellfire) quests do **not** exist here.
 - The launch post spoke of "31 quests"; the wiki documents 60 quests in 30 tiers. The "31" is
   unexplained (**U**) — perhaps 30 tiers plus a tutorial, or a pre-launch count.
@@ -397,7 +399,8 @@ The order of tiers is fixed, so "optimal" means **never waiting on one stat**:
 ## 10. Quest tokens in context
 
 Cumulative main-quest tokens (without VIP, **D** — summed from the table above) compared with
-passive income (500 tokens/min outside the Safe Zone = **30,000/hour**):
+passive income (500 tokens/min outside the Safe Zone = **30,000/hour**). A VIP player's quest
+panels show doubled amounts and, since 1.25, say "VIP x2" in their titles. [S10]
 
 | After tier | Cumulative quest tokens | ≈ hours of passive income |
 |---|---|---|
@@ -424,9 +427,10 @@ income — worth doing once you can finish them.
 | 1.04 | Smallest daily/weekly quests (20–500 tokens) removed | T1-mirror |
 | 1.21 | Three small 2.5K weekly quests removed; weeklies now start at 25K | T1-mirror |
 | 1.24 | The quest and training guide arrows no longer disappear in first person | T1-mirror |
+| 1.25 | The quest panel titles say **VIP x2** for VIP players, and the Token amounts on them already include the VIP bonus. A **Monster guide** button (red skull) joins the guide buttons, and an arrow puts the row away | T1-mirror |
 
 "T1-mirror" = the developer's patch notes as copied onto the wiki's Game Updates page. [S10]
-No open quest bugs are documented for v1.24.
+No open quest bugs are documented for v1.25.
 
 ## 12. Open questions
 

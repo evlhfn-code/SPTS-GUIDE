@@ -195,7 +195,9 @@ signs and leaderboards. [S19, S10]
 Short +Xp Text (1.09) · Scientific Numbers (1.05) · Hide Tutorial (1.05) · Hide Wings (from
 Tier 18) · Hide Equipment (Tier 16) · Hide Presence (Tier 20) · Disable Presence (after
 Tier 19, per Presence Auras page) · Show Classic Rank Under Name · Prevent Damage to Squad
-Members (renamed 1.22/1.23) · damage-only-villains option (Reputation page) · Hide Touch
+Members (renamed 1.22/1.23) · damage-only-villains option (Reputation page; 1.25 replaced "the two old" damage settings
+with Damage Heroes · Damage Villains · Damage Innocents) · Number Format (1.25: Suffix 1.5Qi,
+Scientific 1.5e18 or Letters 1.5f) · Hide Touch
 Buttons (1.21) · Hide Other Players' Auras (1.23) · Hide My Most Active Squad Rank / Hide My
 Strongest Squad Rank (1.23) · Hide Rank Effects (added 1.22, removed 1.23). [S10, S15, S16]
 

@@ -1,6 +1,6 @@
 # Part II — Complete Stat Encyclopedia
 
-> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
 > Confidence labels **T1 / C / P / R / D / U** are explained in
 > [Chapter 1 §15](01-introduction.md#15-how-to-read-this-guide-confidence-labels).
 
@@ -167,7 +167,7 @@ Sources: S11, S12, S13.
 
 | Value | How it works | Conf. |
 |---|---|---|
-| **Max HP** | Raised by BT; increased by armor (% HP per piece, up to +800 % for a full Overlord set; +100 % for top shop pieces). Exact BT→HP formula not published. | C / U (formula) |
+| **Max HP** | Raised by BT; increased by armor (% HP per piece, up to +910 % for a full Overlord set since 1.25, +800 % before; +100 % for top shop pieces). Exact BT→HP formula not published. | C / U (formula) |
 | **Damage bonus %** | Wings (+50 % … +900 %) + wing Collection (+1 %/pair) + Gangster set (+5 %). Multiplies punches and Soul Attack. | C |
 | **Training bonus %** | Presence aura + presence Collection (+1 %/aura) + Hunt Index set bonuses (+1 % … +3 %). FS/BT/PP only; Frost Wraith's reported MS/JF bonus would be the one exception (R, aura not sold yet). | C |
 | **Reputation** | Hero/villain score from PvP; 44 titles. | R |

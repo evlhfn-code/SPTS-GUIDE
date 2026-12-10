@@ -124,7 +124,7 @@ Shop-only (Exclusive Shop / Shop Keeper) [R]:
 | 7 | Rogue | Titan | 91/65/81/39/49 % | +325 % | +1.5 % FS/BT/PP |
 | 8 | Slayer | Demon | 126/90/112/54/68 % | +450 % | +2 % FS/BT/PP |
 | 9 | Champion | Crystal | 168/120/150/72/90 % | +600 % | +2 % FS/BT/PP |
-| 10 | Overlord | Unknown (S20 calls it "Overlord set" — single source) | 224/160/200/96/120 % | +800 % | +3 % FS/BT/PP |
+| 10 | Overlord | Unknown (S20 calls it "Overlord set" — single source) | 224/160/200/96/120 % | +800 % (**Update 2026-12-10 (1.25):** +910 %; new per-piece values not published) [S10] | +3 % FS/BT/PP |
 
 Exclusive-Shop armor (Shop Only) [R]: Undead (Epic, 320 R\$ each): Lanterns glove +30 %
 (15K Sh), Charms leg +35 % (18K), Pauldrons shoulder +45 % (20K), Helm +65 % (35K). Frost
@@ -227,7 +227,10 @@ Game passes (Roblox API, 2026-12-09) [T1]:
 - Fails on equal/higher trophy ranks, on players who attacked in the last 10 s, and on players
   >1,000× your TP ("Trophy failed!"; may bounce back).
 - **OG** = played Classic before 25 Nov 2026 → "OG &lt;rank&gt;" title, engraved name + "Since &lt;year&gt;",
-  minimum Veteran. Display bug fixed 1.07. Others get "Classic &lt;rank&gt;".
+  minimum Veteran. Display bug fixed 1.07. Others get "Classic &lt;rank&gt;". **Update 2026-12-10 (1.25):** OG is for
+  players who started Classic before 2020; everyone keeps their trophy, and other Classic players
+  show as "Classic" with their rank. VIP held in Classic on 10 Dec 2026 is added once in the new
+  game, on the next visit before the end of 2026 [S10, S16].
 - Rank re-checked on every join; never goes down.
 
 ## 10. Trading

@@ -9,6 +9,79 @@ The complete record, with a row for every game patch the guide covers, is in
 
 ---
 
+## Version 1.3 — 10 December 2026
+
+| Field | Value |
+|---|---|
+| Guide version | **1.3** |
+| Last research date | **10 December 2026**: the game's update record and the wiki's update log re-read at 14:16 UTC, every wiki page at 14:26–14:28 UTC |
+| Game version documented | **1.25** (10 December 2026), "a quick hot-patch update". The place was published at 13:14 UTC; which publish is 1.25, no public source says. |
+| Scope | Unchanged. |
+
+### Changes to documented mechanics
+
+Patch 1.25 (10 December), from the patch notes mirrored by the wiki:
+
+- **Revenge follows the normal reputation rules:** hitting a good-side player under a revenge
+  makes you a Lawbreaker like any other hit, and a revenge win pays what any other win pays (in
+  1.24 a revenge never cost reputation). A bug that made a player Lawbreaker when an attacker
+  under a revenge died of their own reflected damage is fixed.
+- **Damage settings:** Damage Heroes, Damage Villains and Damage Innocents replace the two old
+  switches; all are on by default, and an old choice is kept.
+- **Overlord armor:** the full set gives +910 % Max Health (was +800 %).
+- **Squads:** up to 10 allies and 20 enemies (was 3 and 5); Kick asks first.
+- **Equip Best** picks the Presence that helps the stat being trained.
+- **Classic players:** "OG" now means started Classic before 2020 (others show as "Classic"),
+  and VIP held in Classic on 10 December is added once, on the next visit before the end of 2026.
+- **On screen:** Shards next to Tokens, a Monster guide button, a low-health warning, Number
+  Format (Suffix, Scientific or Letters), Unequip Skins, and an arrow that puts the guide row
+  away. Quest panels say "VIP x2", and their Token amounts include VIP.
+- **The world has an edge:** you can no longer fly far away from the map or sit under it.
+- Fixes: leg weights that stayed in effect after a rejoin, leg armor put on the wrong way, and
+  presses that reached hidden buttons and could kick a squad member by accident.
+
+### Newly discovered information
+
+- The wiki edited its Reputation, Squads, Armor, Bloxy Trophy and FAQ pages for 1.25 at
+  14:51 CET (13:51 UTC). Its Reputation page still describes an option to only be able to
+  damage villains (R).
+- The wiki's calculator has a "Quick mode" that takes the gain per tick shown in game.
+
+### Corrected inaccuracies
+
+- What the guide said about revenge, Overlord armor (+800 %), OG status and the 3 / 5 squad
+  limits held until 1.24; each passage now gives the 1.25 rule, and the old one where it helps.
+  The wiki's five Overlord piece values still add up to +800 %, so the guide marks them "before
+  1.25".
+- Chapter 8 numbered its open questions C1–C6 on its own, and five of those numbers meant
+  different questions in the master list. They now use the master numbers; three the master
+  list lacked are added there as C9–C11. Its worked examples, labelled E1–E8 like another series of open
+  questions, are numbered 1–8.
+- Version lines and ten statements dated 1.24 (no bosses or raids, no special or hidden quests,
+  no open quest bugs, the strongest enemy, the AFK rules) now say 1.25, which changed none of
+  them.
+
+### Information that remains unverified
+
+C6 is half answered (what a revenge win pays). New in the master list: C9 (the share of a punch
+that lands), C10 (hits to kill) and C11 (whether armor reduces punch damage). Overlord's piece
+values after 1.25, the names of the two old damage settings, whether Number Format replaces the
+older Scientific Numbers switch, and where the world's new edge runs are not published. The full
+list is in [research/unresolved-questions.md](research/unresolved-questions.md).
+
+### Added in this release
+
+- **The 3D map is easier to reach:** the guide's header names *World map* and *Player tools*,
+  the sidebar lists both, and a pin after each place in Chapter 7's tables opens it on the map.
+- **The 3D map is easier to use:** *Find a place* (by name or by what a place has), a *Help and
+  settings* panel with every control, *Pause motion* (on when the device asks for reduced
+  motion), *Larger names*, keys to step through the places and open one, a spoken summary of the
+  view after each move, turn buttons on phones, two columns of buttons on short screens, and
+  colours that hold in Windows high-contrast mode. axe-core finds no WCAG 2.0–2.2 A or AA
+  violations on the map or the guide; nobody has yet tried the map with a screen reader.
+
+---
+
 ## Version 1.2 — 10 December 2026
 
 | Field | Value |

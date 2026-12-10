@@ -1,7 +1,7 @@
 # Part XV — Source Directory, Limitations and Changelog
 
-> **Guide version 1.2** · research closed **10 December 2026** · game version documented: **1.24**
-> (9 Dec 2026) of *Super Power Training Simulator*, place 2202352383.
+> **Guide version 1.3** · research closed **10 December 2026** · game version documented: **1.25**
+> (10 Dec 2026) of *Super Power Training Simulator*, place 2202352383.
 
 Every source tag in this guide, such as **[S10]**, points to an entry in this chapter. Each entry
 gives the source's name, direct URL, type, reliability tier, date, what it told us, and which
@@ -114,7 +114,7 @@ about how the game plays.
 - **URL:** <https://www.roblox.com/games/2202352383/Super-Power-Training-Simulator> · API
   <https://games.roblox.com/v1/games?universeIds=767752328>
 - **Type:** official platform data and store text · **Tier 1** · read 9 Dec 2026, 04:49, 05:31, 06:19, 14:15,
-  18:47, 20:44 and 20:52, and 10 Dec 05:34, 05:44 and 08:30
+  18:47, 20:44 and 20:52, and 10 Dec 05:34, 05:44, 08:30 and 14:16
 - **Information:** name "💥Super Power Training Simulator"; universe 767752328; owner group
   The State of Mind; created 2018-08-10; 30-player servers; private servers not allowed
   (`createVipServersAllowed: false`); 262,988,808 visits and 16,714 players at 05:31;
@@ -122,8 +122,12 @@ about how the game plays.
   "Auto Rejoin"). On 9 Dec the record showed the place **republished at 03:52, 05:09, 06:17,
   09:21, 15:18, 20:41 and 20:50 UTC**. It keeps only the latest publish, so any between two
   readings would not show. Patch 1.24 is dated 9 Dec in the wiki's update log [S10]; which of
-  these publishes it was, no public source says. On 10 Dec it showed three more publishes,
-  at **05:31, 05:35 and 06:52 UTC**; at 08:30 the wiki's update log still ended at 1.24.
+  these publishes it was, no public source says. On 10 Dec it showed four more publishes,
+  at **05:31, 05:35, 06:52 and 13:14 UTC**; at 08:30 the wiki's update log still ended at 1.24,
+  and at 14:16 it listed 1.25, dated 10 Dec. Which publish is 1.25, no public source says
+  either. 13:14 is the only one seen after the 08:30 reading, and the wiki's 1.25 page edits
+  followed at 13:51 UTC; that fits, but it is an inference (D), and a publish between two
+  readings would not show.
 - **Supports:** Ch 1 §1–2 (identity, figures), Ch 3 (AFK features), Ch 7 (server size), Ch 10,
   Ch 12 §5, Ch 14 (private servers, "is SPTS dead?", server size).
 
@@ -231,7 +235,9 @@ this guide, so it is rated carefully:
   and saved again with `tools/snapshot_wiki.py` the same day, at 14:29–14:31 UTC and, after
   patch 1.24, at 20:56–20:58 UTC (60 pages each time). On 10 Dec at 05:34–05:36 UTC every page
   was fetched again and the three edited overnight were saved: the page index, Armor and
-  Presence Auras. The "updated" dates below are the wiki's own. Its clock runs on Central European Time, an hour
+  Presence Auras. After patch 1.25, at 14:26–14:28 UTC the same day, all 75 pages were fetched
+  again and the eight edited that afternoon were saved: the page index, the update log, the
+  calculator, Armor, Bloxy Trophy, FAQ, Reputation and Squads. The "updated" dates below are the wiki's own. Its clock runs on Central European Time, an hour
   ahead of UTC: a page fetched at 14:30 UTC said it was last updated at 15:29 (D).
 - **Licence:** CC BY-SA 4.0. This guide adapts its content under the same licence
   (see [Licence and attribution](#licence-and-attribution)).
@@ -240,13 +246,16 @@ this guide, so it is rated carefully:
 
 - **URL:** <https://superpowertrainingsimulator.wiki/updates>
 - **Type:** community mirror of the developers' patch notes · **Tier 3** (the content is
-  first-party, labelled **T1** in the chapters) · entries dated 25 Nov – 9 Dec 2026; re-checked
+  first-party, labelled **T1** in the chapters) · entries dated 25 Nov – 10 Dec 2026; re-checked
   9 Dec 05:31, 14:15 and 18:47 (ending at 1.23), then 20:40, 20:49 and 20:57 (ending at 1.24;
-  the 1.24 entry's warp and tag rules were revised between the 20:49 and 20:57 readings), and
-  10 Dec 05:34, 05:44 and 08:30 (still ending at 1.24)
-- **Information:** launch notes and patches 1.01–1.24 with dates; see the patch tables for
-  [1.01–1.23](#changes-to-documented-mechanics-game-patches-101123) and
-  [1.24](#changes-to-documented-mechanics-game-patch-124) below.
+  the 1.24 entry's warp and tag rules were revised between the 20:49 and 20:57 readings),
+  10 Dec 05:34, 05:44 and 08:30 (still ending at 1.24), and 10 Dec 14:16 and 14:26 (ending at
+  1.25)
+- **Information:** launch notes and patches 1.01–1.25 with dates; see the patch tables for
+  [1.01–1.23](#changes-to-documented-mechanics-game-patches-101123),
+  [1.24](#changes-to-documented-mechanics-game-patch-124) and
+  [1.25](#changes-to-documented-mechanics-game-patch-125) below. The 1.25 entry calls itself
+  "a quick hot-patch update".
 - **Checked against:** a copy of the whole 1.24 announcement [S47], which matches the revised
   1.24 entry sentence for sentence.
 - **Supports:** almost every chapter (133 tags), above all Ch 1, Ch 3, Ch 12 and Ch 14.
@@ -313,9 +322,11 @@ this guide, so it is rated carefully:
 - **URL:** `/wiki/ranks`, `/wiki/reputation`, `/wiki/auras`, `/wiki/presence-auras`,
   `/wiki/wings`, `/wiki/armor`, `/wiki/squads`, `/wiki/bloxy-trophy`, all on
   <https://superpowertrainingsimulator.wiki>
-- **Type:** community wiki · **Tier 3** · updated 6–9 Dec (on 9 Dec: Reputation's 60 s cooldown and
+- **Type:** community wiki · **Tier 3** · updated 6–10 Dec (on 9 Dec: Reputation's 60 s cooldown and
   name colours; in the evening, for 1.24, the Defeat Log and revenge on Reputation, skin slots on
-  Armor, Allies & Enemies on Squads, and the Menu > Info light on Ranks)
+  Armor, Allies & Enemies on Squads, and the Menu > Info light on Ranks; on 10 Dec at 14:51 CET,
+  for 1.25, the revenge rule on Reputation, the 10 / 20 limits on Squads, Overlord's +910 % on
+  Armor, and "OG" and "Classic" on Bloxy Trophy)
 - **Information:** the 22 ranks and their alive-time rule; reputation titles, the Defeat Log and
   revenge; aura tiers; presence auras and their bonuses; wings; gang armor, the Hunt Index and
   skin slots; squads, their allies and enemies; Bloxy Trophy.
@@ -344,8 +355,10 @@ this guide, so it is rated carefully:
 - **URL:** `/wiki/faq`, `/wiki/places`, `/wiki/glossary`, `/wiki/beginners-guide`,
   `/wiki/number-abbreviations`, `/wiki/statuses`, `/wiki/main-page`, `/wiki/spts-npc-macro`
   (from 9 Dec) and the calculator `/tools/calculator`, all on <https://superpowertrainingsimulator.wiki>
-- **Type:** community wiki · **Tier 3** · updated 27 Nov (Main Page) to 9 Dec (SPTS NPC Macro; a
-  second version of the macro was posted the same day)
+- **Type:** community wiki · **Tier 3** · updated 27 Nov (Main Page) to 10 Dec (FAQ, at 14:51 CET,
+  for 1.25); on 9 Dec the SPTS NPC Macro page, with a second version of the macro the same day.
+  By 14:26 UTC on 10 Dec the calculator had a "Quick mode" that takes the gain per tick shown in
+  game
 - **Information:** answers to common questions, the list of places, terms, number suffixes; since
   9 Dec, a page for a third-party macro (the guide's view is in Ch 12 §13; the download is not
   linked).
@@ -653,7 +666,8 @@ Read this before relying on any number in the guide.
 3. **The official Discord could not be read.** Patch announcements, bug reports and developer
    answers live in channels that need membership (gap G2). The patch notes used here are the
    wiki's mirror. A copy of the 1.24 announcement, supplied on 10 Dec (S47), matches it; the
-   guide still could not open that post or anything else in the Discord.
+   guide still could not open that post or anything else in the Discord. No copy of the 1.25
+   announcement was available, so the 1.25 notes rest on the wiki's mirror alone.
 4. **Reddit was unreachable** (HTTP 403 from the research network) and is not indexed by the
    search tool used (gap G1). Player discussions there are not reflected.
 5. **Login walls.** The developer's X timeline after 2018 (G4), Roblox group forums and social
@@ -664,10 +678,11 @@ Read this before relying on any number in the guide.
    unavailable, so only titles, descriptions, thumbnails and the three automatic stills of each
    video were examined. Anything only *said* in a video is not reflected. See
    [Video sources](#video-sources).
-8. **The game changes quickly.** 25 releases in 15 days (launch plus 1.01–1.24). On 9 Dec 2026
+8. **The game changes quickly.** 26 releases in 16 days (launch plus 1.01–1.25). On 9 Dec 2026
    alone the Roblox record showed seven publishes, from 03:52 to 20:50 UTC; the wiki dates 1.24
-   to that day without saying which publish it was. Three more followed on 10 Dec, at 05:31,
-   05:35 and 06:52 UTC, with no new patch notes by 08:30. Anything after 1.24 is not covered.
+   to that day without saying which publish it was. Four more followed on 10 Dec, at 05:31,
+   05:35, 06:52 and 13:14 UTC; patch 1.25, a "quick hot-patch", is dated that day, again
+   without saying which publish it was. Anything after 1.25 is not covered.
    `tools/check_updates.py` says when a new patch appears; [MAINTENANCE.md](../MAINTENANCE.md)
    says how to update the guide.
 9. **Snapshot numbers drift.** Player counts, visits, badge holders and Discord members are
@@ -684,6 +699,95 @@ Read this before relying on any number in the guide.
 ---
 
 ## Changelog
+
+### Version 1.3 — 10 December 2026
+
+| Field | Value |
+|---|---|
+| Guide version | **1.3** |
+| Last research date | **10 December 2026**: the Roblox record and the wiki's update log re-read at 14:16 UTC, every wiki page at 14:26–14:28 UTC |
+| Game version documented | **1.25** (10 Dec 2026), which its notes call "a quick hot-patch update". The Roblox record showed a publish at 13:14 UTC, the only one seen after the 08:30 reading; which publish is 1.25, no public source says |
+| Scope | Unchanged |
+
+#### Changes to documented mechanics (game patch 1.25)
+
+From the patch notes mirrored by the wiki [S10]; the wiki's Reputation, Squads, Armor, Bloxy
+Trophy and FAQ pages were edited for it the same afternoon [S16, S19]. No copy of the 1.25
+announcement was available. Fixes with no effect on play are left out.
+
+| Version | Date | Changes that affect play | Covered in |
+|---|---|---|---|
+| **1.25** | 10 Dec | **Revenge follows the normal reputation rules:** hitting a good-side player under a revenge makes you a Lawbreaker like any other hit, and a revenge win pays what any other win pays (in 1.24 a revenge never cost reputation). Fixed: a player could turn Lawbreaker, with "Innocents Killed", when an attacker under a revenge was defeated by their own reflected damage. **Damage settings:** Damage Heroes, Damage Villains and Damage Innocents replace the two old switches (all on by default; an old choice is kept). **Overlord armor:** the full set gives +910 % Max Health (was +800 %). **Squads:** up to 10 allies and 20 enemies (was 3 and 5); Kick asks first; a press can no longer reach buttons hidden under a page, which could kick a member by accident. **Equip Best** picks the Presence for the stat being trained. **Classic players:** "OG" now means started Classic before 2020, and others show as "Classic"; VIP held in Classic on 10 Dec is added once, on the next visit before the end of 2026. **On screen:** Shards next to Tokens, a Monster guide button, a low-health warning, Number Format (Suffix, Scientific or Letters), Unequip Skins, an arrow that puts the guide row away; quest panels say "VIP x2" and their Token amounts include VIP. **Fixes:** leg weights that stayed in effect after a rejoin, leg armor put on the wrong way while meditating or sitting. **The world has an edge:** no more flying far away or sitting under the map. | Ch 1, 2, 3, 6, 7, 8, 9, 10, 11, 12, 13, 14 |
+
+#### Changes to what the guide said
+
+- **Revenge:** Ch 8 (tactic 8, the reputation table and §10.1), Ch 13 and Ch 14 said a revenge
+  never costs reputation and that a revenge win pays reputation for the defeated player's rank,
+  on your own side. That held in 1.24; since 1.25 a revenge follows the normal rules. The 1.24
+  rule stays in Ch 8 §10.1 as history, and the half of **C6** that asked what a revenge win pays
+  is answered.
+- **Overlord armor:** Ch 2, Ch 9 (the Overlord card and §5), Ch 10 §8.1 and `tables/items.md`
+  gave the full set +800 % Max Health; since 1.25 it is **+910 %**. The five piece values the
+  wiki lists (224, 160, 200, 96 and 120 %) still add up to +800 %, so the guide marks them
+  "before 1.25"; the new piece values are not published (U).
+- **OG:** Ch 1, Ch 10 §11, Ch 11, Ch 13 and Ch 14 said "OG" went to everyone who played
+  Classic before the new game launched. Since 1.25 it goes to players who started Classic
+  before 2020; other Classic players show as "Classic" with their rank, and everyone keeps
+  their trophy.
+- **Allies and enemies:** Ch 8 §11, Ch 10 §12 and Ch 13 gave 3 allied and 5 enemy squads; since
+  1.25 it is 10 and 20.
+- **"Only damage villains":** Ch 8's reputation table listed a protection setting to only be
+  able to damage villains (R, from the wiki's Reputation page, which still says so). 1.25
+  replaced "the two old" damage settings with three switches; the notes don't name the old two,
+  so the row now describes the three switches and keeps the wiki's wording as R.
+- **Ch 8's numbering:** its open questions were numbered C1–C6 on their own, and five of those
+  numbers meant different questions in
+  [research/unresolved-questions.md](../research/unresolved-questions.md). They now use the
+  master numbers; the three the master list lacked are added there as **C9–C11**, and Ch 8 §13
+  also lists the master list's C6–C8 (reputation per kill, Sword Array, "completely hidden").
+  Ch 8's worked examples, labelled E1–E8 like the E-series of open questions, are now numbered
+  1–8.
+- **Version lines:** the line at the top of every chapter and table said game version 1.24.
+  Ten statements dated 1.24 (no bosses or raids in Ch 9, 13 and 14, no special or hidden
+  quests in Ch 6, 7 and 14 and `tables/quests.md`, no open quest bugs, the strongest enemy, the
+  AFK rules in Ch 3) now say 1.25; patch 1.25 changed none of them.
+
+#### New in version 1.3
+
+- **Patch 1.25 in the chapters:** the low-health warning and the new on-screen buttons in
+  [Ch 1 §7](01-introduction.md#7-understanding-the-interface); the three damage switches in
+  [Ch 8 §10](08-combat-and-pvp.md#10-reputation-hero-or-villain) and the Ch 13 settings table; Equip Best
+  in [Ch 10 §7.4](10-items-and-economy.md#74-rules); Classic VIP in
+  [Ch 10 §4.2](10-items-and-economy.md#42-vip-t1-prices) and §11; the Monster guide in Ch 7 and
+  Ch 9; Number Format in Ch 7; and the world's new edge in
+  [Ch 7 §7](07-world-and-locations.md#7-getting-around).
+- **Four rows in [Ch 12 §13](12-advanced-strategies.md#13-bugs-exploits-and-unintended-behaviour):**
+  the leg-weights bug, the revenge reflected-damage bug, accidental squad kicks (all fixed in
+  1.25), and flying far away or sitting under the map, which 1.25 stopped.
+- **The wiki's calculator** has a "Quick mode" that takes the gain per tick shown in game, which
+  already includes your multiplier, presence and collection [S19].
+- **The 3D map is easier to reach** ([html/map.html](https://evlhfn-code.github.io/SPTS-GUIDE/SPTS-Definitive-Guide/html/map.html)). In the HTML edition the
+  header names *World map* and *Player tools* where there is room, the sidebar lists both pages,
+  and a pin after each place in Chapter 7's tables opens that place on the map. Links from the
+  chapters to the map and the tools now open the copy being read rather than the website.
+- **The 3D map is easier to use:**
+  - *Find a place* searches names and what each place has: "fist" finds the places that train FS,
+    "gang" the gang camps. Arrow keys choose, Enter goes there, and the number of matches is
+    read out.
+  - *Help and settings* (the **?** button or key) lists every mouse, touch and keyboard control.
+  - *Pause motion* stops the water, clouds and spinning things and makes the camera jump instead
+    of fly (WCAG 2.2.2); it is on already when the device asks for reduced motion, and it is
+    remembered. *Larger names* makes the labels bigger.
+  - New keys: N and Shift+N step through the places, Enter opens the chosen one's details (or
+    picks the place nearest the middle), / finds, P pauses. After a move with the keys or the
+    buttons the map says where it is centred and which way it faces; in street view, which spot
+    Enter walks to.
+  - On phones the turn buttons show too, so every gesture has a button; when the map is too short
+    for one column of buttons, they stand in two. Windows high-contrast mode keeps the names, the
+    chosen place and pressed buttons visible.
+  - axe-core found no WCAG 2.0–2.2 A or AA violations on the map in 20 states (map, chosen place,
+    street view, search and help; light and dark; desktop and phone) or on the guide page.
+    These are automated checks; nobody has yet tried the map with a screen reader.
 
 ### Version 1.2 — 10 December 2026
 

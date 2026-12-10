@@ -46,7 +46,9 @@ for every rank; alive time paused in the Safe Zone; ranks above X were reset to 
   villains raises reputation. A hero who kills a hero/innocent turns villain immediately.
 - Per-victim cooldown **60 s**: you can kill the same player again, but you get no reputation for
   it until the 60 s are over (C, 9 Dec; the wiki's earlier "≈30 s" was an estimate).
-- Setting: only damage villains. 1.21: mutual same-hit kills give the downed player no rep.
+- Setting: only damage villains. **Update 2026-12-10 (1.25):** three switches, Damage Heroes, Damage Villains and Damage
+  Innocents (all on by default; an old choice is kept), replace the two old damage settings [S10].
+  1.21: mutual same-hit kills give the downed player no rep.
 - Name colours change with reputation (1.21 fix: Innocent names no longer see-through). Each
   title colours the name tag and the chat name: Protector (+1) pale yellow tag (chat unknown);
   Lightbringer (+200) blue tag, bright green chat (C, 9 Dec).
@@ -57,7 +59,10 @@ for every rank; alive time paused in the Safe Zone; ranks above X were reset to 
 - **Defeat Log and revenge (1.24, T1-mirror; prices C):** Menu > Defeat Log lists who defeated you
   (up to 100; an entry leaves after 30 days without a new defeat). A defeat gives a free revenge
   on that player for 24 h (up to 3 on one player); a revenge never costs reputation and the win
-  pays reputation for their rank, on your own side. They are told and can defend without penalty.
+  pays reputation for their rank, on your own side. **Update 2026-12-10 (1.25):** a revenge no longer changes how
+  reputation works: hitting a good-side player under a revenge makes you a Lawbreaker like any
+  other hit, and a revenge win pays what any other win pays [S10]. They are told and can defend
+  without penalty.
   Bought revenges: 5,000 / 20,000 / 80,000 / 320,000 Tokens (×4 on the same player; resets when
   they defeat you again or after 7 days without buying; a bought one stays until used). Warp: each
   revenge allows one jump to that player's server; you still have to find them, they are told you
@@ -80,7 +85,7 @@ for every rank; alive time paused in the Safe Zone; ranks above X were reset to 
 | Kick / promote / demote | from any server | C |
 | Activity log delay | up to 10 min (usually ~1) | C |
 | Friendly fire | Settings → Prevent Damage to Squad Members; Prevent Damage to Ally Squads (1.24, off by default) | C / T1-mirror |
-| Allies & Enemies (1.24) | Menu > Squad > Allies & Enemies; Leader, Vices and Officers manage, all read. Allies up to 3 (ask by name, starts on accept, either side ends); Enemies up to 5 (not asked). REQUESTS: ON / OFF blocks alliance requests. ALLY/ENEMY tags and an enemy-in-server chat line, seen by your squad only | C / T1-mirror |
+| Allies & Enemies (1.24) | Menu > Squad > Allies & Enemies; Leader, Vices and Officers manage, all read. Allies up to 3 (ask by name, starts on accept, either side ends); Enemies up to 5 (not asked). **Update 2026-12-10 (1.25):** up to 10 allies and 20 enemies; Kick asks first [S10, S16]. REQUESTS: ON / OFF blocks alliance requests. ALLY/ENEMY tags and an enemy-in-server chat line, seen by your squad only | C / T1-mirror |
 | Leader leaves | sole member → squad deleted; else highest rank takes over (random between two Vices) | U (from Classic V1.80 log) |
 
 **Squad Points (1.22):** 1 per minute alive outside Safe Zone (max 240/day), 15 per daily
