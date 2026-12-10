@@ -19,6 +19,6 @@ which sources support each mechanic and which chapters need more work. Start the
   Read them to see how far each kind of source can be trusted.
 - [Unresolved Questions, Conflicts & Research Gaps](unresolved-questions.md): every open question, with a test that would settle it.
 - [Raw wiki snapshot](raw/superpowertrainingsimulator.wiki/README.md): plain-text copies of the wiki pages these notes cite.
-- [Supplied copies](raw/supplied/README.md): texts supplied to the guide that it could not fetch itself (the 1.24 announcement, S47).
+- [Supplied copies](raw/supplied/README.md): texts supplied to the guide that it could not fetch itself (the 1.24 and 1.25 announcements, S47 and S48).
 
 Up: [guide README](../README.md)

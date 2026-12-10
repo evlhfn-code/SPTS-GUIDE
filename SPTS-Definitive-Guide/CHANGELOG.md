@@ -14,13 +14,14 @@ The complete record, with a row for every game patch the guide covers, is in
 | Field | Value |
 |---|---|
 | Guide version | **1.3** |
-| Last research date | **10 December 2026**: the game's update record and the wiki's update log re-read at 14:16 UTC, every wiki page at 14:26–14:28 UTC |
-| Game version documented | **1.25** (10 December 2026), "a quick hot-patch update". The place was published at 13:14 UTC; which publish is 1.25, no public source says. |
+| Last research date | **10 December 2026**: the game's update record and the wiki's update log re-read at 14:16 UTC, every wiki page at 14:26–14:28 UTC, and the record, the update log and the wiki's page list again at 17:04 UTC |
+| Game version documented | **1.25** (10 December 2026), "a quick hot-patch update". The place was published at 13:14 UTC; which publish is 1.25, no public source says. It was published again at 16:17 UTC, with no patch notes by 17:04 UTC. |
 | Scope | Unchanged. |
 
 ### Changes to documented mechanics
 
-Patch 1.25 (10 December), from the patch notes mirrored by the wiki:
+Patch 1.25 (10 December), from the patch notes mirrored by the wiki, which a supplied copy of the
+announcement matches line for line (S48):
 
 - **Revenge follows the normal reputation rules:** hitting a good-side player under a revenge
   makes you a Lawbreaker like any other hit, and a revenge win pays what any other win pays (in
@@ -37,8 +38,10 @@ Patch 1.25 (10 December), from the patch notes mirrored by the wiki:
   Format (Suffix, Scientific or Letters), Unequip Skins, and an arrow that puts the guide row
   away. Quest panels say "VIP x2", and their Token amounts include VIP.
 - **The world has an edge:** you can no longer fly far away from the map or sit under it.
-- Fixes: leg weights that stayed in effect after a rejoin, leg armor put on the wrong way, and
-  presses that reached hidden buttons and could kick a squad member by accident.
+- Fixes: leg weights that stayed in effect after a rejoin, leg armor put on the wrong way,
+  presses that reached hidden buttons and could kick a squad member by accident, and "Click Here
+  to Talk" at the Mystery Merchant and the Exclusive Shop, which did nothing while the Menu was
+  open.
 
 ### Newly discovered information
 
@@ -46,6 +49,10 @@ Patch 1.25 (10 December), from the patch notes mirrored by the wiki:
   14:51 CET (13:51 UTC). Its Reputation page still describes an option to only be able to
   damage villains (R).
 - The wiki's calculator has a "Quick mode" that takes the gain per tick shown in game.
+- A copy of the whole 1.25 announcement, supplied on 10 December after the notes above were in,
+  matches the wiki's mirror line for line, apart from a space before "%" and a closing
+  thank-you. It is kept in `research/raw/supplied/` and cited as S48. No rule in the guide
+  changed.
 
 ### Corrected inaccuracies
 

@@ -34,7 +34,7 @@ Tier 3 for rows it marks "Checked in game" and Tier 4 for rows it marks "Communi
 
 | Tier | Definition | Sources in this guide |
 |---|---|---|
-| **Tier 1** | Official developer and in-game information | Roblox platform records (S01–S09), the official Discord's public profile (S40), the developer's own posts (S41, S42), a supplied copy of the 1.24 announcement (S47) |
+| **Tier 1** | Official developer and in-game information | Roblox platform records (S01–S09), the official Discord's public profile (S40), the developer's own posts (S41, S42), supplied copies of the 1.24 and 1.25 announcements (S47, S48) |
 | **Tier 2** | Verified direct gameplay demonstrations and reproducible experiments | Gameplay videos where the value is legible on screen (see [Video sources](#video-sources)); this guide's own reproducible calculations rest on these inputs, never on its own play |
 | **Tier 3** | Established community documentation with supporting evidence | The community wiki (S10–S19); "Checked in game" rows of S20; RoWatcher statistics (S44) |
 | **Tier 4** | Individual player reports and discussions | "Community info" rows of the wiki and S20; spts.run (S21); codes pages (S25, S26, S46); Fandom threads (S43); Discord Bot List (S45); the Roblox API transcriptions of S22 |
@@ -100,6 +100,7 @@ were read on **9 December 2026** unless a different date is shown. Times are UTC
 | [S45](#s45--discord-bot-list) | Discord Bot List entry "SPTS" | Third-party directory | 4 | listed 2023-05-16 | Ch 14 |
 | [S46](#s46--earnaldo-codes-blog) | Earnaldo: codes blog post | Blog | 4 | 1 Dec | Ch 14 |
 | [S47](#s47--update-124-announcement-supplied-copy) | Update 1.24 announcement (supplied copy) | Official announcement, copy | 1 (content) | supplied 10 Dec | Ch 8 |
+| [S48](#s48--update-125-announcement-supplied-copy) | Update 1.25 announcement (supplied copy) | Official announcement, copy | 1 (content) | supplied 10 Dec | Ch 8 |
 
 ---
 
@@ -114,7 +115,7 @@ about how the game plays.
 - **URL:** <https://www.roblox.com/games/2202352383/Super-Power-Training-Simulator> · API
   <https://games.roblox.com/v1/games?universeIds=767752328>
 - **Type:** official platform data and store text · **Tier 1** · read 9 Dec 2026, 04:49, 05:31, 06:19, 14:15,
-  18:47, 20:44 and 20:52, and 10 Dec 05:34, 05:44, 08:30 and 14:16
+  18:47, 20:44 and 20:52, and 10 Dec 05:34, 05:44, 08:30, 14:16 and 17:04
 - **Information:** name "💥Super Power Training Simulator"; universe 767752328; owner group
   The State of Mind; created 2018-08-10; 30-player servers; private servers not allowed
   (`createVipServersAllowed: false`); 262,988,808 visits and 16,714 players at 05:31;
@@ -122,12 +123,13 @@ about how the game plays.
   "Auto Rejoin"). On 9 Dec the record showed the place **republished at 03:52, 05:09, 06:17,
   09:21, 15:18, 20:41 and 20:50 UTC**. It keeps only the latest publish, so any between two
   readings would not show. Patch 1.24 is dated 9 Dec in the wiki's update log [S10]; which of
-  these publishes it was, no public source says. On 10 Dec it showed four more publishes,
-  at **05:31, 05:35, 06:52 and 13:14 UTC**; at 08:30 the wiki's update log still ended at 1.24,
-  and at 14:16 it listed 1.25, dated 10 Dec. Which publish is 1.25, no public source says
-  either. 13:14 is the only one seen after the 08:30 reading, and the wiki's 1.25 page edits
-  followed at 13:51 UTC; that fits, but it is an inference (D), and a publish between two
-  readings would not show.
+  these publishes it was, no public source says. On 10 Dec it showed five more publishes,
+  at **05:31, 05:35, 06:52, 13:14 and 16:17 UTC**; at 08:30 the wiki's update log still ended
+  at 1.24, and at 14:16 it listed 1.25, dated 10 Dec. Which publish is 1.25, no public source
+  says either. 13:14 is the only one seen between the 08:30 reading and the 14:16 one, and the
+  wiki's 1.25 page edits followed at 13:51 UTC; that fits, but it is an inference (D), and a
+  publish between two readings would not show. At 17:04 the update log still ended at 1.25, so
+  the 16:17 publish has no patch notes so far.
 - **Supports:** Ch 1 §1–2 (identity, figures), Ch 3 (AFK features), Ch 7 (server size), Ch 10,
   Ch 12 §5, Ch 14 (private servers, "is SPTS dead?", server size).
 
@@ -249,15 +251,15 @@ this guide, so it is rated carefully:
   first-party, labelled **T1** in the chapters) · entries dated 25 Nov – 10 Dec 2026; re-checked
   9 Dec 05:31, 14:15 and 18:47 (ending at 1.23), then 20:40, 20:49 and 20:57 (ending at 1.24;
   the 1.24 entry's warp and tag rules were revised between the 20:49 and 20:57 readings),
-  10 Dec 05:34, 05:44 and 08:30 (still ending at 1.24), and 10 Dec 14:16 and 14:26 (ending at
-  1.25)
+  10 Dec 05:34, 05:44 and 08:30 (still ending at 1.24), 10 Dec 14:16 and 14:26 (ending at
+  1.25), and 17:04 (still ending at 1.25)
 - **Information:** launch notes and patches 1.01–1.25 with dates; see the patch tables for
   [1.01–1.23](#changes-to-documented-mechanics-game-patches-101123),
   [1.24](#changes-to-documented-mechanics-game-patch-124) and
   [1.25](#changes-to-documented-mechanics-game-patch-125) below. The 1.25 entry calls itself
   "a quick hot-patch update".
-- **Checked against:** a copy of the whole 1.24 announcement [S47], which matches the revised
-  1.24 entry sentence for sentence.
+- **Checked against:** copies of the whole 1.24 and 1.25 announcements [S47, S48], which match
+  the revised 1.24 entry and the 1.25 entry sentence for sentence.
 - **Supports:** almost every chapter (133 tags), above all Ch 1, Ch 3, Ch 12 and Ch 14.
 
 ### S11 — Wiki: Stats pages
@@ -537,6 +539,24 @@ about one request per second, TLS on, nothing executed. The full audit is in
 - **Supports:** Ch 8 §10.1 (the warp and tag rules it follows are the announcement's), and every
   1.24 change the guide takes from S10.
 
+### S48 — Update 1.25 announcement (supplied copy)
+
+- **URL:** none. The text was supplied to the guide on 10 Dec 2026, after the 1.25 notes had
+  been taken from S10, and is kept in `research/raw/supplied/update-1.25-announcement.txt`. Like
+  S47 it carries a Discord message's markup, and the guide could not open the post itself (S40),
+  so where and when it was posted is not confirmed.
+- **Type:** copy of the developers' announcement · **Tier 1** as content, like the patch notes
+  that S10 mirrors
+- **Information:** the whole announcement of patch 1.25, "A reputation fix, a quick hot-patch
+  update": the Reputation & Revenge, New on your screen, Combat & items, SPTS Classic players,
+  Fixes and "Fixes & small changes" sections, and a closing thank-you. Leaving out markup and
+  S10's links to its own pages, it matches S10's 1.25 entry line for line. It puts a space before
+  "%" ("20 %"; S10: "20%"); S10 adds a date line and leaves out the thank-you. Like S10, it
+  doesn't name the two old damage settings, give Overlord's new piece values or say where the
+  world's edge runs.
+- **Supports:** Ch 8 §10.1 (the 1.25 revenge rule), and every 1.25 change the guide takes from
+  S10.
+
 ---
 
 ## Video sources
@@ -647,7 +667,7 @@ research found:
 | superpowertrainingsimulator.org (S22) and S23 share wording (Halloween text, quest omissions) | They count as one source, and neither is used for values. |
 | superpowertrainingsimulator.com (S20) is the only site showing its own measurements | Where S20's "Checked in game" row agrees with a wiki row, the value is well supported. |
 | S20 and the wiki share some community data (chain requirements agree to 3–4 significant figures; reputation and pack tables are identical) | Where both rest on "Community" rows, they count as **one** source. |
-| The wiki's patch notes (S10) mirror the developers' own notes | Treated as first-party content reached through a mirror; the original posts sit in the Discord, which could not be read. A copy of the whole 1.24 announcement, supplied on 10 Dec (S47), matches S10's 1.24 entry sentence for sentence. |
+| The wiki's patch notes (S10) mirror the developers' own notes | Treated as first-party content reached through a mirror; the original posts sit in the Discord, which could not be read. Copies of the whole 1.24 and 1.25 announcements, supplied on 10 Dec (S47, S48), match S10's entries sentence for sentence. |
 
 ---
 
@@ -665,9 +685,8 @@ Read this before relying on any number in the guide.
    unnoticed.
 3. **The official Discord could not be read.** Patch announcements, bug reports and developer
    answers live in channels that need membership (gap G2). The patch notes used here are the
-   wiki's mirror. A copy of the 1.24 announcement, supplied on 10 Dec (S47), matches it; the
-   guide still could not open that post or anything else in the Discord. No copy of the 1.25
-   announcement was available, so the 1.25 notes rest on the wiki's mirror alone.
+   wiki's mirror. Copies of the 1.24 and 1.25 announcements, supplied on 10 Dec (S47, S48),
+   match it; the guide still could not open those posts or anything else in the Discord.
 4. **Reddit was unreachable** (HTTP 403 from the research network) and is not indexed by the
    search tool used (gap G1). Player discussions there are not reflected.
 5. **Login walls.** The developer's X timeline after 2018 (G4), Roblox group forums and social
@@ -680,9 +699,11 @@ Read this before relying on any number in the guide.
    [Video sources](#video-sources).
 8. **The game changes quickly.** 26 releases in 16 days (launch plus 1.01–1.25). On 9 Dec 2026
    alone the Roblox record showed seven publishes, from 03:52 to 20:50 UTC; the wiki dates 1.24
-   to that day without saying which publish it was. Four more followed on 10 Dec, at 05:31,
-   05:35, 06:52 and 13:14 UTC; patch 1.25, a "quick hot-patch", is dated that day, again
-   without saying which publish it was. Anything after 1.25 is not covered.
+   to that day without saying which publish it was. Five more followed on 10 Dec, at 05:31,
+   05:35, 06:52, 13:14 and 16:17 UTC; patch 1.25, a "quick hot-patch", is dated that day, again
+   without saying which publish it was, and the 16:17 publish had no patch notes by 17:04 UTC.
+   Anything after 1.25 is not covered: if the 16:17 publish changed anything, the guide doesn't
+   cover it.
    `tools/check_updates.py` says when a new patch appears; [MAINTENANCE.md](../MAINTENANCE.md)
    says how to update the guide.
 9. **Snapshot numbers drift.** Player counts, visits, badge holders and Discord members are
@@ -705,19 +726,20 @@ Read this before relying on any number in the guide.
 | Field | Value |
 |---|---|
 | Guide version | **1.3** |
-| Last research date | **10 December 2026**: the Roblox record and the wiki's update log re-read at 14:16 UTC, every wiki page at 14:26–14:28 UTC |
-| Game version documented | **1.25** (10 Dec 2026), which its notes call "a quick hot-patch update". The Roblox record showed a publish at 13:14 UTC, the only one seen after the 08:30 reading; which publish is 1.25, no public source says |
+| Last research date | **10 December 2026**: the Roblox record and the wiki's update log re-read at 14:16 UTC, every wiki page at 14:26–14:28 UTC, and the record, the update log and the wiki's page list again at 17:04 UTC |
+| Game version documented | **1.25** (10 Dec 2026), which its notes call "a quick hot-patch update". The Roblox record showed a publish at 13:14 UTC, the only one seen between the 08:30 and 14:16 readings; which publish is 1.25, no public source says. Another publish followed at 16:17 UTC, with no patch notes by 17:04 UTC |
 | Scope | Unchanged |
 
 #### Changes to documented mechanics (game patch 1.25)
 
-From the patch notes mirrored by the wiki [S10]; the wiki's Reputation, Squads, Armor, Bloxy
-Trophy and FAQ pages were edited for it the same afternoon [S16, S19]. No copy of the 1.25
-announcement was available. Fixes with no effect on play are left out.
+From the patch notes mirrored by the wiki [S10], which a copy of the announcement supplied
+later that day matches line for line [S48]; the wiki's Reputation, Squads, Armor, Bloxy Trophy
+and FAQ pages were edited for it the same afternoon [S16, S19]. Fixes with no effect on play are
+left out.
 
 | Version | Date | Changes that affect play | Covered in |
 |---|---|---|---|
-| **1.25** | 10 Dec | **Revenge follows the normal reputation rules:** hitting a good-side player under a revenge makes you a Lawbreaker like any other hit, and a revenge win pays what any other win pays (in 1.24 a revenge never cost reputation). Fixed: a player could turn Lawbreaker, with "Innocents Killed", when an attacker under a revenge was defeated by their own reflected damage. **Damage settings:** Damage Heroes, Damage Villains and Damage Innocents replace the two old switches (all on by default; an old choice is kept). **Overlord armor:** the full set gives +910 % Max Health (was +800 %). **Squads:** up to 10 allies and 20 enemies (was 3 and 5); Kick asks first; a press can no longer reach buttons hidden under a page, which could kick a member by accident. **Equip Best** picks the Presence for the stat being trained. **Classic players:** "OG" now means started Classic before 2020, and others show as "Classic"; VIP held in Classic on 10 Dec is added once, on the next visit before the end of 2026. **On screen:** Shards next to Tokens, a Monster guide button, a low-health warning, Number Format (Suffix, Scientific or Letters), Unequip Skins, an arrow that puts the guide row away; quest panels say "VIP x2" and their Token amounts include VIP. **Fixes:** leg weights that stayed in effect after a rejoin, leg armor put on the wrong way while meditating or sitting. **The world has an edge:** no more flying far away or sitting under the map. | Ch 1, 2, 3, 6, 7, 8, 9, 10, 11, 12, 13, 14 |
+| **1.25** | 10 Dec | **Revenge follows the normal reputation rules:** hitting a good-side player under a revenge makes you a Lawbreaker like any other hit, and a revenge win pays what any other win pays (in 1.24 a revenge never cost reputation). Fixed: a player could turn Lawbreaker, with "Innocents Killed", when an attacker under a revenge was defeated by their own reflected damage. **Damage settings:** Damage Heroes, Damage Villains and Damage Innocents replace the two old switches (all on by default; an old choice is kept). **Overlord armor:** the full set gives +910 % Max Health (was +800 %). **Squads:** up to 10 allies and 20 enemies (was 3 and 5); Kick asks first; a press can no longer reach buttons hidden under a page, which could kick a member by accident. **Equip Best** picks the Presence for the stat being trained. **Classic players:** "OG" now means started Classic before 2020, and others show as "Classic"; VIP held in Classic on 10 Dec is added once, on the next visit before the end of 2026. **On screen:** Shards next to Tokens, a Monster guide button, a low-health warning, Number Format (Suffix, Scientific or Letters), Unequip Skins, an arrow that puts the guide row away; quest panels say "VIP x2" and their Token amounts include VIP. **Fixes:** leg weights that stayed in effect after a rejoin, leg armor put on the wrong way while meditating or sitting, and "Click Here to Talk" at the Mystery Merchant and the Exclusive Shop, which did nothing while the Menu was open. **The world has an edge:** no more flying far away or sitting under the map. | Ch 1, 2, 3, 6, 7, 8, 9, 10, 11, 12, 13, 14 |
 
 #### Changes to what the guide said
 
@@ -764,6 +786,11 @@ announcement was available. Fixes with no effect on play are left out.
 - **Four rows in [Ch 12 §13](12-advanced-strategies.md#13-bugs-exploits-and-unintended-behaviour):**
   the leg-weights bug, the revenge reflected-damage bug, accidental squad kicks (all fixed in
   1.25), and flying far away or sitting under the map, which 1.25 stopped.
+- **[S48](#s48--update-125-announcement-supplied-copy), a copy of the 1.25 announcement,**
+  supplied on 10 Dec, is kept in `research/raw/supplied/`. It matches the wiki's mirror line for
+  line, so no rule in the guide changed. Ch 6 adds the one fix from it that the guide had left
+  out: *Click Here to Talk* at the Mystery Merchant and the Exclusive Shop works with the Menu
+  open.
 - **The wiki's calculator** has a "Quick mode" that takes the gain per tick shown in game, which
   already includes your multiplier, presence and collection [S19].
 - **The 3D map is easier to reach** ([html/map.html](https://evlhfn-code.github.io/SPTS-GUIDE/SPTS-Definitive-Guide/html/map.html)). In the HTML edition the

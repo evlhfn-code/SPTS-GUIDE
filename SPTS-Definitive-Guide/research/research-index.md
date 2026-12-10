@@ -85,7 +85,7 @@ consequential:
 | Gap | Effect |
 |---|---|
 | G1 Reddit (HTTP 403) | Player discussions there are not reflected |
-| G2 Discord channels (membership needed) | Developer announcements known only through the wiki's mirror |
+| G2 Discord channels (membership needed) | Developer announcements known through the wiki's mirror, and the 1.24 and 1.25 ones through supplied copies (S47, S48) that match it |
 | G3 Roblox group forums (login) | Not read |
 | G4 X timeline after 2018 (login) | Not read |
 | G5 No in-game access | Nothing was play-tested by the author; every test is written up for players to run |

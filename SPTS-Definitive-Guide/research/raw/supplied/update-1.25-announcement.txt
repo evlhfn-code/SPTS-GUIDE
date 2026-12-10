@@ -1,0 +1,42 @@
+# SPTS — Update 1.25
+*A reputation fix, a quick hot-patch update*
+
+🛡️ **Reputation & Revenge**
+• **Fixed:** a player could turn Lawbreaker and get "Innocents Killed" when someone attacked them under a revenge and was defeated by their own reflected damage.
+• **Changed:** a revenge no longer changes how reputation works. *Hitting a good-side player under a revenge makes you a Lawbreaker like any other hit, and a revenge win pays what any other win pays.*
+
+🧭 **New on your screen**
+• **Added:** **Shards** show next to your Tokens, all the time.
+• **Added:** **Monster guide:** a new button in the guide row *(the red skull)* points you to the strongest monsters you can beat comfortably. *No easy monsters yet? It shows the weakest ones.*
+• **Added:** **Low health warning:** the edges of your screen glow red under 20 % health and blink faster under 10 %.
+• **Added:** **Number Format** *(Settings)*: **Suffix** (1.5Qi), **Scientific** (1.5e18) or **Letters** (1.5f).
+• **Added:** **Unequip Skins:** a new Inventory button takes all your skins off at once.
+• **Added:** an arrow next to the guide buttons puts the guide row away.
+
+⚔️ **Combat & items**
+• **Changed:** **Damage settings:** three switches replace the two old ones: **Damage Heroes**, **Damage Villains**, **Damage Innocents**. *All on by default; your old choice is kept.*
+• **Changed:** **Equip Best** picks the Presence that helps the stat you are training right now. *Not training? It picks the highest total, as before.*
+• **Changed:** **Overlord armor** gives more Max Health: +910 % for the full set *(it was +800 %)*.
+• **Changed:** damage numbers on monsters look like the ones on players.
+
+🏛️ **SPTS Classic players**
+• **Added:** VIP you held in SPTS Classic on 10 December also counts in SPTS. What is left of it is added once, on your next visit before the end of 2026. *Your VIP in Classic stays as it is. VIP bought there after 10 December is not added.*
+• **Changed:** "OG" is for players who started SPTS Classic before 2020. *Everyone keeps their trophy; other Classic players show as "Classic" with their rank.*
+
+🔧 **Fixes**
+• **Fixed:** leg weights could stay in effect with nothing on your legs after a rejoin, and Unequip did nothing. *Unequip always works now.*
+• **Fixed:** leg armor turned the wrong way when it was put on while meditating or sitting.
+
+🔧 **Fixes & small changes**
+• **Fixed:** a press on a page or on the large text box could reach buttons hidden under it, so a squad member could be kicked by accident. *Pages and windows keep your press now.*
+• **Changed:** **Kick** asks first: "Kick NAME from your squad?"
+• **Fixed:** an officer could not be demoted when the squad had 4 recruiters *("ERROR(69)")*.
+• **Fixed:** the emblem picker showed under the Defeat Log and Top Squads pages.
+• **Fixed:** the Send Gifts window: a press on it could reach the page under it, and page texts showed on top of it.
+• **Fixed:** with the Menu open, "Click Here to Talk" at the Mystery Merchant and the Exclusive Shop did nothing. *The Menu closes and the shop opens.*
+• **Fixed:** the Defeat Log rules say "they / them" now.
+• **Changed:** a squad can have up to **10 allies** and **20 enemies** *(it was 3 and 5)*.
+• **Added:** **VIP x2** on the titles of the quest panels. *The Token amounts you see there already include your VIP bonus.*
+• **Changed:** the world has an edge now. *You cannot fly far away from the map or sit under it any more.*
+
+Thank you for all the ideas and the reports! 💛

@@ -256,7 +256,8 @@ from the patch notes (T1-mirror), the token prices from the wiki's confirmed tab
 
 The wiki revised the warp and tag rules at 21:53 CET (20:53 UTC) on 9 Dec, the same evening it
 first posted the 1.24 notes. This table follows the revised text, which is also the wording of a
-copy of the announcement itself [S47].
+copy of the announcement itself [S47]. The 1.25 reputation rule is word for word in a copy of the
+1.25 announcement too [S48].
 
 On phones and tablets the Defeat Log rows are larger and its messages show in a large box. By the
 ×4 rule a fifth bought revenge would cost 1,280,000 Tokens (D; the wiki's table stops at the
@@ -323,4 +324,5 @@ See [research/unresolved-questions.md](../research/unresolved-questions.md) §C.
 - **S19** SPTS Wiki: Places, FAQ — `/wiki/places`, `/wiki/faq`
 - **S20** superpowertrainingsimulator.com — Bonus Detail example — <https://superpowertrainingsimulator.com/wiki/new/training-gains>
 - **S47** Update 1.24 announcement (supplied copy) — `research/raw/supplied/update-1.24-announcement.txt`
+- **S48** Update 1.25 announcement (supplied copy) — `research/raw/supplied/update-1.25-announcement.txt`
 - Community audit (research/sources-community.md) — script-site listings noted, not opened

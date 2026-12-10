@@ -80,7 +80,7 @@ Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for histor
 | E5 | Launch post "31 quests" vs 60 quests in 30 tiers | 🔴 | — | Count Sath's dialogue steps |
 | E6 | Content of the T16 "Collection Reward" | 🔴 | — | Check Collection after T16 |
 | E7 | Squad rules carried from Classic V1.80 (Leader succession) | 🟡 | Not re-tested in new game | Test with a squad |
-| E8 | Official Discord invite / announcement texts | 🟡 | **Invite found:** `discord.gg/spts` (server "SPTS", ~43K members) [S40]. Channels (patch notes, bug reports) need membership and were **not read** | Join the server and read #announcements / patch-note channels |
+| E8 | Official Discord invite / announcement texts | 🟡 | **Invite found:** `discord.gg/spts` (server "SPTS", ~43K members) [S40]. Channels (patch notes, bug reports) need membership and were **not read**. Copies of the 1.24 and 1.25 announcements were supplied on 2026-12-10 (S47, S48); both match the wiki's mirror (S10) | Join the server and read #announcements / patch-note channels |
 | E9 | Rank **B** alive time: 30 min (wiki, community info) or 10 min? | 🔴 | A v1.17 recording shows the "Next Rank Req." box at rank C asking 100K Total Power + **10 min** alive [S30 #20]; rank rules changed in 1.21 | Read the box at rank C on the current version |
 
 ## F. Resolved conflicts (kept for transparency)

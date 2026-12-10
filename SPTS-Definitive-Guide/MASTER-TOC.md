@@ -427,6 +427,7 @@ Every section of every chapter and reference table, linked. To read the whole gu
   - [S44 — RoWatcher](chapters/15-sources-and-changelog.md#s44--rowatcher)
   - [S45 — Discord Bot List](chapters/15-sources-and-changelog.md#s45--discord-bot-list)
   - [S47 — Update 1.24 announcement (supplied copy)](chapters/15-sources-and-changelog.md#s47--update-124-announcement-supplied-copy)
+  - [S48 — Update 1.25 announcement (supplied copy)](chapters/15-sources-and-changelog.md#s48--update-125-announcement-supplied-copy)
 - [Video sources](chapters/15-sources-and-changelog.md#video-sources)
   - [S30 — YouTube video review (87 videos)](chapters/15-sources-and-changelog.md#s30--youtube-video-review-87-videos)
 - [Sources checked and excluded](chapters/15-sources-and-changelog.md#sources-checked-and-excluded)

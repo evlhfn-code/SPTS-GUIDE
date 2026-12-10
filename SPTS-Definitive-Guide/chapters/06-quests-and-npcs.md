@@ -79,7 +79,7 @@ The new game has **three named NPCs** plus **ten gangs** of enemy NPCs. [S17]
 |---|---|
 | Location | The **park in the middle of the city**, between the trees, **across the street from the Exclusive Shop**. |
 | Role | Runs the **Mystery Merchant**: 10 packs you open with **Shards** for a random pair of **Wings** or a **Presence aura**. |
-| Interactions | Talk to open the shop; open a pack **×1, ×3 or ×9** (×3/×9 cost exactly 3×/9×). The pack window has 5 pages (packs 1–2, 3–4, 5–6, 7–8, 9–10). Opening the Menu closes the shop (1.01). |
+| Interactions | Talk to open the shop; open a pack **×1, ×3 or ×9** (×3/×9 cost exactly 3×/9×). The pack window has 5 pages (packs 1–2, 3–4, 5–6, 7–8, 9–10). Opening the Menu closes the shop (1.01); pressing *Click Here to Talk* while the Menu is open closes the Menu and opens the shop (before 1.25 it did nothing). |
 | Quests | None. |
 | Unlock conditions | None — but you need Shards, which come from gangs (first gang: Tier 1 Bully, recommended 65M TP) and from Main Quest Tier 15 (150 Shards). |
 | Rewards | Wings (pack-specific, 78 %–98.5 % per roll) or Presence auras (1.5 %–12.8 %). Full odds in [Chapter 10](10-items-and-economy.md). |
@@ -95,7 +95,7 @@ The new game has **three named NPCs** plus **ten gangs** of enemy NPCs. [S17]
 | Stock | **6 Presence auras** (Singularity, Storm King, Magic, Angel Light, Hellfire, Frost Wraith) and **12 armor pieces** in 3 sets (Undead, Frost Wraith, Infernal). **No wings.** |
 | Quests | None. |
 | Unlock conditions | None. |
-| Special mechanics | Items here can't be rolled at the Shard Collector or dropped by gangs. Prices in [Chapter 10](10-items-and-economy.md). |
+| Special mechanics | Items here can't be rolled at the Shard Collector or dropped by gangs. Prices in [Chapter 10](10-items-and-economy.md). Pressing *Click Here to Talk* while the Menu is open closes the Menu and opens the shop (before 1.25 it did nothing). |
 | Conf. | C (location) / R (stock — the wiki's one-line summary also says "Wings", contradicted by its own page) |
 
 ### 2.4 Gang NPCs (enemies)
