@@ -102,6 +102,8 @@ Shop-only (Exclusive Shop / Shop Keeper) [R]:
 
 - Collection: +1 % FS/BT/PP per presence aura ever obtained; includes **Disciple Presence**
   (Main Quest T19, not in packs/shop). [C]
+- Disciple Presence is Legendary with +2 % FS/BT/PP gain when worn: Community info on the
+  wiki's Presence Auras page since 9 Dec, 22:32 CET. [R]
 - One worn at a time. "Disable Presence" (after T19) / "Hide Presence" (T20).
 
 ## 5. Armor (HP) [S16]

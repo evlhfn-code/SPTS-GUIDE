@@ -152,7 +152,7 @@ Each card: where, what you need, what you get, and how to approach it.
 
 | Field | Detail |
 |---|---|
-| Where | **At the Volcano** ("Volcano Cave") |
+| Where | **At the Volcano** ("Volcano Cave"), inside it through a hole in its side (R) |
 | Group | 2 |
 | You need | Soul Attack **30Sx PP** (rec. 60Sx TP) |
 | Drops | 7,500 Shards (15,000); **Crystal** set (+600 % HP, +2 % FS/BT/PP) |
@@ -161,11 +161,11 @@ Each card: where, what you need, what you get, and how to approach it.
 
 | Field | Detail |
 |---|---|
-| Where | **At the Volcano** ("Volcano Cave") |
+| Where | **At the Volcano** ("Volcano Cave"), inside it through a hole in its side (R) |
 | Group | 2 |
 | You need | Soul Attack **700Sx PP** (rec. **204Sp** TP) |
 | Drops | **50,000 Shards** (100,000) — community info; set name **Unknown** in the Hunt Index (one site says "Overlord set"); +800 % HP, **+3 %** FS/BT/PP |
-| Note | The strongest enemy in the game as of v1.23. |
+| Note | The strongest enemy in the game as of game version 1.24. |
 
 Sources: S17 (gangs, shard collector), S16 (armor).
 

@@ -2,7 +2,7 @@
 
 # The Definitive Super Power Training Simulator Encyclopedia — Master Guide
 
-**Guide v1.2** · research closed **9 December 2026** · documents game version **1.24** ·
+**Guide v1.2** · research closed **10 December 2026** · documents game version **1.24** ·
 unofficial fan guide
 
 A complete, sourced guide to the **rebuilt** *Super Power Training Simulator* on Roblox
@@ -1606,7 +1606,7 @@ Fire Pit and Second Lawn all work, and you can wear presence auras.
 
 **Equip a presence aura** (you now have 1B PP): the best one you own boosts FS, BT and PP gains
 (e.g. Darkness +10 %, Holy Beacon +560 %). Tier 19 adds **Disciple Presence** to your
-Collection. [S16]
+Collection; worn, its reported +2 % (R) is less than any pack aura gives. [S16]
 
 **Gang progression:** Gangster (Construction Site, 12B TP) → Crusher (Campfire, 1.03T) →
 Scarface (Storm Island, 7.8T). Complete armor sets in the **Hunt Index** for permanent HP and
@@ -2606,7 +2606,7 @@ Reachable by **Water Run** (Tier 6) before Fly; Fly (Tier 9) makes it quick. [S1
 | **Tornado** | Huge tornado on a **tall rock pillar** under a dark cloud | Water Run / Fly | — | **BT x50** (1M; from 50K) | — | The **Crystal** sits on the cloud above. | Developing | C |
 | **Storm Island** | Small island **near the Tornado** | Water Run / Fly | — | — | **Tier 4 Scarface** (5) | Rec. 7.8T TP; Soul Attack 8T PP. | Late | R |
 | **Old Runic** | Island **past the Tornado** | Water Run / Fly | — | — | **Tier 5 The Bolt** (5) | Rec. 420T TP; Soul Attack 500T PP. | Advanced | R |
-| **Volcano** | Dark volcano with red lava; enter through a **gap in the rocks** | Water Run / Fly | — | **BT x100** (10M; from 500K) | **Tier 9 Champion** (2), **Tier 10 Overlord** (2) "at the Volcano" — their zone sign reads **"Volcano Cave"** (R) | Champion rec. 60Sx TP; Overlord rec. 204Sp TP. | Mid (BT) / Endgame (gangs) | C (BT) / R (gangs) |
+| **Volcano** | Dark volcano with red lava; enter through a **gap in the rocks** | Water Run / Fly | — | **BT x100** (10M; from 500K) | **Tier 9 Champion** (2), **Tier 10 Overlord** (2) "at the Volcano", inside it through a hole in its side (R, S16) — their zone sign reads **"Volcano Cave"** (R) | Champion rec. 60Sx TP; Overlord rec. 204Sp TP. | Mid (BT) / Endgame (gangs) | C (BT) / R (gangs) |
 | **Fire and Ice** | Camp at the **edge of the sandbank**: a fire side and an ice side | Fly | — | — | **Tier 7 Rogue** (4), **Tier 8 Slayer** (3); which side each holds is not documented (U, open question D6) | Main Quest Tier 28 Rogue kills. Rogue Soul Attack 100Qi PP. | Endgame | C |
 | **NPC Island** | Snowy island (matte snow since 1.18); trees you can fly through (1.16) | Fly (probably) | — | — | U | Named only in patch notes; role **U** (D2). | — | T1-mirror |
 | **Monster islands** | "Coral Harbour, Stormwatch, Sunspire, Blighted Grove" (1.04) | — | — | — | Gangs | Which name belongs to which gang landmark is **U** (D1). A Tier 6 monster "no longer falls off its island" (1.21). | — | T1-mirror |
@@ -2722,7 +2722,7 @@ back). Since 1.23 a respawned player **must walk before attacking** players. [S1
 | **Walkable Red God Star** — you can stand on it | C |
 | **"Space"** — named on the wiki's Places page; anything beyond the God Stars is **U** (D4) | U |
 | **NPC Island** — exists in patch notes; purpose **U** | U |
-| Hidden quests, easter eggs | **None documented** as of v1.23 |
+| Hidden quests, easter eggs | **None documented** as of game version 1.24 |
 
 ---
 
@@ -2751,6 +2751,7 @@ back). Since 1.23 a respawned player **must walk before attacking** players. [S1
 - **S10** SPTS Wiki: Game Updates — <https://superpowertrainingsimulator.wiki/updates>
 - **S12** SPTS Wiki: Training-area pages — `/wiki/fist-strength-training-areas`, `/wiki/body-toughness-training-areas`, `/wiki/psychic-power-training-areas`, `/wiki/floating-zen-temple`, `/wiki/weights`
 - **S14** SPTS Wiki: Skills — <https://superpowertrainingsimulator.wiki/wiki/skills>
+- **S16** SPTS Wiki: Armor (where the Tier 9 and 10 gangs are) — `/wiki/armor`
 - **S17** SPTS Wiki: Gangs, Shard Collector, Shop Keeper, Sath — `/wiki/gangs`, `/wiki/shard-collector`, `/wiki/shop-keeper`, `/wiki/sath`
 - **S19** SPTS Wiki: Places, Beginner's Guide, FAQ — `/wiki/places`, `/wiki/beginners-guide`, `/wiki/faq`
 - **S20** superpowertrainingsimulator.com ("SPTS Tools") — Hunt Index page ("Volcano Cave") — <https://superpowertrainingsimulator.com/wiki/new/hunt-index>
@@ -3009,8 +3010,9 @@ token prices from the wiki's confirmed table (C). [S10, S16]
 | **Squad alert** | When a squadmate is defeated by a player outside your squad, your squad in that server is told and can take revenge for them | T1-mirror |
 | **Tags** | **SHOW TAG** puts a REVENGE tag above that player in your server. Small tags also mark your SQUAD REVENGE and BLACK LIST targets. Only you see them | T1-mirror |
 
-The wiki revised the warp and tag rules at 21:53 CET (20:53 UTC) on 9 Dec, a few hours after it
-first posted the 1.24 notes; this table follows the revised text.
+The wiki revised the warp and tag rules at 21:53 CET (20:53 UTC) on 9 Dec, the same evening it
+first posted the 1.24 notes. This table follows the revised text, which is also the wording of a
+copy of the announcement itself [S47].
 
 On phones and tablets the Defeat Log rows are larger and its messages show in a large box. By the
 ×4 rule a fifth bought revenge would cost 1,280,000 Tokens (D; the wiki's table stops at the
@@ -3069,6 +3071,7 @@ See [research/unresolved-questions.md](#appendix-j--unresolved-questions-conflic
 - **S17** SPTS Wiki: Gangs — <https://superpowertrainingsimulator.wiki/wiki/gangs>
 - **S19** SPTS Wiki: Places, FAQ — `/wiki/places`, `/wiki/faq`
 - **S20** superpowertrainingsimulator.com — Bonus Detail example — <https://superpowertrainingsimulator.com/wiki/new/training-gains>
+- **S47** Update 1.24 announcement (supplied copy) — `research/raw/supplied/update-1.24-announcement.txt`
 - Community audit (research/sources-community.md) — script-site listings noted, not opened
 
 ---
@@ -3227,7 +3230,7 @@ Each card: where, what you need, what you get, and how to approach it.
 
 | Field | Detail |
 |---|---|
-| Where | **At the Volcano** ("Volcano Cave") |
+| Where | **At the Volcano** ("Volcano Cave"), inside it through a hole in its side (R) |
 | Group | 2 |
 | You need | Soul Attack **30Sx PP** (rec. 60Sx TP) |
 | Drops | 7,500 Shards (15,000); **Crystal** set (+600 % HP, +2 % FS/BT/PP) |
@@ -3236,11 +3239,11 @@ Each card: where, what you need, what you get, and how to approach it.
 
 | Field | Detail |
 |---|---|
-| Where | **At the Volcano** ("Volcano Cave") |
+| Where | **At the Volcano** ("Volcano Cave"), inside it through a hole in its side (R) |
 | Group | 2 |
 | You need | Soul Attack **700Sx PP** (rec. **204Sp** TP) |
 | Drops | **50,000 Shards** (100,000) — community info; set name **Unknown** in the Hunt Index (one site says "Overlord set"); +800 % HP, **+3 %** FS/BT/PP |
-| Note | The strongest enemy in the game as of v1.23. |
+| Note | The strongest enemy in the game as of game version 1.24. |
 
 Sources: S17 (gangs, shard collector), S16 (armor).
 
@@ -3734,7 +3737,10 @@ by a second site. [S16, S20]
 
 ### 7.3 From a quest
 
-**Disciple Presence** — Main Quest **Tier 19** (100B PP); counts in the Collection. (C)
+**Disciple Presence** — Main Quest **Tier 19** (100B PP); counts in the Collection (C). Since
+9 Dec the wiki lists it as a **Legendary** aura with **+2 % FS, BT and PP** when worn (R). If that
+holds, it is the weakest aura to wear: Eye of Abyss, the weakest from a pack, gives +5 %. Wear a
+pack aura, and count Disciple Presence for its Collection bonus (D). [S16]
 
 ### 7.4 Rules
 
@@ -5269,7 +5275,7 @@ VII, Chain IV), rare presence auras and Top Squads. → [Chapter 12 §11](#11-lo
 **No.** 40 upgrades are confirmed (to x1,099,511,627,776), and "there is no maximum". [S13]
 
 ### Are there bosses, raids or events?
-**No bosses or raids** as of v1.23. The Halloween 2026 event ran **before** the relaunch, in the
+**No bosses or raids** as of game version 1.24. The Halloween 2026 event ran **before** the relaunch, in the
 old game. → [Chapter 9 §8](#8-bosses-raids-and-events)
 
 ---
@@ -5342,7 +5348,7 @@ The Fandom wikis describe **Classic**. For the new game use this guide or the ne
 
 # Part XV — Source Directory, Limitations and Changelog
 
-> **Guide version 1.2** · research closed **9 December 2026** · game version documented: **1.24**
+> **Guide version 1.2** · research closed **10 December 2026** · game version documented: **1.24**
 > (8 Dec 2026) of *Super Power Training Simulator*, place 2202352383.
 
 Every source tag in this guide, such as **[S10]**, points to an entry in this chapter. Each entry
@@ -5376,7 +5382,7 @@ Tier 3 for rows it marks "Checked in game" and Tier 4 for rows it marks "Communi
 
 | Tier | Definition | Sources in this guide |
 |---|---|---|
-| **Tier 1** | Official developer and in-game information | Roblox platform records (S01–S09), the official Discord's public profile (S40), the developer's own posts (S41, S42) |
+| **Tier 1** | Official developer and in-game information | Roblox platform records (S01–S09), the official Discord's public profile (S40), the developer's own posts (S41, S42), a supplied copy of the 1.24 announcement (S47) |
 | **Tier 2** | Verified direct gameplay demonstrations and reproducible experiments | Gameplay videos where the value is legible on screen (see [Video sources](#video-sources)); this guide's own reproducible calculations rest on these inputs, never on its own play |
 | **Tier 3** | Established community documentation with supporting evidence | The community wiki (S10–S19); "Checked in game" rows of S20; RoWatcher statistics (S44) |
 | **Tier 4** | Individual player reports and discussions | "Community info" rows of the wiki and S20; spts.run (S21); codes pages (S25, S26, S46); Fandom threads (S43); Discord Bot List (S45); the Roblox API transcriptions of S22 |
@@ -5407,7 +5413,7 @@ were read on **9 December 2026** unless a different date is shown. Times are UTC
 
 | ID | Source | Type | Tier | Published / updated | Cited in |
 |---|---|---|---|---|---|
-| [S01](#s01--roblox-experience-record) | Roblox experience record (Games API, store page) | Official platform data | 1 | place updated 9 Dec 20:50 | Ch 1, 3, 7, 10, 12, 14 |
+| [S01](#s01--roblox-experience-record) | Roblox experience record (Games API, store page) | Official platform data | 1 | place updated 10 Dec 05:35 | Ch 1, 3, 7, 10, 12, 14 |
 | [S02](#s02--roblox-develop-api-places-in-the-universe) | Roblox Develop API: places in the universe | Official platform data | 1 | — | Ch 7 |
 | [S03](#s03--roblox-asset-details-api) | Roblox asset details API | Official platform data | 1 | Classic sub-place created 4 Nov | research only |
 | [S04](#s04--roblox-badges-api) | Roblox Badges API | Official platform data | 1 | badge created 6 Nov | Ch 1, 4, 6, 11, 14; T quests |
@@ -5441,6 +5447,7 @@ were read on **9 December 2026** unless a different date is shown. Times are UTC
 | [S44](#s44--rowatcher) | RoWatcher player statistics | Third-party statistics | 3 | read 9 Dec | Ch 14 |
 | [S45](#s45--discord-bot-list) | Discord Bot List entry "SPTS" | Third-party directory | 4 | listed 2023-05-16 | Ch 14 |
 | [S46](#s46--earnaldo-codes-blog) | Earnaldo: codes blog post | Blog | 4 | 1 Dec | Ch 14 |
+| [S47](#s47--update-124-announcement-supplied-copy) | Update 1.24 announcement (supplied copy) | Official announcement, copy | 1 (content) | supplied 10 Dec | Ch 8 |
 
 ---
 
@@ -5455,7 +5462,7 @@ about how the game plays.
 - **URL:** <https://www.roblox.com/games/2202352383/Super-Power-Training-Simulator> · API
   <https://games.roblox.com/v1/games?universeIds=767752328>
 - **Type:** official platform data and store text · **Tier 1** · read 9 Dec 2026, 04:49, 05:31, 06:19, 14:15,
-  18:47, 20:44 and 20:52
+  18:47, 20:44 and 20:52, and 10 Dec 05:34 and 05:44
 - **Information:** name "💥Super Power Training Simulator"; universe 767752328; owner group
   The State of Mind; created 2018-08-10; 30-player servers; private servers not allowed
   (`createVipServersAllowed: false`); 262,988,808 visits and 16,714 players at 05:31;
@@ -5463,7 +5470,8 @@ about how the game plays.
   "Auto Rejoin"). On 9 Dec the record showed the place **republished at 03:52, 05:09, 06:17,
   09:21, 15:18, 20:41 and 20:50 UTC**. It keeps only the latest publish, so any between two
   readings would not show. Patch 1.24 is dated 9 Dec in the wiki's update log [S10]; which of
-  these publishes it was, no public source says.
+  these publishes it was, no public source says. On 10 Dec it showed two more publishes,
+  at **05:31 and 05:35 UTC**; at 05:44 the wiki's update log still ended at 1.24.
 - **Supports:** Ch 1 §1–2 (identity, figures), Ch 3 (AFK features), Ch 7 (server size), Ch 10,
   Ch 12 §5, Ch 14 (private servers, "is SPTS dead?", server size).
 
@@ -5569,7 +5577,9 @@ this guide, so it is rated carefully:
 - **Snapshot:** all 59 pages, the update log and the calculator were saved as text on
   9 Dec 2026 in [`research/raw/superpowertrainingsimulator.wiki/`](research/raw/superpowertrainingsimulator.wiki/README.md),
   and saved again with `tools/snapshot_wiki.py` the same day, at 14:29–14:31 UTC and, after
-  patch 1.24, at 20:56–20:58 UTC (60 pages each time). The "updated" dates below are the wiki's own. Its clock runs on Central European Time, an hour
+  patch 1.24, at 20:56–20:58 UTC (60 pages each time). On 10 Dec at 05:34–05:36 UTC every page
+  was fetched again and the three edited overnight were saved: the page index, Armor and
+  Presence Auras. The "updated" dates below are the wiki's own. Its clock runs on Central European Time, an hour
   ahead of UTC: a page fetched at 14:30 UTC said it was last updated at 15:29 (D).
 - **Licence:** CC BY-SA 4.0. This guide adapts its content under the same licence
   (see [Licence and attribution](#licence-and-attribution)).
@@ -5580,10 +5590,13 @@ this guide, so it is rated carefully:
 - **Type:** community mirror of the developers' patch notes · **Tier 3** (the content is
   first-party, labelled **T1** in the chapters) · entries dated 25 Nov – 9 Dec 2026; re-checked
   9 Dec 05:31, 14:15 and 18:47 (ending at 1.23), then 20:40, 20:49 and 20:57 (ending at 1.24;
-  the 1.24 entry's warp and tag rules were revised between the last two readings)
+  the 1.24 entry's warp and tag rules were revised between the 20:49 and 20:57 readings), and
+  10 Dec 05:34 and 05:44 (still ending at 1.24)
 - **Information:** launch notes and patches 1.01–1.24 with dates; see the patch tables for
   [1.01–1.23](#changes-to-documented-mechanics-game-patches-101123) and
   [1.24](#changes-to-documented-mechanics-game-patch-124) below.
+- **Checked against:** a copy of the 1.24 announcement [S47], which matches the revised 1.24
+  entry sentence for sentence in every section it covers.
 - **Supports:** almost every chapter (133 tags), above all Ch 1, Ch 3, Ch 12 and Ch 14.
 
 ### S11 — Wiki: Stats pages
@@ -5842,6 +5855,21 @@ about one request per second, TLS on, nothing executed. The full audit is in
   not used.
 - **Supports:** Ch 14 ("Which SPTS is the real one?": Discord growth since the relaunch).
 
+### S47 — Update 1.24 announcement (supplied copy)
+
+- **URL:** none. The text was supplied to the guide on 10 Dec 2026 and is kept in
+  `research/raw/supplied/update-1.24-announcement.txt`. Its markup (a role mention, bold and
+  italic text, emoji headings) is a Discord message's, but the guide could not open the post
+  itself (S40: the channels need membership), so where and when it was posted is not confirmed.
+- **Type:** copy of the developers' announcement · **Tier 1** as content, like the patch notes
+  that S10 mirrors
+- **Information:** the introduction and four sections of patch 1.24: Defeat Log, Skin slots,
+  Squad Allies & Enemies, and Top Squads. Compared word by word, leaving out S10's links to its
+  own pages, they match S10's revised 1.24 entry except for one word ("never costs you your
+  reputation"; S10: "never costs you reputation"). The warp and tag rules are in their revised form. It ends after Top Squads, so
+  the chain, invisibility and phone changes rest on S10 alone.
+- **Supports:** Ch 8 §10.1 (the warp and tag rules it follows are the announcement's).
+
 ---
 
 ## Video sources
@@ -5952,7 +5980,7 @@ research found:
 | superpowertrainingsimulator.org (S22) and S23 share wording (Halloween text, quest omissions) | They count as one source, and neither is used for values. |
 | superpowertrainingsimulator.com (S20) is the only site showing its own measurements | Where S20's "Checked in game" row agrees with a wiki row, the value is well supported. |
 | S20 and the wiki share some community data (chain requirements agree to 3–4 significant figures; reputation and pack tables are identical) | Where both rest on "Community" rows, they count as **one** source. |
-| The wiki's patch notes (S10) mirror the developers' own notes | Treated as first-party content reached through a mirror; the original posts sit in the Discord, which could not be read. |
+| The wiki's patch notes (S10) mirror the developers' own notes | Treated as first-party content reached through a mirror; the original posts sit in the Discord, which could not be read. A copy of the 1.24 announcement supplied on 10 Dec (S47) matches S10 in every section it covers. |
 
 ---
 
@@ -5970,7 +5998,8 @@ Read this before relying on any number in the guide.
    unnoticed.
 3. **The official Discord could not be read.** Patch announcements, bug reports and developer
    answers live in channels that need membership (gap G2). The patch notes used here are the
-   wiki's mirror.
+   wiki's mirror. A copy of the 1.24 announcement, supplied on 10 Dec (S47), matches it; the
+   guide still could not open that post or anything else in the Discord.
 4. **Reddit was unreachable** (HTTP 403 from the research network) and is not indexed by the
    search tool used (gap G1). Player discussions there are not reflected.
 5. **Login walls.** The developer's X timeline after 2018 (G4), Roblox group forums and social
@@ -5983,7 +6012,8 @@ Read this before relying on any number in the guide.
    [Video sources](#video-sources).
 8. **The game changes quickly.** 25 releases in 15 days (launch plus 1.01–1.24). On 9 Dec 2026
    alone the Roblox record showed seven publishes, from 03:52 to 20:50 UTC; the wiki dates 1.24
-   to that day without saying which publish it was. Anything after 1.24 is not covered.
+   to that day without saying which publish it was. Two more followed on 10 Dec, at 05:31 and
+   05:35 UTC, with no new patch notes by 05:44. Anything after 1.24 is not covered.
    `tools/check_updates.py` says when a new patch appears; [MAINTENANCE.md](MAINTENANCE.md)
    says how to update the guide.
 9. **Snapshot numbers drift.** Player counts, visits, badge holders and Discord members are
@@ -6001,13 +6031,13 @@ Read this before relying on any number in the guide.
 
 ## Changelog
 
-### Version 1.2 — 9 December 2026
+### Version 1.2 — 10 December 2026
 
 | Field | Value |
 |---|---|
 | Guide version | **1.2** |
-| Last research date | **9 December 2026**: the Roblox record re-read at 20:52 UTC, every wiki page at 20:56–20:58 UTC |
-| Game version documented | **1.24** (9 Dec 2026). After the 09:21 publish recorded in version 1.1, the record showed publishes at 15:18, 20:41 and 20:50 UTC; the last two came after the 1.24 notes were on the wiki. Which publish is 1.24, no public source says |
+| Last research date | **10 December 2026**: the Roblox record and the wiki's update log re-read at 05:44 UTC, every wiki page at 05:34–05:36 UTC |
+| Game version documented | **1.24** (9 Dec 2026). After the 09:21 publish recorded in version 1.1, the record showed publishes at 15:18, 20:41 and 20:50 UTC; the last two came after the 1.24 notes were on the wiki. Which publish is 1.24, no public source says. Two more followed on 10 Dec, at 05:31 and 05:35 UTC, with no new patch notes by 05:44 UTC |
 | Scope | Unchanged |
 
 #### Changes to documented mechanics (game patch 1.24)
@@ -6035,6 +6065,12 @@ From the patch notes mirrored by the wiki [S10]; the wiki's pages add the confir
   requests off. The guide follows the revised text.
 - **Version lines:** this part, `research/research-index.md` and `research/source-directory.md`
   still said guide version 1.0; they now say 1.2.
+- **"As of 1.23":** five statements (no bosses or raids, no hidden quests, the strongest enemy)
+  were still dated 1.23. Patch 1.24 added none of these, so they now say 1.24 (Ch 7, 9 and 14,
+  and two research notes).
+- **When the 1.24 notes changed:** Ch 8 said the wiki revised them "a few hours" after posting
+  them. When they were posted is not known (between the 18:47 and 20:40 UTC readings), so it
+  now says the same evening.
 
 #### New in version 1.2
 
@@ -6051,6 +6087,14 @@ From the patch notes mirrored by the wiki [S10]; the wiki's pages add the confir
   check notices wiki edits that come without a patch. [MAINTENANCE.md](MAINTENANCE.md) step 2
   says when such edits need a release.
 - Shared links to the HTML edition show a preview card (`assets/social-card.png`).
+- **The 1.24 announcement itself** ([S47](#s47--update-124-announcement-supplied-copy)),
+  supplied on 10 December: its Defeat Log, skin, squad and Top Squads sections match the wiki's
+  revised notes, so the warp and tag rules the guide follows are the announcement's.
+- **Wiki edits of 9 December, 22:32 CET**, both community info (R): Champion and Overlord are
+  inside the Volcano, through a hole in its side
+  ([Ch 9](#tier-9--champion)), and Disciple Presence is a Legendary
+  aura with +2 % FS, BT and PP ([Ch 10 §7.3](#73-from-a-quest)). The new
+  wiki check in `tools/check_updates.py` found both.
 
 #### Fixes to the HTML edition
 
@@ -6065,8 +6109,9 @@ From the patch notes mirrored by the wiki [S10]; the wiki's pages add the confir
 #### Still open after version 1.2
 
 New: **C8**, what "completely hidden" hides that invisibility does not. **C6** now also asks what
-a revenge win pays. Resolved: **F11** ("Body Lock Chain"). The rest is as listed under version 1.1
-and 1.0 below.
+a revenge win pays. Resolved: **F11** ("Body Lock Chain"). The publishes of 10 December (05:31 and
+05:35 UTC) came without patch notes; if they changed anything, the guide does not cover it. The rest is as
+listed under version 1.1 and 1.0 below.
 
 ### Version 1.1 — 9 December 2026
 
@@ -6688,7 +6733,7 @@ Reach with **Water Run** (Tier 6) or **Fly** (Tier 9).
 | **Tornado** | Huge tornado on a tall rock pillar, dark cloud | BT x50 (1M) | C |
 | **Storm Island** | Small island near the Tornado | Tier 4 gang: Scarface | C |
 | **Old Runic** | Island past the Tornado | Tier 5 gang: The Bolt | C |
-| **Volcano** | Dark volcano with red lava; enter through a gap in the rocks | BT x100 (10M); zone sign "Volcano Cave" (R) with Tier 9 Champion and Tier 10 Overlord | C |
+| **Volcano** | Dark volcano with red lava; enter through a gap in the rocks | BT x100 (10M); zone sign "Volcano Cave" (R) with Tier 9 Champion and Tier 10 Overlord, inside the volcano through a hole in its side (R) | C |
 | **Fire and Ice** | Camp at the edge of a sandbank; fire side and ice side (reach by Fly) | Tier 7 Rogue, Tier 8 Slayer (which side each holds: U) | C |
 
 ## Sky
@@ -7098,7 +7143,7 @@ FS/BT/PP (Collection). Expected Shards = Shards per roll ÷ chance (D). [S16, S1
 | Angel Light | Exclusive Shop (Mythic) | +250 % **BT** | 5M Shards or 2,400 R\$ | R |
 | Hellfire | Exclusive Shop (Legendary) | +50 % FS/BT/PP | 400K Shards or 1,200 R\$ | R |
 | Frost Wraith | Exclusive Shop (Legendary) | +50 % **BT, MS, JF** (only MS/JF aura) | "Coming soon" | R |
-| Disciple Presence | Main Quest Tier 19 | Collection item | — | C |
+| Disciple Presence | Main Quest Tier 19 (Legendary) | +2 % FS/BT/PP; Collection item | — | R (source C) |
 
 ## Gang armor
 
@@ -8005,6 +8050,7 @@ All sources were accessed on 2026-12-09 (UTC) unless a different date is shown.
 | S44 | RoWatcher | <https://rowatcher.com/games/767752328/super-power-training-simulator/dying> | Third-party statistics | 3 |
 | S45 | Discord Bot List | <https://discordbotlist.com/servers/spts> | Third-party directory | 4 |
 | S46 | Earnaldo codes blog | <https://earnaldo.com/blog/super-power-training-simulator-codes> | Blog | 4 |
+| S47 | Update 1.24 announcement (supplied copy) | none; kept in `raw/supplied/update-1.24-announcement.txt` | Official announcement, copy | 1 (content) |
 
 IDs S27–S29, S31–S39 and S47+ are unused.
 

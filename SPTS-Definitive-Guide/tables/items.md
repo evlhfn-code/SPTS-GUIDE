@@ -123,7 +123,7 @@ FS/BT/PP (Collection). Expected Shards = Shards per roll ÷ chance (D). [S16, S1
 | Angel Light | Exclusive Shop (Mythic) | +250 % **BT** | 5M Shards or 2,400 R\$ | R |
 | Hellfire | Exclusive Shop (Legendary) | +50 % FS/BT/PP | 400K Shards or 1,200 R\$ | R |
 | Frost Wraith | Exclusive Shop (Legendary) | +50 % **BT, MS, JF** (only MS/JF aura) | "Coming soon" | R |
-| Disciple Presence | Main Quest Tier 19 | Collection item | — | C |
+| Disciple Presence | Main Quest Tier 19 (Legendary) | +2 % FS/BT/PP; Collection item | — | R (source C) |
 
 ## Gang armor
 

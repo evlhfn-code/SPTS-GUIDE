@@ -214,7 +214,7 @@ Fire Pit and Second Lawn all work, and you can wear presence auras.
 
 **Equip a presence aura** (you now have 1B PP): the best one you own boosts FS, BT and PP gains
 (e.g. Darkness +10 %, Holy Beacon +560 %). Tier 19 adds **Disciple Presence** to your
-Collection. [S16]
+Collection; worn, its reported +2 % (R) is less than any pack aura gives. [S16]
 
 **Gang progression:** Gangster (Construction Site, 12B TP) → Crusher (Campfire, 1.03T) →
 Scarface (Storm Island, 7.8T). Complete armor sets in the **Hunt Index** for permanent HP and

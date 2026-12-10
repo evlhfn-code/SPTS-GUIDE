@@ -308,7 +308,7 @@ VII, Chain IV), rare presence auras and Top Squads. → [Chapter 12 §11](12-adv
 **No.** 40 upgrades are confirmed (to x1,099,511,627,776), and "there is no maximum". [S13]
 
 ### Are there bosses, raids or events?
-**No bosses or raids** as of v1.23. The Halloween 2026 event ran **before** the relaunch, in the
+**No bosses or raids** as of game version 1.24. The Halloween 2026 event ran **before** the relaunch, in the
 old game. → [Chapter 9 §8](09-bosses-and-enemies.md#8-bosses-raids-and-events)
 
 ---

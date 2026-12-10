@@ -48,6 +48,7 @@ All sources were accessed on 2026-12-09 (UTC) unless a different date is shown.
 | S44 | RoWatcher | <https://rowatcher.com/games/767752328/super-power-training-simulator/dying> | Third-party statistics | 3 |
 | S45 | Discord Bot List | <https://discordbotlist.com/servers/spts> | Third-party directory | 4 |
 | S46 | Earnaldo codes blog | <https://earnaldo.com/blog/super-power-training-simulator-codes> | Blog | 4 |
+| S47 | Update 1.24 announcement (supplied copy) | none; kept in `raw/supplied/update-1.24-announcement.txt` | Official announcement, copy | 1 (content) |
 
 IDs S27–S29, S31–S39 and S47+ are unused.
 

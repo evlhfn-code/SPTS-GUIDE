@@ -19,7 +19,8 @@
    "SPTS" (guild 497299961688621056). Discord describes it as *"The official Roblox community
    discord server for Super Power Training Simulator! Made by Sath!"* On 2026-12-09 it had
    **≈42,990 members and ≈6,100–6,500 online**. We could not read anything inside it, because
-   that needs a logged-in member account.
+   that needs a logged-in member account. On 2026-12-10 a copy of the 1.24 announcement was
+   supplied to the guide (S47, kept in `raw/supplied/`); it matches the wiki's mirror (S10).
 2. **We found no public post by the developer about the rework anywhere else.** Sath's X
    account shows nothing newer than Oct 2018 to logged-out visitors. There are no DevForum
    posts, no Roblox group shout, and no experience event for the launch. The group wall

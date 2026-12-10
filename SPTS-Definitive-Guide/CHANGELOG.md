@@ -9,13 +9,13 @@ The complete record, with a row for every game patch the guide covers, is in
 
 ---
 
-## Version 1.2 — 9 December 2026
+## Version 1.2 — 10 December 2026
 
 | Field | Value |
 |---|---|
 | Guide version | **1.2** |
-| Last research date | **9 December 2026**: the game's update record re-read at 20:52 UTC and every wiki page at 20:56–20:58 UTC |
-| Game version documented | **1.24** (9 December 2026). The place was published again at 20:41 and 20:50 UTC, after the 1.24 notes were on the wiki. |
+| Last research date | **10 December 2026**: the game's update record and the wiki's update log re-read at 05:44 UTC, every wiki page at 05:34–05:36 UTC |
+| Game version documented | **1.24** (9 December 2026). The place was published again at 20:41 and 20:50 UTC, after the 1.24 notes were on the wiki, and on 10 December at 05:31 and 05:35 UTC, with no new patch notes by 05:44 UTC. |
 | Scope | Unchanged. |
 
 ### Changes to documented mechanics
@@ -45,6 +45,11 @@ Patch 1.24 (9 December), from the patch notes mirrored by the wiki:
 - The wiki's macro page offers a second version of the macro. The guide's view
   ([Ch 12 §13](chapters/12-advanced-strategies.md#13-bugs-exploits-and-unintended-behaviour)) is
   unchanged: it neither recommends nor links the macro.
+- A copy of the 1.24 announcement, supplied on 10 December, matches the wiki's revised notes in
+  every section it covers. It is kept in `research/raw/supplied/` and cited as S47.
+- Wiki edits of 9 December, 22:32 CET (community info): Champion and Overlord are inside the
+  Volcano, through a hole in its side; Disciple Presence is a Legendary aura with +2 % FS, BT
+  and PP.
 
 ### Corrected inaccuracies
 
@@ -52,11 +57,16 @@ Patch 1.24 (9 December), from the patch notes mirrored by the wiki:
   1.2.
 - The HTML edition showed 20 passages with two Robux prices ("400 R\$ … 800 R\$") as a maths
   formula, since version 1.0. They read as written now; see [Part XV](chapters/15-sources-and-changelog.md#fixes-to-the-html-edition).
+- Five statements were still dated game version 1.23 (no bosses or raids, no hidden quests, the
+  strongest enemy); they now say 1.24, which added none of these.
+- Ch 8 said the wiki revised the 1.24 notes "a few hours" after posting them. When they were
+  posted is not known, so it now says the same evening.
 
 ### Information that remains unverified
 
 New open question: C8 (what "completely hidden" hides). C6 now also asks what a revenge win pays.
-The full list is in [research/unresolved-questions.md](research/unresolved-questions.md).
+The 10 December publishes (05:31 and 05:35 UTC) came without patch notes, and the two wiki edits above are
+community info (R). The full list is in [research/unresolved-questions.md](research/unresolved-questions.md).
 
 ### Added in this release
 

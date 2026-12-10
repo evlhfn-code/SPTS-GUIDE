@@ -1,6 +1,6 @@
 # The Definitive Super Power Training Simulator Encyclopedia
 
-**Guide v1.2** · research closed **9 December 2026** · documents game version **1.24** ·
+**Guide v1.2** · research closed **10 December 2026** · documents game version **1.24** ·
 unofficial fan guide
 
 A complete, sourced guide to the **rebuilt** *Super Power Training Simulator* on Roblox

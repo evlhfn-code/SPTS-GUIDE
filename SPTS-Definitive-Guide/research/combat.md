@@ -53,8 +53,8 @@ Attack PP (since 1.21), drop rates (Armor %, Shard %).
 | 6 | Primal | Sky Hideout, cloud high in the sky | 41.5Qa | 15Qa | 5 | 350 | R |
 | 7 | Rogue | Fire and Ice (camp at sandbank edge; side not documented) | 21.5Qi | 100Qi | 4 | 1,000 | C |
 | 8 | Slayer | Fire and Ice | 490Qi | 1.7Sx | 3 | 2,500 | C |
-| 9 | Champion | At the Volcano (zone sign "Volcano Cave", S20) | 60Sx | 30Sx | 2 | 7,500 | C |
-| 10 | Overlord | At the Volcano ("Volcano Cave") | 204Sp | 700Sx | 2 | 50,000 | R |
+| 9 | Champion | At the Volcano (zone sign "Volcano Cave", S20); inside it, through a hole in its side (wiki Armor page, Community info, 9 Dec 22:32 CET) | 60Sx | 30Sx | 2 | 7,500 | C |
+| 10 | Overlord | At the Volcano ("Volcano Cave"); inside it, through a hole in its side (wiki Armor page, Community info) | 204Sp | 700Sx | 2 | 50,000 | R |
 
 - Soul Attack PP on signs = 10× the enemies' own PP. [C]
 - Difficulty labels: **Easy** (your FS > enemy BT, or PP ≥ 10× enemy PP) · **Hard** (10–100 % of
@@ -64,7 +64,7 @@ Attack PP (since 1.21), drop rates (Armor %, Shard %).
 - Drop on kill: Shards 90 % / Armor 10 % (80/20 with X2 Armor Drop Chance pass); occasional
   Shard ground item auto-dismantled for 2× shards.
 - Quest kills: T15 "Defeat 10 City Bullies" (Bully), T28 "Defeat 10 Rogue".
-- No boss fights, raids or world events documented for the new game as of 1.23.
+- No boss fights, raids or world events documented for the new game as of 1.24 (its notes add none).
 - Monster islands named in 1.04 patch: **Coral Harbour, Stormwatch, Sunspire, Blighted Grove**
   (flickering-ground fix). Mapping between these island names and the gang landmarks (Diamond
   Motor, Construction Site, Campfire, Storm Island, Old Runic, Sky Hideout, Fire and Ice,

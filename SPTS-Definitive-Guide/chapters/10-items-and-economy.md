@@ -331,7 +331,10 @@ by a second site. [S16, S20]
 
 ### 7.3 From a quest
 
-**Disciple Presence** — Main Quest **Tier 19** (100B PP); counts in the Collection. (C)
+**Disciple Presence** — Main Quest **Tier 19** (100B PP); counts in the Collection (C). Since
+9 Dec the wiki lists it as a **Legendary** aura with **+2 % FS, BT and PP** when worn (R). If that
+holds, it is the weakest aura to wear: Eye of Abyss, the weakest from a pack, gives +5 %. Wear a
+pack aura, and count Disciple Presence for its Collection bonus (D). [S16]
 
 ### 7.4 Rules
 
