@@ -2517,7 +2517,7 @@ The map has **three layers**:
 
 | Layer | Contents | Needs |
 |---|---|---|
-| **City Island** (spawn) | Safe Zone, Sath, the Rock, City Port, Gym, shops, two gangs, leaderboards, the DST entrance | Nothing — walk |
+| **City Island** (spawn), and the **second island** over the bridge | Safe Zone, Sath, the Rock, City Port, Gym, shops, leaderboards, the DST entrance, the Tier 1 gang; across the bridge, a harbour and the Tier 2 gang | Nothing — walk |
 | **The sea** | Iceberg, Tornado, Volcano, gang islands, NPC Island | **Water Run** (Tier 6) or **Fly** (Tier 9) |
 | **The sky** | Crystal, Sky Hideout, Floating Zen Temple, the three God Stars, Crescent Moon | **Fly** (Tier 9) |
 
@@ -2534,14 +2534,15 @@ position is and which pictures it comes from.
 
 ![Schematic world map (not to scale)](assets/maps/world-schematic.svg)
 
-*Figure 7.1 — Side view of the world by height, from text descriptions. Not to scale.*
+*Figure 7.1 — Side view of the world by height, drawn from the descriptions in this chapter and the
+screenshots behind the 3D map. Not to scale; the left-to-right order is partly arbitrary.*
 
 ```mermaid
 flowchart BT
-  subgraph CITY["City Island · walk"]
+  subgraph CITY["City Island and the second island · walk"]
     direction LR
     SAFE["Safe Zone<br/>(spawn)"] --- SATH["Sath"] --- ROCK["The Rock<br/>FS x10"] ~~~ PORT["City Port<br/>Ice Bath x5 · Fire Bath x10"] ~~~ GYM["Gym<br/>AFK MS / JF"]
-    SHOP["Exclusive Shop"] --- PARK["Park<br/>Shard Collector"] ~~~ DM["Diamond Motor<br/>T1 Bully"] ~~~ CS["Construction Site<br/>T2 Gangster"] ~~~ DST["DST entrance<br/>BT x2,000 → x800,000"]
+    SHOP["Exclusive Shop"] --- PARK["Park<br/>Shard Collector"] ~~~ DM["Diamond Motor<br/>T1 Bully"] ~~~ CS["Construction Site · T2 Gangster<br/>second island, over the bridge"] ~~~ DST["DST entrance<br/>BT x2,000 → x800,000"]
   end
   subgraph SEA["Sea · Water Run (T6) or Fly (T9)"]
     direction LR
@@ -3148,7 +3149,7 @@ the only Roblox "event" on the experience is a pre-relaunch Classic Halloween ev
 | Tier | Gang | Location | Rec. TP | Soul Attack PP | Enemy PP (D) | Enemies / group | Shards / drop | Armor set | Conf. |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | **Bully** | Diamond Motor, city island | 65M | 50M | 5M | 10 | 3 | Iron | R (loc. C) |
-| 2 | **Gangster** | Construction Site, far end of the city island | 12B | 40B | 4B | 8 | 8 | Dark | R (loc. C) |
+| 2 | **Gangster** | Construction Site, on the second island across the bridge | 12B | 40B | 4B | 8 | 8 | Dark | R (loc. C) |
 | 3 | **Crusher** | Campfire, small island just past the city | 1.03T | 300B | 30B | 6 | 15 | Warrior | R (loc. C) |
 | 4 | **Scarface** | Storm Island, near the Tornado | 7.8T | 8T | 800B | 5 | 40 | Berserker | R (loc. C) |
 | 5 | **The Bolt** | Old Runic, past the Tornado | 420T | 500T | 50T | 5 | 125 | Volt | R (loc. C) |
@@ -3184,7 +3185,7 @@ Each card: where, what you need, what you get, and how to approach it.
 
 | Field | Detail |
 |---|---|
-| Where | **Construction Site**, far end of the city island |
+| Where | **Construction Site**, on the second island across the bridge from the city ([Chapter 7](#3-region-a--city-island-spawn)) |
 | Group | 8 |
 | You need | Soul Attack **40B PP** (rec. 12B TP) |
 | Drops | 8 Shards (16); **Dark** set (+40 % HP, set bonus **+5 % damage**) |
@@ -6741,7 +6742,7 @@ The world has three layers: the **City Island** (spawn), the **sea** with its is
 | **Exclusive Shop** | Brick building with a big green-lit window | Walk | — | Shop Keeper: armor and presence auras | C |
 | **City park** | Middle of town, trees; across from the Exclusive Shop | Walk | — | Shard Collector (Mystery Merchant) | C |
 | **Diamond Motor** | On the city island | Walk | — | Tier 1 gang: Bully | C |
-| **Construction Site** | Far end of the city island | Walk | — | Tier 2 gang: Gangster | C |
+| **Construction Site** | Black steel frame on the second island, across the bridge from the city | Walk over the bridge | — | Tier 2 gang: Gangster | C |
 | **Devil's Secret Training Area (DST)** | House with a small fence; green door under a wooden porch with a lamp | Walk | — | Hell Fire Pit (x2,000), Green Acid (x40,000), Red Acid (x800,000) | C (entrance R) |
 | **Global leaderboards** | Five boards in town; one site places the DST door behind them, at spawn (R) | Walk | — | Rankings (metrics **U**) | T1-mirror |
 

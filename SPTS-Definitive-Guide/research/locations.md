@@ -25,7 +25,7 @@ Teleport open the rest, "including the clouds and space". [S10, S19]
   • Gym                                                        • Volcano (BT x100; T9/T10 gangs)
   • Exclusive Shop ↔ park w/ Shard Collector                   • Fire and Ice camp on a sandbank (T7/T8)
   • Diamond Motor (T1 Bully)                                   • Devil's Secret Training Area (entrance: house w/ fence, green door)
-  • Construction Site (far end, T2)
+  • Construction Site (far end, T2) → on the second island, across the bridge (map-layout.md)
   • leaderboards
  NPC Island (snowy ground since 1.18; trees fly-through since 1.16) — exact role U
  Monster islands (1.04): Coral Harbour, Stormwatch, Sunspire, Blighted Grove — mapping U
@@ -45,7 +45,7 @@ This sketch is a **relationship diagram from text descriptions**, not a measured
 | Exclusive Shop | Brick building, big green-lit window | walk | — | Shop Keeper: armor + presence auras | C |
 | City park | Middle of city, trees; across from Exclusive Shop | walk | — | Shard Collector / Mystery Merchant | C |
 | Diamond Motor | On the city island | walk | — | Tier 1 Bully gang | C |
-| Construction Site | Far end of the city island | walk | — | Tier 2 Gangster gang | C |
+| Construction Site | Far end of the city island. **Update 2026-12-10:** on the second island at the end of the bridge, where the wiki's tier map puts Tier 2 ([map-layout.md](map-layout.md)) | walk | — | Tier 2 Gangster gang | C |
 | Campfire | Small island just past the city | Water Run / Fly | — | Tier 3 Crusher gang | C |
 | Iceberg | Pointed iceberg in the sea, opening at bottom | Water Run / Fly | — | BT x20 (100K) | C |
 | Tornado | Huge tornado on a tall rock pillar, dark cloud | Water Run / Fly | — | BT x50 (1M) | C |

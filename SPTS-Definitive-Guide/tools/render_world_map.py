@@ -24,6 +24,7 @@ OUT = ROOT / "assets" / "maps" / "world-schematic.svg"
 
 W, H = 1280, 880
 SEA = 650                      # sea level
+CAMP = 438                     # the Campfire islet, just past the city
 FONT = "system-ui,-apple-system,Segoe UI,Roboto,Helvetica Neue,Arial,sans-serif"
 INK = "#0b1020"
 PILL = {"FS": "#ff9585", "BT": "#86cdff", "PP": "#cfb0ff", "GANG": "#f5c15c"}
@@ -35,9 +36,10 @@ BADGE = {"C": "#7fd197", "P": "#b9d66d", "R": "#f2ad73", "U": "#f19b9b", "T1": "
 TITLE = "The SPTS world: a side view by height (not to scale)"
 DESC = ("Schematic side view of the new Super Power Training Simulator world, drawn from the guide's written "
         "descriptions; not to scale, and the left-to-right order is partly arbitrary. At sea level on the left is "
-        "City Island, where you spawn: the Safe Zone and Sath, the Rock (Fist Strength x10), the City Port baths "
-        "(Body Toughness x5 and x10), the Gym, the Exclusive Shop, the park, the Devil's Secret Training Area "
-        "(Body Toughness x2,000 to x800,000), Diamond Motor (Tier 1 gang) and the Construction Site (Tier 2 gang). "
+        "a second island with a harbour crane and the steel frame of the Construction Site (Tier 2 gang), joined by "
+        "a suspension bridge to City Island, where you spawn: Diamond Motor (Tier 1 gang), the City Port baths "
+        "(Body Toughness x5 and x10), the Gym, the Devil's Secret Training Area (Body Toughness x2,000 to "
+        "x800,000), the Exclusive Shop, the park, the Safe Zone and Sath, and the Rock (Fist Strength x10). "
         "Across the sea, reached with Water Run or Fly: Campfire (Tier 3 gang), the Iceberg (Body Toughness x20), "
         "Storm Island (Tier 4 gang), the Tornado on a rock pillar (Body Toughness x50), Old Runic (Tier 5 gang), "
         "the Volcano (Body Toughness x100, with the Tier 9 and 10 gangs in a cave in its side), the Fire and Ice "
@@ -195,53 +197,64 @@ text{{font-family:{FONT}}}
 
 
 def city() -> str:
-    """City Island, spawn: from the Construction Site at the far end to the park and the Rock at the water."""
+    """The second island and the bridge on the left, then City Island, where you spawn, out to the Rock at the water."""
     win = "#ffd27a"
-    o = [f'<path d="M0 604H296Q330 606 346 {SEA}H0Z" fill="#232c43"/>',
-         '<path d="M0 604H296Q318 605 330 616" stroke="#4f5f86" stroke-width="2" fill="none"/>']
-    # Construction Site: a crane over an unfinished frame
-    o.append('<g stroke="#f5c15c" stroke-width="2.2" fill="none"><path d="M24 604V518M10 520H78M68 520V552M24 530L44 520"/>'
-             '<rect x="34" y="566" width="30" height="38" stroke="#8d96ab" stroke-width="1.6"/>'
-             '<path d="M34 585H64M49 566V604" stroke="#8d96ab" stroke-width="1.2"/></g>')
+    o = []
+    # the second island: a harbour crane and the black steel frame of the Construction Site
+    o.append(f'<path d="M0 {SEA}V612H40Q54 614 60 {SEA}Z" fill="#232c43"/><path d="M0 612H40Q50 613 56 622" stroke="#4f5f86" stroke-width="2" fill="none"/>')
+    o.append('<g stroke="#f5c15c" stroke-width="2.2" fill="none"><path d="M10 612V546M2 548H50M44 548V564M10 558L26 548"/>'
+             '<rect x="40" y="564" width="8" height="6" stroke-width="1.6"/></g>')
+    o.append('<g fill="#11141b">' + "".join(f'<rect x="{x}" y="570" width="2.6" height="42"/>' for x in (18, 29, 40, 51))
+             + "".join(f'<rect x="18" y="{y}" width="35.6" height="2.4"/>' for y in (570, 584, 598)) + '</g>'
+             '<path d="M19 597L30 585M41 583L52 571" stroke="#11141b" stroke-width="1.6"/>')
+    # the suspension bridge: two towers, the deck and the main cables
+    o.append(f'<g fill="#b9a98e"><rect x="68" y="564" width="5" height="{SEA - 564}"/><rect x="104" y="564" width="5" height="{SEA - 564}"/>'
+             '<rect x="66" y="570" width="9" height="2.4"/><rect x="102" y="570" width="9" height="2.4"/></g>'
+             '<rect x="50" y="600" width="78" height="4" fill="#59606e"/>'
+             '<path d="M52 600L70 566Q88 598 106 566L126 600" stroke="#151a2a" stroke-width="1.8" fill="none"/>'
+             '<path d="M79 582V600M88 586V600M97 582V600" stroke="#151a2a" stroke-width="1"/>')
+    # City Island
+    o.append(f'<path d="M116 {SEA}Q120 608 134 604H362L394 {SEA}Z" fill="#232c43"/>'
+             '<path d="M128 605Q130 604 134 604H362L372 620" stroke="#4f5f86" stroke-width="2" fill="none"/>')
     # Diamond Motor: a glass showroom with a diamond sign
-    o.append('<rect x="72" y="576" width="46" height="28" fill="#2d3a55"/><rect x="76" y="582" width="38" height="16" fill="#5fb7d9" opacity=".55"/>'
-             '<path d="M95 548l9 9-9 9-9-9z" fill="#8ff0ff"/><path d="M95 566V576" stroke="#8d96ab" stroke-width="2"/>')
+    o.append('<rect x="138" y="578" width="40" height="26" fill="#2d3a55"/><rect x="142" y="583" width="32" height="14" fill="#5fb7d9" opacity=".55"/>'
+             '<path d="M158 550l9 9-9 9-9-9z" fill="#8ff0ff"/><path d="M158 568V578" stroke="#8d96ab" stroke-width="2"/>')
     # City Port: a long brick warehouse with garage doors and a central staircase
-    o.append('<rect x="124" y="566" width="92" height="38" fill="#7d3a32"/><rect x="124" y="562" width="92" height="6" fill="#5c2a25"/>')
-    o.extend(f'<rect x="{x}" y="584" width="13" height="20" fill="#3e1d1a"/>' for x in (130, 148, 184, 202))
-    o.append('<path d="M165 604V594h5v-5h5v-5h5v20z" fill="#b98a6f"/>')
+    o.append('<rect x="184" y="566" width="68" height="38" fill="#7d3a32"/><rect x="184" y="562" width="68" height="6" fill="#5c2a25"/>')
+    o.extend(f'<rect x="{x}" y="584" width="13" height="20" fill="#3e1d1a"/>' for x in (189, 234))
+    o.append('<path d="M210 604V594h5v-5h5v-5h5v20z" fill="#b98a6f"/>')
+    o.extend(f'<rect x="{x}" y="572" width="4" height="4" fill="{win}" opacity=".85"/>' for x in (193, 213, 225, 238))
     # Gym: grey building with a GYM sign
-    o.append('<rect x="222" y="548" width="40" height="56" fill="#59616f"/><rect x="222" y="552" width="40" height="12" fill="#1e2430"/>'
-             '<text x="242" y="562" text-anchor="middle" style="font-size:9.5px;font-weight:800;fill:#ffd27a">GYM</text>')
-    o.extend(f'<rect x="{x}" y="{y}" width="6" height="6" fill="{win}" opacity=".8"/>' for x in (228, 240, 252) for y in (572, 586))
+    o.append('<rect x="258" y="548" width="38" height="56" fill="#59616f"/><rect x="258" y="552" width="38" height="12" fill="#1e2430"/>'
+             '<text x="277" y="562" text-anchor="middle" style="font-size:9.5px;font-weight:800;fill:#ffd27a">GYM</text>')
+    o.extend(f'<rect x="{x}" y="{y}" width="6" height="6" fill="{win}" opacity=".8"/>' for x in (263, 274, 285) for y in (572, 586))
     # Devil's Secret Training Area entrance: a small house with a fence and a green door
-    o.append('<path d="M266 604V578l14-12 14 12v26z" fill="#6c3b33"/><path d="M262 579l18-15 18 15" stroke="#3b2622" stroke-width="3" fill="none"/>'
-             '<rect x="276" y="588" width="8" height="16" fill="#3ddc7a"/><circle cx="280" cy="594" r="12" fill="url(#gGreenLit)"/>'
-             '<path d="M262 604v-7M268 604v-7M292 604v-7M298 604v-7M261 599h38" stroke="#c9b48f" stroke-width="1.3"/>')
+    o.append('<path d="M302 604V580l13-11 13 11v24z" fill="#6c3b33"/><path d="M298 581l17-14 17 14" stroke="#3b2622" stroke-width="3" fill="none"/>'
+             '<rect x="311" y="588" width="8" height="16" fill="#3ddc7a"/><circle cx="315" cy="594" r="12" fill="url(#gGreenLit)"/>'
+             '<path d="M300 604v-7M305 604v-7M325 604v-7M330 604v-7M299 599h32" stroke="#c9b48f" stroke-width="1.3"/>')
     # Exclusive Shop: brick, with a big green-lit window
-    o.append('<rect x="302" y="566" width="26" height="38" fill="#7a3f36"/><rect x="306" y="574" width="18" height="16" fill="#57f59a"/>'
-             '<circle cx="315" cy="582" r="16" fill="url(#gGreenLit)"/>')
-    # park trees, the Rock at the water, Sath beside it (quest marker), the Safe Zone street
-    o.append('<path d="M339 604v-10M350 604v-14" stroke="#5a4636" stroke-width="2.4"/>'
-             '<circle cx="339" cy="590" r="7" fill="#3f8f5e"/><circle cx="350" cy="584" r="8" fill="#4ea56d"/>')
-    o.append('<path d="M226 604h80" stroke="#4be38a" stroke-width="3" opacity=".7"/>')
-    o.append(f'<ellipse cx="328" cy="{SEA - 8}" rx="17" ry="10" fill="#eef2f7"/><ellipse cx="323" cy="{SEA - 12}" rx="7" ry="3" fill="#fff" opacity=".7"/>')
-    o.append('<circle cx="309" cy="625" r="3.2" fill="#e8d2b0"/><path d="M309 629v10M309 632l-4 5M309 632l4 5M309 639l-3 6M309 639l3 6" stroke="#e8d2b0" stroke-width="1.8"/>'
-             '<text x="309" y="619" text-anchor="middle" style="font-size:13px;font-weight:900;fill:#ffd23f;paint-order:stroke;stroke:#070b18;stroke-width:3px">!</text>')
-    o.extend(f'<rect x="{x}" y="{y}" width="4" height="4" fill="{win}" opacity=".85"/>' for x in (134, 152, 188, 206) for y in (572,))
-    o.append(tag(48, 508, "Site") + tag(95, 540, "Motor") + tag(170, 556, "Port") + tag(280, 559, "DST")
-             + tag(316, 562, "Shop") + tag(252, 621, "Safe Zone") + tag(330, 668, "Rock") + tag(296, 620, "Sath", "end"))
+    o.append('<rect x="336" y="566" width="24" height="38" fill="#7a3f36"/><rect x="340" y="574" width="16" height="16" fill="#57f59a"/>'
+             '<circle cx="348" cy="582" r="16" fill="url(#gGreenLit)"/>')
+    # the Safe Zone street, Sath on the shore (quest marker) and the Rock at the water
+    o.append('<path d="M258 604h102" stroke="#4be38a" stroke-width="3" opacity=".7"/>')
+    o.append('<circle cx="370" cy="602" r="3.2" fill="#e8d2b0"/><path d="M370 606v8M370 608l-4 5M370 608l4 5M370 614l-3 6M370 614l3 6" stroke="#e8d2b0" stroke-width="1.8"/>'
+             '<text x="370" y="596" text-anchor="middle" style="font-size:13px;font-weight:900;fill:#ffd23f;paint-order:stroke;stroke:#070b18;stroke-width:3px">!</text>')
+    o.append(f'<ellipse cx="388" cy="{SEA - 8}" rx="16" ry="10" fill="#eef2f7"/><ellipse cx="383" cy="{SEA - 12}" rx="7" ry="3" fill="#fff" opacity=".7"/>')
+    o.append(tag(4, 536, "Construction Site", "start") + tag(88, 624, "Bridge") + tag(158, 543, "Motor") + tag(218, 556, "Port")
+             + tag(315, 560, "DST") + tag(349, 559, "Shop") + tag(304, 622, "Safe Zone") + tag(363, 636, "Sath", "end")
+             + tag(388, 668, "Rock"))
     return "".join(o)
 
 
 def sea_things() -> str:
     o = []
     # Campfire: a small island just past the city
-    o.append(f'<ellipse cx="404" cy="{SEA}" rx="36" ry="9" fill="#cdb27a"/><path d="M380 {SEA}q24-12 48 0" fill="#d9c08a"/>'
-             f'<circle cx="404" cy="{SEA - 8}" r="26" fill="url(#gFire)" class="flick"/>'
-             f'<path d="M396 {SEA - 2}l16-5M396 {SEA - 7}l16 5" stroke="#6b4a2f" stroke-width="3"/>'
-             f'<path d="M404 {SEA - 24}c6 7 9 11 5 16 3-1 4-4 4-6 3 5 1 10-5 12h-8c-6-2-8-8-4-13 0 3 1 5 3 6-2-6 1-10 5-15z" fill="#ff8a3d"/>'
-             f'<path d="M404 {SEA - 13}c3 3 4 6 1 9h-3c-2-3-1-6 2-9z" fill="#ffe08a"/>')
+    c = CAMP
+    o.append(f'<ellipse cx="{c}" cy="{SEA}" rx="28" ry="8" fill="#cdb27a"/><path d="M{c - 20} {SEA}q20-11 40 0" fill="#d9c08a"/>'
+             f'<circle cx="{c}" cy="{SEA - 8}" r="24" fill="url(#gFire)" class="flick"/>'
+             f'<path d="M{c - 8} {SEA - 2}l16-5M{c - 8} {SEA - 7}l16 5" stroke="#6b4a2f" stroke-width="3"/>'
+             f'<path d="M{c} {SEA - 24}c6 7 9 11 5 16 3-1 4-4 4-6 3 5 1 10-5 12h-8c-6-2-8-8-4-13 0 3 1 5 3 6-2-6 1-10 5-15z" fill="#ff8a3d"/>'
+             f'<path d="M{c} {SEA - 13}c3 3 4 6 1 9h-3c-2-3-1-6 2-9z" fill="#ffe08a"/>')
     # Iceberg: pointed, with an opening at the bottom; the larger part under water
     o.append(f'<path d="M478 {SEA}L578 {SEA}L566 {SEA + 36}L536 {SEA + 64}L498 {SEA + 44}Z" fill="#9fd3f2" opacity=".22"/>'
              f'<path d="M482 {SEA}L500 612L514 620L536 556L552 600L568 592L592 {SEA}Z" fill="#e8f6ff"/>'
@@ -339,11 +352,11 @@ def zen() -> str:
     # the red Spirit Gate at the top, and the Crescent Moon behind and above it
     o.append('<path d="M290 406v-22M312 406v-22" stroke="#e0483e" stroke-width="3.2"/>'
              '<path d="M284 385h34M286 391h30" stroke="#e0483e" stroke-width="3"/><path d="M282 382q19-5 38 0" stroke="#b23a2c" stroke-width="2.4" fill="none"/>')
-    o.append('<circle cx="338" cy="338" r="34" fill="url(#gGold)" opacity=".45"/>'
-             '<path d="M330 316a24 24 0 1 0 26 34a19 19 0 1 1 -26 -34z" fill="#f6e7a7"/>')
+    o.append('<circle cx="350" cy="338" r="34" fill="url(#gGold)" opacity=".45"/>'
+             '<path d="M342 316a24 24 0 1 0 26 34a19 19 0 1 1 -26 -34z" fill="#f6e7a7"/>')
     # spot numbers
     spots = {1: (366, 489), 2: (236, 489), 3: (301, 436), 4: (320, 520), 5: (370, 434), 6: (232, 456),
-             7: (374, 398), 8: (226, 404), 9: (301, 372), 10: (356, 326)}
+             7: (374, 398), 8: (226, 404), 9: (301, 372), 10: (368, 326)}
     for n, (x, y) in spots.items():
         o.append(f'<circle cx="{x}" cy="{y}" r="8.5" fill="{PILL["PP"]}" stroke="{INK}" stroke-width="1.4"/>'
                  f'<text class="num" x="{x}" y="{y + 3.8}">{n}</text>')
@@ -351,7 +364,7 @@ def zen() -> str:
 
 
 def zen_panel(x: float, y: float) -> str:
-    w, rows = 250, len(ZEN)
+    w, rows = 296, len(ZEN)
     h = 50 + 19.5 * rows
     o = [f'<rect class="card" x="{x}" y="{y}" width="{w}" height="{h}" rx="10"/>', badge(x + 11, y + 10, "C"),
          f'<text class="ct" x="{x + 37}" y="{y + 23}">Floating Zen Temple</text>']
@@ -361,7 +374,7 @@ def zen_panel(x: float, y: float) -> str:
         ry = y + 66 + 19.5 * i
         o.append(f'<circle cx="{x + 20}" cy="{ry - 4}" r="7.5" fill="{PILL["PP"]}"/><text class="num" x="{x + 20}" y="{ry}" style="font-size:9.5px">{n}</text>'
                  f'<text class="zt" x="{x + 34}" y="{ry}">{e(name)}{" (" + lab + ")" if lab != "C" else ""}</text>'
-                 f'<text class="zr" x="{x + 172}" y="{ry}" text-anchor="end">{e(req)}</text>'
+                 f'<text class="zr" x="{x + 196}" y="{ry}" text-anchor="end">{e(req)}</text>'
                  f'<text class="zv" x="{x + w - 12}" y="{ry}" text-anchor="end">{e(mult)}</text>')
     return "".join(o)
 
@@ -391,10 +404,10 @@ def labels() -> str:
     o.append('<text x="24" y="44" style="font-size:27px;font-weight:800;letter-spacing:2px;fill:#fff">THE SPTS WORLD</text>'
              '<text x="24" y="67" style="font-size:14.5px;font-weight:600;fill:#cfe0ff">Side view by height · not to scale</text>'
              '<text x="24" y="87" style="font-size:12px;fill:#9fb0d6">Heights follow the guide\'s written descriptions; the left-to-right order is partly arbitrary.</text>')
-    o.append(badge(470, 120, "U") + '<text class="hd" x="496" y="133">SPACE · NOTHING DOCUMENTED BEYOND THE GOD STARS</text>')
-    o.append('<text class="hd" x="20" y="616" style="fill:#ffe0b8">SKY · NEEDS FLY (TIER 9)</text>'
-             '<path d="M30 598V566m-5 7 5-7 5 7" stroke="#ffe0b8" stroke-width="2" fill="none"/>')
-    o.append(f'<text class="hd" x="1268" y="{SEA + 22}" text-anchor="end">SEA · WATER RUN (TIER 6) OR FLY</text>')
+    o.append(badge(414, 24, "U") + '<text class="hd" x="440" y="37">SPACE · NOTHING DOCUMENTED BEYOND THE GOD STARS</text>')
+    o.append('<path d="M26 386V368m-5 6 5-6 5 6" stroke="#ffe0b8" stroke-width="2" fill="none"/>'
+             '<text class="hd" x="38" y="382" style="fill:#ffe0b8">SKY · NEEDS FLY (TIER 9)</text>')
+    o.append(f'<text class="hd" x="20" y="{SEA + 26}">SEA · WATER RUN (TIER 6) OR FLY</text>')
     # sky cards
     o.append(card(690, 118, 214, "Red God Star", "C", [(None, "highest point · walkable"), ("FS", "x800,000 · needs 10T")]))
     o.append(card(582, 228, 214, "Green God Star", "C", [(None, "high above the Iceberg"), ("FS", "x40,000 · needs 100B")]))
@@ -404,7 +417,7 @@ def labels() -> str:
     o.append(zen_panel(16, 108))
     # sea cards: row 1 and row 2, each joined to its place by a leader line
     row1, row2 = SEA + 36, SEA + 128
-    o.append(leader(404, SEA + 9, row1) + card(354, row1, 168, "Campfire", "R", [(None, "just past the city"), ("GANG", "T3 Crusher")]))
+    o.append(leader(CAMP, SEA + 8, row1) + card(354, row1, 168, "Campfire", "R", [(None, "just past the city"), ("GANG", "T3 Crusher")]))
     o.append(leader(624, SEA + 2, row1) + card(560, row1, 146, "Storm Island", "R", [(None, "near the Tornado"), ("GANG", "T4 Scarface")]))
     o.append(leader(831, SEA + 2, row1) + card(752, row1, 158, "Old Runic", "R", [(None, "past the Tornado"), ("GANG", "T5 The Bolt")]))
     o.append(leader(1112, SEA + 7, row1) + card(990, row1, 212, "Fire and Ice", "C", [(None, "sandbank camp: fire + ice side"), ("GANG", "T7 Rogue · T8 Slayer")]))
@@ -418,7 +431,8 @@ def labels() -> str:
         ("BT", "City Port baths x5 / x10 (100 / 10K)"),
         ("BT", "DST pools x2,000 → x800,000 (1B–10T)"),
         (None, "Gym (AFK MS/JF) · Exclusive Shop · park"),
-        ("GANG", "T1 Bully · T2 Gangster (R)"),
+        ("GANG", "T1 Bully at Diamond Motor"),
+        ("GANG", "T2 Gangster · over the bridge"),
     ]))
     o.append(tag(1004, 632, "Volcano Cave"))
     return "".join(o)

@@ -31,7 +31,7 @@ The world has three layers: the **City Island** (spawn), the **sea** with its is
 | **Exclusive Shop** | Brick building with a big green-lit window | Walk | — | Shop Keeper: armor and presence auras | C |
 | **City park** | Middle of town, trees; across from the Exclusive Shop | Walk | — | Shard Collector (Mystery Merchant) | C |
 | **Diamond Motor** | On the city island | Walk | — | Tier 1 gang: Bully | C |
-| **Construction Site** | Far end of the city island | Walk | — | Tier 2 gang: Gangster | C |
+| **Construction Site** | Black steel frame on the second island, across the bridge from the city | Walk over the bridge | — | Tier 2 gang: Gangster | C |
 | **Devil's Secret Training Area (DST)** | House with a small fence; green door under a wooden porch with a lamp | Walk | — | Hell Fire Pit (x2,000), Green Acid (x40,000), Red Acid (x800,000) | C (entrance R) |
 | **Global leaderboards** | Five boards in town; one site places the DST door behind them, at spawn (R) | Walk | — | Rankings (metrics **U**) | T1-mirror |
 

@@ -268,6 +268,12 @@ tr.filtered-out { display: none; }
 figure.diagram { margin: 1rem 0 .5rem; padding: .75rem; background: #fff; border: 1px solid var(--border); border-radius: 10px; overflow-x: auto; }
 figure.diagram svg { display: block; min-width: 40rem; margin: 0 auto; height: auto; }
 .doc p > img { display: block; margin: 0 auto; background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: .5rem; }
+/* A wide picture (the world map): the column's width on a big screen, sideways scrolling on a small one */
+.wide-fig { margin: 1rem 0; }
+.wide-scroll { overflow-x: auto; border-radius: 10px; }
+.wide-scroll img { display: block; width: 100%; height: auto; border-radius: 10px; }
+@media (max-width: 760px) { .wide-scroll img { min-width: 860px; } }
+.wide-open { margin: .4rem 0 0; font-size: .85rem; }
 
 /* Footer and back-to-top */
 .foot { max-width: 62rem; margin: 0 auto; color: var(--muted); font-size: .82rem; }
@@ -319,6 +325,8 @@ figure.diagram svg { display: block; min-width: 40rem; margin: 0 auto; height: a
   .table-wrap { overflow: visible; border: 0; }
   tbody tr:hover { background: none; }
   figure.diagram svg { min-width: 0; }
+  .wide-scroll { overflow: visible; }
+  .wide-scroll img { min-width: 0; }
 }
 
 /* Part and appendix numbers in the sidebar */

@@ -46,7 +46,7 @@ Attack PP (since 1.21), drop rates (Armor %, Shard %).
 | Tier | Gang | Location | Rec. TP | Soul Attack PP | Enemies/group | Shards/drop | Conf. |
 |---|---|---|---|---|---|---|---|
 | 1 | Bully | Diamond Motor, city island (spawn island) | 65M | 50M | 10 | 3 | R (loc C) |
-| 2 | Gangster | Construction Site, far end of city island | 12B | 40B | 8 | 8 | R |
+| 2 | Gangster | Construction Site, far end of city island (update 2026-12-10: on the second island across the bridge, [map-layout.md](map-layout.md)) | 12B | 40B | 8 | 8 | R |
 | 3 | Crusher | Campfire, small island just past the city | 1.03T | 300B | 6 | 15 | R |
 | 4 | Scarface | Storm Island, near the Tornado | 7.8T | 8T | 5 | 40 | R |
 | 5 | The Bolt | Old Runic, island past the Tornado | 420T | 500T | 5 | 125 | R |

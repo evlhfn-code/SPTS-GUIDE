@@ -37,7 +37,7 @@ The map has **three layers**:
 
 | Layer | Contents | Needs |
 |---|---|---|
-| **City Island** (spawn) | Safe Zone, Sath, the Rock, City Port, Gym, shops, two gangs, leaderboards, the DST entrance | Nothing — walk |
+| **City Island** (spawn), and the **second island** over the bridge | Safe Zone, Sath, the Rock, City Port, Gym, shops, leaderboards, the DST entrance, the Tier 1 gang; across the bridge, a harbour and the Tier 2 gang | Nothing — walk |
 | **The sea** | Iceberg, Tornado, Volcano, gang islands, NPC Island | **Water Run** (Tier 6) or **Fly** (Tier 9) |
 | **The sky** | Crystal, Sky Hideout, Floating Zen Temple, the three God Stars, Crescent Moon | **Fly** (Tier 9) |
 
@@ -54,14 +54,15 @@ position is and which pictures it comes from.
 
 ![Schematic world map (not to scale)](../assets/maps/world-schematic.svg)
 
-*Figure 7.1 — Side view of the world by height, from text descriptions. Not to scale.*
+*Figure 7.1 — Side view of the world by height, drawn from the descriptions in this chapter and the
+screenshots behind the 3D map. Not to scale; the left-to-right order is partly arbitrary.*
 
 ```mermaid
 flowchart BT
-  subgraph CITY["City Island · walk"]
+  subgraph CITY["City Island and the second island · walk"]
     direction LR
     SAFE["Safe Zone<br/>(spawn)"] --- SATH["Sath"] --- ROCK["The Rock<br/>FS x10"] ~~~ PORT["City Port<br/>Ice Bath x5 · Fire Bath x10"] ~~~ GYM["Gym<br/>AFK MS / JF"]
-    SHOP["Exclusive Shop"] --- PARK["Park<br/>Shard Collector"] ~~~ DM["Diamond Motor<br/>T1 Bully"] ~~~ CS["Construction Site<br/>T2 Gangster"] ~~~ DST["DST entrance<br/>BT x2,000 → x800,000"]
+    SHOP["Exclusive Shop"] --- PARK["Park<br/>Shard Collector"] ~~~ DM["Diamond Motor<br/>T1 Bully"] ~~~ CS["Construction Site · T2 Gangster<br/>second island, over the bridge"] ~~~ DST["DST entrance<br/>BT x2,000 → x800,000"]
   end
   subgraph SEA["Sea · Water Run (T6) or Fly (T9)"]
     direction LR

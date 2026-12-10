@@ -61,7 +61,7 @@
   let markQueued = false;
   function markScrollable() {
     markQueued = false;
-    $$('.doc pre, .doc .table-wrap, .doc figure.diagram').forEach(el => {
+    $$('.doc pre, .doc .table-wrap, .doc figure.diagram, .doc .wide-scroll').forEach(el => {
       const ours = el.dataset.scrollTab === '1';
       if (!ours && el.hasAttribute('tabindex')) return;
       const scrolls = el.offsetParent !== null && el.scrollWidth > el.clientWidth + 1 && !el.querySelector(FOCUSABLE);
