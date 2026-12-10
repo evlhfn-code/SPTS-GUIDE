@@ -1,6 +1,6 @@
 # Part VIII — Combat and PvP
 
-> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](01-introduction.md#15-how-to-read-this-guide-confidence-labels).
 
 Combat in the new SPTS comes down to **ratios between stats**: your Fist Strength against
@@ -117,18 +117,18 @@ flowchart LR
 All examples apply the rules above to made-up stat lines. The **rules** carry their own
 labels; the **arithmetic** is **D**.
 
-| # | Situation | Calculation | Outcome |
+| Example | Situation | Calculation | Outcome |
 |---|---|---|---|
-| E1 | Attacker 50K FS vs defender 4K BT (at the Rock) | 50,000 ÷ 4,000 = **12.5 ≥ 10** | One punch can kill (R2) |
-| E2 | Attacker 1B FS vs defender 5B BT | 5B ÷ 1B = **5** | Defender reflects ~**50 %** of each punch back to the attacker (R3) |
-| E3 | Attacker 1B FS vs defender 20B BT | 20 ≥ 10 | **100 % reflected** — the attacker only hurts themself (R3) |
-| E4 | Attacker 2T PP; targets with 150B and 300B PP | 2T ÷ 150B = **13.3** ✓; 2T ÷ 300B = **6.7** ✗ | Soul Attack works on the first only — regardless of BT (R4, R5) |
-| E5 | Hammer Strike: attacker 5Qa FS; targets 40T and 60T FS | 5Qa ÷ 40T = **125** ✓; 5Qa ÷ 60T = **83** ✗ | Works on the first; "must be at least 100 times greater" on the second (R6) |
-| E6 | Sword Array: attacker 100Qa PP; target 900T PP | 100Qa ÷ 900T = **111 ≥ 100** | The swords can hurt them; not a guaranteed kill (R7) |
-| E7 | Killing Intent: attacker 1Sx PP (10²¹); target 1Qa PP (10¹⁵) | 10²¹ ÷ 10¹⁵ = **1,000,000** | Works — exactly at the threshold (R8) |
-| E8 | Gang sign says "Soul Attack 50M PP" (Bully) | Sign = 10× enemy PP (C) → Bully PP = **5M** | Any PP ≥ 50M makes Bullies "Easy" for Soul Attack |
+| 1 | Attacker 50K FS vs defender 4K BT (at the Rock) | 50,000 ÷ 4,000 = **12.5 ≥ 10** | One punch can kill (R2) |
+| 2 | Attacker 1B FS vs defender 5B BT | 5B ÷ 1B = **5** | Defender reflects ~**50 %** of each punch back to the attacker (R3) |
+| 3 | Attacker 1B FS vs defender 20B BT | 20 ≥ 10 | **100 % reflected** — the attacker only hurts themself (R3) |
+| 4 | Attacker 2T PP; targets with 150B and 300B PP | 2T ÷ 150B = **13.3** ✓; 2T ÷ 300B = **6.7** ✗ | Soul Attack works on the first only — regardless of BT (R4, R5) |
+| 5 | Hammer Strike: attacker 5Qa FS; targets 40T and 60T FS | 5Qa ÷ 40T = **125** ✓; 5Qa ÷ 60T = **83** ✗ | Works on the first; "must be at least 100 times greater" on the second (R6) |
+| 6 | Sword Array: attacker 100Qa PP; target 900T PP | 100Qa ÷ 900T = **111 ≥ 100** | The swords can hurt them; not a guaranteed kill (R7) |
+| 7 | Killing Intent: attacker 1Sx PP (10²¹); target 1Qa PP (10¹⁵) | 10²¹ ÷ 10¹⁵ = **1,000,000** | Works — exactly at the threshold (R8) |
+| 8 | Gang sign says "Soul Attack 50M PP" (Bully) | Sign = 10× enemy PP (C) → Bully PP = **5M** | Any PP ≥ 50M makes Bullies "Easy" for Soul Attack |
 
-**Reading E1 and E3 together:** at a 1 : 1 stat budget, BT is the safer stat — a defender
+**Reading examples 1 and 3 together:** at a 1 : 1 stat budget, BT is the safer stat — a defender
 needs only **10×** the attacker's FS to reflect everything, the same ratio an attacker needs to
 one-shot a defender. Whoever is further ahead in *their* ratio wins.
 
@@ -141,7 +141,7 @@ one-shot a defender. Whoever is further ahead in *their* ratio wins.
 | **Wings** (worn) | +50 % … +900 % DMG (by family and tier) | Added to the other damage bonuses | C (T1/T4 values) / R (T2/T3) |
 | Wing **Collection** | +1 % DMG per wing family ever obtained | Added | C |
 | **Gangster (Dark) armor set** | +5 % damage | Added | C |
-| **Armor pieces** | +3 % … +224 % Max HP each; full gang sets +25 % … +800 % HP | Added; set bonus via Hunt Index | C / R |
+| **Armor pieces** | +3 % … +224 % Max HP each; full gang sets +25 % … +910 % HP (Overlord +910 % since 1.25, was +800 %) | Added; set bonus via Hunt Index | C / R / T1-mirror |
 | Shop armor (Undead / Frost Wraith / Infernal) | +30 % … +100 % HP per piece | Added | R |
 
 **Checked example (C):** Venom Fang Wings Tier 4 (+820 %) + Collection (+8 %) + Gangster set
@@ -150,6 +150,9 @@ one-shot a defender. Whoever is further ahead in *their* ratio wins.
 
 **Example screen (R, one player):** +576 % FS/BT/PP, **+350 % Max Health**, **+665 % Damage**.
 Bonus Detail's Max Health and Damage lines only matter in fights. [S20]
+
+**Low health warning (1.25):** the edges of your screen glow red when you are under 20 % health,
+and blink faster under 10 %. [S10]
 
 **How armor changes a Soul Attack duel (D, hypothesis):** if Max HP bonus works as a health
 multiplier, a target with the full Infernal shop set (+360 % HP) has **4.6×** the health and
@@ -192,11 +195,12 @@ falling far behind in PP is the most dangerous gap in PvP.
 
 ## 9. PvP tactics
 
-1. **Check the ratio before you swing.** Punching a tank can kill *you* (E3).
+1. **Check the ratio before you swing.** Punching a tank can kill *you* (§5, example 3).
 2. **Open with Soul Attack** on players who are obviously tanky (big BT aura, tank gear) but
    have low PP.
 3. **Invisibility** hides you from anyone with less PP — attacking or raising the Trophy ends it.
 4. **Disengage** with Teleport (MS-based), Dash and Fly (JF-based); weights shorten Teleport.
+   Since 1.25 the edges of your screen glow red under 20 % health: that is the moment to leave.
 5. **AFK safely:** train where your BT is above the AFK-safe level, keep PP high enough that
    psychic attackers need 10× yours, and remember that death stops AFK training (1.16).
 6. **The Rock** next to spawn is the classic hunting ground for beginners — leave it once you fly.
@@ -204,7 +208,8 @@ falling far behind in PP is the most dangerous gap in PvP.
    their own screen (1.23).
 8. **Take your revenge (1.24):** a player who defeats you gives you a free revenge on them for
    24 hours, and each revenge lets you jump once to their server (you still have to find them).
-   A revenge never costs reputation, but they are told and can defend without a penalty (§10.1).
+   They are told and can defend without a penalty. Since 1.25 a revenge follows the normal
+   reputation rules: hitting a good-side player still makes you a Lawbreaker (§10.1).
 
 ---
 
@@ -219,8 +224,8 @@ falling far behind in PP is the most dangerous gap in PvP.
 | Hero kills hero/innocent | Turns **villain immediately** | R |
 | Same victim again | **60 s** per victim: you can kill them again, but the kill gives no reputation until the 60 s are over (the wiki's earlier "~30 s" was an estimate) | C |
 | Mutual kill (same hit) | The player already down gets no reputation (1.21) | T1-mirror |
-| Revenge (1.24) | A revenge hit never costs reputation, and the win pays reputation for the other player's rank, on your own side (§10.1) | T1-mirror |
-| Protection setting | Only be able to damage villains | R |
+| Revenge | Since 1.25 a revenge changes none of these rules: hitting a good-side player under a revenge makes you a Lawbreaker like any other hit, and a revenge win pays what any other win pays. In 1.24 a revenge hit never cost reputation (§10.1) | T1-mirror |
+| Damage settings (1.25) | Three switches replace the two old damage settings: **Damage Heroes**, **Damage Villains** and **Damage Innocents**. All are on by default, and an old choice is kept. The notes don't name the old two; the wiki still describes an option to only be able to damage villains (R), which with the new switches means Damage Villains alone (D, from their names) | T1-mirror / R / D |
 | Names | Name colour changes with reputation (T1-mirror). Each title colours your name tag and your chat name: **Protector (+1)** pale yellow tag; **Lightbringer (+200)** blue tag, bright green in chat (C). The other titles' colours are not documented yet | T1-mirror / C |
 
 **Titles:** 22 hero titles from **Protector (+1)** to **Savior of Worlds (+100,000)** and 22 villain
@@ -234,14 +239,14 @@ titles from **Lawbreaker (−1)** to **Harbinger of Doom (−100,000)**. Full li
 
 ### 10.1 Defeat Log and revenge (1.24)
 
-Update 1.24 added a way to answer a defeat. The rules come from the patch notes (T1-mirror), the
-token prices from the wiki's confirmed table (C). [S10, S16]
+Update 1.24 added a way to answer a defeat, and 1.25 changed its reputation rule. The rules come
+from the patch notes (T1-mirror), the token prices from the wiki's confirmed table (C). [S10, S16]
 
 | Feature | How it works | Conf. |
 |---|---|---|
 | **Defeat Log** | Menu → Defeat Log lists the players who defeated you (up to 100), how often and when. An entry leaves after 30 days without a new defeat | T1-mirror |
 | **Free revenge** | A player who defeats you gives you a free revenge on them for 24 hours, up to 3 on one player | T1-mirror |
-| **Reputation** | Hitting that player with a revenge never costs you reputation, and the win always pays you reputation for their rank, on your own side | T1-mirror |
+| **Reputation** | Since 1.25 a revenge doesn't change how reputation works: hitting a good-side player under a revenge makes you a Lawbreaker like any other hit, and a revenge win pays the same reputation as any other win. In 1.24 a revenge hit never cost reputation, and the win always paid reputation for their rank, on your own side | T1-mirror |
 | **The other player** | Is told, and can defend themselves without a penalty | T1-mirror |
 | **Bought revenge** | With no free revenge left, buy one with Tokens: 5,000 for the first on a player, then 20,000, 80,000 and 320,000 (×4 each time). The price starts over when that player defeats you again, or after 7 days without buying one on them. A bought revenge stays until you use it | C (prices) / T1-mirror |
 | **Warp** | Each revenge lets you jump once to that player's server. You still have to find them yourself, and they are told you came. A failed warp costs nothing | T1-mirror |
@@ -251,12 +256,17 @@ token prices from the wiki's confirmed table (C). [S10, S16]
 
 The wiki revised the warp and tag rules at 21:53 CET (20:53 UTC) on 9 Dec, the same evening it
 first posted the 1.24 notes. This table follows the revised text, which is also the wording of a
-copy of the announcement itself [S47].
+copy of the announcement itself [S47]. The 1.25 reputation rule is word for word in a copy of the
+1.25 announcement too [S48].
 
 On phones and tablets the Defeat Log rows are larger and its messages show in a large box. By the
 ×4 rule a fifth bought revenge would cost 1,280,000 Tokens (D; the wiki's table stops at the
 fourth). What revenges cost in playing time: [Chapter 10 §2.3](10-items-and-economy.md#23-bought-revenges-124).
-How much reputation a revenge win pays for each rank is not documented (open question C6).
+How much reputation a win pays for each rank is not documented (open question C6); since 1.25 a
+revenge win pays the same as any other.
+
+**Fixed in 1.25:** a player could turn Lawbreaker and get "Innocents Killed" when someone attacked
+them under a revenge and was defeated by their own reflected damage. [S10]
 
 ---
 
@@ -266,7 +276,8 @@ How much reputation a revenge win pays for each rank is not documented (open que
   stops you hurting squadmates. [S10]
 - **Prevent Damage to Ally Squads** (Settings, 1.24, off by default): turn it on and your attacks
   no longer hurt members of allied squads. [S10]
-- **Allies & Enemies** (1.24): a squad can have up to 3 allied and 5 enemy squads. Their members
+- **Allies & Enemies** (1.24): a squad can have up to 10 allied and 20 enemy squads (3 and 5
+  before 1.25). Their members
   near you get a small ALLY or ENEMY tag that only your squad sees. Rules in
   [Chapter 10 §12](10-items-and-economy.md#12-squads-and-squad-points). [S10, S16]
 - Squads need **1T TP to join, 1Qa TP to create**, hold up to 100 members. Full squad rules are
@@ -289,12 +300,14 @@ How much reputation a revenge win pays for each rank is not documented (open que
 
 | ID | Question | Test |
 |---|---|---|
-| C1 | Base punch damage formula | Two players: fixed FS attacker, defenders with BT at 0.5×, 1×, 2× FS; record the HP bar after one punch |
-| C2 | Health from BT | Record max HP shown at several BT values (no armor) |
-| C3 | Is the landed share = FS ÷ BT? | On a gang marked Hard, compare damage per punch at two FS values |
-| C4 | Hits-to-kill at FS = 2×, 5× BT | Count punches on a training partner |
-| C5 | Armor vs FS damage (only Soul Attack is documented) | Same attacker, defender with and without a full armor set |
-| C6 | Energy Sphere / Bullet Punch multipliers (Classic: 2.4–3.6× / 1.6–2.4× FS — **U**) | Compare one sphere and one punch on the same target |
+| C1 | Base punch damage formula, and health from BT | Two players: fixed FS attacker, defenders with BT at 0.5×, 1×, 2× FS; record the HP bar after one punch. Record max HP shown at several BT values (no armor) |
+| C2 | Energy Sphere / Bullet Punch multipliers (Classic: 2.4–3.6× / 1.6–2.4× FS — **U**) | Compare one sphere and one punch on the same target |
+| C6 | Reputation per kill for each rank (a revenge win pays the same since 1.25) | Track reputation before and after kills |
+| C7 | Sword Array damage above the 100× PP minimum | Hit a willing player at 100×, 1,000× and 10,000× PP; record the HP lost |
+| C8 | What "completely hidden" hides that invisibility does not (1.24) | Two players at about 999× and 1,001× PP: note what the weaker one still sees |
+| C9 | Is the landed share = FS ÷ BT? | On a gang marked Hard, compare damage per punch at two FS values |
+| C10 | Hits-to-kill at FS = 2×, 5× BT | Count punches on a training partner |
+| C11 | Armor vs FS damage (only Soul Attack is documented) | Same attacker, defender with and without a full armor set |
 
 See [research/unresolved-questions.md](../research/unresolved-questions.md) §C.
 
@@ -311,4 +324,5 @@ See [research/unresolved-questions.md](../research/unresolved-questions.md) §C.
 - **S19** SPTS Wiki: Places, FAQ — `/wiki/places`, `/wiki/faq`
 - **S20** superpowertrainingsimulator.com — Bonus Detail example — <https://superpowertrainingsimulator.com/wiki/new/training-gains>
 - **S47** Update 1.24 announcement (supplied copy) — `research/raw/supplied/update-1.24-announcement.txt`
+- **S48** Update 1.25 announcement (supplied copy) — `research/raw/supplied/update-1.25-announcement.txt`
 - Community audit (research/sources-community.md) — script-site listings noted, not opened

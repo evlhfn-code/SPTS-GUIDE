@@ -321,6 +321,38 @@ def place_html(p: dict) -> str:
             f'<p class="pl-more"><a href="{p["href"]}">Read more in Chapter 7</a></p></div></details>')
 
 
+PIN_SVG = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6.1-6.5-11.2a6.5 6.5 0 0 1 13 0'
+           'C18.5 14.9 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.3"/></svg>')
+
+
+def pin_links(body: str, ch7, data: dict) -> str:
+    """Chapter 7 in the HTML edition: a pin after each place in its tables opens that place on the map."""
+    ids = {p["name"]: p["id"] for p in data["places"]}
+    ids.update({p["name"]: p["id"] for p in data["landmarks"] if "pos" in p})
+    done: set[str] = set()
+
+    def pin(m: re.Match) -> str:
+        name = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", m.group(2)))).strip()
+        pid = ids.get(name)
+        if not pid:
+            return m.group(0)
+        done.add(pid)
+        return (f'{m.group(1)}{m.group(2)}<a class="map-pin" href="map.html#place-{pid}" title="Show on the 3D map">'
+                f'{PIN_SVG}<span class="vh">Show {html.escape(name)} on the 3D map</span></a></td>')
+
+    for heading in [*REGIONS, LANDMARKS]:
+        h = next(h for h in ch7.headings if text(h.text) == heading)
+        at = body.find(f'id="{ch7.html_id(h.local)}"')
+        start = body.find("<table", at) if at >= 0 else -1
+        end = body.find("</table>", start) if start >= 0 else -1
+        if end < 0:
+            raise SystemExit(f"world map: no table after '{heading}' in Chapter 7's HTML")
+        body = body[:start] + re.sub(r"(<tr[^>]*>\s*<td[^>]*>)(.*?)</td>", pin, body[start:end], flags=re.S) + body[end:]
+    if set(ids.values()) - done:
+        raise SystemExit("world map: no row in Chapter 7's HTML for " + ", ".join(sorted(set(ids.values()) - done)))
+    return body
+
+
 def places_html(data: dict) -> str:
     out = []
     for layer in ("city", "sea", "sky"):
@@ -337,4 +369,4 @@ def viewpoint_options(data: dict) -> str:
     return "".join(f'<option value="{v[0]}">{html.escape(v[1])}</option>' for v in data["viewpoints"])
 
 
-__all__ = ["gather", "places_html", "viewpoint_options", "json_script", "slug"]
+__all__ = ["gather", "places_html", "pin_links", "viewpoint_options", "json_script", "slug"]

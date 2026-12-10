@@ -1,6 +1,6 @@
 # Unresolved Questions, Conflicts & Research Gaps
 
-Research cut-off 2026-12-09 (game v1.24). Each item lists what is known, what conflicts, and a
+Research cut-off 2026-12-10 (game v1.25). Each item lists what is known, what conflicts, and a
 **reproducible test** a player could run to settle it. Nothing here has been tested in game by
 the author of this guide — the author had no in-game access (see Chapter 15 §Limitations).
 
@@ -51,9 +51,12 @@ Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for histor
 | C3 | Killing Intent behaviour (range, slow effect) | 🔴 | Sath: works at ≥1,000,000× PP gap | Observe use on weaker players |
 | C4 | Cooldowns of Energy Sphere, Bullet Punch, Soul Attack, Teleport, Dash | 🔴 | Punch 1 s (T1), Hammer 1 s, Sword Array 2 s (R) | Time repeated casts |
 | C5 | Reputation titles in the new game (list adapted from Classic) | 🟡 | 44 titles "Community info"; Protector (+1) and Lightbringer (+200) seen in the new game with their name colours (C, 9 Dec) | Screenshot titles as reputation changes |
-| C6 | Reputation cost per kill by rank, and what a revenge win pays (1.24: "reputation for their rank, on your own side") | 🔴 | "costs more depending on rank"; no amounts published | Track reputation before and after kills, revenge wins included |
+| C6 | Reputation cost per kill by rank, and what a win pays | 🔴 | "costs more depending on rank"; no amounts published. The revenge half is answered: since 1.25 "a revenge win pays what any other win pays" (in 1.24 it paid "reputation for their rank, on your own side") | Track reputation before and after kills and wins |
 | C7 | How much damage **Sword Array** does above the 100× PP minimum | 🔴 | The game's text (quoted on the wiki): below 100× it does no damage at all; the wiki: "above it, the damage depends on your PP" | Hit a willing player at known PP ratios (100×, 1,000×, 10,000×) and record the HP lost |
 | C8 | What **"completely hidden"** hides that ordinary invisibility does not (1.24: an invisible player with over 1,000× your PP) | 🔴 | The 1.24 notes say only "completely hidden" and "closer in power, nothing changes" | Two players at about 999× and 1,001× PP: note what the weaker one still sees (name tag, aura, effects, chat) |
+| C9 | Is the share of a punch that lands = FS ÷ BT? | 🔴 | Only the ratio rules are documented: 10× one-shots, and reflection of 10 % per × of BT over FS (Ch 8 §3) | On a gang marked Hard, compare damage per punch at two FS values |
+| C10 | How many punches kill at FS = 2× and 5× the defender's BT | 🔴 | Not documented | Count punches on a willing training partner |
+| C11 | Does armor reduce punch (FS) damage? | 🔴 | Only Soul Attack against armor is discussed, as a hypothesis (Ch 8 §6) | Same attacker; a defender with and without a full armor set |
 
 ## D. World
 
@@ -77,7 +80,7 @@ Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for histor
 | E5 | Launch post "31 quests" vs 60 quests in 30 tiers | 🔴 | — | Count Sath's dialogue steps |
 | E6 | Content of the T16 "Collection Reward" | 🔴 | — | Check Collection after T16 |
 | E7 | Squad rules carried from Classic V1.80 (Leader succession) | 🟡 | Not re-tested in new game | Test with a squad |
-| E8 | Official Discord invite / announcement texts | 🟡 | **Invite found:** `discord.gg/spts` (server "SPTS", ~43K members) [S40]. Channels (patch notes, bug reports) need membership and were **not read** | Join the server and read #announcements / patch-note channels |
+| E8 | Official Discord invite / announcement texts | 🟡 | **Invite found:** `discord.gg/spts` (server "SPTS", ~43K members) [S40]. Channels (patch notes, bug reports) need membership and were **not read**. Copies of the 1.24 and 1.25 announcements were supplied on 2026-12-10 (S47, S48); both match the wiki's mirror (S10) | Join the server and read #announcements / patch-note channels |
 | E9 | Rank **B** alive time: 30 min (wiki, community info) or 10 min? | 🔴 | A v1.17 recording shows the "Next Rank Req." box at rank C asking 100K Total Power + **10 min** alive [S30 #20]; rank rules changed in 1.21 | Read the box at rank C on the current version |
 
 ## F. Resolved conflicts (kept for transparency)

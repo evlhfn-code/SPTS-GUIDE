@@ -58,13 +58,13 @@ import world_map  # noqa: E402  html/map.html
 GUIDE = {
     "title": "The Definitive Super Power Training Simulator Encyclopedia",
     "short": "The Definitive SPTS Encyclopedia",
-    "version": "1.2",
+    "version": "1.3",
     "first_published": "9 December 2026",
     "research_closed": "10 December 2026",
-    "game_version": "1.24",
+    "game_version": "1.25",
     # newest Roblox publish of the place that the guide has recorded (S01); read by
     # tools/check_updates.py, not shown in the outputs
-    "place_updated": "2026-12-10T06:52:02Z",
+    "place_updated": "2026-12-10T16:17:43Z",
 }
 # Where the HTML edition sends links to repository files it does not contain
 # (scripts, licence, raw snapshots). --link-base relative gives paths from html/.
@@ -72,6 +72,9 @@ REPO_URL = "https://github.com/evlhfn-code/SPTS-GUIDE/blob/main/SPTS-Definitive-
 # Where GitHub Pages publishes the repository: the HTML edition's canonical address and its
 # link-preview image (assets/social-card.png, made from tools/html-template/social-card.html)
 SITE_URL = "https://evlhfn-code.github.io/SPTS-GUIDE/"
+# The HTML pages' own Pages addresses: links to them become relative in the HTML edition, so a copy
+# read elsewhere (a download, the artifact) stays on its own pages
+PAGES_HTML = SITE_URL + "SPTS-Definitive-Guide/html/"
 # The PDF edition, made by tools/build_pdf.py from the HTML edition when a version is released
 PDF_PATH = "pdf/The-Definitive-SPTS-Encyclopedia.pdf"
 GAME = {"@type": "VideoGame", "name": "Super Power Training Simulator", "gamePlatform": "Roblox",
@@ -390,6 +393,7 @@ def build_html(docs: dict[str, list[Doc]], link_base: str | None) -> str:
             svgs[rel] = (name, re.sub(r"^<\?xml[^>]*>\s*", "", f.read_text(encoding="utf-8")))
 
     home = docs["home"][0]
+    map_data = world_map.gather(docs)
 
     def outside(dest: str, frag: str | None) -> str:
         suffix = f"#{frag}" if frag is not None else ""
@@ -402,7 +406,8 @@ def build_html(docs: dict[str, list[Doc]], link_base: str | None) -> str:
     def link_fn(src: Doc):
         def fn(is_image: bool, target: str) -> str:
             if SCHEME.match(target):
-                return target
+                page = target[len(PAGES_HTML):] if target.startswith(PAGES_HTML) else ""
+                return page if page and "/" not in page else target
             path, frag = split_target(target)
             dest = resolve(src, path)
             if is_image:
@@ -436,6 +441,8 @@ def build_html(docs: dict[str, list[Doc]], link_base: str | None) -> str:
              f"--id-prefix={d.prefix}--"],
             input=md, capture_output=True, text=True, check=True).stdout
         body = post_process(body, svgs.get(d.path), outside)
+        if d.path == world_map.CHAPTER:
+            body = world_map.pin_links(body, d, map_data)
         attrs = f' data-group="{d.group}" data-title="{html.escape(d.title)}"'
         if d.group == "note":
             attrs += " data-collapsed"
@@ -704,6 +711,10 @@ def build_nav(docs: dict[str, list[Doc]]) -> str:
             else:
                 out.append(f"<li>{top}</li>")
         out.append("</ul></div>")
+        if key == "home":  # the site's other pages, one step from anywhere in the guide
+            out.append('<div class="nav-group"><div class="nav-title">Interactive</div><ul>'
+                       '<li><a href="map.html">3D world map</a></li>'
+                       '<li><a href="tools.html">Player tools: checklist and token calculator</a></li></ul></div>')
     return "\n".join(out)
 
 

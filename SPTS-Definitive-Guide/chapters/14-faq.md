@@ -1,6 +1,6 @@
 # Part XIV — Frequently Asked Questions
 
-> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](01-introduction.md#15-how-to-read-this-guide-confidence-labels).
 
 Questions marked **💬** are real questions players asked; the line under each says where.
@@ -169,8 +169,11 @@ Soul Attack them. Tier 15 asks you to defeat 10. → [Chapter 9](09-bosses-and-e
 ### 💬 Does my Classic progress carry over?
 *Asked in a fan site's FAQ, 7 Dec 2026. [S22]*
 **Your stats don't.** A Classic save gives you the **Bloxy Trophy** (rank by tokens you spent on
-Classic multipliers) and, if you played before 25 Nov 2026, the **OG** title. Classic itself is
-still playable with the **SPTS CLASSIC** button. [S16, S19]
+Classic multipliers) and, if you started Classic before 2020, the **OG** title; other Classic
+players show as "Classic" with their rank (since 1.25; before, OG went to everyone who played
+Classic before 25 Nov 2026). **VIP** you held in Classic on 10 Dec 2026 also counts here: what is
+left of it is added once, on your next visit before the end of 2026 (1.25). Classic itself is
+still playable with the **SPTS CLASSIC** button. [S16, S19, S10]
 
 ---
 
@@ -181,7 +184,7 @@ still playable with the **SPTS CLASSIC** button. [S16, S19]
 At **12:00 UTC** (weekly reset weekday not documented). Unfinished daily progress is lost. [S15]
 
 ### Are there special or hidden quests?
-**No** special quests exist (wiki, 27 Nov 2026), and no hidden ones are documented up to v1.24.
+**No** special quests exist (wiki, 27 Nov 2026), and no hidden ones are documented up to v1.25.
 → [Chapter 6 §7](06-quests-and-npcs.md#7-special-hidden-and-secret-quests)
 
 ### What happens after Tier 30?
@@ -207,12 +210,15 @@ Attack), and use Invisibility against lower-PP players. → [Chapter 12 §5.3](1
 
 ### Someone defeated me. Can I get back at them?
 Since 1.24, yes. The **Defeat Log** (Menu) lists who defeated you, and each defeat gives you a free
-**revenge** on that player for 24 hours (up to 3 on one player). A revenge never costs reputation
-and lets you jump once to their server (you still have to find them); when the free ones run out you can
-buy one with Tokens (5,000, then ×4 each). [S10] → [Chapter 8 §10.1](08-combat-and-pvp.md#101-defeat-log-and-revenge-124)
+**revenge** on that player for 24 hours (up to 3 on one player). A revenge lets you jump once to
+their server (you still have to find them); when the free ones run out you can buy one with Tokens
+(5,000, then ×4 each). Since 1.25 a revenge follows the normal reputation rules, so hitting a
+good-side player still makes you a Lawbreaker. [S10] → [Chapter 8 §10.1](08-combat-and-pvp.md#101-defeat-log-and-revenge-124)
 
 ### How does reputation work?
 Attacking innocents or heroes lowers it; killing villains raises it; titles go from ±1 to ±100,000.
+Since 1.25, Settings has three switches, **Damage Heroes**, **Damage Villains** and **Damage
+Innocents**, so you can avoid hurting the players who would cost you reputation. [S10]
 → [Chapter 8 §10](08-combat-and-pvp.md#10-reputation-hero-or-villain)
 
 ### Can I stop hurting my squad mates?
@@ -308,7 +314,7 @@ VII, Chain IV), rare presence auras and Top Squads. → [Chapter 12 §11](12-adv
 **No.** 40 upgrades are confirmed (to x1,099,511,627,776), and "there is no maximum". [S13]
 
 ### Are there bosses, raids or events?
-**No bosses or raids** as of game version 1.24. The Halloween 2026 event ran **before** the relaunch, in the
+**No bosses or raids** as of game version 1.25. The Halloween 2026 event ran **before** the relaunch, in the
 old game. → [Chapter 9 §8](09-bosses-and-enemies.md#8-bosses-raids-and-events)
 
 ---

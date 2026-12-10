@@ -1,6 +1,6 @@
 # Quests Reference
 
-> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](../chapters/01-introduction.md#15-how-to-read-this-guide-confidence-labels).
 > Part of the [reference database](../chapters/13-reference-database.md). Walkthrough and
 > strategy: [Chapter 6](../chapters/06-quests-and-npcs.md) · [Chapter 12 §8](../chapters/12-advanced-strategies.md#8-quest-efficiency).
@@ -19,7 +19,7 @@
 
 **60 quests in 30 tiers**, given by **Sath** by the Rock next to the Safe Zone. One time per
 account; done in order; tokens per quest on completion, the unlock when the whole tier is done.
-VIP doubles the tokens. "Train X" is assumed to mean **gain** X of that stat (U: open question B10; [Chapter 6](../chapters/06-quests-and-npcs.md#12-open-questions) Q-1). All rows **Confirmed** on the
+VIP doubles the tokens; since 1.25 the in-game quest panels say "VIP x2" and show VIP players the doubled amounts. "Train X" is assumed to mean **gain** X of that stat (U: open question B10; [Chapter 6](../chapters/06-quests-and-npcs.md#12-open-questions) Q-1). All rows **Confirmed** on the
 wiki (Tier 22's position "comes from other players"). [S15]
 
 **Tier 1 pays 10 tokens per task.** The wiki leaves Tier 1's reward blank ("–"), but the
@@ -102,7 +102,7 @@ tokens per day** (D).
 
 ## Special and hidden quests
 
-| Type | Status (v1.24) | Conf. |
+| Type | Status (v1.25) | Conf. |
 |---|---|---|
 | Special quests | **None** — the wiki page reads "No Special Quests Currently Exist in the game" | C |
 | Hidden quests | None documented in any source reviewed | R (absence) |

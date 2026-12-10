@@ -16,7 +16,7 @@ Home
  Since update 1.21, when two players defeat each other with the same hit, the one who is already down gets no reputation from it.
  Defeat Log and revenge
  Since update 1.24 : Menu > Defeat Log shows the players who defeated you (up to 100), how often and when. An entry leaves after 30 days without a new defeat.
- Free revenge: a player who defeats you gives you a free revenge on them for 24 hours (up to 3 on one player). Hitting that player with a revenge never costs you reputation , and the win always pays you reputation for their rank, on your own side. They are told, and can defend themselves without a penalty.
+ Free revenge: a player who defeats you gives you a free revenge on them for 24 hours (up to 3 on one player). They are told, and can defend themselves without a penalty. Since update 1.25 a revenge doesn't change how reputation works : hitting a good-side player under a revenge makes you a Lawbreaker like any other hit, and a revenge win pays the same reputation as any other win. (In update 1.24 a revenge never cost reputation.)
  Warp: each revenge lets you jump once to that player's server . You still have to find them yourself, and they are told you came. A failed warp costs nothing.
  SHOW TAG: puts a REVENGE tag above that player in your server. Small tags also mark your SQUAD REVENGE and BLACK LIST targets. Only you see them.
  Black List: save up to 100 players from your Defeat Log. They never drop off, and you are told when one of them is in your server.
@@ -61,7 +61,7 @@ Home
  | Protector (+1) | Pale yellow | Unknown | Confirmed 
  | Lightbringer (+200) | Blue | Bright green | Confirmed 
  The colours of the other titles are not known yet. Know one? Send it in with a screenshot.
- Last updated 9 Dec 2026, 21:53 by DeGamingLionNL.
+ Last updated 10 Dec 2026, 14:51 by DeGamingLionNL.
  Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
  Parts of this page are adapted from Reputation (Roblox Super Power Training Simulator Wiki, authors ) on Fandom, licensed CC BY-SA 3.0 . We rewrote and updated it for the new SPTS (numbers checked in game where marked) and share it under CC BY-SA 4.0 .
  More in Progression

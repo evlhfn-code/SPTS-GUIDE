@@ -1,6 +1,6 @@
 # Research Index
 
-Research closed **2026-12-09** · game version 1.24 · guide version 1.2
+Research closed **2026-12-10** · game version 1.25 · guide version 1.3
 
 This index tracks what was researched, which sources support each mechanic, what is still
 uncertain, and which chapters need more research. Source IDs are explained in
@@ -85,7 +85,7 @@ consequential:
 | Gap | Effect |
 |---|---|
 | G1 Reddit (HTTP 403) | Player discussions there are not reflected |
-| G2 Discord channels (membership needed) | Developer announcements known only through the wiki's mirror |
+| G2 Discord channels (membership needed) | Developer announcements known through the wiki's mirror, and the 1.24 and 1.25 ones through supplied copies (S47, S48) that match it |
 | G3 Roblox group forums (login) | Not read |
 | G4 X timeline after 2018 (login) | Not read |
 | G5 No in-game access | Nothing was play-tested by the author; every test is written up for players to run |

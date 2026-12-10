@@ -1,6 +1,6 @@
 # Source Directory (research register)
 
-Research closed **2026-12-09** · game version 1.24 · guide version 1.2
+Research closed **2026-12-10** · game version 1.25 · guide version 1.3
 
 This is the master list of source IDs used in the research notes and the chapters. The full
 entry for each source (what it says, why it has its tier, which guide sections use it) is in
@@ -49,8 +49,9 @@ All sources were accessed on 2026-12-09 (UTC) unless a different date is shown.
 | S45 | Discord Bot List | <https://discordbotlist.com/servers/spts> | Third-party directory | 4 |
 | S46 | Earnaldo codes blog | <https://earnaldo.com/blog/super-power-training-simulator-codes> | Blog | 4 |
 | S47 | Update 1.24 announcement (supplied copy) | none; kept in `raw/supplied/update-1.24-announcement.txt` | Official announcement, copy | 1 (content) |
+| S48 | Update 1.25 announcement (supplied copy) | none; kept in `raw/supplied/update-1.25-announcement.txt` | Official announcement, copy | 1 (content) |
 
-IDs S27–S29, S31–S39 and S47+ are unused.
+IDs S27–S29, S31–S39 and S49+ are unused.
 
 ## 2. Local numbering in older research notes
 

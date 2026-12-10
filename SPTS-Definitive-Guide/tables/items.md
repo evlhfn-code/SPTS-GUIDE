@@ -1,6 +1,6 @@
 # Items and Economy Reference
 
-> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](../chapters/01-introduction.md#15-how-to-read-this-guide-confidence-labels).
 > Part of the [reference database](../chapters/13-reference-database.md). Full explanations:
 > [Chapter 10](../chapters/10-items-and-economy.md) (economy) and [Chapter 9](../chapters/09-bosses-and-enemies.md) (drops).
@@ -142,7 +142,7 @@ doubled with the pass (R). A full set shows "Activated" in the Hunt Index and gi
 | 7 | Rogue | Titan | 91 / 65 / 81 / 39 / 49 % | +325 % | +1.5 % | R (set bonus C) |
 | 8 | Slayer | Demon | 126 / 90 / 112 / 54 / 68 % | +450 % | +2 % | R (set bonus C) |
 | 9 | Champion | Crystal | 168 / 120 / 150 / 72 / 90 % | +600 % | +2 % | R |
-| 10 | Overlord | Unknown | 224 / 160 / 200 / 96 / 120 % | +800 % | +3 % | R |
+| 10 | Overlord | Unknown | 224 / 160 / 200 / 96 / 120 % (before 1.25) | **+910 %** since 1.25 (+800 % before) | +3 % | R / T1-mirror |
 
 All ten sets together: +13 % FS/BT/PP, +5 % HP, +5 % damage (D). Expected kills for one full
 set ≈ 144 (≈ 72 with the pass) — [Chapter 9 §6.2](../chapters/09-bosses-and-enemies.md#62-expected-kills-for-a-full-armor-set).

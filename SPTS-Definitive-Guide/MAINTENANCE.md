@@ -86,7 +86,7 @@ and the official Discord needs membership. For each change that affects play:
    `grep -rn "Sword Array" chapters tables research`.
 2. Change each one and cite the patch, for example "(1.24) [S10]".
 3. Add a row for the patch to a patch table in the new version's section of Part XV, as
-   [version 1.2 did for 1.24](chapters/15-sources-and-changelog.md#changes-to-documented-mechanics-game-patch-124).
+   [version 1.3 did for 1.25](chapters/15-sources-and-changelog.md#changes-to-documented-mechanics-game-patch-125).
 
 If a note is too vague to act on ("an exploit was fixed"), say so rather than guess, and add an
 open question if it matters for play.
@@ -138,9 +138,11 @@ What follows the guide by itself, and what you change by hand:
   numbers from the tables and Chapter 10 at build time. If a table they read moves or no longer
   adds up, the build stops and says which; fix the table or `tools/player_tools.py`.
 - **3D world map** (`html/map.html`): what each place is, trains and holds comes from Chapter 7's
-  tables at build time. *Where* it is comes from `LAYOUT` in `tools/world_map.py`, traced by
-  hand ([research/map-layout.md](research/map-layout.md)). A new place in Chapter 7 is listed
-  as "not on the map" until you give it a position there.
+  tables at build time, and so does what *Find a place* searches. *Where* it is comes from
+  `LAYOUT` in `tools/world_map.py`, traced by hand ([research/map-layout.md](research/map-layout.md)).
+  A new place in Chapter 7 stops the build until it has an entry there: a position, or
+  `unplaced` with the reason, which lists it as "not on the map". The HTML edition puts a map pin
+  after each placed place in Chapter 7's tables; if one has no row there, the build stops too.
 - **Figure 7.1** (`assets/maps/world-schematic.svg`): its names and numbers are copied into
   `tools/render_world_map.py`. Change them there and run it; `--check` says whether the SVG
   is current.

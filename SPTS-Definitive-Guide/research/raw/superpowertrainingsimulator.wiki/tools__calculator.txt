@@ -8,6 +8,9 @@ Home › Tools
  English Español Русский 
  How long to train a stat?
  Stat 
+ Quick mode 
+ Type the gain per tick you see in game instead of picking area, presence and collection. It already includes your multiplier, presence and collection.
+ Gain per tick (with presence) 
  Current stat 
  Target stat 
  Current supporting stat 

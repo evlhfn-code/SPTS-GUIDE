@@ -7,7 +7,9 @@ Research date 2026-12-09 · Labels T1/C/P/R/D/U · Sources S11, S14, S16, S17, S
 - Talking to an NPC gives a force field. [C]
 - After respawning you must walk before you can attack players (1.23; monsters exempt). [T1-mirror]
 - Friendly fire with squad members can be disabled (Prevent Damage to Squad Members). [C]
-- Setting to only be able to damage villains (protects your hero reputation). [R]
+- Setting to only be able to damage villains (protects your hero reputation). [R] **Update 2026-12-10 (1.25):** three
+  switches, Damage Heroes, Damage Villains and Damage Innocents, replace the two old damage
+  settings (all on by default; an old choice is kept). [S10]
 - Reputation consequences — see progression.md §2.
 - Bans: ban messages state reason & appeal route; chat shows hourly ban count, not names (1.21).
 
@@ -64,7 +66,7 @@ Attack PP (since 1.21), drop rates (Armor %, Shard %).
 - Drop on kill: Shards 90 % / Armor 10 % (80/20 with X2 Armor Drop Chance pass); occasional
   Shard ground item auto-dismantled for 2× shards.
 - Quest kills: T15 "Defeat 10 City Bullies" (Bully), T28 "Defeat 10 Rogue".
-- No boss fights, raids or world events documented for the new game as of 1.24 (its notes add none).
+- No boss fights, raids or world events documented for the new game as of 1.25 (the 1.24 and 1.25 notes add none).
 - Monster islands named in 1.04 patch: **Coral Harbour, Stormwatch, Sunspire, Blighted Grove**
   (flickering-ground fix). Mapping between these island names and the gang landmarks (Diamond
   Motor, Construction Site, Campfire, Storm Island, Old Runic, Sky Hideout, Fire and Ice,

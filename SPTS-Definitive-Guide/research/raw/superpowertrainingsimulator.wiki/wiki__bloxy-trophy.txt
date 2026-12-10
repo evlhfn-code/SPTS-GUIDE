@@ -5,6 +5,7 @@ Home
  Contents
  How to get it 
  Trophy ranks 
+ Classic VIP 
  OG players 
  How to use it 
  When it doesn't work 
@@ -28,14 +29,16 @@ Home
  | 👑 Strongest | 10,000,000 | 30 studs | Bow to you | Community info 
  Since update 1.23 Apex needs 5,000,000 and Strongest 10,000,000 Tokens (before: 20,000,000 and 200,000,000). Your trophy updates the next time you join.
  Only players with a lower trophy rank than yours (or no trophy) react. The trophy also counts how many times players have bowed to you: hover over it in your hotbar.
+ Classic VIP
+ Since update 1.25 : VIP you held in SPTS Classic on 10 December 2026 also counts in SPTS. What is left of it is added once , on your next visit before the end of 2026 . Your VIP in Classic stays as it is. VIP bought in Classic after 10 December is not added.
  OG players
- If you played Classic before the new SPTS launched (25 November 2026), you are an OG :
+ Since update 1.25 you are an OG if you started SPTS Classic before 2020 (before, it was everyone who played Classic before the new SPTS launched on 25 November 2026). Everyone keeps their trophy; other Classic players show as Classic with their rank.
  Your rank reads "OG Veteran", "OG Strongest" and so on. Players who start Classic later get "Classic Veteran" etc.
  Your trophy is engraved with your name and the year you started.
  Every OG gets at least Veteran , even with fewer than 20,000 Tokens spent.
  Once an OG, always an OG.
  OG can't be earned anymore
- OG status only belongs to players who played Classic before the launch. Anyone can still climb to Classic Strongest, but never to OG.
+ OG status only belongs to players who started Classic before 2020. Anyone can still climb to Classic Strongest, but never to OG.
  How to use it
  Equip the Bloxy Trophy from your hotbar and click or tap to raise it. You can raise it once every 8 seconds .
  On phones the tool bar only has room for 3 tools. If your trophy is not on it, it is in your backpack : since update 1.19 the game tells you this. On emulators this hint no longer shows (since update 1.23).
@@ -50,7 +53,7 @@ Home
  You can go back to Classic at any time with the SPTS CLASSIC button at the top of the screen.
  Title under your name
  Your trophy rank is shown under your name. You can hide it in Settings > "Show Classic Rank Under Name" .
- Last updated 8 Dec 2026, 18:05 by DeGamingLionNL.
+ Last updated 10 Dec 2026, 14:51 by DeGamingLionNL.
  Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
  More in Progression
  Tokens 
