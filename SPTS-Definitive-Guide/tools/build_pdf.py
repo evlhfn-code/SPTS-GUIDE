@@ -107,14 +107,18 @@ def print_page() -> str:
     page = page.replace("</style>", css + "</style>", 1)
     page = page.replace('<html lang="en">', '<html lang="en" data-theme="light">', 1)
     page = page.replace('<main id="main" tabindex="-1">\n', '<main id="main" tabindex="-1">\n' + cover, 1)
-    # SVG pictures in <img> elements (the world map) are not styled by the page: give them the font too
+    # SVG pictures in <img> elements (the world map) are not styled by the page: give them the font
+    # too, and stop their animations, so the printed picture does not depend on when Chrome prints it
     def svg_font(m: re.Match) -> str:
         svg = base64.b64decode(m.group(1)).decode("utf-8")
         svg = re.sub(r"system-ui[^;}\"<]*sans-serif", PRINT_FONT.replace('"', ""), svg)
+        head, end, tail = svg.rpartition("</svg>")
+        svg = head + "<style>*{animation:none!important}</style>" + end + tail
         return 'src="data:image/svg+xml;base64,' + base64.b64encode(svg.encode("utf-8")).decode("ascii") + '"'
     page = re.sub(r'src="data:image/svg\+xml;base64,([^"]+)"', svg_font, page)
     # the page is printed from a temporary folder: links that are relative to html/ become addresses
     page = page.replace('href="tools.html"', f'href="{bg.page_url("html/tools.html")}"')
+    page = page.replace('href="map.html"', f'href="{bg.page_url("html/map.html")}"')
     return page
 
 

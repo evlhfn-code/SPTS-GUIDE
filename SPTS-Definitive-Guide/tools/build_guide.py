@@ -646,6 +646,16 @@ def post_process(body: str, svg: tuple[str, str] | None, outside) -> str:
         warn(f"image not embedded: {dest}")
         return f'src="{html.escape(outside(dest, None))}"'
 
+    # A wide picture (the world map) scrolls sideways on a narrow screen and links to itself full size
+    def wide(m: re.Match) -> str:
+        dest = html.unescape(m.group(1))
+        href = outside(dest, None)
+        if href.startswith(REPO_URL):  # the picture itself, not GitHub's page about it
+            href = page_url(dest)
+        return (f'<div class="wide-fig"><div class="wide-scroll">{m.group(0)[3:-4]}</div>'
+                f'<p class="wide-open"><a href="{html.escape(href)}">Open the picture full size</a></p></div>')
+
+    body = re.sub(r'<p><img src="embed:(assets/maps/[^"]+)"[^>]*></p>', wide, body)
     body = re.sub(r'src="embed:([^"]+)"', embed, body)
     if svg:
         name, markup = svg
