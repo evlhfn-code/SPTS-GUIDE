@@ -61,10 +61,10 @@ Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for histor
 |---|---|---|---|---|
 | D1 | Which monster island is which (Coral Harbour, Stormwatch, Sunspire, Blighted Grove vs gang landmarks) | 🔴 | Names from patch 1.04 | Fly to each gang; read island name signs |
 | D2 | What "NPC Island" is | 🔴 | Patch 1.16/1.18 mentions | Visit and screenshot |
-| D3 | Exact map coordinates / a reliable full map | 🔴 | Only relative descriptions | Community map project |
+| D3 | Exact map coordinates / a reliable full map | 🟡 | No coordinates anywhere. An approximate layout is traced from the wiki's two map screenshots and 20-odd video stills ([map-layout.md](map-layout.md)); distances, heights, the Blue God Star's corner and the Zen Temple's spot are still guesses | Fly straight up above the city, the sandbank and the Red God Star and screenshot the view down |
 | D4 | Whether the "space" area contains anything beyond the God Stars | 🔴 | "clouds and space" mention | Fly up past the Red God Star |
 | D5 | Why busy public servers stop at ~20 of 30 players | 🟡 | Observed in 800 servers (max 24) [S09]; matchmaking reserve for friends is an inference | Join via a friend into a 20-player server and see if it goes above 20 |
-| D6 | Which side of **Fire and Ice** each gang holds (Rogue, Slayer) | 🔴 | The wiki says only "a fire side and an ice side". Recordings hint the opposite of the obvious guess: the Tier 28 Rogue quest on a snowy island with red trees, and the Slayer sign in a dark red volcanic zone [S30 #54, #67, #85] | Fly to Fire and Ice and read the gang signs on each side |
+| D6 | Which side of **Fire and Ice** each gang holds (Rogue, Slayer) | 🟡 | The wiki says only "a fire side and an ice side". Recordings show the "[TIER 7] Rogue" sign standing on snow [S30 #76] and the "[TIER 8] Slayer" sign by red trees [S30 #2]; earlier hints point the same way: the Tier 28 Rogue quest on a snowy island with red trees, and the Slayer sign in a dark red zone [S30 #54, #67, #85]. So Rogue holds the ice side and Slayer the fire side (R) | Fly to Fire and Ice and read the gang signs on each side |
 
 ## E. Systems
 

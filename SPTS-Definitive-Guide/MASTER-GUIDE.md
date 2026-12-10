@@ -2488,9 +2488,12 @@ says **"The world has expanded"**. At first you can reach only a small part of t
 Teleport and especially **Fly** open the rest, "including the clouds and space". [S01, S10, S19]
 
 > [!IMPORTANT]
-> **There is no official map**, and no source gives coordinates. The diagrams here show
-> **relationships** (what is near, above or past what) from written descriptions. They are
-> **not to scale**. Exact positions are an open question ([D3](#appendix-j--unresolved-questions-conflicts-and-research-gaps)).
+> **There is no official map**, and no source gives coordinates. The
+> [3D world map](https://evlhfn-code.github.io/SPTS-GUIDE/SPTS-Definitive-Guide/html/map.html) traces the layout from the wiki's two map screenshots and from stills of
+> gameplay videos ([which pictures](research/map-layout.md)); the diagrams below show
+> **relationships** (what is near, above or past what) from written descriptions. None of them is
+> **to scale**, and exact positions are still an open question
+> ([D3](#appendix-j--unresolved-questions-conflicts-and-research-gaps)).
 
 **In this chapter**
 
@@ -2525,6 +2528,10 @@ Every location card below uses these fields: **look** (how to recognise it), **h
 
 ## 2. Schematic maps
 
+**Interactive 3D map:** [open the world map](https://evlhfn-code.github.io/SPTS-GUIDE/SPTS-Definitive-Guide/html/map.html). Look straight down, tilt and turn it like an
+online map, or drop into a street view at spots around the world. Each place says how sure its
+position is and which pictures it comes from.
+
 ![Schematic world map (not to scale)](assets/maps/world-schematic.svg)
 
 *Figure 7.1 — Side view of the world by height, from text descriptions. Not to scale.*
@@ -2554,6 +2561,19 @@ places that are next to each other; the arrow means "past"; the dotted line join
 to the Crescent Moon behind and above it. Where a place sits relative to another layer is written
 in its box. Not to scale. Static image: [world-layers.svg](assets/diagrams/world-layers.svg).*
 
+### Landmarks seen in screenshots
+
+These have no training or gangs of their own, but they help you find your way. Each was seen in
+several recordings and on the wiki's map screenshots; "S30 #n" is a video in
+[sources-video.md](research/sources-video.md).
+
+| Landmark | What it looks like | Where | Seen in | Conf. |
+|---|---|---|---|---|
+| **Suspension bridge** | A long road bridge with two stone towers and hanging cables | From the city across the water to the second island | Wiki tier map [S17, S19]; S30 #1, #48, #56, #57, #64 | C |
+| **Second island** | A harbour with cranes, piers and warehouses, a road loop, and the black steel frame of the Construction Site | At the far end of the bridge; the Campfire islet lies just past it | Wiki tier map [S17, S19]; S30 #1, #48, #55, #56, #75 | C |
+| **Sandbank** | A huge, flat stretch of sand far out in the sea | The Volcano stands at its near edge; Fire and Ice sits at the end farthest from the Tornado | Wiki tier map [S17, S19]; S30 #54, #57 | C |
+| **Sea edge** | Seen from high up, the sea is a big square with straight edges | The city sits near one corner | S30 #59, #75 | C |
+
 ---
 
 ## 3. Region A — City Island (spawn)
@@ -2571,9 +2591,9 @@ The remastered city with a day/night cycle. You spawn on the **starter street**,
 | **Exclusive Shop** | Brick building with a big **green-lit window** | Walk; across the street from the park | — | — | **Shop Keeper** | Shop-only armor and presence auras for Shards or Robux. | Mid+ | C |
 | **City park** | Trees in the middle of the city | Walk | — | — | **Shard Collector** | Mystery Merchant packs (Shards → Wings, Presence). | Mid+ | C |
 | **Diamond Motor** | Car-dealer landmark on the city island | Walk | — | — | **Tier 1 Bully** gang (10 per group) | Main Quest Tier 15 kills. Rec. 65M TP; Soul Attack 50M PP. | Mid | C (loc.) / R (numbers) |
-| **Construction Site** | Far end of the city island | Walk | — | — | **Tier 2 Gangster** gang (8) | Rec. 12B TP; Soul Attack 40B PP. | Late | R |
+| **Construction Site** | Black steel building frame on the **second island**, at the end of the bridge; the wiki's tier map labels Tier 2 there, and the gang's sign stands among black beams [S17, S30 #56, #57] | Walk over the bridge | — | — | **Tier 2 Gangster** gang (8) | Rec. 12B TP; Soul Attack 40B PP. | Late | C (loc.) / R (numbers) |
 | **Devil's Secret Training Area (DST)** — entrance | A **house with a small fence**; **green door** under a wooden porch with a lamp, in a brick wall. One fan site places the door **behind the global leaderboards at spawn** (single source, R) | Walk/fly to the door | — (areas have requirements) | **Hell Fire Pit x2,000** (1B), **Green Acid x40,000** (100B), **Red Acid x800,000** (10T) | — | The 1.06 patch mentions "lava, acid and green fire pools **in town**" — most likely these pools, which would put the DST on the city island (D). | Mid–Late | C (pools) / R (entrance) |
-| **Leaderboards** | Five boards in town (redesigned 1.16) | Walk | — | — | — | What each board ranks is **U** (E4). Signs switch to scientific numbers if you choose that setting. | All | T1-mirror |
+| **Leaderboards** | Five boards in town (redesigned 1.16). In recordings they stand around a statue and a fountain on a plaza by the water, facing the Tornado and the Volcano (C) [S30 #47, #50, #82] | Walk | — | — | — | What each board ranks is **U** (E4). Signs switch to scientific numbers if you choose that setting. | All | T1-mirror |
 
 ### City Port in detail
 
@@ -2607,7 +2627,7 @@ Reachable by **Water Run** (Tier 6) before Fly; Fly (Tier 9) makes it quick. [S1
 | **Storm Island** | Small island **near the Tornado** | Water Run / Fly | — | — | **Tier 4 Scarface** (5) | Rec. 7.8T TP; Soul Attack 8T PP. | Late | R |
 | **Old Runic** | Island **past the Tornado** | Water Run / Fly | — | — | **Tier 5 The Bolt** (5) | Rec. 420T TP; Soul Attack 500T PP. | Advanced | R |
 | **Volcano** | Dark volcano with red lava; enter through a **gap in the rocks** | Water Run / Fly | — | **BT x100** (10M; from 500K) | **Tier 9 Champion** (2), **Tier 10 Overlord** (2) "at the Volcano", inside it through a hole in its side (R, S16) — their zone sign reads **"Volcano Cave"** (R) | Champion rec. 60Sx TP; Overlord rec. 204Sp TP. | Mid (BT) / Endgame (gangs) | C (BT) / R (gangs) |
-| **Fire and Ice** | Camp at the **edge of the sandbank**: a fire side and an ice side | Fly | — | — | **Tier 7 Rogue** (4), **Tier 8 Slayer** (3); which side each holds is not documented (U, open question D6) | Main Quest Tier 28 Rogue kills. Rogue Soul Attack 100Qi PP. | Endgame | C |
+| **Fire and Ice** | Camp at the **edge of the sandbank**: a fire side and an ice side | Fly | — | — | **Tier 7 Rogue** (4), **Tier 8 Slayer** (3). Recordings show the Rogue sign on the snowy side and the Slayer sign by the red trees (R, open question D6) [S30 #2, #76] | Main Quest Tier 28 Rogue kills. Rogue Soul Attack 100Qi PP. | Endgame | C |
 | **NPC Island** | Snowy island (matte snow since 1.18); trees you can fly through (1.16) | Fly (probably) | — | — | U | Named only in patch notes; role **U** (D2). | — | T1-mirror |
 | **Monster islands** | "Coral Harbour, Stormwatch, Sunspire, Blighted Grove" (1.04) | — | — | — | Gangs | Which name belongs to which gang landmark is **U** (D1). A Tier 6 monster "no longer falls off its island" (1.21). | — | T1-mirror |
 
@@ -2756,6 +2776,7 @@ back). Since 1.23 a respawned player **must walk before attacking** players. [S1
 - **S19** SPTS Wiki: Places, Beginner's Guide, FAQ — `/wiki/places`, `/wiki/beginners-guide`, `/wiki/faq`
 - **S20** superpowertrainingsimulator.com ("SPTS Tools") — Hunt Index page ("Volcano Cave") — <https://superpowertrainingsimulator.com/wiki/new/hunt-index>
 - **S21** spts.run — map page (DST door landmark) — <https://spts.run/map/>
+- **S30** Video review: 87 YouTube videos of the new game; "#n" is the number in its list — [research/sources-video.md](research/sources-video.md). The stills used for the map: [research/map-layout.md](research/map-layout.md)
 
 ---
 
@@ -7804,6 +7825,7 @@ uncertain, and which chapters need more research. Source IDs are explained in
 | [stats.md](research/stats.md) | The five stats | Complete; aura ladder disputed (B12) |
 | [training.md](research/training.md) | Every training spot, leg weights, dumbbells, chains | Complete; some late multipliers single-tested |
 | [locations.md](research/locations.md) | The map, islands, sky, travel | Partial: relative positions only, no coordinates (D1–D4) |
+| [map-layout.md](research/map-layout.md) | Where the 3D world map puts each place, and the pictures behind each position | Arrangement checked against several pictures; distances and heights are not (D3) |
 | [powers.md](research/powers.md) | The 15 skills | Complete for unlocks; damage numbers and cooldowns mostly unknown (C2–C4) |
 | [quests.md](research/quests.md) | 60 main, 8 daily, 8 weekly quests; NPCs | Complete |
 | [combat.md](research/combat.md) | PvP rules, gangs, drops | Partial: damage and HP formulas unknown (C1) |
@@ -7839,7 +7861,7 @@ uncertain, and which chapters need more research. Source IDs are explained in
 | Currencies, packs, wings, auras, armor | S16, S17, S18, S30 | C | A4–A7, A9 | 10, `tables/items.md` |
 | Robux products and passes | S05, S08, S18 | T1 | A3, A8, A11, A12 | 10 |
 | Ranks, reputation, squads, trophy | S16, S10, S30 | C / R | C5, C6, E1, E3, E7, E9 | 10, 11 |
-| World and map | S12, S17, S19, S21 | C / R | D1–D4 | 7, `tables/locations.md` |
+| World and map | S12, S17, S19, S21, S30 | C / R | D1–D4, D6 | 7, `tables/locations.md`, the 3D map |
 | Servers and population | S01, S09, S44 | T1 | D5 | 1, 14 |
 | Codes | S25, S26, S46 | Tier 4 consensus: none exist | — | 14 |
 | Strategy mathematics | derived from the above | D | depends on B8, A1 | 12 (`tools/strategy_math.py`) |
@@ -7861,7 +7883,7 @@ consequential:
 | Chapter | What is missing | Why it could not be closed |
 |---|---|---|
 | [5 Powers](#part-v--powers-abilities-and-skills) | Cooldowns, damage of Energy Sphere and Bullet Punch, Killing Intent range | Not documented by any source; needs in-game timing |
-| [7 World](#part-vii--world-and-locations) | A full map with coordinates; which island is which | No source has one; needs exploration |
+| [7 World](#part-vii--world-and-locations) | A full map with coordinates; which island is which | No source has one; an approximate layout is traced from pictures ([map-layout.md](research/map-layout.md)), but exact positions need exploration |
 | [8 Combat](#part-viii--combat-and-pvp) | Base damage and HP formulas; reputation costs | Needs controlled duels |
 | [9 Enemies](#part-ix--bosses-and-enemies) | Overlord armor set; dismantled-Shard rate | Single source or none |
 | [10 Items](#part-x--currencies-items-equipment-and-economy) | Shop-only presence aura prices; wing tier odds; Beginner Wings bonus | Single source or none |
@@ -7954,10 +7976,10 @@ Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for histor
 |---|---|---|---|---|
 | D1 | Which monster island is which (Coral Harbour, Stormwatch, Sunspire, Blighted Grove vs gang landmarks) | 🔴 | Names from patch 1.04 | Fly to each gang; read island name signs |
 | D2 | What "NPC Island" is | 🔴 | Patch 1.16/1.18 mentions | Visit and screenshot |
-| D3 | Exact map coordinates / a reliable full map | 🔴 | Only relative descriptions | Community map project |
+| D3 | Exact map coordinates / a reliable full map | 🟡 | No coordinates anywhere. An approximate layout is traced from the wiki's two map screenshots and 20-odd video stills ([map-layout.md](research/map-layout.md)); distances, heights, the Blue God Star's corner and the Zen Temple's spot are still guesses | Fly straight up above the city, the sandbank and the Red God Star and screenshot the view down |
 | D4 | Whether the "space" area contains anything beyond the God Stars | 🔴 | "clouds and space" mention | Fly up past the Red God Star |
 | D5 | Why busy public servers stop at ~20 of 30 players | 🟡 | Observed in 800 servers (max 24) [S09]; matchmaking reserve for friends is an inference | Join via a friend into a 20-player server and see if it goes above 20 |
-| D6 | Which side of **Fire and Ice** each gang holds (Rogue, Slayer) | 🔴 | The wiki says only "a fire side and an ice side". Recordings hint the opposite of the obvious guess: the Tier 28 Rogue quest on a snowy island with red trees, and the Slayer sign in a dark red volcanic zone [S30 #54, #67, #85] | Fly to Fire and Ice and read the gang signs on each side |
+| D6 | Which side of **Fire and Ice** each gang holds (Rogue, Slayer) | 🟡 | The wiki says only "a fire side and an ice side". Recordings show the "[TIER 7] Rogue" sign standing on snow [S30 #76] and the "[TIER 8] Slayer" sign by red trees [S30 #2]; earlier hints point the same way: the Tier 28 Rogue quest on a snowy island with red trees, and the Slayer sign in a dark red zone [S30 #54, #67, #85]. So Rogue holds the ice side and Slayer the fire side (R) | Fly to Fire and Ice and read the gang signs on each side |
 
 ## E. Systems
 

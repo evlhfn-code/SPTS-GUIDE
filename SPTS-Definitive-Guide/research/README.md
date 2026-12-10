@@ -11,6 +11,8 @@ which sources support each mechanic and which chapters need more work. Start the
   [Quests & NPCs](quests.md), [Combat, PvP & Enemies](combat.md),
   [Currencies, Items, Equipment & Shops](items.md), [Progression Systems & Route](progression.md):
   one note per system. Each one backs the chapter of the same name.
+- [Map layout](map-layout.md): where the 3D world map's positions come from, picture by picture,
+  and how sure each part is.
 - [Source Directory](source-directory.md): every source with its URL, type, tier and date.
 - [Community and official-channel sources](sources-community.md),
   [Secondary fan sites](sources-fansites.md), [Video sources](sources-video.md): source audits.
