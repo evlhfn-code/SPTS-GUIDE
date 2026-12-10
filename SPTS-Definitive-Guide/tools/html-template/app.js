@@ -28,17 +28,56 @@
   const side = $('#side');
   const scrim = $('#scrim');
   const menuBtn = $('#menu-btn');
-  const openNav = () => { doc.body.classList.add('nav-open'); scrim.hidden = false; menuBtn.setAttribute('aria-expanded', 'true'); };
-  const closeNav = () => { doc.body.classList.remove('nav-open'); scrim.hidden = true; menuBtn.setAttribute('aria-expanded', 'false'); };
-  menuBtn.addEventListener('click', () => (doc.body.classList.contains('nav-open') ? closeNav() : openNav()));
-  scrim.addEventListener('click', closeNav);
+  const main = $('#main');
+  const navOpen = () => doc.body.classList.contains('nav-open');
+  function openNav() {
+    doc.body.classList.add('nav-open');
+    scrim.hidden = false;
+    menuBtn.setAttribute('aria-expanded', 'true');
+    main.inert = true;  /* keyboard focus stays in the drawer while it covers the page */
+    const first = $('a.active', side) || $('a', side);
+    if (first) first.focus();
+  }
+  function closeNav(restoreFocus) {
+    if (!navOpen()) return;
+    const inside = side.contains(doc.activeElement);
+    doc.body.classList.remove('nav-open');
+    scrim.hidden = true;
+    menuBtn.setAttribute('aria-expanded', 'false');
+    main.inert = false;
+    if (inside && restoreFocus !== false) menuBtn.focus();
+  }
+  menuBtn.addEventListener('click', () => (navOpen() ? closeNav() : openNav()));
+  scrim.addEventListener('click', () => closeNav());
   doc.addEventListener('keydown', e => { if (e.key === 'Escape') closeNav(); });
+  if (window.matchMedia) {
+    const narrow = matchMedia('(max-width: 1080px)');
+    const wide = e => { if (!e.matches) closeNav(false); };
+    if (narrow.addEventListener) narrow.addEventListener('change', wide); else if (narrow.addListener) narrow.addListener(wide);
+  }
+
+  /* ---------- Boxes that scroll sideways can be reached and scrolled from the keyboard ---------- */
+  const FOCUSABLE = 'a[href], button, input, select, textarea, summary, [tabindex]:not([tabindex="-1"])';
+  let markQueued = false;
+  function markScrollable() {
+    markQueued = false;
+    $$('.doc pre, .doc .table-wrap, .doc figure.diagram, .doc .wide-scroll').forEach(el => {
+      const ours = el.dataset.scrollTab === '1';
+      if (!ours && el.hasAttribute('tabindex')) return;
+      const scrolls = el.offsetParent !== null && el.scrollWidth > el.clientWidth + 1 && !el.querySelector(FOCUSABLE);
+      if (scrolls && !ours) { el.tabIndex = 0; el.dataset.scrollTab = '1'; }
+      else if (!scrolls && ours) { el.removeAttribute('tabindex'); delete el.dataset.scrollTab; }
+    });
+  }
+  const queueMark = () => { if (!markQueued) { markQueued = true; requestAnimationFrame(markScrollable); } };
+  window.addEventListener('resize', queueMark, { passive: true });
 
   /* ---------- Collapsible sections ---------- */
   const CHEVRON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
   const sections = $$('.sec');
   function setCollapsed(sec, collapsed) {
     sec.classList.toggle('collapsed', collapsed);
+    queueMark();
     const b = sec.firstElementChild.querySelector('.sec-toggle');
     if (b) {
       b.setAttribute('aria-expanded', String(!collapsed));
@@ -82,7 +121,12 @@
   function go(id, push) {
     if (!reveal(id, true)) return false;
     if (push) { try { history.pushState(null, '', '#' + id); } catch (e) { /* sandboxed */ } }
-    closeNav();
+    closeNav(false);
+    /* Keyboard focus follows the link, so Tab carries on from the place it leads to */
+    const el = doc.getElementById(id);
+    const t = el.matches('article') ? (el.querySelector('h1') || el) : el;
+    if (!t.matches(FOCUSABLE)) t.setAttribute('tabindex', '-1');
+    t.focus({ preventScroll: true });
     return true;
   }
   const hashId = () => { try { return decodeURIComponent(location.hash.slice(1)); } catch (e) { return location.hash.slice(1); } };
@@ -311,9 +355,20 @@
 
   const input = $('#q');
   const box = $('#results');
+  const list = $('#results-list');
+  const status = $('#search-status');
   let hits = [];
   let active = -1;
-  function closeResults() { box.classList.remove('open'); input.setAttribute('aria-expanded', 'false'); }
+  function setActive(i) {
+    active = i;
+    $$('.result', list).forEach((r, k) => { r.classList.toggle('active', k === i); r.setAttribute('aria-selected', String(k === i)); });
+    if (i >= 0) input.setAttribute('aria-activedescendant', 'sr-' + i); else input.removeAttribute('aria-activedescendant');
+  }
+  function closeResults() {
+    box.classList.remove('open');
+    input.setAttribute('aria-expanded', 'false');
+    input.removeAttribute('aria-activedescendant');
+  }
   function render() {
     const q = input.value.trim();
     if (q.length < 2) { closeResults(); return; }
@@ -325,13 +380,17 @@
     const count = all.length
       ? all.length + (all.length === 1 ? ' section matches' : ' sections match') + (all.length > hits.length ? ' · best ' + hits.length + ' shown' : '')
       : 'No matches. Try fewer or shorter words.';
-    box.innerHTML = '<div class="count">' + esc(count) + '</div>' + hits.map((h, i) =>
-      '<a class="result' + (i === active ? ' active' : '') + '" role="option" href="#' + esc(h.c.id) + '" data-i="' + i + '">' +
+    $('.count', box).textContent = count;
+    list.innerHTML = hits.map((h, i) =>
+      '<a class="result" id="sr-' + i + '" role="option" aria-selected="false" href="#' + esc(h.c.id) + '" data-i="' + i + '">' +
       '<span class="where">' + esc(h.c.doc) + '</span>' +
       '<span class="title">' + marked(h.c.title, terms) + '</span>' +
       '<span class="snip">' + snippet(h.c, terms) + '</span></a>').join('');
+    list.hidden = !hits.length;
     box.classList.add('open');
     input.setAttribute('aria-expanded', 'true');
+    setActive(active);
+    status.textContent = count;
   }
   function choose(i) { closeResults(); go(hits[i].c.id, true); }
   let timer;
@@ -340,18 +399,18 @@
   input.addEventListener('keydown', e => {
     if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && hits.length) {
       e.preventDefault();
-      active = (active + (e.key === 'ArrowDown' ? 1 : -1) + hits.length) % hits.length;
-      $$('.result', box).forEach((r, i) => r.classList.toggle('active', i === active));
-      const el = $$('.result', box)[active];
+      setActive((active + (e.key === 'ArrowDown' ? 1 : -1) + hits.length) % hits.length);
+      const el = $$('.result', list)[active];
       if (el) el.scrollIntoView({ block: 'nearest' });
     } else if (e.key === 'Enter' && active >= 0) {
       e.preventDefault();
       choose(active);
     } else if (e.key === 'Escape') {
-      closeResults();
-      input.blur();
+      /* first press closes the results, a second clears the box; focus stays put */
+      if (box.classList.contains('open')) closeResults(); else input.value = '';
     }
   });
+  $('.search').addEventListener('focusout', e => { if (!e.currentTarget.contains(e.relatedTarget)) closeResults(); });
   box.addEventListener('click', e => {
     const a = e.target.closest('.result');
     if (!a) return;
@@ -386,7 +445,8 @@
     if (!best) return;
     const a = navLinks.get(best.id);
     a.classList.add('active');
-    const det = a.closest('details');
+    const part = a.closest('li.has-sub');
+    const det = part && part.querySelector(':scope > details');
     if (det !== autoOpened && autoOpened) { autoOpened.open = false; autoOpened = null; }
     if (det && !det.open) { det.open = true; autoOpened = det; }
     if (window.innerWidth > 1080) {

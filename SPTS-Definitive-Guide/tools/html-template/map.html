@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{DESCRIPTION}}">
+<link rel="canonical" href="{{PAGE_URL}}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{SHORT_TITLE}}">
+<meta property="og:title" content="{{TITLE}}">
+<meta property="og:description" content="{{DESCRIPTION}}">
+<meta property="og:url" content="{{PAGE_URL}}">
+<meta property="og:image" content="{{IMAGE_URL}}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Definitive Super Power Training Simulator Encyclopedia, an unofficial fan guide to the rebuilt Roblox game">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="generator" content="tools/build_guide.py">
+<script type="application/ld+json">{{JSONLD}}</script>
+<script>(function(){var t=null;try{t=localStorage.getItem('spts-theme')}catch(e){}if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)t='dark';if(t)document.documentElement.setAttribute('data-theme',t);document.documentElement.classList.add('js')})();</script>
+<style>
+{{CSS}}
+</style>
+</head>
+<body class="map-page">
+<a class="skip" href="#places-h">Skip to the list of places</a>
+<header class="top">
+  <a class="brand" href="index.html"><span class="brand-full">{{SHORT_TITLE}}</span><span class="brand-short">SPTS</span> <span class="ver">v{{VERSION}}</span></a>
+  <nav class="page-links" aria-label="Pages">
+    <a href="index.html">Guide</a>
+    <a href="tools.html">Player tools</a>
+    <a href="map.html" aria-current="page">World map</a>
+  </nav>
+  <div class="tools">
+    <button class="icon-btn" id="theme-btn" type="button" title="Switch between light and dark" aria-label="Switch between light and dark">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main" class="map-main" tabindex="-1">
+<section class="map-stage" aria-labelledby="map-title">
+  <div class="map-view" id="view" data-mode="map">
+    <canvas id="gl" tabindex="0" role="application" aria-roledescription="3D map" aria-label="3D map of the world" aria-describedby="map-keys"></canvas>
+    <div class="map-labels" id="labels" aria-hidden="true"></div>
+    <div class="map-arrows" id="arrows"></div>
+
+    <div class="map-ctrl" id="ctrl" hidden>
+      <div class="ctrl-group" role="group" aria-label="Zoom">
+        <button type="button" class="ctrl-btn" data-act="zoom-in" title="Zoom in (+)" aria-label="Zoom in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+        <button type="button" class="ctrl-btn" data-act="zoom-out" title="Zoom out (−)" aria-label="Zoom out"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+      </div>
+      <div class="ctrl-group" role="group" aria-label="Turn and tilt">
+        <button type="button" class="ctrl-btn" data-act="turn-left" title="Turn left (Q)" aria-label="Turn left"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6M4 4v5h5"/></svg></button>
+        <button type="button" class="ctrl-btn compass" data-act="north" title="Face north and look straight down (T)" aria-label="Face north and look straight down"><svg viewBox="0 0 24 24" aria-hidden="true"><g id="needle"><path class="n" d="M12 3l3.2 9H8.8z"/><path class="s" d="M12 21l-3.2-9h6.4z"/></g></svg></button>
+        <button type="button" class="ctrl-btn" data-act="turn-right" title="Turn right (E)" aria-label="Turn right"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6M20 4v5h-5"/></svg></button>
+        <button type="button" class="ctrl-btn" data-act="tilt" id="tilt-btn" title="Tilt to 3D or back to straight down (W/S)" aria-label="Tilt the map" aria-pressed="false"><span class="ctrl-txt">3D</span></button>
+      </div>
+      <div class="ctrl-group" role="group" aria-label="View">
+        <button type="button" class="ctrl-btn" data-act="street" id="street-btn" title="Street view: drag the figure onto the map, or press to start at the nearest spot" aria-label="Street view"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2.6"/><path d="M8.5 21v-6H7v-4.2A2.8 2.8 0 0 1 9.8 8h4.4A2.8 2.8 0 0 1 17 10.8V15h-1.5v6"/></svg></button>
+        <button type="button" class="ctrl-btn" data-act="night" id="night-btn" title="Day or night" aria-label="Night" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13.5A8 8 0 1 1 10.5 4a6.3 6.3 0 0 0 9.5 9.5z"/></svg></button>
+        <button type="button" class="ctrl-btn" data-act="labels" id="labels-btn" title="Show or hide names (L)" aria-label="Names" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h10M4 17h13"/></svg></button>
+        <button type="button" class="ctrl-btn" data-act="full" id="full-btn" title="Full screen (F)" aria-label="Full screen" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+      </div>
+    </div>
+
+    <div class="sv-hud" id="sv-hud" hidden>
+      <div class="sv-top">
+        <button type="button" class="btn sv-exit" id="sv-exit">← Back to the map</button>
+        <p class="sv-where" id="sv-where" aria-live="polite"></p>
+      </div>
+      <label class="sv-pick">Jump to <select id="sv-select">{{VIEWPOINTS}}</select></label>
+      <canvas class="sv-mini" id="sv-mini" width="176" height="176" aria-hidden="true"></canvas>
+    </div>
+
+    <p class="map-note" id="map-note"><strong>Not an official map.</strong> Traced from screenshots · approximate · not to scale. <a href="#about-map">How it was made</a></p>
+    <div class="map-fallback" id="fallback">
+      <p><strong>The 3D map needs JavaScript and WebGL.</strong> Here is the side view from Chapter 7
+      instead; the list of places below works either way.</p>
+      <img loading="lazy" src="{{SVG_SRC}}" alt="Side view of the world by height: the city at the bottom, the sea islands above it, and the sky places at the top. Not to scale." width="1280" height="880">
+    </div>
+    <p class="map-hint" id="map-hint" hidden></p>
+    <p class="vh" id="map-live" aria-live="polite"></p>
+  </div>
+  <p class="vh" id="map-keys">Drag to move the map, use the mouse wheel or pinch to zoom, and right-drag
+  or drag with Control held to turn and tilt. With the map focused: arrow keys move, plus and minus
+  zoom, Q and E turn, W and S tilt, T looks straight down. In street view the arrow keys look around.
+  The list of places below has the same places as buttons.</p>
+</section>
+
+<aside class="map-side" id="side" aria-labelledby="map-title">
+  <h1 id="map-title">World map</h1>
+  <p class="lead">An approximate 3D map of the rebuilt Super Power Training Simulator (game
+  version {{GAME_VERSION}}). Pick a place on the map or in the list to see what it trains, who
+  is there and how sure the guide is.</p>
+  <div class="map-warn">
+    <p><strong>There is no official map</strong>, and no source gives coordinates. This one is
+    traced by hand from the wiki's two map screenshots and from stills of gameplay videos, so
+    positions are approximate and <strong>nothing is to scale</strong>. Each place says which
+    pictures put it there:</p>
+    <ul class="map-key">
+      <li><span class="pl-mark pl-mark-seen" aria-hidden="true"></span> seen in screenshots</li>
+      <li><span class="pl-mark pl-mark-described" aria-hidden="true"></span> placed from the text</li>
+      <li><span class="pl-mark pl-mark-unsure" aria-hidden="true">?</span> uncertain</li>
+    </ul>
+  </div>
+
+  <h2 id="places-h">Places <span class="pl-count">{{PLACE_COUNT}}</span></h2>
+  <p class="pl-tip" id="pl-tip">Open a place to see its details.</p>
+  <div class="places" id="places">
+{{PLACES}}
+  </div>
+
+  <h2 id="about-map">How this map was made</h2>
+  <ul class="about-list">
+    <li>Names, training, gangs and labels come from the guide's <a href="{{CHAPTER_HREF}}">Chapter 7</a>
+    tables and are rebuilt with them. The confidence labels are the guide's
+    (C confirmed, P partly tested, R reported, U unverified, T1-mirror patch notes).</li>
+    <li>Positions were traced from the wiki's tier map and city screenshot and from about twenty
+    video stills; <a href="{{LAYOUT_HREF}}">map-layout.md</a> lists every picture and what it shows.
+    Nobody measured anything in game.</li>
+    <li>The game shows no compass, so "north" (up in the top-down view) is arbitrary. Heights only
+    keep their order: the Crystal is the lowest sky place and the Red God Star the highest.</li>
+    <li>Street view jumps between fixed spots. The links between them are shortcuts on this map,
+    not routes in the game.</li>
+    <li>Know where something really is? Fly up, take a screenshot looking down, and see
+    <a href="{{MAINT_HREF}}">how to send a correction</a>.</li>
+  </ul>
+  <footer class="foot map-foot">
+{{FOOTER}}
+  </footer>
+</aside>
+</main>
+<script type="application/json" id="map-data">{{DATA}}</script>
+<script>
+{{JS}}
+</script>
+</body>
+</html>

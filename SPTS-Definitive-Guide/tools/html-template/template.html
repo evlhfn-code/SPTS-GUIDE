@@ -17,6 +17,7 @@
 <meta property="og:image:alt" content="The Definitive Super Power Training Simulator Encyclopedia, an unofficial fan guide to the rebuilt Roblox game">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="generator" content="tools/build_guide.py">
+<script type="application/ld+json">{{JSONLD}}</script>
 <script>(function(){var t=null;try{t=localStorage.getItem('spts-theme')}catch(e){}if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)t='dark';if(t)document.documentElement.setAttribute('data-theme',t)})();</script>
 <style>
 {{CSS}}
@@ -31,11 +32,21 @@
   <a class="brand" href="#{{HOME_ID}}"><span class="brand-full">{{SHORT_TITLE}}</span><span class="brand-short">SPTS</span> <span class="ver">v{{VERSION}}</span></a>
   <div class="search" role="search">
     <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-    <input id="q" type="search" placeholder="Search the guide" autocomplete="off" spellcheck="false" aria-label="Search the guide" aria-controls="results" aria-expanded="false">
+    <input id="q" type="search" role="combobox" placeholder="Search the guide" autocomplete="off" spellcheck="false" aria-label="Search the guide" aria-autocomplete="list" aria-controls="results-list" aria-expanded="false">
     <kbd class="search-key" aria-hidden="true">/</kbd>
-    <div id="results" class="results" role="listbox" aria-label="Search results"></div>
+    <div id="results" class="results">
+      <div class="count" aria-hidden="true"></div>
+      <div id="results-list" role="listbox" aria-label="Search results"></div>
+    </div>
+    <div id="search-status" class="vh" role="status"></div>
   </div>
   <div class="tools">
+    <a class="icon-btn" id="tools-link" href="tools.html" title="Player tools: checklist and token calculator" aria-label="Player tools: checklist and token calculator">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 6h10M10 12h10M10 18h10M3.5 6l1.5 1.5L7.5 5M3.5 12l1.5 1.5 2.5-2.5M3.5 18l1.5 1.5 2.5-2.5"/></svg>
+    </a>
+    <a class="icon-btn" id="map-link" href="map.html" title="World map: an approximate 3D map" aria-label="World map: an approximate 3D map">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5zM9 4v13.5M15 6.5V20"/></svg>
+    </a>
     <button class="icon-btn" id="expand-all" type="button" title="Expand all sections" aria-label="Expand all sections">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 9 5-5 5 5M7 15l5 5 5-5"/></svg>
     </button>

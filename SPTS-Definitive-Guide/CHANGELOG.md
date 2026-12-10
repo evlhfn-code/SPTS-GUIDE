@@ -14,8 +14,8 @@ The complete record, with a row for every game patch the guide covers, is in
 | Field | Value |
 |---|---|
 | Guide version | **1.2** |
-| Last research date | **10 December 2026**: the game's update record and the wiki's update log re-read at 05:44 UTC, every wiki page at 05:34–05:36 UTC |
-| Game version documented | **1.24** (9 December 2026). The place was published again at 20:41 and 20:50 UTC, after the 1.24 notes were on the wiki, and on 10 December at 05:31 and 05:35 UTC, with no new patch notes by 05:44 UTC. |
+| Last research date | **10 December 2026**: the game's update record and the wiki's update log re-read at 08:30 UTC, every wiki page at 05:34–05:36 UTC (none edited since, by the wiki's page index at 08:30) |
+| Game version documented | **1.24** (9 December 2026). The place was published again at 20:41 and 20:50 UTC, after the 1.24 notes were on the wiki, and on 10 December at 05:31, 05:35 and 06:52 UTC, with no new patch notes by 08:30 UTC. |
 | Scope | Unchanged. |
 
 ### Changes to documented mechanics
@@ -45,11 +45,19 @@ Patch 1.24 (9 December), from the patch notes mirrored by the wiki:
 - The wiki's macro page offers a second version of the macro. The guide's view
   ([Ch 12 §13](chapters/12-advanced-strategies.md#13-bugs-exploits-and-unintended-behaviour)) is
   unchanged: it neither recommends nor links the macro.
-- A copy of the 1.24 announcement, supplied on 10 December, matches the wiki's revised notes in
-  every section it covers. It is kept in `research/raw/supplied/` and cited as S47.
+- A copy of the whole 1.24 announcement, supplied on 10 December, matches the wiki's revised
+  notes apart from one word and a closing thank-you. It is kept in `research/raw/supplied/` and
+  cited as S47.
 - Wiki edits of 9 December, 22:32 CET (community info): Champion and Overlord are inside the
   Volcano, through a hole in its side; Disciple Presence is a Legendary aura with +2 % FS, BT
   and PP.
+- **Where things are.** The world's layout, traced by hand from the wiki's two map screenshots
+  and about twenty video stills ([research/map-layout.md](research/map-layout.md)): a suspension
+  bridge joins the city to a second island with a harbour; the Volcano stands at the near edge of
+  a large, flat sandbank, with Fire and Ice at its far end; seen from high up, the sea is a square
+  with straight edges. No source gives coordinates, so distances and heights stay unknown (D3).
+- **Fire and Ice:** recordings show the Tier 7 Rogue sign on the snowy side and the Tier 8 Slayer
+  sign by red trees (R; open question D6, partly answered).
 
 ### Corrected inaccuracies
 
@@ -61,19 +69,44 @@ Patch 1.24 (9 December), from the patch notes mirrored by the wiki:
   strongest enemy); they now say 1.24, which added none of these.
 - Ch 8 said the wiki revised the 1.24 notes "a few hours" after posting them. When they were
   posted is not known, so it now says the same evening.
+- **Construction Site:** the guide put the Tier 2 Gangster gang at the far end of the city
+  island. The wiki's tier map labels Tier 2 on the second island across the bridge, and
+  recordings show the gang's sign among that island's black steel beams, so Ch 7, Ch 9,
+  `tables/locations.md` and Figure 7.1 now put it there.
+- **Version lines:** the line at the top of every chapter and table still said game version 1.23
+  and research on 9 December, and nine more statements were dated 1.23 (no bosses or raids, no
+  special or hidden quests, no open quest bugs, the AFK rules). They now say 1.24 and 10 December;
+  patch 1.24 changed none of them. Part XV dated 1.24 to 8 December; it is 9 December. Ch 6's list
+  of quest-related patches gains 1.24's fix: the guide arrows no longer disappear in first person.
 
 ### Information that remains unverified
 
 New open question: C8 (what "completely hidden" hides). C6 now also asks what a revenge win pays.
-The 10 December publishes (05:31 and 05:35 UTC) came without patch notes, and the two wiki edits above are
+D3 (where things are) and D6 (which side of Fire and Ice each gang holds) are partly answered.
+The 10 December publishes (05:31, 05:35 and 06:52 UTC) came without patch notes, and the two wiki edits above are
 community info (R). The full list is in [research/unresolved-questions.md](research/unresolved-questions.md).
 
 ### Added in this release
 
-- `tools/check_updates.py` also lists wiki pages edited since the snapshot, so the weekly check
-  notices wiki edits that come without a patch.
+- `tools/check_updates.py` also lists wiki pages edited since the snapshot, so the scheduled
+  check notices wiki edits that come without a patch. The check now runs every day (it ran
+  weekly).
 - The HTML edition fits phone screens (no sideways scrolling), and shared links show a preview
   card.
+- **A 3D world map** ([html/map.html](https://evlhfn-code.github.io/SPTS-GUIDE/SPTS-Definitive-Guide/html/map.html)): look straight down, tilt and turn it like an
+  online map, or walk a street view between fixed spots. Each place says how sure its position
+  is and which pictures put it there. It is built from Chapter 7's tables and the traced layout
+  in `tools/world_map.py`.
+- **Player tools** ([html/tools.html](https://evlhfn-code.github.io/SPTS-GUIDE/SPTS-Definitive-Guide/html/tools.html)): a progress checklist and a token calculator,
+  read from the guide's tables when the site is built.
+- **A PDF edition** ([pdf/The-Definitive-SPTS-Encyclopedia.pdf](pdf/The-Definitive-SPTS-Encyclopedia.pdf)),
+  made by `tools/build_pdf.py`: the start page, the chapters, the tables, the research
+  deliverables and this changelog, with bookmarks and page numbers.
+- **Figure 7.1 redrawn** as a side view of the whole world by height
+  (`tools/render_world_map.py`), and Chapter 7 gains a table of landmarks.
+- **For search engines and assistive technology:** `sitemap.xml` and structured data on every
+  page, and every page passes axe-core's WCAG 2.1 A and AA checks, light and dark, on a desktop
+  and a phone screen.
 
 ---
 

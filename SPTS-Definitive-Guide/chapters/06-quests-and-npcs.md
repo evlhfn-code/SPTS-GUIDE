@@ -1,11 +1,11 @@
 # Part VI — Quests and NPCs
 
-> **Applies to:** new SPTS (place 2202352383), v1.23, researched 2026-12-09.
+> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](01-introduction.md#15-how-to-read-this-guide-confidence-labels).
 
 The new SPTS has a **small cast of NPCs** and a **linear quest story** told by one quest giver,
 **Sath**. There are no branching storylines, no hidden quest givers and no special quests in
-v1.23. This chapter documents every NPC, all **60 main quests**, the **8 daily** and **8 weekly**
+v1.24. This chapter documents every NPC, all **60 main quests**, the **8 daily** and **8 weekly**
 quests, their dependencies and the fastest way through them.
 
 **In this chapter**
@@ -309,7 +309,7 @@ Sources: S15.
 
 - **Special quests: none.** The wiki's Special Quests page reads "No Special Quests Currently
   Exist in the game" (27 Nov 2026). [S15]
-- **Hidden quests: none documented** in any source reviewed up to v1.23.
+- **Hidden quests: none documented** in any source reviewed up to v1.24.
 - Classic's Grim Reaper (Soul Reap) and Ghost Rider (Hellfire) quests do **not** exist here.
 - The launch post spoke of "31 quests"; the wiki documents 60 quests in 30 tiers. The "31" is
   unexplained (**U**) — perhaps 30 tiers plus a tutorial, or a pre-launch count.
@@ -423,9 +423,10 @@ income — worth doing once you can finish them.
 | 1.03 | Tutorial arrow after quest 6 | T1-mirror |
 | 1.04 | Smallest daily/weekly quests (20–500 tokens) removed | T1-mirror |
 | 1.21 | Three small 2.5K weekly quests removed; weeklies now start at 25K | T1-mirror |
+| 1.24 | The quest and training guide arrows no longer disappear in first person | T1-mirror |
 
 "T1-mirror" = the developer's patch notes as copied onto the wiki's Game Updates page. [S10]
-No open quest bugs are documented for v1.23.
+No open quest bugs are documented for v1.24.
 
 ## 12. Open questions
 

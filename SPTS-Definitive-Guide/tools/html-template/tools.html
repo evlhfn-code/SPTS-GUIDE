@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{DESCRIPTION}}">
+<link rel="canonical" href="{{PAGE_URL}}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{SHORT_TITLE}}">
+<meta property="og:title" content="{{TITLE}}">
+<meta property="og:description" content="{{DESCRIPTION}}">
+<meta property="og:url" content="{{PAGE_URL}}">
+<meta property="og:image" content="{{IMAGE_URL}}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Definitive Super Power Training Simulator Encyclopedia, an unofficial fan guide to the rebuilt Roblox game">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="generator" content="tools/build_guide.py">
+<script type="application/ld+json">{{JSONLD}}</script>
+<script>(function(){var t=null;try{t=localStorage.getItem('spts-theme')}catch(e){}if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)t='dark';if(t)document.documentElement.setAttribute('data-theme',t)})();</script>
+<style>
+{{CSS}}
+</style>
+</head>
+<body class="tools-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="index.html"><span class="brand-full">{{SHORT_TITLE}}</span><span class="brand-short">SPTS</span> <span class="ver">v{{VERSION}}</span></a>
+  <nav class="page-links" aria-label="Pages">
+    <a href="index.html">Guide</a>
+    <a href="tools.html" aria-current="page">Player tools</a>
+    <a href="map.html">World map</a>
+  </nav>
+  <div class="tools">
+    <button class="icon-btn" id="theme-btn" type="button" title="Switch between light and dark" aria-label="Switch between light and dark">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<article class="doc tools-doc">
+<h1>Player tools</h1>
+<p class="lead">A checklist for your progress and a calculator for tokens. Every item and price
+on this page comes from the guide's own tables, and the page is rebuilt with them, so it
+changes when they do. It documents game version {{GAME_VERSION}}.</p>
+<ul class="tools-notes">
+<li>The labels are the guide's (C confirmed, P partly tested, R reported, R+ reported and checked
+on a second site, D derived here); hover a label for its meaning. Everything the calculator
+works out is <span class="lbl lbl-D" title="D: derived in this guide (formula and inputs shown)">D</span>:
+arithmetic on the guide's numbers, with the inputs shown.</li>
+<li>Your ticks and numbers stay in this browser. The page cannot see your game account, and
+nothing is sent anywhere.</li>
+</ul>
+<noscript><p class="callout callout-warning">The checklist and the calculator need JavaScript.
+The lists below still show what there is to do.</p></noscript>
+<p class="store-note callout callout-warning" id="store-note" hidden>This browser is not letting
+the page save, so your ticks last only until you close it. The code under
+<a href="#move">Move your progress</a> can carry them over.</p>
+<nav class="tools-toc" aria-label="On this page">
+<a href="#checklist">Progress checklist</a> · <a href="#calculator">Token calculator</a> ·
+<a href="#revenge">Bought revenges</a> · <a href="#move">Move your progress</a>
+</nav>
+
+<section class="tool" aria-labelledby="checklist">
+<h2 id="checklist">Progress checklist</h2>
+<div class="ck-summary">
+<p id="ck-total" aria-live="polite">0 ticked</p>
+<button class="btn" id="ck-clear" type="button">Clear all ticks</button>
+</div>
+{{CHECKLIST}}
+</section>
+
+<section class="tool" aria-labelledby="calculator">
+<h2 id="calculator">Token calculator</h2>
+<p>Each token multiplier you buy <strong>doubles</strong> one stat's multiplier, and each stat has
+its own 40 prices (<a href="{{LINK_PRICES}}">the price table</a>, all
+<span class="lbl lbl-C" title="C: confirmed (tested twice, or legible on screen)">C</span>). Pick
+how many you have bought for each stat and how many you want. Prices after the 40th are not
+confirmed, so 40 is as far as this goes. Which stats to spend on:
+<a href="{{LINK_STRATEGY}}">Chapter 12 §3</a>.</p>
+<div class="table-wrap"><table class="calc" id="mult-table">
+<thead><tr><th scope="col">Stat</th><th scope="col">Bought so far</th><th scope="col">Goal</th><th scope="col">Tokens to the goal</th><th scope="col">Passive time</th></tr></thead>
+<tbody>
+{{MULT_ROWS}}
+</tbody>
+<tfoot><tr><th scope="row">All five</th><td></td><td></td><td class="num" id="mult-total">0</td><td class="num" id="mult-total-time">—</td></tr></tfoot>
+</table></div>
+<p class="field"><label for="have">Tokens you have now</label>
+<input id="have" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="e.g. 250K or 1.5M" aria-describedby="have-read">
+<span id="have-read" class="field-note"></span></p>
+<div class="result-box" id="mult-result" aria-live="polite"></div>
+<p class="fine">Passive time is how long the tokens take at <strong>{{PASSIVE}} a minute</strong>,
+the rate outside the Safe Zone
+(<span class="lbl lbl-{{PASSIVE_LABEL}}">{{PASSIVE_LABEL}}</span>; tokens stop in the Safe Zone).
+Whether VIP doubles this rate is disputed (<a href="{{LINK_TOKENS}}">Chapter 10 §2</a>), so the
+calculator does not double it. Quest tokens come on top, and VIP does double those.</p>
+</section>
+
+<section class="tool" aria-labelledby="revenge">
+<h2 id="revenge">Bought revenges</h2>
+<p>Since 1.24 you can buy a revenge on a player who defeated you once the free ones are used.
+Each one on the same player costs 4× the one before; the price starts over when that player
+defeats you again, or after 7 days without buying one on them
+(<a href="{{LINK_REVENGE}}">Chapter 10 §2.3</a>).</p>
+<p class="field"><label for="rev-n">Revenges to buy on one player</label>
+<select id="rev-n">{{REV_OPTIONS}}</select></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Revenge prices"><table class="calc" id="rev-table">
+<thead><tr><th scope="col">Revenge</th><th scope="col">Price</th><th scope="col">Running total</th><th scope="col">Passive time</th><th scope="col">Conf.</th></tr></thead>
+<tbody></tbody>
+</table></div>
+<p class="fine">The first {{REV_CONFIRMED}} prices are confirmed; later ones follow the 4× rule
+from the patch notes and are marked
+<span class="lbl lbl-D" title="D: derived in this guide (formula and inputs shown)">D</span>.</p>
+</section>
+
+<section class="tool" aria-labelledby="move">
+<h2 id="move">Move your progress</h2>
+<p>Your ticks and numbers are saved in this browser only. To carry them to another device or
+browser, make a code here, copy it, paste it on the other one and load it.</p>
+<p class="field"><label for="code">Progress code</label>
+<textarea id="code" rows="3" spellcheck="false" autocomplete="off"></textarea></p>
+<p class="btn-row"><button class="btn" id="code-make" type="button">Make my code</button>
+<button class="btn" id="code-load" type="button">Load this code</button>
+<span id="code-msg" class="field-note" role="status"></span></p>
+</section>
+</article>
+<footer class="foot">
+{{FOOTER}}
+</footer>
+</main>
+<script type="application/json" id="tool-data">{{DATA}}</script>
+<script>
+{{JS}}
+</script>
+</body>
+</html>

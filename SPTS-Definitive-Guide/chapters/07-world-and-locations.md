@@ -1,6 +1,6 @@
 # Part VII — World and Locations
 
-> **Applies to:** new SPTS (place 2202352383), v1.23, researched 2026-12-09.
+> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](01-introduction.md#15-how-to-read-this-guide-confidence-labels).
 
 The launch notes promise **"a remastered city with a day and night cycle"**, and the store page
@@ -8,9 +8,12 @@ says **"The world has expanded"**. At first you can reach only a small part of t
 Teleport and especially **Fly** open the rest, "including the clouds and space". [S01, S10, S19]
 
 > [!IMPORTANT]
-> **There is no official map**, and no source gives coordinates. The diagrams here show
-> **relationships** (what is near, above or past what) from written descriptions. They are
-> **not to scale**. Exact positions are an open question ([D3](../research/unresolved-questions.md)).
+> **There is no official map**, and no source gives coordinates. The
+> [3D world map](https://evlhfn-code.github.io/SPTS-GUIDE/SPTS-Definitive-Guide/html/map.html) traces the layout from the wiki's two map screenshots and from stills of
+> gameplay videos ([which pictures](../research/map-layout.md)); the diagrams below show
+> **relationships** (what is near, above or past what) from written descriptions. None of them is
+> **to scale**, and exact positions are still an open question
+> ([D3](../research/unresolved-questions.md)).
 
 **In this chapter**
 
@@ -34,7 +37,7 @@ The map has **three layers**:
 
 | Layer | Contents | Needs |
 |---|---|---|
-| **City Island** (spawn) | Safe Zone, Sath, the Rock, City Port, Gym, shops, two gangs, leaderboards, the DST entrance | Nothing — walk |
+| **City Island** (spawn), and the **second island** over the bridge | Safe Zone, Sath, the Rock, City Port, Gym, shops, leaderboards, the DST entrance, the Tier 1 gang; across the bridge, a harbour and the Tier 2 gang | Nothing — walk |
 | **The sea** | Iceberg, Tornado, Volcano, gang islands, NPC Island | **Water Run** (Tier 6) or **Fly** (Tier 9) |
 | **The sky** | Crystal, Sky Hideout, Floating Zen Temple, the three God Stars, Crescent Moon | **Fly** (Tier 9) |
 
@@ -45,16 +48,21 @@ Every location card below uses these fields: **look** (how to recognise it), **h
 
 ## 2. Schematic maps
 
+**Interactive 3D map:** [open the world map](https://evlhfn-code.github.io/SPTS-GUIDE/SPTS-Definitive-Guide/html/map.html). Look straight down, tilt and turn it like an
+online map, or drop into a street view at spots around the world. Each place says how sure its
+position is and which pictures it comes from.
+
 ![Schematic world map (not to scale)](../assets/maps/world-schematic.svg)
 
-*Figure 7.1 — Side view of the world by height, from text descriptions. Not to scale.*
+*Figure 7.1 — Side view of the world by height, drawn from the descriptions in this chapter and the
+screenshots behind the 3D map. Not to scale; the left-to-right order is partly arbitrary.*
 
 ```mermaid
 flowchart BT
-  subgraph CITY["City Island · walk"]
+  subgraph CITY["City Island and the second island · walk"]
     direction LR
     SAFE["Safe Zone<br/>(spawn)"] --- SATH["Sath"] --- ROCK["The Rock<br/>FS x10"] ~~~ PORT["City Port<br/>Ice Bath x5 · Fire Bath x10"] ~~~ GYM["Gym<br/>AFK MS / JF"]
-    SHOP["Exclusive Shop"] --- PARK["Park<br/>Shard Collector"] ~~~ DM["Diamond Motor<br/>T1 Bully"] ~~~ CS["Construction Site<br/>T2 Gangster"] ~~~ DST["DST entrance<br/>BT x2,000 → x800,000"]
+    SHOP["Exclusive Shop"] --- PARK["Park<br/>Shard Collector"] ~~~ DM["Diamond Motor<br/>T1 Bully"] ~~~ CS["Construction Site · T2 Gangster<br/>second island, over the bridge"] ~~~ DST["DST entrance<br/>BT x2,000 → x800,000"]
   end
   subgraph SEA["Sea · Water Run (T6) or Fly (T9)"]
     direction LR
@@ -74,6 +82,19 @@ places that are next to each other; the arrow means "past"; the dotted line join
 to the Crescent Moon behind and above it. Where a place sits relative to another layer is written
 in its box. Not to scale. Static image: [world-layers.svg](../assets/diagrams/world-layers.svg).*
 
+### Landmarks seen in screenshots
+
+These have no training or gangs of their own, but they help you find your way. Each was seen in
+several recordings and on the wiki's map screenshots; "S30 #n" is a video in
+[sources-video.md](../research/sources-video.md).
+
+| Landmark | What it looks like | Where | Seen in | Conf. |
+|---|---|---|---|---|
+| **Suspension bridge** | A long road bridge with two stone towers and hanging cables | From the city across the water to the second island | Wiki tier map [S17, S19]; S30 #1, #48, #56, #57, #64 | C |
+| **Second island** | A harbour with cranes, piers and warehouses, a road loop, and the black steel frame of the Construction Site | At the far end of the bridge; the Campfire islet lies just past it | Wiki tier map [S17, S19]; S30 #1, #48, #55, #56, #75 | C |
+| **Sandbank** | A huge, flat stretch of sand far out in the sea | The Volcano stands at its near edge; Fire and Ice sits at the end farthest from the Tornado | Wiki tier map [S17, S19]; S30 #54, #57 | C |
+| **Sea edge** | Seen from high up, the sea is a big square with straight edges | The city sits near one corner | S30 #59, #75 | C |
+
 ---
 
 ## 3. Region A — City Island (spawn)
@@ -91,9 +112,9 @@ The remastered city with a day/night cycle. You spawn on the **starter street**,
 | **Exclusive Shop** | Brick building with a big **green-lit window** | Walk; across the street from the park | — | — | **Shop Keeper** | Shop-only armor and presence auras for Shards or Robux. | Mid+ | C |
 | **City park** | Trees in the middle of the city | Walk | — | — | **Shard Collector** | Mystery Merchant packs (Shards → Wings, Presence). | Mid+ | C |
 | **Diamond Motor** | Car-dealer landmark on the city island | Walk | — | — | **Tier 1 Bully** gang (10 per group) | Main Quest Tier 15 kills. Rec. 65M TP; Soul Attack 50M PP. | Mid | C (loc.) / R (numbers) |
-| **Construction Site** | Far end of the city island | Walk | — | — | **Tier 2 Gangster** gang (8) | Rec. 12B TP; Soul Attack 40B PP. | Late | R |
+| **Construction Site** | Black steel building frame on the **second island**, at the end of the bridge; the wiki's tier map labels Tier 2 there, and the gang's sign stands among black beams [S17, S30 #56, #57] | Walk over the bridge | — | — | **Tier 2 Gangster** gang (8) | Rec. 12B TP; Soul Attack 40B PP. | Late | C (loc.) / R (numbers) |
 | **Devil's Secret Training Area (DST)** — entrance | A **house with a small fence**; **green door** under a wooden porch with a lamp, in a brick wall. One fan site places the door **behind the global leaderboards at spawn** (single source, R) | Walk/fly to the door | — (areas have requirements) | **Hell Fire Pit x2,000** (1B), **Green Acid x40,000** (100B), **Red Acid x800,000** (10T) | — | The 1.06 patch mentions "lava, acid and green fire pools **in town**" — most likely these pools, which would put the DST on the city island (D). | Mid–Late | C (pools) / R (entrance) |
-| **Leaderboards** | Five boards in town (redesigned 1.16) | Walk | — | — | — | What each board ranks is **U** (E4). Signs switch to scientific numbers if you choose that setting. | All | T1-mirror |
+| **Leaderboards** | Five boards in town (redesigned 1.16). In recordings they stand around a statue and a fountain on a plaza by the water, facing the Tornado and the Volcano (C) [S30 #47, #50, #82] | Walk | — | — | — | What each board ranks is **U** (E4). Signs switch to scientific numbers if you choose that setting. | All | T1-mirror |
 
 ### City Port in detail
 
@@ -127,7 +148,7 @@ Reachable by **Water Run** (Tier 6) before Fly; Fly (Tier 9) makes it quick. [S1
 | **Storm Island** | Small island **near the Tornado** | Water Run / Fly | — | — | **Tier 4 Scarface** (5) | Rec. 7.8T TP; Soul Attack 8T PP. | Late | R |
 | **Old Runic** | Island **past the Tornado** | Water Run / Fly | — | — | **Tier 5 The Bolt** (5) | Rec. 420T TP; Soul Attack 500T PP. | Advanced | R |
 | **Volcano** | Dark volcano with red lava; enter through a **gap in the rocks** | Water Run / Fly | — | **BT x100** (10M; from 500K) | **Tier 9 Champion** (2), **Tier 10 Overlord** (2) "at the Volcano", inside it through a hole in its side (R, S16) — their zone sign reads **"Volcano Cave"** (R) | Champion rec. 60Sx TP; Overlord rec. 204Sp TP. | Mid (BT) / Endgame (gangs) | C (BT) / R (gangs) |
-| **Fire and Ice** | Camp at the **edge of the sandbank**: a fire side and an ice side | Fly | — | — | **Tier 7 Rogue** (4), **Tier 8 Slayer** (3); which side each holds is not documented (U, open question D6) | Main Quest Tier 28 Rogue kills. Rogue Soul Attack 100Qi PP. | Endgame | C |
+| **Fire and Ice** | Camp at the **edge of the sandbank**: a fire side and an ice side | Fly | — | — | **Tier 7 Rogue** (4), **Tier 8 Slayer** (3). Recordings show the Rogue sign on the snowy side and the Slayer sign by the red trees (R, open question D6) [S30 #2, #76] | Main Quest Tier 28 Rogue kills. Rogue Soul Attack 100Qi PP. | Endgame | C |
 | **NPC Island** | Snowy island (matte snow since 1.18); trees you can fly through (1.16) | Fly (probably) | — | — | U | Named only in patch notes; role **U** (D2). | — | T1-mirror |
 | **Monster islands** | "Coral Harbour, Stormwatch, Sunspire, Blighted Grove" (1.04) | — | — | — | Gangs | Which name belongs to which gang landmark is **U** (D1). A Tier 6 monster "no longer falls off its island" (1.21). | — | T1-mirror |
 
@@ -276,3 +297,4 @@ back). Since 1.23 a respawned player **must walk before attacking** players. [S1
 - **S19** SPTS Wiki: Places, Beginner's Guide, FAQ — `/wiki/places`, `/wiki/beginners-guide`, `/wiki/faq`
 - **S20** superpowertrainingsimulator.com ("SPTS Tools") — Hunt Index page ("Volcano Cave") — <https://superpowertrainingsimulator.com/wiki/new/hunt-index>
 - **S21** spts.run — map page (DST door landmark) — <https://spts.run/map/>
+- **S30** Video review: 87 YouTube videos of the new game; "#n" is the number in its list — [research/sources-video.md](../research/sources-video.md). The stills used for the map: [research/map-layout.md](../research/map-layout.md)

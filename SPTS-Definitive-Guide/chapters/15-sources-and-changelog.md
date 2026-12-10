@@ -1,7 +1,7 @@
 # Part XV — Source Directory, Limitations and Changelog
 
 > **Guide version 1.2** · research closed **10 December 2026** · game version documented: **1.24**
-> (8 Dec 2026) of *Super Power Training Simulator*, place 2202352383.
+> (9 Dec 2026) of *Super Power Training Simulator*, place 2202352383.
 
 Every source tag in this guide, such as **[S10]**, points to an entry in this chapter. Each entry
 gives the source's name, direct URL, type, reliability tier, date, what it told us, and which
@@ -65,7 +65,7 @@ were read on **9 December 2026** unless a different date is shown. Times are UTC
 
 | ID | Source | Type | Tier | Published / updated | Cited in |
 |---|---|---|---|---|---|
-| [S01](#s01--roblox-experience-record) | Roblox experience record (Games API, store page) | Official platform data | 1 | place updated 10 Dec 05:35 | Ch 1, 3, 7, 10, 12, 14 |
+| [S01](#s01--roblox-experience-record) | Roblox experience record (Games API, store page) | Official platform data | 1 | place updated 10 Dec 06:52 | Ch 1, 3, 7, 10, 12, 14 |
 | [S02](#s02--roblox-develop-api-places-in-the-universe) | Roblox Develop API: places in the universe | Official platform data | 1 | — | Ch 7 |
 | [S03](#s03--roblox-asset-details-api) | Roblox asset details API | Official platform data | 1 | Classic sub-place created 4 Nov | research only |
 | [S04](#s04--roblox-badges-api) | Roblox Badges API | Official platform data | 1 | badge created 6 Nov | Ch 1, 4, 6, 11, 14; T quests |
@@ -114,7 +114,7 @@ about how the game plays.
 - **URL:** <https://www.roblox.com/games/2202352383/Super-Power-Training-Simulator> · API
   <https://games.roblox.com/v1/games?universeIds=767752328>
 - **Type:** official platform data and store text · **Tier 1** · read 9 Dec 2026, 04:49, 05:31, 06:19, 14:15,
-  18:47, 20:44 and 20:52, and 10 Dec 05:34 and 05:44
+  18:47, 20:44 and 20:52, and 10 Dec 05:34, 05:44 and 08:30
 - **Information:** name "💥Super Power Training Simulator"; universe 767752328; owner group
   The State of Mind; created 2018-08-10; 30-player servers; private servers not allowed
   (`createVipServersAllowed: false`); 262,988,808 visits and 16,714 players at 05:31;
@@ -122,8 +122,8 @@ about how the game plays.
   "Auto Rejoin"). On 9 Dec the record showed the place **republished at 03:52, 05:09, 06:17,
   09:21, 15:18, 20:41 and 20:50 UTC**. It keeps only the latest publish, so any between two
   readings would not show. Patch 1.24 is dated 9 Dec in the wiki's update log [S10]; which of
-  these publishes it was, no public source says. On 10 Dec it showed two more publishes,
-  at **05:31 and 05:35 UTC**; at 05:44 the wiki's update log still ended at 1.24.
+  these publishes it was, no public source says. On 10 Dec it showed three more publishes,
+  at **05:31, 05:35 and 06:52 UTC**; at 08:30 the wiki's update log still ended at 1.24.
 - **Supports:** Ch 1 §1–2 (identity, figures), Ch 3 (AFK features), Ch 7 (server size), Ch 10,
   Ch 12 §5, Ch 14 (private servers, "is SPTS dead?", server size).
 
@@ -243,12 +243,12 @@ this guide, so it is rated carefully:
   first-party, labelled **T1** in the chapters) · entries dated 25 Nov – 9 Dec 2026; re-checked
   9 Dec 05:31, 14:15 and 18:47 (ending at 1.23), then 20:40, 20:49 and 20:57 (ending at 1.24;
   the 1.24 entry's warp and tag rules were revised between the 20:49 and 20:57 readings), and
-  10 Dec 05:34 and 05:44 (still ending at 1.24)
+  10 Dec 05:34, 05:44 and 08:30 (still ending at 1.24)
 - **Information:** launch notes and patches 1.01–1.24 with dates; see the patch tables for
   [1.01–1.23](#changes-to-documented-mechanics-game-patches-101123) and
   [1.24](#changes-to-documented-mechanics-game-patch-124) below.
-- **Checked against:** a copy of the 1.24 announcement [S47], which matches the revised 1.24
-  entry sentence for sentence in every section it covers.
+- **Checked against:** a copy of the whole 1.24 announcement [S47], which matches the revised
+  1.24 entry sentence for sentence.
 - **Supports:** almost every chapter (133 tags), above all Ch 1, Ch 3, Ch 12 and Ch 14.
 
 ### S11 — Wiki: Stats pages
@@ -509,18 +509,20 @@ about one request per second, TLS on, nothing executed. The full audit is in
 
 ### S47 — Update 1.24 announcement (supplied copy)
 
-- **URL:** none. The text was supplied to the guide on 10 Dec 2026 and is kept in
+- **URL:** none. The text was supplied to the guide in two parts on 10 Dec 2026 and is kept in
   `research/raw/supplied/update-1.24-announcement.txt`. Its markup (a role mention, bold and
   italic text, emoji headings) is a Discord message's, but the guide could not open the post
   itself (S40: the channels need membership), so where and when it was posted is not confirmed.
 - **Type:** copy of the developers' announcement · **Tier 1** as content, like the patch notes
   that S10 mirrors
-- **Information:** the introduction and four sections of patch 1.24: Defeat Log, Skin slots,
-  Squad Allies & Enemies, and Top Squads. Compared word by word, leaving out S10's links to its
-  own pages, they match S10's revised 1.24 entry except for one word ("never costs you your
-  reputation"; S10: "never costs you reputation"). The warp and tag rules are in their revised form. It ends after Top Squads, so
-  the chain, invisibility and phone changes rest on S10 alone.
-- **Supports:** Ch 8 §10.1 (the warp and tag rules it follows are the announcement's).
+- **Information:** the whole announcement of patch 1.24: the introduction; the Defeat Log, Skin
+  slots, Squad Allies & Enemies, Top Squads and "Fixes and small things" sections; and a closing
+  thank-you. Compared word by word, leaving out S10's links to its own pages, it matches S10's
+  revised 1.24 entry except for one word ("never costs you your reputation"; S10: "never costs
+  you reputation") and the thank-you line, which S10 leaves out. The warp and tag rules are in
+  their revised form.
+- **Supports:** Ch 8 §10.1 (the warp and tag rules it follows are the announcement's), and every
+  1.24 change the guide takes from S10.
 
 ---
 
@@ -632,7 +634,7 @@ research found:
 | superpowertrainingsimulator.org (S22) and S23 share wording (Halloween text, quest omissions) | They count as one source, and neither is used for values. |
 | superpowertrainingsimulator.com (S20) is the only site showing its own measurements | Where S20's "Checked in game" row agrees with a wiki row, the value is well supported. |
 | S20 and the wiki share some community data (chain requirements agree to 3–4 significant figures; reputation and pack tables are identical) | Where both rest on "Community" rows, they count as **one** source. |
-| The wiki's patch notes (S10) mirror the developers' own notes | Treated as first-party content reached through a mirror; the original posts sit in the Discord, which could not be read. A copy of the 1.24 announcement supplied on 10 Dec (S47) matches S10 in every section it covers. |
+| The wiki's patch notes (S10) mirror the developers' own notes | Treated as first-party content reached through a mirror; the original posts sit in the Discord, which could not be read. A copy of the whole 1.24 announcement, supplied on 10 Dec (S47), matches S10's 1.24 entry sentence for sentence. |
 
 ---
 
@@ -664,8 +666,8 @@ Read this before relying on any number in the guide.
    [Video sources](#video-sources).
 8. **The game changes quickly.** 25 releases in 15 days (launch plus 1.01–1.24). On 9 Dec 2026
    alone the Roblox record showed seven publishes, from 03:52 to 20:50 UTC; the wiki dates 1.24
-   to that day without saying which publish it was. Two more followed on 10 Dec, at 05:31 and
-   05:35 UTC, with no new patch notes by 05:44. Anything after 1.24 is not covered.
+   to that day without saying which publish it was. Three more followed on 10 Dec, at 05:31,
+   05:35 and 06:52 UTC, with no new patch notes by 08:30. Anything after 1.24 is not covered.
    `tools/check_updates.py` says when a new patch appears; [MAINTENANCE.md](../MAINTENANCE.md)
    says how to update the guide.
 9. **Snapshot numbers drift.** Player counts, visits, badge holders and Discord members are
@@ -688,8 +690,8 @@ Read this before relying on any number in the guide.
 | Field | Value |
 |---|---|
 | Guide version | **1.2** |
-| Last research date | **10 December 2026**: the Roblox record and the wiki's update log re-read at 05:44 UTC, every wiki page at 05:34–05:36 UTC |
-| Game version documented | **1.24** (9 Dec 2026). After the 09:21 publish recorded in version 1.1, the record showed publishes at 15:18, 20:41 and 20:50 UTC; the last two came after the 1.24 notes were on the wiki. Which publish is 1.24, no public source says. Two more followed on 10 Dec, at 05:31 and 05:35 UTC, with no new patch notes by 05:44 UTC |
+| Last research date | **10 December 2026**: the Roblox record and the wiki's update log re-read at 08:30 UTC, every wiki page at 05:34–05:36 UTC (none edited since, by the wiki's page index at 08:30) |
+| Game version documented | **1.24** (9 Dec 2026). After the 09:21 publish recorded in version 1.1, the record showed publishes at 15:18, 20:41 and 20:50 UTC; the last two came after the 1.24 notes were on the wiki. Which publish is 1.24, no public source says. Three more followed on 10 Dec, at 05:31, 05:35 and 06:52 UTC, with no new patch notes by 08:30 UTC |
 | Scope | Unchanged |
 
 #### Changes to documented mechanics (game patch 1.24)
@@ -723,6 +725,17 @@ From the patch notes mirrored by the wiki [S10]; the wiki's pages add the confir
 - **When the 1.24 notes changed:** Ch 8 said the wiki revised them "a few hours" after posting
   them. When they were posted is not known (between the 18:47 and 20:40 UTC readings), so it
   now says the same evening.
+- **Construction Site:** Ch 7, Ch 9 and `tables/locations.md` put the Tier 2 Gangster gang at
+  the far end of the city island. The wiki's tier map labels Tier 2 on the second island across
+  the bridge [S17, S19], and recordings show the gang's sign among that island's black steel
+  beams [S30 #56, #57], so the guide and Figure 7.1 now put it there.
+- **Version lines:** the line at the top of every chapter and table still said game version
+  1.23 and research on 9 December, and nine more statements were dated 1.23 (no bosses or
+  raids in Ch 9 and 13, no special or hidden quests in Ch 6 and 14 and `tables/quests.md`, no
+  open quest bugs, the AFK rules in Ch 3). They now say 1.24 and 10 December; patch 1.24 changed
+  none of them. The header of this part dated 1.24 to 8 December; it is 9 December.
+- **Quest-related patches (Ch 6 §11)** gain 1.24's fix: the quest and training guide arrows no
+  longer disappear in first person [S10, S47].
 
 #### New in version 1.2
 
@@ -735,18 +748,44 @@ From the patch notes mirrored by the wiki [S10]; the wiki's pages add the confir
 - The wiki's macro page now offers a second version of the macro. The guide's view in
   [Ch 12 §13](12-advanced-strategies.md#13-bugs-exploits-and-unintended-behaviour) is unchanged:
   it neither recommends nor links the macro.
-- `tools/check_updates.py` also compares the wiki's page index with the snapshot, so the weekly
-  check notices wiki edits that come without a patch. [MAINTENANCE.md](../MAINTENANCE.md) step 2
+- `tools/check_updates.py` also compares the wiki's page index with the snapshot, so the scheduled
+  check notices wiki edits that come without a patch. Since 10 December the check runs every day
+  (it ran weekly). [MAINTENANCE.md](../MAINTENANCE.md) step 2
   says when such edits need a release.
 - Shared links to the HTML edition show a preview card (`assets/social-card.png`).
 - **The 1.24 announcement itself** ([S47](#s47--update-124-announcement-supplied-copy)),
-  supplied on 10 December: its Defeat Log, skin, squad and Top Squads sections match the wiki's
-  revised notes, so the warp and tag rules the guide follows are the announcement's.
+  supplied on 10 December: word for word it matches the wiki's revised notes, apart from one word
+  and a closing thank-you, so the warp and tag rules the guide follows are the announcement's.
 - **Wiki edits of 9 December, 22:32 CET**, both community info (R): Champion and Overlord are
   inside the Volcano, through a hole in its side
   ([Ch 9](09-bosses-and-enemies.md#tier-9--champion)), and Disciple Presence is a Legendary
   aura with +2 % FS, BT and PP ([Ch 10 §7.3](10-items-and-economy.md#73-from-a-quest)). The new
   wiki check in `tools/check_updates.py` found both.
+- **Where things are:** [research/map-layout.md](../research/map-layout.md) traces the world's
+  layout by hand from the wiki's two map screenshots [S17, S19] and about twenty video stills
+  [S30], and says how sure each part is. [Ch 7 §2](07-world-and-locations.md#2-schematic-maps)
+  gains a table of landmarks: the suspension bridge, the second island with its harbour, the
+  sandbank with the Volcano at its near edge and Fire and Ice at its far end, and the sea's
+  straight edges. No source gives coordinates (D3).
+- **Fire and Ice:** recordings show the Tier 7 Rogue sign on snow [S30 #76] and the Tier 8
+  Slayer sign by red trees [S30 #2], so Rogue holds the ice side and Slayer the fire side (R,
+  D6).
+- **A 3D world map** ([html/map.html](https://evlhfn-code.github.io/SPTS-GUIDE/SPTS-Definitive-Guide/html/map.html)): top-down, tilted and turned like an online map,
+  with a street view at fixed spots; each place gives its confidence and the pictures behind
+  its position. Built by `tools/build_guide.py` from Chapter 7's tables and the layout in
+  `tools/world_map.py`. Without WebGL it shows Figure 7.1 and the list of places.
+- **Player tools** ([html/tools.html](https://evlhfn-code.github.io/SPTS-GUIDE/SPTS-Definitive-Guide/html/tools.html)): a progress checklist (saved in the browser)
+  and a token calculator, both read from the guide's tables at build time
+  (`tools/player_tools.py`); the build stops if a table they read has moved.
+- **A PDF edition**, `pdf/The-Definitive-SPTS-Encyclopedia.pdf`, made by `tools/build_pdf.py`
+  with headless Chrome: the start page, the chapters, the tables, the research deliverables and
+  the changelog, with a cover, bookmarks and page numbers. The research notes stay out.
+- **Figure 7.1** is redrawn as a side view of the whole world by height, with every training
+  area, gang and Zen Temple spot (`tools/render_world_map.py`).
+- **Search engines:** `sitemap.xml` at the site's root and structured data (JSON-LD) on every
+  page.
+- **Accessibility:** every page was checked with axe-core against WCAG 2.1 A and AA, in light
+  and dark themes, on a desktop and a phone screen, and the problems found were fixed.
 
 #### Fixes to the HTML edition
 
@@ -757,12 +796,15 @@ From the patch notes mirrored by the wiki [S10]; the wiki's pages add the confir
 - **Pages scrolled sideways on phones.** Long web addresses, file paths and headings did not wrap,
   so a 390-pixel-wide phone got a 590-pixel-wide page. They wrap now; checked on four phone and
   tablet sizes with every section open.
+- **Figure 7.1 was too small to read on a phone.** It now keeps a readable width and scrolls
+  sideways in its own box, with a link to open it full size.
 
 #### Still open after version 1.2
 
 New: **C8**, what "completely hidden" hides that invisibility does not. **C6** now also asks what
-a revenge win pays. Resolved: **F11** ("Body Lock Chain"). The publishes of 10 December (05:31 and
-05:35 UTC) came without patch notes; if they changed anything, the guide does not cover it. The rest is as
+a revenge win pays. Resolved: **F11** ("Body Lock Chain"). Partly answered: **D3** (where things
+are; see research/map-layout.md) and **D6** (which side of Fire and Ice each gang holds). The publishes of 10 December (05:31,
+05:35 and 06:52 UTC) came without patch notes; if they changed anything, the guide does not cover it. The rest is as
 listed under version 1.1 and 1.0 below.
 
 ### Version 1.1 — 9 December 2026

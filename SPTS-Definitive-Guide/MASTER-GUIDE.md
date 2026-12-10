@@ -320,8 +320,8 @@ This file puts the whole guide on one page: Parts I–XV, the seven reference ta
 
 > **Applies to:** the new / reworked **Super Power Training Simulator** (Roblox place
 > [2202352383](https://www.roblox.com/games/2202352383/Super-Power-Training-Simulator)),
-> relaunched **25 November 2026**. Game version at research cut-off: **1.23 (8 Dec 2026)**.
-> Researched 2026-12-09. **Not** for SPTS Classic.
+> relaunched **25 November 2026**. Game version at research cut-off: **1.24 (9 Dec 2026)**.
+> Researched 2026-12-10. **Not** for SPTS Classic.
 
 **In this chapter**
 
@@ -646,7 +646,7 @@ The author of this guide did **not** play-test in game; see
 
 # Part II — Complete Stat Encyclopedia
 
-> **Applies to:** new SPTS (place 2202352383), v1.23, researched 2026-12-09.
+> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
 > Confidence labels **T1 / C / P / R / D / U** are explained in
 > [Chapter 1 §15](#15-how-to-read-this-guide-confidence-labels).
 
@@ -864,7 +864,7 @@ Sources: S11, S12, S13.
 
 # Part III — Complete Training Encyclopedia
 
-> **Applies to:** new SPTS (place 2202352383), v1.23, researched 2026-12-09.
+> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
 > Labels: **T1** official · **C** confirmed · **P** partly tested · **R** reported ·
 > **D** derived (calculated here) · **U** unverified.
 
@@ -1198,7 +1198,7 @@ patch notes use it for all four chains (T1-mirror) [S10].
 The store page advertises **"Auto Train and keep progressing with less effort"** and
 **"Auto Rejoin and jump straight back into training"**. [S01, T1]
 
-| Mechanic | How it behaves (v1.23) | Source |
+| Mechanic | How it behaves (v1.24) | Source |
 |---|---|---|
 | AFK in an area | You keep training while idle as long as you don't die; BT needs the AFK-safe level | S12 |
 | Put back on your spot | If you're nudged/pushed off while AFK, you're put back (1.18, 1.23) | S10 |
@@ -1392,7 +1392,7 @@ Source: S10.
 
 # Part IV — Complete Progression Walkthrough
 
-> **Applies to:** new SPTS (place 2202352383), v1.23, researched 2026-12-09.
+> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](#15-how-to-read-this-guide-confidence-labels).
 > Time estimates are **derived (D)** from documented tick speeds and prices; your real times
 > depend on your token multipliers, bonuses, deaths and server conditions.
@@ -1720,7 +1720,7 @@ Life Tree (1Sx, x800B) is where all of this is earned; the Mind Moai (250Sx) onl
 
 # Part V — Powers, Abilities and Skills
 
-> **Applies to:** new SPTS (place 2202352383), v1.23, researched 2026-12-09.
+> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](#15-how-to-read-this-guide-confidence-labels).
 
 The new SPTS has **15 skills**. Thirteen are unlocked by **Sath's main quests**; Walk/Run and
@@ -2024,12 +2024,12 @@ information (R, unverified — open question [B13](#appendix-j--unresolved-quest
 
 # Part VI — Quests and NPCs
 
-> **Applies to:** new SPTS (place 2202352383), v1.23, researched 2026-12-09.
+> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](#15-how-to-read-this-guide-confidence-labels).
 
 The new SPTS has a **small cast of NPCs** and a **linear quest story** told by one quest giver,
 **Sath**. There are no branching storylines, no hidden quest givers and no special quests in
-v1.23. This chapter documents every NPC, all **60 main quests**, the **8 daily** and **8 weekly**
+v1.24. This chapter documents every NPC, all **60 main quests**, the **8 daily** and **8 weekly**
 quests, their dependencies and the fastest way through them.
 
 **In this chapter**
@@ -2333,7 +2333,7 @@ Sources: S15.
 
 - **Special quests: none.** The wiki's Special Quests page reads "No Special Quests Currently
   Exist in the game" (27 Nov 2026). [S15]
-- **Hidden quests: none documented** in any source reviewed up to v1.23.
+- **Hidden quests: none documented** in any source reviewed up to v1.24.
 - Classic's Grim Reaper (Soul Reap) and Ghost Rider (Hellfire) quests do **not** exist here.
 - The launch post spoke of "31 quests"; the wiki documents 60 quests in 30 tiers. The "31" is
   unexplained (**U**) — perhaps 30 tiers plus a tutorial, or a pre-launch count.
@@ -2447,9 +2447,10 @@ income — worth doing once you can finish them.
 | 1.03 | Tutorial arrow after quest 6 | T1-mirror |
 | 1.04 | Smallest daily/weekly quests (20–500 tokens) removed | T1-mirror |
 | 1.21 | Three small 2.5K weekly quests removed; weeklies now start at 25K | T1-mirror |
+| 1.24 | The quest and training guide arrows no longer disappear in first person | T1-mirror |
 
 "T1-mirror" = the developer's patch notes as copied onto the wiki's Game Updates page. [S10]
-No open quest bugs are documented for v1.23.
+No open quest bugs are documented for v1.24.
 
 ## 12. Open questions
 
@@ -2480,7 +2481,7 @@ See also [research/unresolved-questions.md](#appendix-j--unresolved-questions-co
 
 # Part VII — World and Locations
 
-> **Applies to:** new SPTS (place 2202352383), v1.23, researched 2026-12-09.
+> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](#15-how-to-read-this-guide-confidence-labels).
 
 The launch notes promise **"a remastered city with a day and night cycle"**, and the store page
@@ -2488,9 +2489,12 @@ says **"The world has expanded"**. At first you can reach only a small part of t
 Teleport and especially **Fly** open the rest, "including the clouds and space". [S01, S10, S19]
 
 > [!IMPORTANT]
-> **There is no official map**, and no source gives coordinates. The diagrams here show
-> **relationships** (what is near, above or past what) from written descriptions. They are
-> **not to scale**. Exact positions are an open question ([D3](#appendix-j--unresolved-questions-conflicts-and-research-gaps)).
+> **There is no official map**, and no source gives coordinates. The
+> [3D world map](https://evlhfn-code.github.io/SPTS-GUIDE/SPTS-Definitive-Guide/html/map.html) traces the layout from the wiki's two map screenshots and from stills of
+> gameplay videos ([which pictures](research/map-layout.md)); the diagrams below show
+> **relationships** (what is near, above or past what) from written descriptions. None of them is
+> **to scale**, and exact positions are still an open question
+> ([D3](#appendix-j--unresolved-questions-conflicts-and-research-gaps)).
 
 **In this chapter**
 
@@ -2514,7 +2518,7 @@ The map has **three layers**:
 
 | Layer | Contents | Needs |
 |---|---|---|
-| **City Island** (spawn) | Safe Zone, Sath, the Rock, City Port, Gym, shops, two gangs, leaderboards, the DST entrance | Nothing — walk |
+| **City Island** (spawn), and the **second island** over the bridge | Safe Zone, Sath, the Rock, City Port, Gym, shops, leaderboards, the DST entrance, the Tier 1 gang; across the bridge, a harbour and the Tier 2 gang | Nothing — walk |
 | **The sea** | Iceberg, Tornado, Volcano, gang islands, NPC Island | **Water Run** (Tier 6) or **Fly** (Tier 9) |
 | **The sky** | Crystal, Sky Hideout, Floating Zen Temple, the three God Stars, Crescent Moon | **Fly** (Tier 9) |
 
@@ -2525,16 +2529,21 @@ Every location card below uses these fields: **look** (how to recognise it), **h
 
 ## 2. Schematic maps
 
+**Interactive 3D map:** [open the world map](https://evlhfn-code.github.io/SPTS-GUIDE/SPTS-Definitive-Guide/html/map.html). Look straight down, tilt and turn it like an
+online map, or drop into a street view at spots around the world. Each place says how sure its
+position is and which pictures it comes from.
+
 ![Schematic world map (not to scale)](assets/maps/world-schematic.svg)
 
-*Figure 7.1 — Side view of the world by height, from text descriptions. Not to scale.*
+*Figure 7.1 — Side view of the world by height, drawn from the descriptions in this chapter and the
+screenshots behind the 3D map. Not to scale; the left-to-right order is partly arbitrary.*
 
 ```mermaid
 flowchart BT
-  subgraph CITY["City Island · walk"]
+  subgraph CITY["City Island and the second island · walk"]
     direction LR
     SAFE["Safe Zone<br/>(spawn)"] --- SATH["Sath"] --- ROCK["The Rock<br/>FS x10"] ~~~ PORT["City Port<br/>Ice Bath x5 · Fire Bath x10"] ~~~ GYM["Gym<br/>AFK MS / JF"]
-    SHOP["Exclusive Shop"] --- PARK["Park<br/>Shard Collector"] ~~~ DM["Diamond Motor<br/>T1 Bully"] ~~~ CS["Construction Site<br/>T2 Gangster"] ~~~ DST["DST entrance<br/>BT x2,000 → x800,000"]
+    SHOP["Exclusive Shop"] --- PARK["Park<br/>Shard Collector"] ~~~ DM["Diamond Motor<br/>T1 Bully"] ~~~ CS["Construction Site · T2 Gangster<br/>second island, over the bridge"] ~~~ DST["DST entrance<br/>BT x2,000 → x800,000"]
   end
   subgraph SEA["Sea · Water Run (T6) or Fly (T9)"]
     direction LR
@@ -2554,6 +2563,19 @@ places that are next to each other; the arrow means "past"; the dotted line join
 to the Crescent Moon behind and above it. Where a place sits relative to another layer is written
 in its box. Not to scale. Static image: [world-layers.svg](assets/diagrams/world-layers.svg).*
 
+### Landmarks seen in screenshots
+
+These have no training or gangs of their own, but they help you find your way. Each was seen in
+several recordings and on the wiki's map screenshots; "S30 #n" is a video in
+[sources-video.md](research/sources-video.md).
+
+| Landmark | What it looks like | Where | Seen in | Conf. |
+|---|---|---|---|---|
+| **Suspension bridge** | A long road bridge with two stone towers and hanging cables | From the city across the water to the second island | Wiki tier map [S17, S19]; S30 #1, #48, #56, #57, #64 | C |
+| **Second island** | A harbour with cranes, piers and warehouses, a road loop, and the black steel frame of the Construction Site | At the far end of the bridge; the Campfire islet lies just past it | Wiki tier map [S17, S19]; S30 #1, #48, #55, #56, #75 | C |
+| **Sandbank** | A huge, flat stretch of sand far out in the sea | The Volcano stands at its near edge; Fire and Ice sits at the end farthest from the Tornado | Wiki tier map [S17, S19]; S30 #54, #57 | C |
+| **Sea edge** | Seen from high up, the sea is a big square with straight edges | The city sits near one corner | S30 #59, #75 | C |
+
 ---
 
 ## 3. Region A — City Island (spawn)
@@ -2571,9 +2593,9 @@ The remastered city with a day/night cycle. You spawn on the **starter street**,
 | **Exclusive Shop** | Brick building with a big **green-lit window** | Walk; across the street from the park | — | — | **Shop Keeper** | Shop-only armor and presence auras for Shards or Robux. | Mid+ | C |
 | **City park** | Trees in the middle of the city | Walk | — | — | **Shard Collector** | Mystery Merchant packs (Shards → Wings, Presence). | Mid+ | C |
 | **Diamond Motor** | Car-dealer landmark on the city island | Walk | — | — | **Tier 1 Bully** gang (10 per group) | Main Quest Tier 15 kills. Rec. 65M TP; Soul Attack 50M PP. | Mid | C (loc.) / R (numbers) |
-| **Construction Site** | Far end of the city island | Walk | — | — | **Tier 2 Gangster** gang (8) | Rec. 12B TP; Soul Attack 40B PP. | Late | R |
+| **Construction Site** | Black steel building frame on the **second island**, at the end of the bridge; the wiki's tier map labels Tier 2 there, and the gang's sign stands among black beams [S17, S30 #56, #57] | Walk over the bridge | — | — | **Tier 2 Gangster** gang (8) | Rec. 12B TP; Soul Attack 40B PP. | Late | C (loc.) / R (numbers) |
 | **Devil's Secret Training Area (DST)** — entrance | A **house with a small fence**; **green door** under a wooden porch with a lamp, in a brick wall. One fan site places the door **behind the global leaderboards at spawn** (single source, R) | Walk/fly to the door | — (areas have requirements) | **Hell Fire Pit x2,000** (1B), **Green Acid x40,000** (100B), **Red Acid x800,000** (10T) | — | The 1.06 patch mentions "lava, acid and green fire pools **in town**" — most likely these pools, which would put the DST on the city island (D). | Mid–Late | C (pools) / R (entrance) |
-| **Leaderboards** | Five boards in town (redesigned 1.16) | Walk | — | — | — | What each board ranks is **U** (E4). Signs switch to scientific numbers if you choose that setting. | All | T1-mirror |
+| **Leaderboards** | Five boards in town (redesigned 1.16). In recordings they stand around a statue and a fountain on a plaza by the water, facing the Tornado and the Volcano (C) [S30 #47, #50, #82] | Walk | — | — | — | What each board ranks is **U** (E4). Signs switch to scientific numbers if you choose that setting. | All | T1-mirror |
 
 ### City Port in detail
 
@@ -2607,7 +2629,7 @@ Reachable by **Water Run** (Tier 6) before Fly; Fly (Tier 9) makes it quick. [S1
 | **Storm Island** | Small island **near the Tornado** | Water Run / Fly | — | — | **Tier 4 Scarface** (5) | Rec. 7.8T TP; Soul Attack 8T PP. | Late | R |
 | **Old Runic** | Island **past the Tornado** | Water Run / Fly | — | — | **Tier 5 The Bolt** (5) | Rec. 420T TP; Soul Attack 500T PP. | Advanced | R |
 | **Volcano** | Dark volcano with red lava; enter through a **gap in the rocks** | Water Run / Fly | — | **BT x100** (10M; from 500K) | **Tier 9 Champion** (2), **Tier 10 Overlord** (2) "at the Volcano", inside it through a hole in its side (R, S16) — their zone sign reads **"Volcano Cave"** (R) | Champion rec. 60Sx TP; Overlord rec. 204Sp TP. | Mid (BT) / Endgame (gangs) | C (BT) / R (gangs) |
-| **Fire and Ice** | Camp at the **edge of the sandbank**: a fire side and an ice side | Fly | — | — | **Tier 7 Rogue** (4), **Tier 8 Slayer** (3); which side each holds is not documented (U, open question D6) | Main Quest Tier 28 Rogue kills. Rogue Soul Attack 100Qi PP. | Endgame | C |
+| **Fire and Ice** | Camp at the **edge of the sandbank**: a fire side and an ice side | Fly | — | — | **Tier 7 Rogue** (4), **Tier 8 Slayer** (3). Recordings show the Rogue sign on the snowy side and the Slayer sign by the red trees (R, open question D6) [S30 #2, #76] | Main Quest Tier 28 Rogue kills. Rogue Soul Attack 100Qi PP. | Endgame | C |
 | **NPC Island** | Snowy island (matte snow since 1.18); trees you can fly through (1.16) | Fly (probably) | — | — | U | Named only in patch notes; role **U** (D2). | — | T1-mirror |
 | **Monster islands** | "Coral Harbour, Stormwatch, Sunspire, Blighted Grove" (1.04) | — | — | — | Gangs | Which name belongs to which gang landmark is **U** (D1). A Tier 6 monster "no longer falls off its island" (1.21). | — | T1-mirror |
 
@@ -2756,12 +2778,13 @@ back). Since 1.23 a respawned player **must walk before attacking** players. [S1
 - **S19** SPTS Wiki: Places, Beginner's Guide, FAQ — `/wiki/places`, `/wiki/beginners-guide`, `/wiki/faq`
 - **S20** superpowertrainingsimulator.com ("SPTS Tools") — Hunt Index page ("Volcano Cave") — <https://superpowertrainingsimulator.com/wiki/new/hunt-index>
 - **S21** spts.run — map page (DST door landmark) — <https://spts.run/map/>
+- **S30** Video review: 87 YouTube videos of the new game; "#n" is the number in its list — [research/sources-video.md](research/sources-video.md). The stills used for the map: [research/map-layout.md](research/map-layout.md)
 
 ---
 
 # Part VIII — Combat and PvP
 
-> **Applies to:** new SPTS (place 2202352383), v1.23, researched 2026-12-09.
+> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](#15-how-to-read-this-guide-confidence-labels).
 
 Combat in the new SPTS comes down to **ratios between stats**: your Fist Strength against
@@ -3078,12 +3101,12 @@ See [research/unresolved-questions.md](#appendix-j--unresolved-questions-conflic
 
 # Part IX — Bosses and Enemies
 
-> **Applies to:** new SPTS (place 2202352383), v1.23, researched 2026-12-09.
+> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](#15-how-to-read-this-guide-confidence-labels).
 
 The new SPTS's PvE content is **ten gangs of enemy NPCs**, from **Tier 1 Bully** to
 **Tier 10 Overlord**. They drop **Shards** (the currency for wings and presence auras) and
-**armor**. **There are no bosses, raids or world events** in v1.23: no source mentions one, and
+**armor**. **There are no bosses, raids or world events** in v1.24: no source mentions one, and
 the only Roblox "event" on the experience is a pre-relaunch Classic Halloween event. [S17, S09]
 
 **In this chapter**
@@ -3127,7 +3150,7 @@ the only Roblox "event" on the experience is a pre-relaunch Classic Halloween ev
 | Tier | Gang | Location | Rec. TP | Soul Attack PP | Enemy PP (D) | Enemies / group | Shards / drop | Armor set | Conf. |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | **Bully** | Diamond Motor, city island | 65M | 50M | 5M | 10 | 3 | Iron | R (loc. C) |
-| 2 | **Gangster** | Construction Site, far end of the city island | 12B | 40B | 4B | 8 | 8 | Dark | R (loc. C) |
+| 2 | **Gangster** | Construction Site, on the second island across the bridge | 12B | 40B | 4B | 8 | 8 | Dark | R (loc. C) |
 | 3 | **Crusher** | Campfire, small island just past the city | 1.03T | 300B | 30B | 6 | 15 | Warrior | R (loc. C) |
 | 4 | **Scarface** | Storm Island, near the Tornado | 7.8T | 8T | 800B | 5 | 40 | Berserker | R (loc. C) |
 | 5 | **The Bolt** | Old Runic, past the Tornado | 420T | 500T | 50T | 5 | 125 | Volt | R (loc. C) |
@@ -3163,7 +3186,7 @@ Each card: where, what you need, what you get, and how to approach it.
 
 | Field | Detail |
 |---|---|
-| Where | **Construction Site**, far end of the city island |
+| Where | **Construction Site**, on the second island across the bridge from the city ([Chapter 7](#3-region-a--city-island-spawn)) |
 | Group | 8 |
 | You need | Soul Attack **40B PP** (rec. 12B TP) |
 | Drops | 8 Shards (16); **Dark** set (+40 % HP, set bonus **+5 % damage**) |
@@ -3356,7 +3379,7 @@ The helmet alone needs 100 kills on average (50 with the pass). What duplicate p
 
 ## 8. Bosses, raids and events
 
-| Content | Status in v1.23 |
+| Content | Status in v1.24 |
 |---|---|
 | Boss fights | **None documented** |
 | Raids / dungeons | **None documented** |
@@ -3406,7 +3429,7 @@ requirements, not bosses.
 
 # Part X — Currencies, Items, Equipment and Economy
 
-> **Applies to:** new SPTS (place 2202352383), v1.23, researched 2026-12-09.
+> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](#15-how-to-read-this-guide-confidence-labels).
 
 > [!IMPORTANT]
@@ -3955,7 +3978,7 @@ Details and tests: [research/unresolved-questions.md](#appendix-j--unresolved-qu
 
 # Part XI — Achievements, Badges, Ranks and Secrets
 
-> **Applies to:** new SPTS (place 2202352383), v1.23, researched 2026-12-09.
+> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](#15-how-to-read-this-guide-confidence-labels).
 
 The new SPTS has **no in-game achievement list**. Its "achievements" are a **Roblox badge**,
@@ -4169,7 +4192,7 @@ Clearly **not** verified; listed so you know what is open.
 
 # Part XII — Optimization and Advanced Strategies
 
-> **Applies to:** new SPTS (place 2202352383), v1.23, researched 2026-12-09.
+> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](#15-how-to-read-this-guide-confidence-labels).
 
 This chapter is for experienced players. It explains **why** each strategy works, with the
@@ -4658,7 +4681,7 @@ toward several rank-ups is not confirmed (Ch11 §2).
 
 # Part XIII — Complete Reference Database
 
-> **Applies to:** new SPTS (place 2202352383), v1.23, researched 2026-12-09.
+> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](#15-how-to-read-this-guide-confidence-labels).
 
 This chapter is the **index to every reference table** in the guide, plus short lookup tables
@@ -4791,7 +4814,7 @@ Keys, cooldowns and thresholds: [tables/powers.md](#appendix-d--powers-and-abili
 | Rec. TP | 65M | 12B | 1.03T | 7.8T | 420T | 41.5Qa | 21.5Qi | 490Qi | 60Sx | 204Sp |
 | Soul Attack PP | 50M | 40B | 300B | 8T | 500T | 15Qa | 100Qi | 1.7Sx | 30Sx | 700Sx |
 
-There are **no bosses, raids or NPC shops** beyond these (v1.23). [S17]
+There are **no bosses, raids or NPC shops** beyond these (v1.24). [S17]
 
 ---
 
@@ -4967,7 +4990,7 @@ This chapter indexes the tables; each table lists its own sources. Directly cite
 
 # Part XIV — Frequently Asked Questions
 
-> **Applies to:** new SPTS (place 2202352383), v1.23, researched 2026-12-09.
+> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](#15-how-to-read-this-guide-confidence-labels).
 
 Questions marked **💬** are real questions players asked; the line under each says where.
@@ -5148,7 +5171,7 @@ still playable with the **SPTS CLASSIC** button. [S16, S19]
 At **12:00 UTC** (weekly reset weekday not documented). Unfinished daily progress is lost. [S15]
 
 ### Are there special or hidden quests?
-**No** special quests exist (wiki, 27 Nov 2026), and no hidden ones are documented up to v1.23.
+**No** special quests exist (wiki, 27 Nov 2026), and no hidden ones are documented up to v1.24.
 → [Chapter 6 §7](#7-special-hidden-and-secret-quests)
 
 ### What happens after Tier 30?
@@ -5349,7 +5372,7 @@ The Fandom wikis describe **Classic**. For the new game use this guide or the ne
 # Part XV — Source Directory, Limitations and Changelog
 
 > **Guide version 1.2** · research closed **10 December 2026** · game version documented: **1.24**
-> (8 Dec 2026) of *Super Power Training Simulator*, place 2202352383.
+> (9 Dec 2026) of *Super Power Training Simulator*, place 2202352383.
 
 Every source tag in this guide, such as **[S10]**, points to an entry in this chapter. Each entry
 gives the source's name, direct URL, type, reliability tier, date, what it told us, and which
@@ -5413,7 +5436,7 @@ were read on **9 December 2026** unless a different date is shown. Times are UTC
 
 | ID | Source | Type | Tier | Published / updated | Cited in |
 |---|---|---|---|---|---|
-| [S01](#s01--roblox-experience-record) | Roblox experience record (Games API, store page) | Official platform data | 1 | place updated 10 Dec 05:35 | Ch 1, 3, 7, 10, 12, 14 |
+| [S01](#s01--roblox-experience-record) | Roblox experience record (Games API, store page) | Official platform data | 1 | place updated 10 Dec 06:52 | Ch 1, 3, 7, 10, 12, 14 |
 | [S02](#s02--roblox-develop-api-places-in-the-universe) | Roblox Develop API: places in the universe | Official platform data | 1 | — | Ch 7 |
 | [S03](#s03--roblox-asset-details-api) | Roblox asset details API | Official platform data | 1 | Classic sub-place created 4 Nov | research only |
 | [S04](#s04--roblox-badges-api) | Roblox Badges API | Official platform data | 1 | badge created 6 Nov | Ch 1, 4, 6, 11, 14; T quests |
@@ -5462,7 +5485,7 @@ about how the game plays.
 - **URL:** <https://www.roblox.com/games/2202352383/Super-Power-Training-Simulator> · API
   <https://games.roblox.com/v1/games?universeIds=767752328>
 - **Type:** official platform data and store text · **Tier 1** · read 9 Dec 2026, 04:49, 05:31, 06:19, 14:15,
-  18:47, 20:44 and 20:52, and 10 Dec 05:34 and 05:44
+  18:47, 20:44 and 20:52, and 10 Dec 05:34, 05:44 and 08:30
 - **Information:** name "💥Super Power Training Simulator"; universe 767752328; owner group
   The State of Mind; created 2018-08-10; 30-player servers; private servers not allowed
   (`createVipServersAllowed: false`); 262,988,808 visits and 16,714 players at 05:31;
@@ -5470,8 +5493,8 @@ about how the game plays.
   "Auto Rejoin"). On 9 Dec the record showed the place **republished at 03:52, 05:09, 06:17,
   09:21, 15:18, 20:41 and 20:50 UTC**. It keeps only the latest publish, so any between two
   readings would not show. Patch 1.24 is dated 9 Dec in the wiki's update log [S10]; which of
-  these publishes it was, no public source says. On 10 Dec it showed two more publishes,
-  at **05:31 and 05:35 UTC**; at 05:44 the wiki's update log still ended at 1.24.
+  these publishes it was, no public source says. On 10 Dec it showed three more publishes,
+  at **05:31, 05:35 and 06:52 UTC**; at 08:30 the wiki's update log still ended at 1.24.
 - **Supports:** Ch 1 §1–2 (identity, figures), Ch 3 (AFK features), Ch 7 (server size), Ch 10,
   Ch 12 §5, Ch 14 (private servers, "is SPTS dead?", server size).
 
@@ -5591,12 +5614,12 @@ this guide, so it is rated carefully:
   first-party, labelled **T1** in the chapters) · entries dated 25 Nov – 9 Dec 2026; re-checked
   9 Dec 05:31, 14:15 and 18:47 (ending at 1.23), then 20:40, 20:49 and 20:57 (ending at 1.24;
   the 1.24 entry's warp and tag rules were revised between the 20:49 and 20:57 readings), and
-  10 Dec 05:34 and 05:44 (still ending at 1.24)
+  10 Dec 05:34, 05:44 and 08:30 (still ending at 1.24)
 - **Information:** launch notes and patches 1.01–1.24 with dates; see the patch tables for
   [1.01–1.23](#changes-to-documented-mechanics-game-patches-101123) and
   [1.24](#changes-to-documented-mechanics-game-patch-124) below.
-- **Checked against:** a copy of the 1.24 announcement [S47], which matches the revised 1.24
-  entry sentence for sentence in every section it covers.
+- **Checked against:** a copy of the whole 1.24 announcement [S47], which matches the revised
+  1.24 entry sentence for sentence.
 - **Supports:** almost every chapter (133 tags), above all Ch 1, Ch 3, Ch 12 and Ch 14.
 
 ### S11 — Wiki: Stats pages
@@ -5857,18 +5880,20 @@ about one request per second, TLS on, nothing executed. The full audit is in
 
 ### S47 — Update 1.24 announcement (supplied copy)
 
-- **URL:** none. The text was supplied to the guide on 10 Dec 2026 and is kept in
+- **URL:** none. The text was supplied to the guide in two parts on 10 Dec 2026 and is kept in
   `research/raw/supplied/update-1.24-announcement.txt`. Its markup (a role mention, bold and
   italic text, emoji headings) is a Discord message's, but the guide could not open the post
   itself (S40: the channels need membership), so where and when it was posted is not confirmed.
 - **Type:** copy of the developers' announcement · **Tier 1** as content, like the patch notes
   that S10 mirrors
-- **Information:** the introduction and four sections of patch 1.24: Defeat Log, Skin slots,
-  Squad Allies & Enemies, and Top Squads. Compared word by word, leaving out S10's links to its
-  own pages, they match S10's revised 1.24 entry except for one word ("never costs you your
-  reputation"; S10: "never costs you reputation"). The warp and tag rules are in their revised form. It ends after Top Squads, so
-  the chain, invisibility and phone changes rest on S10 alone.
-- **Supports:** Ch 8 §10.1 (the warp and tag rules it follows are the announcement's).
+- **Information:** the whole announcement of patch 1.24: the introduction; the Defeat Log, Skin
+  slots, Squad Allies & Enemies, Top Squads and "Fixes and small things" sections; and a closing
+  thank-you. Compared word by word, leaving out S10's links to its own pages, it matches S10's
+  revised 1.24 entry except for one word ("never costs you your reputation"; S10: "never costs
+  you reputation") and the thank-you line, which S10 leaves out. The warp and tag rules are in
+  their revised form.
+- **Supports:** Ch 8 §10.1 (the warp and tag rules it follows are the announcement's), and every
+  1.24 change the guide takes from S10.
 
 ---
 
@@ -5980,7 +6005,7 @@ research found:
 | superpowertrainingsimulator.org (S22) and S23 share wording (Halloween text, quest omissions) | They count as one source, and neither is used for values. |
 | superpowertrainingsimulator.com (S20) is the only site showing its own measurements | Where S20's "Checked in game" row agrees with a wiki row, the value is well supported. |
 | S20 and the wiki share some community data (chain requirements agree to 3–4 significant figures; reputation and pack tables are identical) | Where both rest on "Community" rows, they count as **one** source. |
-| The wiki's patch notes (S10) mirror the developers' own notes | Treated as first-party content reached through a mirror; the original posts sit in the Discord, which could not be read. A copy of the 1.24 announcement supplied on 10 Dec (S47) matches S10 in every section it covers. |
+| The wiki's patch notes (S10) mirror the developers' own notes | Treated as first-party content reached through a mirror; the original posts sit in the Discord, which could not be read. A copy of the whole 1.24 announcement, supplied on 10 Dec (S47), matches S10's 1.24 entry sentence for sentence. |
 
 ---
 
@@ -6012,8 +6037,8 @@ Read this before relying on any number in the guide.
    [Video sources](#video-sources).
 8. **The game changes quickly.** 25 releases in 15 days (launch plus 1.01–1.24). On 9 Dec 2026
    alone the Roblox record showed seven publishes, from 03:52 to 20:50 UTC; the wiki dates 1.24
-   to that day without saying which publish it was. Two more followed on 10 Dec, at 05:31 and
-   05:35 UTC, with no new patch notes by 05:44. Anything after 1.24 is not covered.
+   to that day without saying which publish it was. Three more followed on 10 Dec, at 05:31,
+   05:35 and 06:52 UTC, with no new patch notes by 08:30. Anything after 1.24 is not covered.
    `tools/check_updates.py` says when a new patch appears; [MAINTENANCE.md](MAINTENANCE.md)
    says how to update the guide.
 9. **Snapshot numbers drift.** Player counts, visits, badge holders and Discord members are
@@ -6036,8 +6061,8 @@ Read this before relying on any number in the guide.
 | Field | Value |
 |---|---|
 | Guide version | **1.2** |
-| Last research date | **10 December 2026**: the Roblox record and the wiki's update log re-read at 05:44 UTC, every wiki page at 05:34–05:36 UTC |
-| Game version documented | **1.24** (9 Dec 2026). After the 09:21 publish recorded in version 1.1, the record showed publishes at 15:18, 20:41 and 20:50 UTC; the last two came after the 1.24 notes were on the wiki. Which publish is 1.24, no public source says. Two more followed on 10 Dec, at 05:31 and 05:35 UTC, with no new patch notes by 05:44 UTC |
+| Last research date | **10 December 2026**: the Roblox record and the wiki's update log re-read at 08:30 UTC, every wiki page at 05:34–05:36 UTC (none edited since, by the wiki's page index at 08:30) |
+| Game version documented | **1.24** (9 Dec 2026). After the 09:21 publish recorded in version 1.1, the record showed publishes at 15:18, 20:41 and 20:50 UTC; the last two came after the 1.24 notes were on the wiki. Which publish is 1.24, no public source says. Three more followed on 10 Dec, at 05:31, 05:35 and 06:52 UTC, with no new patch notes by 08:30 UTC |
 | Scope | Unchanged |
 
 #### Changes to documented mechanics (game patch 1.24)
@@ -6071,6 +6096,17 @@ From the patch notes mirrored by the wiki [S10]; the wiki's pages add the confir
 - **When the 1.24 notes changed:** Ch 8 said the wiki revised them "a few hours" after posting
   them. When they were posted is not known (between the 18:47 and 20:40 UTC readings), so it
   now says the same evening.
+- **Construction Site:** Ch 7, Ch 9 and `tables/locations.md` put the Tier 2 Gangster gang at
+  the far end of the city island. The wiki's tier map labels Tier 2 on the second island across
+  the bridge [S17, S19], and recordings show the gang's sign among that island's black steel
+  beams [S30 #56, #57], so the guide and Figure 7.1 now put it there.
+- **Version lines:** the line at the top of every chapter and table still said game version
+  1.23 and research on 9 December, and nine more statements were dated 1.23 (no bosses or
+  raids in Ch 9 and 13, no special or hidden quests in Ch 6 and 14 and `tables/quests.md`, no
+  open quest bugs, the AFK rules in Ch 3). They now say 1.24 and 10 December; patch 1.24 changed
+  none of them. The header of this part dated 1.24 to 8 December; it is 9 December.
+- **Quest-related patches (Ch 6 §11)** gain 1.24's fix: the quest and training guide arrows no
+  longer disappear in first person [S10, S47].
 
 #### New in version 1.2
 
@@ -6083,18 +6119,44 @@ From the patch notes mirrored by the wiki [S10]; the wiki's pages add the confir
 - The wiki's macro page now offers a second version of the macro. The guide's view in
   [Ch 12 §13](#13-bugs-exploits-and-unintended-behaviour) is unchanged:
   it neither recommends nor links the macro.
-- `tools/check_updates.py` also compares the wiki's page index with the snapshot, so the weekly
-  check notices wiki edits that come without a patch. [MAINTENANCE.md](MAINTENANCE.md) step 2
+- `tools/check_updates.py` also compares the wiki's page index with the snapshot, so the scheduled
+  check notices wiki edits that come without a patch. Since 10 December the check runs every day
+  (it ran weekly). [MAINTENANCE.md](MAINTENANCE.md) step 2
   says when such edits need a release.
 - Shared links to the HTML edition show a preview card (`assets/social-card.png`).
 - **The 1.24 announcement itself** ([S47](#s47--update-124-announcement-supplied-copy)),
-  supplied on 10 December: its Defeat Log, skin, squad and Top Squads sections match the wiki's
-  revised notes, so the warp and tag rules the guide follows are the announcement's.
+  supplied on 10 December: word for word it matches the wiki's revised notes, apart from one word
+  and a closing thank-you, so the warp and tag rules the guide follows are the announcement's.
 - **Wiki edits of 9 December, 22:32 CET**, both community info (R): Champion and Overlord are
   inside the Volcano, through a hole in its side
   ([Ch 9](#tier-9--champion)), and Disciple Presence is a Legendary
   aura with +2 % FS, BT and PP ([Ch 10 §7.3](#73-from-a-quest)). The new
   wiki check in `tools/check_updates.py` found both.
+- **Where things are:** [research/map-layout.md](research/map-layout.md) traces the world's
+  layout by hand from the wiki's two map screenshots [S17, S19] and about twenty video stills
+  [S30], and says how sure each part is. [Ch 7 §2](#2-schematic-maps)
+  gains a table of landmarks: the suspension bridge, the second island with its harbour, the
+  sandbank with the Volcano at its near edge and Fire and Ice at its far end, and the sea's
+  straight edges. No source gives coordinates (D3).
+- **Fire and Ice:** recordings show the Tier 7 Rogue sign on snow [S30 #76] and the Tier 8
+  Slayer sign by red trees [S30 #2], so Rogue holds the ice side and Slayer the fire side (R,
+  D6).
+- **A 3D world map** ([html/map.html](https://evlhfn-code.github.io/SPTS-GUIDE/SPTS-Definitive-Guide/html/map.html)): top-down, tilted and turned like an online map,
+  with a street view at fixed spots; each place gives its confidence and the pictures behind
+  its position. Built by `tools/build_guide.py` from Chapter 7's tables and the layout in
+  `tools/world_map.py`. Without WebGL it shows Figure 7.1 and the list of places.
+- **Player tools** ([html/tools.html](https://evlhfn-code.github.io/SPTS-GUIDE/SPTS-Definitive-Guide/html/tools.html)): a progress checklist (saved in the browser)
+  and a token calculator, both read from the guide's tables at build time
+  (`tools/player_tools.py`); the build stops if a table they read has moved.
+- **A PDF edition**, `pdf/The-Definitive-SPTS-Encyclopedia.pdf`, made by `tools/build_pdf.py`
+  with headless Chrome: the start page, the chapters, the tables, the research deliverables and
+  the changelog, with a cover, bookmarks and page numbers. The research notes stay out.
+- **Figure 7.1** is redrawn as a side view of the whole world by height, with every training
+  area, gang and Zen Temple spot (`tools/render_world_map.py`).
+- **Search engines:** `sitemap.xml` at the site's root and structured data (JSON-LD) on every
+  page.
+- **Accessibility:** every page was checked with axe-core against WCAG 2.1 A and AA, in light
+  and dark themes, on a desktop and a phone screen, and the problems found were fixed.
 
 #### Fixes to the HTML edition
 
@@ -6105,12 +6167,15 @@ From the patch notes mirrored by the wiki [S10]; the wiki's pages add the confir
 - **Pages scrolled sideways on phones.** Long web addresses, file paths and headings did not wrap,
   so a 390-pixel-wide phone got a 590-pixel-wide page. They wrap now; checked on four phone and
   tablet sizes with every section open.
+- **Figure 7.1 was too small to read on a phone.** It now keeps a readable width and scrolls
+  sideways in its own box, with a link to open it full size.
 
 #### Still open after version 1.2
 
 New: **C8**, what "completely hidden" hides that invisibility does not. **C6** now also asks what
-a revenge win pays. Resolved: **F11** ("Body Lock Chain"). The publishes of 10 December (05:31 and
-05:35 UTC) came without patch notes; if they changed anything, the guide does not cover it. The rest is as
+a revenge win pays. Resolved: **F11** ("Body Lock Chain"). Partly answered: **D3** (where things
+are; see research/map-layout.md) and **D6** (which side of Fire and Ice each gang holds). The publishes of 10 December (05:31,
+05:35 and 06:52 UTC) came without patch notes; if they changed anything, the guide does not cover it. The rest is as
 listed under version 1.1 and 1.0 below.
 
 ### Version 1.1 — 9 December 2026
@@ -6348,7 +6413,7 @@ date, game version, mechanics changes, new information, corrections, and what is
 
 # Appendix A — Stats Reference
 
-> **Applies to:** new SPTS (place 2202352383), v1.23, researched 2026-12-09.
+> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](#15-how-to-read-this-guide-confidence-labels).
 > Part of the [reference database](#part-xiii--complete-reference-database). Full explanations:
 > [Chapter 2](#part-ii--complete-stat-encyclopedia).
@@ -6497,7 +6562,7 @@ signs and leaderboards. [S19, S10]
 
 # Appendix B — Training Reference
 
-> **Applies to:** new SPTS (place 2202352383), v1.23, researched 2026-12-09.
+> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](#15-how-to-read-this-guide-confidence-labels).
 > Part of the [reference database](#part-xiii--complete-reference-database). Full explanations:
 > [Chapter 3](#part-iii--complete-training-encyclopedia); strategy: [Chapter 12](#part-xii--optimization-and-advanced-strategies).
@@ -6687,7 +6752,7 @@ Token multiplier x1, no bonus (D) = multiplier × gains per minute. [S12, S13]
 
 # Appendix C — Locations Reference
 
-> **Applies to:** new SPTS (place 2202352383), v1.23, researched 2026-12-09.
+> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](#15-how-to-read-this-guide-confidence-labels).
 > Part of the [reference database](#part-xiii--complete-reference-database). Full explanations and
 > the map: [Chapter 7](#part-vii--world-and-locations) ·
@@ -6718,7 +6783,7 @@ The world has three layers: the **City Island** (spawn), the **sea** with its is
 | **Exclusive Shop** | Brick building with a big green-lit window | Walk | — | Shop Keeper: armor and presence auras | C |
 | **City park** | Middle of town, trees; across from the Exclusive Shop | Walk | — | Shard Collector (Mystery Merchant) | C |
 | **Diamond Motor** | On the city island | Walk | — | Tier 1 gang: Bully | C |
-| **Construction Site** | Far end of the city island | Walk | — | Tier 2 gang: Gangster | C |
+| **Construction Site** | Black steel frame on the second island, across the bridge from the city | Walk over the bridge | — | Tier 2 gang: Gangster | C |
 | **Devil's Secret Training Area (DST)** | House with a small fence; green door under a wooden porch with a lamp | Walk | — | Hell Fire Pit (x2,000), Green Acid (x40,000), Red Acid (x800,000) | C (entrance R) |
 | **Global leaderboards** | Five boards in town; one site places the DST door behind them, at spawn (R) | Walk | — | Rankings (metrics **U**) | T1-mirror |
 
@@ -6786,7 +6851,7 @@ All need **Fly** (Tier 9).
 
 # Appendix D — Powers and Abilities Reference
 
-> **Applies to:** new SPTS (place 2202352383), v1.23, researched 2026-12-09.
+> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](#15-how-to-read-this-guide-confidence-labels).
 > Part of the [reference database](#part-xiii--complete-reference-database). Full skill cards:
 > [Chapter 5](#part-v--powers-abilities-and-skills); combat use: [Chapter 8](#part-viii--combat-and-pvp).
@@ -6886,7 +6951,7 @@ you can lower a level in the menu and it stays there (1.15). Thresholds:
 
 # Appendix E — Quests Reference
 
-> **Applies to:** new SPTS (place 2202352383), v1.23, researched 2026-12-09.
+> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](#15-how-to-read-this-guide-confidence-labels).
 > Part of the [reference database](#part-xiii--complete-reference-database). Walkthrough and
 > strategy: [Chapter 6](#part-vi--quests-and-npcs) · [Chapter 12 §8](#8-quest-efficiency).
@@ -6988,7 +7053,7 @@ tokens per day** (D).
 
 ## Special and hidden quests
 
-| Type | Status (v1.23) | Conf. |
+| Type | Status (v1.24) | Conf. |
 |---|---|---|
 | Special quests | **None** — the wiki page reads "No Special Quests Currently Exist in the game" | C |
 | Hidden quests | None documented in any source reviewed | R (absence) |
@@ -7020,7 +7085,7 @@ Daily and weekly quests have no giver: they live in the menu. [S17]
 
 # Appendix F — Items and Economy Reference
 
-> **Applies to:** new SPTS (place 2202352383), v1.23, researched 2026-12-09.
+> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](#15-how-to-read-this-guide-confidence-labels).
 > Part of the [reference database](#part-xiii--complete-reference-database). Full explanations:
 > [Chapter 10](#part-x--currencies-items-equipment-and-economy) (economy) and [Chapter 9](#part-ix--bosses-and-enemies) (drops).
@@ -7246,7 +7311,7 @@ See [Chapter 10 §15](#15-items-that-are-not-in-the-new-game).
 
 # Appendix G — Requirements Reference
 
-> **Applies to:** new SPTS (place 2202352383), v1.23, researched 2026-12-09.
+> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](#15-how-to-read-this-guide-confidence-labels).
 > Part of the [reference database](#part-xiii--complete-reference-database).
 
@@ -7802,6 +7867,7 @@ uncertain, and which chapters need more research. Source IDs are explained in
 | [stats.md](research/stats.md) | The five stats | Complete; aura ladder disputed (B12) |
 | [training.md](research/training.md) | Every training spot, leg weights, dumbbells, chains | Complete; some late multipliers single-tested |
 | [locations.md](research/locations.md) | The map, islands, sky, travel | Partial: relative positions only, no coordinates (D1–D4) |
+| [map-layout.md](research/map-layout.md) | Where the 3D world map puts each place, and the pictures behind each position | Arrangement checked against several pictures; distances and heights are not (D3) |
 | [powers.md](research/powers.md) | The 15 skills | Complete for unlocks; damage numbers and cooldowns mostly unknown (C2–C4) |
 | [quests.md](research/quests.md) | 60 main, 8 daily, 8 weekly quests; NPCs | Complete |
 | [combat.md](research/combat.md) | PvP rules, gangs, drops | Partial: damage and HP formulas unknown (C1) |
@@ -7837,7 +7903,7 @@ uncertain, and which chapters need more research. Source IDs are explained in
 | Currencies, packs, wings, auras, armor | S16, S17, S18, S30 | C | A4–A7, A9 | 10, `tables/items.md` |
 | Robux products and passes | S05, S08, S18 | T1 | A3, A8, A11, A12 | 10 |
 | Ranks, reputation, squads, trophy | S16, S10, S30 | C / R | C5, C6, E1, E3, E7, E9 | 10, 11 |
-| World and map | S12, S17, S19, S21 | C / R | D1–D4 | 7, `tables/locations.md` |
+| World and map | S12, S17, S19, S21, S30 | C / R | D1–D4, D6 | 7, `tables/locations.md`, the 3D map |
 | Servers and population | S01, S09, S44 | T1 | D5 | 1, 14 |
 | Codes | S25, S26, S46 | Tier 4 consensus: none exist | — | 14 |
 | Strategy mathematics | derived from the above | D | depends on B8, A1 | 12 (`tools/strategy_math.py`) |
@@ -7859,7 +7925,7 @@ consequential:
 | Chapter | What is missing | Why it could not be closed |
 |---|---|---|
 | [5 Powers](#part-v--powers-abilities-and-skills) | Cooldowns, damage of Energy Sphere and Bullet Punch, Killing Intent range | Not documented by any source; needs in-game timing |
-| [7 World](#part-vii--world-and-locations) | A full map with coordinates; which island is which | No source has one; needs exploration |
+| [7 World](#part-vii--world-and-locations) | A full map with coordinates; which island is which | No source has one; an approximate layout is traced from pictures ([map-layout.md](research/map-layout.md)), but exact positions need exploration |
 | [8 Combat](#part-viii--combat-and-pvp) | Base damage and HP formulas; reputation costs | Needs controlled duels |
 | [9 Enemies](#part-ix--bosses-and-enemies) | Overlord armor set; dismantled-Shard rate | Single source or none |
 | [10 Items](#part-x--currencies-items-equipment-and-economy) | Shop-only presence aura prices; wing tier odds; Beginner Wings bonus | Single source or none |
@@ -7952,10 +8018,10 @@ Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for histor
 |---|---|---|---|---|
 | D1 | Which monster island is which (Coral Harbour, Stormwatch, Sunspire, Blighted Grove vs gang landmarks) | 🔴 | Names from patch 1.04 | Fly to each gang; read island name signs |
 | D2 | What "NPC Island" is | 🔴 | Patch 1.16/1.18 mentions | Visit and screenshot |
-| D3 | Exact map coordinates / a reliable full map | 🔴 | Only relative descriptions | Community map project |
+| D3 | Exact map coordinates / a reliable full map | 🟡 | No coordinates anywhere. An approximate layout is traced from the wiki's two map screenshots and 20-odd video stills ([map-layout.md](research/map-layout.md)); distances, heights, the Blue God Star's corner and the Zen Temple's spot are still guesses | Fly straight up above the city, the sandbank and the Red God Star and screenshot the view down |
 | D4 | Whether the "space" area contains anything beyond the God Stars | 🔴 | "clouds and space" mention | Fly up past the Red God Star |
 | D5 | Why busy public servers stop at ~20 of 30 players | 🟡 | Observed in 800 servers (max 24) [S09]; matchmaking reserve for friends is an inference | Join via a friend into a 20-player server and see if it goes above 20 |
-| D6 | Which side of **Fire and Ice** each gang holds (Rogue, Slayer) | 🔴 | The wiki says only "a fire side and an ice side". Recordings hint the opposite of the obvious guess: the Tier 28 Rogue quest on a snowy island with red trees, and the Slayer sign in a dark red volcanic zone [S30 #54, #67, #85] | Fly to Fire and Ice and read the gang signs on each side |
+| D6 | Which side of **Fire and Ice** each gang holds (Rogue, Slayer) | 🟡 | The wiki says only "a fire side and an ice side". Recordings show the "[TIER 7] Rogue" sign standing on snow [S30 #76] and the "[TIER 8] Slayer" sign by red trees [S30 #2]; earlier hints point the same way: the Tier 28 Rogue quest on a snowy island with red trees, and the Slayer sign in a dark red zone [S30 #54, #67, #85]. So Rogue holds the ice side and Slayer the fire side (R) | Fly to Fire and Ice and read the gang signs on each side |
 
 ## E. Systems
 

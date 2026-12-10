@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Player tools: progress checklist and token calculator — The Definitive SPTS Encyclopedia</title>
+<meta name="description" content="Tick off quests, ranks, gangs, gear, wings and auras in the rebuilt Super Power Training Simulator on Roblox, and work out what token multipliers and revenges cost (game version 1.24).">
+<link rel="canonical" href="https://evlhfn-code.github.io/SPTS-GUIDE/SPTS-Definitive-Guide/html/tools.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Definitive SPTS Encyclopedia">
+<meta property="og:title" content="Player tools: progress checklist and token calculator — The Definitive SPTS Encyclopedia">
+<meta property="og:description" content="Tick off quests, ranks, gangs, gear, wings and auras in the rebuilt Super Power Training Simulator on Roblox, and work out what token multipliers and revenges cost (game version 1.24).">
+<meta property="og:url" content="https://evlhfn-code.github.io/SPTS-GUIDE/SPTS-Definitive-Guide/html/tools.html">
+<meta property="og:image" content="https://evlhfn-code.github.io/SPTS-GUIDE/SPTS-Definitive-Guide/assets/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Definitive Super Power Training Simulator Encyclopedia, an unofficial fan guide to the rebuilt Roblox game">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="generator" content="tools/build_guide.py">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Player tools: progress checklist and token calculator — The Definitive SPTS Encyclopedia","description":"Tick off quests, ranks, gangs, gear, wings and auras in the rebuilt Super Power Training Simulator on Roblox, and work out what token multipliers and revenges cost (game version 1.24).","url":"https://evlhfn-code.github.io/SPTS-GUIDE/SPTS-Definitive-Guide/html/tools.html","inLanguage":"en","isAccessibleForFree":true,"dateModified":"2026-12-10","about":{"@type":"VideoGame","name":"Super Power Training Simulator","gamePlatform":"Roblox","url":"https://www.roblox.com/games/2202352383/Super-Power-Training-Simulator"},"isPartOf":{"@id":"https://evlhfn-code.github.io/SPTS-GUIDE/SPTS-Definitive-Guide/html/index.html#guide"}}</script>
+<script>(function(){var t=null;try{t=localStorage.getItem('spts-theme')}catch(e){}if(!t&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)t='dark';if(t)document.documentElement.setAttribute('data-theme',t)})();</script>
+<style>
+/* The Definitive SPTS Encyclopedia: HTML edition styles. */
+:root {
+  --bg: #ffffff;
+  --bg-soft: #f6f7f9;
+  --fg: #1c2230;
+  --muted: #5d6676;
+  --border: #e2e5ea;
+  --accent: #2f55d4;
+  --accent-soft: #edf1fd;
+  --code-bg: #f3f4f7;
+  --mark: #ffe58a;
+  --shadow: 0 10px 30px rgba(18, 24, 38, .14);
+  --sidebar-w: 19rem;
+  --header-h: 3.5rem;
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+[data-theme="dark"] {
+  --bg: #111419;
+  --bg-soft: #181c23;
+  --fg: #e4e7ec;
+  --muted: #9aa3b2;
+  --border: #2a303a;
+  --accent: #8ba6ff;
+  --accent-soft: #1c2335;
+  --code-bg: #1b2028;
+  --mark: #7a5d00;
+  --shadow: 0 10px 30px rgba(0, 0, 0, .5);
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { scroll-padding-top: calc(var(--header-h) + 1rem); -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: 16px/1.65 var(--font);
+  text-rendering: optimizeLegibility;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+/* Links in running text are underlined, so they do not stand out by colour alone (WCAG 1.4.1) */
+.doc :is(p, li, td, th, dd, blockquote, figcaption) a:not(.anchor), .foot a {
+  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em;
+}
+.doc :is(p, li, td, th, dd, blockquote, figcaption) a:not(.anchor):hover, .foot a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
+/* A heading that a link or search result moved focus to: the flash shows where it is */
+.doc [tabindex="-1"]:focus { outline: none; }
+/* Read by screen readers, not shown */
+.vh { position: absolute !important; width: 1px; height: 1px; margin: -1px; padding: 0; border: 0; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
+svg { flex: none; }
+
+.skip { position: absolute; left: -999px; top: .5rem; z-index: 100; background: var(--bg); padding: .5rem .8rem; border-radius: 6px; }
+.skip:focus { left: .5rem; }
+
+/* Header */
+header.top {
+  position: sticky; top: 0; z-index: 40;
+  height: var(--header-h);
+  display: flex; align-items: center; gap: .75rem;
+  padding: 0 1rem;
+  background: color-mix(in srgb, var(--bg) 92%, transparent);
+  backdrop-filter: saturate(1.4) blur(8px);
+  border-bottom: 1px solid var(--border);
+}
+.brand { font-weight: 700; color: var(--fg); white-space: nowrap; letter-spacing: -.01em; }
+.brand:hover { text-decoration: none; }
+.brand-short { display: none; }
+.ver { font: 600 .72rem/1 var(--mono); color: var(--muted); border: 1px solid var(--border); border-radius: 99px; padding: .2rem .45rem; margin-left: .3rem; vertical-align: 2px; }
+.icon-btn {
+  display: inline-grid; place-items: center;
+  width: 2.25rem; height: 2.25rem;
+  border: 1px solid transparent; border-radius: 8px;
+  background: none; color: var(--muted); cursor: pointer;
+}
+.icon-btn:hover { background: var(--bg-soft); color: var(--fg); border-color: var(--border); }
+a.icon-btn:hover { text-decoration: none; }
+.icon-btn svg, .search-icon, .to-top svg { width: 1.15rem; height: 1.15rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.menu-btn { display: none; }
+.tools { display: flex; gap: .15rem; margin-left: auto; }
+
+/* Search */
+.search { position: relative; flex: 1; max-width: 34rem; margin-left: 1rem; }
+.search-icon { position: absolute; left: .7rem; top: 50%; transform: translateY(-50%); color: var(--muted); pointer-events: none; }
+.search input {
+  width: 100%; height: 2.3rem;
+  padding: 0 2.2rem 0 2.2rem;
+  border: 1px solid var(--border); border-radius: 9px;
+  background: var(--bg-soft); color: var(--fg);
+  font: inherit; font-size: .95rem;
+}
+.search input:focus { outline: none; border-color: var(--accent); background: var(--bg); box-shadow: 0 0 0 3px var(--accent-soft); }
+.search-key { position: absolute; right: .55rem; top: 50%; transform: translateY(-50%); font: .72rem/1 var(--mono); color: var(--muted); border: 1px solid var(--border); border-radius: 4px; padding: .15rem .35rem; pointer-events: none; }
+.search input:focus ~ .search-key { display: none; }
+.results {
+  position: absolute; left: 0; right: 0; top: calc(100% + .4rem);
+  max-height: min(70vh, 38rem); overflow-y: auto;
+  background: var(--bg); border: 1px solid var(--border); border-radius: 10px;
+  box-shadow: var(--shadow);
+  display: none;
+}
+.results.open { display: block; }
+.results .count { padding: .5rem .85rem; font-size: .78rem; color: var(--muted); border-bottom: 1px solid var(--border); }
+.result { display: block; padding: .6rem .85rem; border-bottom: 1px solid var(--border); color: var(--fg); }
+.result:last-child { border-bottom: 0; }
+.result:hover, .result.active { background: var(--accent-soft); text-decoration: none; }
+.result .where { display: block; font-size: .74rem; color: var(--muted); }
+.result .title { display: block; font-weight: 600; line-height: 1.35; }
+.result .snip { display: block; margin-top: .2rem; font-size: .84rem; color: var(--muted); line-height: 1.45; }
+mark { background: var(--mark); color: var(--fg); border-radius: 2px; padding: 0 .08em; }
+
+/* Sidebar */
+nav.side {
+  position: fixed; z-index: 30;
+  top: var(--header-h); bottom: 0; left: 0;
+  width: var(--sidebar-w);
+  overflow-y: auto; overscroll-behavior: contain;
+  padding: 1rem .75rem 4rem;
+  border-right: 1px solid var(--border);
+  background: var(--bg);
+  font-size: .9rem; line-height: 1.4;
+}
+.nav-group { margin-bottom: 1.1rem; }
+.nav-title { font-size: .72rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); padding: 0 .5rem .35rem; }
+nav.side ul { list-style: none; margin: 0; padding: 0; }
+nav.side li ul { padding: .15rem 0 .35rem .85rem; border-left: 1px solid var(--border); margin-left: .75rem; }
+nav.side a { display: block; padding: .28rem .5rem; border-radius: 6px; color: var(--fg); }
+nav.side li ul a { color: var(--muted); font-size: .85rem; padding: .2rem .5rem; }
+nav.side a:hover { background: var(--bg-soft); text-decoration: none; }
+nav.side a.active { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+/* A part with sections: the link opens the part, the arrow button beside it shows its sections */
+nav.side li.has-sub { position: relative; }
+nav.side li.has-sub > a { padding-right: 2.1rem; }
+nav.side li.has-sub > details > summary {
+  position: absolute; top: 0; right: 0; width: 1.9rem; height: 1.9rem;
+  display: grid; place-items: center; list-style: none; cursor: pointer;
+  border-radius: 6px; color: var(--muted);
+}
+nav.side li.has-sub > details > summary::-webkit-details-marker { display: none; }
+nav.side li.has-sub > details > summary::before {
+  content: ""; width: .42rem; height: .42rem;
+  border-right: 2px solid currentColor; border-bottom: 2px solid currentColor;
+  transform: rotate(-45deg); transition: transform .15s;
+}
+nav.side li.has-sub > details[open] > summary::before { transform: rotate(45deg); }
+nav.side li.has-sub > details > summary:hover { background: var(--bg-soft); color: var(--fg); }
+.scrim { position: fixed; inset: var(--header-h) 0 0 0; background: rgba(10, 14, 22, .45); z-index: 25; }
+
+/* Main column */
+main { margin-left: var(--sidebar-w); padding: 2rem 3rem 6rem; min-height: calc(100vh - var(--header-h)); }
+main:focus { outline: none; }
+.doc { max-width: 62rem; margin: 0 auto; padding-bottom: 3rem; margin-bottom: 3rem; border-bottom: 1px solid var(--border); }
+.doc[data-group="note"] { font-size: .96rem; }
+.doc-kicker { font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); margin: 0 0 -.6rem; }
+.doc p, .doc li { max-width: 48rem; }
+h1, h2, h3, h4 { line-height: 1.25; letter-spacing: -.012em; position: relative; }
+h1 { font-size: 2.05rem; margin: .4rem 0 1.2rem; padding-bottom: .6rem; border-bottom: 1px solid var(--border); }
+h2 { font-size: 1.45rem; margin: 2.4rem 0 .9rem; }
+h3 { font-size: 1.15rem; margin: 1.8rem 0 .6rem; }
+h4 { font-size: 1rem; margin: 1.4rem 0 .5rem; }
+.anchor { margin-left: .45rem; color: var(--muted); opacity: 0; font-weight: 400; }
+h1:hover .anchor, h2:hover .anchor, h3:hover .anchor, h4:hover .anchor, .anchor:focus { opacity: 1; }
+p, ul, ol, blockquote, pre, .table-wrap, figure { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.5rem; }
+li { margin: .2rem 0; }
+li > ul, li > ol { margin: .2rem 0; }
+hr { border: 0; border-top: 1px solid var(--border); margin: 2rem 0; }
+blockquote { margin-left: 0; padding: .6rem 1rem; border-left: 4px solid var(--border); background: var(--bg-soft); border-radius: 0 8px 8px 0; color: var(--fg); }
+blockquote > :last-child { margin-bottom: 0; }
+code { font: .86em/1.4 var(--mono); background: var(--code-bg); padding: .12em .35em; border-radius: 4px; }
+pre { background: var(--code-bg); padding: .85rem 1rem; border-radius: 8px; overflow-x: auto; font-size: .85rem; line-height: 1.5; }
+pre code { background: none; padding: 0; font-size: inherit; }
+img { max-width: 100%; height: auto; }
+/* Bare web addresses and file paths wrap on narrow screens instead of widening the page */
+main a, main code { overflow-wrap: anywhere; }
+main h1, main h2, main h3, main h4 { overflow-wrap: break-word; }
+
+/* Collapsible sections */
+.sec > h2 { display: flex; align-items: baseline; gap: .35rem; }
+.sec-toggle {
+  flex: none; align-self: center;
+  width: 1.6rem; height: 1.6rem; margin-left: -2rem;
+  display: inline-grid; place-items: center;
+  border: 0; border-radius: 6px; background: none; color: var(--muted); cursor: pointer;
+}
+.sec-toggle:hover { background: var(--bg-soft); color: var(--fg); }
+.sec-toggle svg { width: .95rem; height: .95rem; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; transition: transform .15s; }
+.sec.collapsed > h2 .sec-toggle svg { transform: rotate(-90deg); }
+.sec.collapsed > .sec-body { display: none; }
+.sec.collapsed > h2 { margin-bottom: .4rem; }
+.sec.collapsed > h2::after { content: "collapsed"; font: 600 .68rem/1 var(--mono); color: var(--muted); border: 1px solid var(--border); border-radius: 99px; padding: .2rem .45rem; margin-left: .5rem; align-self: center; letter-spacing: 0; }
+
+/* Tables */
+.table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; }
+table { border-collapse: collapse; width: 100%; font-size: .88rem; line-height: 1.45; font-variant-numeric: tabular-nums; }
+th, td { padding: .5rem .7rem; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+tbody tr:last-child td { border-bottom: 0; }
+thead th { background: var(--bg-soft); font-weight: 650; white-space: nowrap; }
+tbody tr:nth-child(even) { background: color-mix(in srgb, var(--bg-soft) 55%, transparent); }
+tbody tr:hover { background: var(--accent-soft); }
+th.sortable { cursor: pointer; user-select: none; }
+th.sortable::after { content: "↕"; margin-left: .35rem; color: var(--muted); opacity: 0; font-weight: 400; transition: opacity .15s; }
+th.sortable:hover::after, th.sortable:focus-visible::after { opacity: .6; }
+th[aria-sort="ascending"]::after { content: "↑"; opacity: 1; color: var(--accent); }
+th[aria-sort="descending"]::after { content: "↓"; opacity: 1; color: var(--accent); }
+.table-tools { display: flex; align-items: center; gap: .6rem; margin: 0 0 .45rem; font-size: .8rem; color: var(--muted); }
+.table-tools input { font: inherit; font-size: .85rem; padding: .3rem .55rem; border: 1px solid var(--border); border-radius: 7px; background: var(--bg); color: var(--fg); width: 15rem; max-width: 60%; }
+.table-tools input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+tr.filtered-out { display: none; }
+
+/* Confidence labels inside tables */
+.lbl { display: inline-block; font: 650 .7rem/1.55 var(--mono); padding: 0 .38rem; border-radius: 5px; border: 1px solid; white-space: nowrap; }
+.lbl-T1 { color: #1c5fb8; background: #e8f1fd; border-color: #bcd5f6; }
+.lbl-T1-mirror { color: #2a6fb0; background: #eef5fc; border-color: #c9dcf0; border-style: dashed; }
+.lbl-C { color: #23743a; background: #e8f7ec; border-color: #b8e2c4; }
+.lbl-P { color: #55720e; background: #f3f9e3; border-color: #d7e9a9; }
+.lbl-R, .lbl-Rplus { color: #a34a0c; background: #fff2e6; border-color: #f6cfa8; }
+.lbl-D { color: #5b3cc4; background: #f2effd; border-color: #d3c8f6; }
+.lbl-U { color: #b42323; background: #fdeeee; border-color: #f2c2c2; }
+[data-theme="dark"] .lbl { background: transparent; }
+[data-theme="dark"] .lbl-T1, [data-theme="dark"] .lbl-T1-mirror { color: #8fb9f5; border-color: #35557f; }
+[data-theme="dark"] .lbl-C { color: #7fd197; border-color: #2f5e3d; }
+[data-theme="dark"] .lbl-P { color: #b9d66d; border-color: #4f5f2a; }
+[data-theme="dark"] .lbl-R, [data-theme="dark"] .lbl-Rplus { color: #f2ad73; border-color: #6c4626; }
+[data-theme="dark"] .lbl-D { color: #b7a4f7; border-color: #4b3e7a; }
+[data-theme="dark"] .lbl-U { color: #f19b9b; border-color: #6e3434; }
+
+/* Callouts (GitHub-style alerts) */
+.callout { --c: #2a62c0; border-left: 4px solid var(--c); background: color-mix(in srgb, var(--c) 8%, transparent); padding: .7rem 1rem .2rem; border-radius: 0 8px 8px 0; margin: 0 0 1rem; }
+.callout-title { color: var(--c); font-weight: 700; font-size: .88rem; margin: 0 0 .3rem; }
+.callout-note { --c: #2a62c0; }
+.callout-tip { --c: #1f7a3a; }
+.callout-important { --c: #7a4fd6; }
+.callout-warning { --c: #8f5a00; }
+.callout-caution { --c: #c93434; }
+[data-theme="dark"] .callout-note { --c: #6e9df0; }
+[data-theme="dark"] .callout-tip { --c: #5cc27a; }
+[data-theme="dark"] .callout-important { --c: #a88cf0; }
+[data-theme="dark"] .callout-warning { --c: #e0a64a; }
+[data-theme="dark"] .callout-caution { --c: #ef7676; }
+
+/* Diagrams */
+figure.diagram { margin: 1rem 0 .5rem; padding: .75rem; background: #fff; border: 1px solid var(--border); border-radius: 10px; overflow-x: auto; }
+figure.diagram svg { display: block; min-width: 40rem; margin: 0 auto; height: auto; }
+.doc p > img { display: block; margin: 0 auto; background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: .5rem; }
+/* A wide picture (the world map): the column's width on a big screen, sideways scrolling on a small one */
+.wide-fig { margin: 1rem 0; }
+.wide-scroll { overflow-x: auto; border-radius: 10px; }
+.wide-scroll img { display: block; width: 100%; height: auto; border-radius: 10px; }
+@media (max-width: 760px) { .wide-scroll img { min-width: 860px; } }
+.wide-open { margin: .4rem 0 0; font-size: .85rem; }
+
+/* Footer and back-to-top */
+.foot { max-width: 62rem; margin: 0 auto; color: var(--muted); font-size: .82rem; }
+.to-top {
+  position: fixed; right: 1.25rem; bottom: 1.25rem; z-index: 35;
+  width: 2.6rem; height: 2.6rem; display: grid; place-items: center;
+  border: 1px solid var(--border); border-radius: 50%;
+  background: var(--bg); color: var(--fg); box-shadow: var(--shadow); cursor: pointer;
+}
+.to-top[hidden] { display: none; }
+
+/* Target flash after navigation */
+.flash { animation: flash 1.6s ease-out; }
+@keyframes flash { 0% { background: var(--mark); } 100% { background: transparent; } }
+
+/* Narrow screens: the sidebar becomes a drawer */
+@media (max-width: 1080px) {
+  .menu-btn { display: inline-grid; }
+  nav.side { transform: translateX(-105%); visibility: hidden; transition: transform .2s ease, visibility 0s linear .2s; box-shadow: var(--shadow); width: min(22rem, 86vw); }
+  body.nav-open nav.side { transform: none; visibility: visible; transition: transform .2s ease; }
+  main { margin-left: 0; padding: 1.5rem 1.5rem 5rem; }
+  .sec-toggle { margin-left: -.35rem; }
+}
+@media (max-width: 680px) {
+  body { font-size: 15.5px; }
+  header.top { gap: .35rem; padding: 0 .5rem; }
+  .brand-full, .ver, .search-key { display: none; }
+  .brand-short { display: inline; }
+  .search { margin-left: .25rem; }
+  #expand-all, #collapse-all { display: none; }
+  main { padding: 1.1rem 1rem 5rem; }
+  h1 { font-size: 1.6rem; }
+  h2 { font-size: 1.28rem; }
+  .table-tools input { width: 100%; max-width: none; }
+  figure.diagram svg { min-width: 34rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
+
+@media print {
+  header.top, nav.side, .scrim, .to-top, .sec-toggle, .table-tools, .anchor, .skip { display: none !important; }
+  main { margin: 0; padding: 0; }
+  .sec.collapsed > .sec-body { display: block !important; }
+  .sec.collapsed > h2::after { display: none; }
+  .doc { max-width: none; border: 0; break-before: page; }
+  a { color: inherit; }
+  .table-wrap { overflow: visible; border: 0; }
+  tbody tr:hover { background: none; }
+  figure.diagram svg { min-width: 0; }
+  .wide-scroll { overflow: visible; }
+  .wide-scroll img { min-width: 0; }
+}
+
+/* Part and appendix numbers in the sidebar */
+nav.side a.numbered { display: flex; align-items: baseline; gap: .3rem; }
+.nav-num { flex: none; width: 2.3rem; font: 650 .74rem/1 var(--mono); color: var(--muted); }
+nav.side a.active .nav-num { color: var(--accent); }
+/* Player tools page: added to style.css for html/tools.html only. */
+body.tools-page main { margin-left: 0; }
+.page-links { display: flex; gap: .2rem; margin-left: 1rem; }
+.page-links a { padding: .4rem .7rem; border-radius: 8px; color: var(--muted); font-weight: 600; font-size: .92rem; white-space: nowrap; }
+.page-links a:hover { background: var(--bg-soft); color: var(--fg); text-decoration: none; }
+.page-links a[aria-current="page"] { color: var(--accent); background: var(--accent-soft); }
+.tools-doc .lead { font-size: 1.05rem; }
+.tools-notes { color: var(--muted); font-size: .92rem; }
+.tools-toc { margin: 0 0 1rem; font-size: .92rem; color: var(--muted); }
+.tools-toc a { text-decoration: underline; text-underline-offset: .18em; }
+.tool { margin-top: 2rem; }
+.tool h2 { margin-top: 1.4rem; }
+
+/* Checklist */
+.ck-summary { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; margin: 0 0 1rem; }
+.ck-summary p { margin: 0; font-weight: 600; }
+.ck-group { border: 1px solid var(--border); border-radius: 10px; padding: .1rem 1rem .7rem; margin: 0 0 1rem; }
+.ck-group h3 { display: flex; align-items: baseline; flex-wrap: wrap; gap: .3rem .6rem; margin: .8rem 0 .15rem; }
+.ck-count { font: 600 .74rem/1 var(--mono); color: var(--muted); border: 1px solid var(--border); border-radius: 99px; padding: .25rem .5rem; white-space: nowrap; }
+.ck-src { margin: 0 0 .5rem; font-size: .85rem; }
+.ck-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: .1rem 1rem; }
+.tools-doc .ck-list li { max-width: none; }
+.ck-list label { display: grid; grid-template-columns: auto 1fr; column-gap: .6rem; padding: .4rem .35rem; border-radius: 6px; cursor: pointer; }
+.ck-list label:hover { background: var(--bg-soft); }
+.ck-list input { grid-row: span 2; width: 1.1rem; height: 1.1rem; margin: .15rem 0 0; accent-color: var(--accent); }
+.ck-name { font-weight: 600; }
+.ck-detail { grid-column: 2; font-size: .84rem; color: var(--muted); line-height: 1.45; }
+.ck-list input:checked ~ .ck-name { color: var(--muted); text-decoration: line-through; }
+.ck-conf { white-space: nowrap; }
+
+/* Calculator */
+.calc select, .field input, .field select, .field textarea {
+  font: inherit; font-size: .92rem; color: var(--fg); background: var(--bg);
+  border: 1px solid var(--border); border-radius: 7px; padding: .3rem .5rem;
+}
+.field input:focus, .field select:focus, .field textarea:focus, .calc select:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.calc td.num, .calc tfoot td { text-align: right; white-space: nowrap; }
+.calc tfoot th, .calc tfoot td { font-weight: 650; border-top: 2px solid var(--border); }
+.field { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; }
+.field label { font-weight: 600; }
+.field input { width: 12rem; }
+.field textarea { width: 100%; font-family: var(--mono); font-size: .8rem; }
+.field-note { color: var(--muted); font-size: .85rem; }
+.result-box { border-left: 4px solid var(--accent); background: var(--accent-soft); padding: .7rem 1rem .1rem; border-radius: 0 8px 8px 0; margin: 0 0 1rem; }
+.result-box p { margin: 0 0 .6rem; }
+.fine { font-size: .86rem; color: var(--muted); }
+.btn-row { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; }
+.btn { font: inherit; font-size: .9rem; font-weight: 600; padding: .42rem .85rem; border: 1px solid var(--border); border-radius: 8px; background: var(--bg-soft); color: var(--fg); cursor: pointer; }
+.btn:hover { border-color: var(--accent); color: var(--accent); }
+
+@media (max-width: 680px) {
+  .page-links { margin-left: .25rem; }
+  .page-links a { padding: .4rem .5rem; }
+  .ck-group { padding: .1rem .7rem .6rem; }
+}
+@media print {
+  .page-links, .btn, .store-note { display: none !important; }
+}
+</style>
+</head>
+<body class="tools-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="index.html"><span class="brand-full">The Definitive SPTS Encyclopedia</span><span class="brand-short">SPTS</span> <span class="ver">v1.2</span></a>
+  <nav class="page-links" aria-label="Pages">
+    <a href="index.html">Guide</a>
+    <a href="tools.html" aria-current="page">Player tools</a>
+    <a href="map.html">World map</a>
+  </nav>
+  <div class="tools">
+    <button class="icon-btn" id="theme-btn" type="button" title="Switch between light and dark" aria-label="Switch between light and dark">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<article class="doc tools-doc">
+<h1>Player tools</h1>
+<p class="lead">A checklist for your progress and a calculator for tokens. Every item and price
+on this page comes from the guide's own tables, and the page is rebuilt with them, so it
+changes when they do. It documents game version 1.24.</p>
+<ul class="tools-notes">
+<li>The labels are the guide's (C confirmed, P partly tested, R reported, R+ reported and checked
+on a second site, D derived here); hover a label for its meaning. Everything the calculator
+works out is <span class="lbl lbl-D" title="D: derived in this guide (formula and inputs shown)">D</span>:
+arithmetic on the guide's numbers, with the inputs shown.</li>
+<li>Your ticks and numbers stay in this browser. The page cannot see your game account, and
+nothing is sent anywhere.</li>
+</ul>
+<noscript><p class="callout callout-warning">The checklist and the calculator need JavaScript.
+The lists below still show what there is to do.</p></noscript>
+<p class="store-note callout callout-warning" id="store-note" hidden>This browser is not letting
+the page save, so your ticks last only until you close it. The code under
+<a href="#move">Move your progress</a> can carry them over.</p>
+<nav class="tools-toc" aria-label="On this page">
+<a href="#checklist">Progress checklist</a> · <a href="#calculator">Token calculator</a> ·
+<a href="#revenge">Bought revenges</a> · <a href="#move">Move your progress</a>
+</nav>
+
+<section class="tool" aria-labelledby="checklist">
+<h2 id="checklist">Progress checklist</h2>
+<div class="ck-summary">
+<p id="ck-total" aria-live="polite">0 ticked</p>
+<button class="btn" id="ck-clear" type="button">Clear all ticks</button>
+</div>
+<section class="ck-group" id="ck-quests" aria-labelledby="ck-quests-h">
+<h3 id="ck-quests-h">Main quests (Sath) <span class="ck-count" data-group="quests">0 of 30</span></h3>
+<p class="ck-src"><a href="index.html#tab-quests--main-quests-sath">Where this list comes from</a></p>
+<ul class="ck-list">
+<li><label><input type="checkbox" data-id="quest-1"> <span class="ck-name">Tier 1</span><span class="ck-detail">Train 20 FS · Train 20 BT</span></label></li>
+<li><label><input type="checkbox" data-id="quest-2"> <span class="ck-name">Tier 2</span><span class="ck-detail">Train 20 MS · Train 20 JF → Psychic Power tool</span></label></li>
+<li><label><input type="checkbox" data-id="quest-3"> <span class="ck-name">Tier 3</span><span class="ck-detail">Train 100 PP → Invisibility; the Rock works (FS x10)</span></label></li>
+<li><label><input type="checkbox" data-id="quest-4"> <span class="ck-name">Tier 4</span><span class="ck-detail">Train 1K FS → Energy Sphere Punch</span></label></li>
+<li><label><input type="checkbox" data-id="quest-5"> <span class="ck-name">Tier 5</span><span class="ck-detail">Train 1K BT → Damage Reflection; key rebinding</span></label></li>
+<li><label><input type="checkbox" data-id="quest-6"> <span class="ck-name">Tier 6</span><span class="ck-detail">Train 1K MS · Train 1K PP → Water Run; leg weights (wiki Weights page: given when you accept the tier)</span></label></li>
+<li><label><input type="checkbox" data-id="quest-7"> <span class="ck-name">Tier 7</span><span class="ck-detail">Train 1K JF → Speed while AFK</span></label></li>
+<li><label><input type="checkbox" data-id="quest-8"> <span class="ck-name">Tier 8</span><span class="ck-detail">Train 10K MS → Teleport</span></label></li>
+<li><label><input type="checkbox" data-id="quest-9"> <span class="ck-name">Tier 9</span><span class="ck-detail">Train 10K JF · Train 10K PP → Fly</span></label></li>
+<li><label><input type="checkbox" data-id="quest-10"> <span class="ck-name">Tier 10</span><span class="ck-detail">Train 100K FS → Bullet Punch</span></label></li>
+<li><label><input type="checkbox" data-id="quest-11"> <span class="ck-name">Tier 11</span><span class="ck-detail">Train 100K PP → Soul Attack</span></label></li>
+<li><label><input type="checkbox" data-id="quest-12"> <span class="ck-name">Tier 12</span><span class="ck-detail">Train 1M FS · Train 1M BT · Train 1M PP → Conceal Aura</span></label></li>
+<li><label><input type="checkbox" data-id="quest-13"> <span class="ck-name">Tier 13</span><span class="ck-detail">Train 10M BT · Train 10M PP</span></label></li>
+<li><label><input type="checkbox" data-id="quest-14"> <span class="ck-name">Tier 14</span><span class="ck-detail">Train 50M FS · Train 500K MS → Dash</span></label></li>
+<li><label><input type="checkbox" data-id="quest-15"> <span class="ck-name">Tier 15</span><span class="ck-detail">Train 100M BT · Defeat 10 City Bullies → 150 Shards</span></label></li>
+<li><label><input type="checkbox" data-id="quest-16"> <span class="ck-name">Tier 16</span><span class="ck-detail">Train 500M PP → Collection Reward; Hide Equipment</span></label></li>
+<li><label><input type="checkbox" data-id="quest-17"> <span class="ck-name">Tier 17</span><span class="ck-detail">Train 1M MS · Train 1M JF · Train 1B PP → Beginner Wings</span></label></li>
+<li><label><input type="checkbox" data-id="quest-18"> <span class="ck-name">Tier 18</span><span class="ck-detail">Train 1B FS · Train 1B BT → Hide Wings</span></label></li>
+<li><label><input type="checkbox" data-id="quest-19"> <span class="ck-name">Tier 19</span><span class="ck-detail">Train 100B PP → Disciple Presence</span></label></li>
+<li><label><input type="checkbox" data-id="quest-20"> <span class="ck-name">Tier 20</span><span class="ck-detail">Train 10B FS · Train 100B BT → Hide Presence</span></label></li>
+<li><label><input type="checkbox" data-id="quest-21"> <span class="ck-name">Tier 21</span><span class="ck-detail">Train 100B FS · Train 6T BT · Train 500B PP → Sath explains chains</span></label></li>
+<li><label><input type="checkbox" data-id="quest-22"> <span class="ck-name">Tier 22</span><span class="ck-detail">Train 1T FS · Train 25T BT · Train 5T PP → Chains (Chain I)</span></label></li>
+<li><label><input type="checkbox" data-id="quest-23"> <span class="ck-name">Tier 23</span><span class="ck-detail">Train 250T FS · Train 200T BT · Train 50T PP → Dumbbells (Weight I)</span></label></li>
+<li><label><input type="checkbox" data-id="quest-24"> <span class="ck-name">Tier 24</span><span class="ck-detail">Train 5Qa FS · Train 3Qa BT · Train 2Qa PP → Hammer Strike</span></label></li>
+<li><label><input type="checkbox" data-id="quest-25"> <span class="ck-name">Tier 25</span><span class="ck-detail">Train 100Qa PP → Sword Array</span></label></li>
+<li><label><input type="checkbox" data-id="quest-26"> <span class="ck-name">Tier 26</span><span class="ck-detail">Train 250Qa FS · Train 2Qi PP · Train 100M MS · Train 100M JF</span></label></li>
+<li><label><input type="checkbox" data-id="quest-27"> <span class="ck-name">Tier 27</span><span class="ck-detail">Train 200Qa BT · Train 20Qi PP</span></label></li>
+<li><label><input type="checkbox" data-id="quest-28"> <span class="ck-name">Tier 28</span><span class="ck-detail">Train 10Qi FS · Train 5Qi BT · Defeat 10 Rogue</span></label></li>
+<li><label><input type="checkbox" data-id="quest-29"> <span class="ck-name">Tier 29</span><span class="ck-detail">Train 250Qi BT · Train 1Sx PP → Killing Intent</span></label></li>
+<li><label><input type="checkbox" data-id="quest-30"> <span class="ck-name">Tier 30</span><span class="ck-detail">Train 400Qi FS · Train 2Sx BT · Train 24.99Sx PP → Badge: Completed All Sath&#x27;s Quests</span></label></li>
+</ul>
+</section>
+<section class="ck-group" id="ck-ranks" aria-labelledby="ck-ranks-h">
+<h3 id="ck-ranks-h">Ranks <span class="ck-count" data-group="ranks">0 of 22</span></h3>
+<p class="ck-src"><a href="index.html#tab-requirements--ranks">Where this list comes from</a></p>
+<ul class="ck-list">
+<li><label><input type="checkbox" data-id="rank-1"> <span class="ck-name">F</span><span class="ck-detail">starting rank <span class="ck-conf"><span class="lbl lbl-C" title="C: confirmed (tested twice, or legible on screen)">C</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="rank-2"> <span class="ck-name">E</span><span class="ck-detail">100 Total Power, 5 min alive <span class="ck-conf"><span class="lbl lbl-C" title="C: confirmed (tested twice, or legible on screen)">C</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="rank-3"> <span class="ck-name">D</span><span class="ck-detail">1K Total Power, 7 min alive <span class="ck-conf"><span class="lbl lbl-R" title="R: reported by players, not yet tested by a second person">R</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="rank-4"> <span class="ck-name">C</span><span class="ck-detail">10K Total Power, 10 min alive <span class="ck-conf"><span class="lbl lbl-C" title="C: confirmed (tested twice, or legible on screen)">C</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="rank-5"> <span class="ck-name">B</span><span class="ck-detail">100K Total Power, 30 min alive <span class="ck-conf"><span class="lbl lbl-R" title="R: reported by players, not yet tested by a second person">R</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="rank-6"> <span class="ck-name">A</span><span class="ck-detail">1M Total Power, 1 h alive <span class="ck-conf"><span class="lbl lbl-C" title="C: confirmed (tested twice, or legible on screen)">C</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="rank-7"> <span class="ck-name">S</span><span class="ck-detail">10M Total Power, 8 h alive <span class="ck-conf"><span class="lbl lbl-C" title="C: confirmed (tested twice, or legible on screen)">C</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="rank-8"> <span class="ck-name">SS</span><span class="ck-detail">100M Total Power, 16 h alive <span class="ck-conf"><span class="lbl lbl-C" title="C: confirmed (tested twice, or legible on screen)">C</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="rank-9"> <span class="ck-name">SSS</span><span class="ck-detail">1B Total Power, 1 day alive <span class="ck-conf"><span class="lbl lbl-C" title="C: confirmed (tested twice, or legible on screen)">C</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="rank-10"> <span class="ck-name">X</span><span class="ck-detail">10B Total Power, 2 days alive <span class="ck-conf"><span class="lbl lbl-R" title="R: reported by players, not yet tested by a second person">R</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="rank-11"> <span class="ck-name">X+</span><span class="ck-detail">100B Total Power, 2 d 6 h alive <span class="ck-conf"><span class="lbl lbl-C" title="C: confirmed (tested twice, or legible on screen)">C</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="rank-12"> <span class="ck-name">X++</span><span class="ck-detail">1T Total Power, 2 d 12 h alive <span class="ck-conf"><span class="lbl lbl-C" title="C: confirmed (tested twice, or legible on screen)">C</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="rank-13"> <span class="ck-name">Y</span><span class="ck-detail">10T Total Power, 2 d 18 h alive <span class="ck-conf"><span class="lbl lbl-R" title="R: reported by players, not yet tested by a second person">R</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="rank-14"> <span class="ck-name">YY</span><span class="ck-detail">1Qa Total Power, 3 days alive <span class="ck-conf"><span class="lbl lbl-R" title="R: reported by players, not yet tested by a second person">R</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="rank-15"> <span class="ck-name">YYY</span><span class="ck-detail">100Qa Total Power, 3 d 6 h alive <span class="ck-conf"><span class="lbl lbl-C" title="C: confirmed (tested twice, or legible on screen)">C</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="rank-16"> <span class="ck-name">Z</span><span class="ck-detail">10Qi Total Power, 3 d 12 h alive <span class="ck-conf"><span class="lbl lbl-C" title="C: confirmed (tested twice, or legible on screen)">C</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="rank-17"> <span class="ck-name">ZZ</span><span class="ck-detail">1Sx Total Power, 3 d 18 h alive <span class="ck-conf"><span class="lbl lbl-C" title="C: confirmed (tested twice, or legible on screen)">C</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="rank-18"> <span class="ck-name">ZZZ</span><span class="ck-detail">100Sx Total Power, 4 days alive <span class="ck-conf"><span class="lbl lbl-C" title="C: confirmed (tested twice, or legible on screen)">C</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="rank-19"> <span class="ck-name">Ω</span><span class="ck-detail">10Sp Total Power, 4 d 6 h alive <span class="ck-conf"><span class="lbl lbl-R" title="R: reported by players, not yet tested by a second person">R</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="rank-20"> <span class="ck-name">ΩΩ</span><span class="ck-detail">1Oc Total Power, 4 d 12 h alive <span class="ck-conf"><span class="lbl lbl-R" title="R: reported by players, not yet tested by a second person">R</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="rank-21"> <span class="ck-name">ΩΩΩ</span><span class="ck-detail">10Oc Total Power, 4 d 18 h alive <span class="ck-conf"><span class="lbl lbl-R" title="R: reported by players, not yet tested by a second person">R</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="rank-22"> <span class="ck-name">ΩΩΩΩ</span><span class="ck-detail">1No Total Power, 5 days alive <span class="ck-conf"><span class="lbl lbl-R" title="R: reported by players, not yet tested by a second person">R</span></span></span></label></li>
+</ul>
+</section>
+<section class="ck-group" id="ck-gangs" aria-labelledby="ck-gangs-h">
+<h3 id="ck-gangs-h">Gangs defeated <span class="ck-count" data-group="gangs">0 of 10</span></h3>
+<p class="ck-src"><a href="index.html#tab-requirements--gang-requirements">Where this list comes from</a></p>
+<ul class="ck-list">
+<li><label><input type="checkbox" data-id="gang-1"> <span class="ck-name">Bully</span><span class="ck-detail">Tier 1, Diamond Motor; recommended 65M Total Power <span class="ck-conf"><span class="lbl lbl-R" title="R: reported by players, not yet tested by a second person">R</span> (loc. <span class="lbl lbl-C" title="C: confirmed (tested twice, or legible on screen)">C</span>)</span></span></label></li>
+<li><label><input type="checkbox" data-id="gang-2"> <span class="ck-name">Gangster</span><span class="ck-detail">Tier 2, Construction Site; recommended 12B Total Power <span class="ck-conf"><span class="lbl lbl-R" title="R: reported by players, not yet tested by a second person">R</span> (loc. <span class="lbl lbl-C" title="C: confirmed (tested twice, or legible on screen)">C</span>)</span></span></label></li>
+<li><label><input type="checkbox" data-id="gang-3"> <span class="ck-name">Crusher</span><span class="ck-detail">Tier 3, Campfire; recommended 1.03T Total Power <span class="ck-conf"><span class="lbl lbl-R" title="R: reported by players, not yet tested by a second person">R</span> (loc. <span class="lbl lbl-C" title="C: confirmed (tested twice, or legible on screen)">C</span>)</span></span></label></li>
+<li><label><input type="checkbox" data-id="gang-4"> <span class="ck-name">Scarface</span><span class="ck-detail">Tier 4, Storm Island; recommended 7.8T Total Power <span class="ck-conf"><span class="lbl lbl-R" title="R: reported by players, not yet tested by a second person">R</span> (loc. <span class="lbl lbl-C" title="C: confirmed (tested twice, or legible on screen)">C</span>)</span></span></label></li>
+<li><label><input type="checkbox" data-id="gang-5"> <span class="ck-name">The Bolt</span><span class="ck-detail">Tier 5, Old Runic; recommended 420T Total Power <span class="ck-conf"><span class="lbl lbl-R" title="R: reported by players, not yet tested by a second person">R</span> (loc. <span class="lbl lbl-C" title="C: confirmed (tested twice, or legible on screen)">C</span>)</span></span></label></li>
+<li><label><input type="checkbox" data-id="gang-6"> <span class="ck-name">Primal</span><span class="ck-detail">Tier 6, Sky Hideout; recommended 41.5Qa Total Power <span class="ck-conf"><span class="lbl lbl-R" title="R: reported by players, not yet tested by a second person">R</span> (loc. <span class="lbl lbl-C" title="C: confirmed (tested twice, or legible on screen)">C</span>)</span></span></label></li>
+<li><label><input type="checkbox" data-id="gang-7"> <span class="ck-name">Rogue</span><span class="ck-detail">Tier 7, Fire and Ice; recommended 21.5Qi Total Power <span class="ck-conf"><span class="lbl lbl-C" title="C: confirmed (tested twice, or legible on screen)">C</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="gang-8"> <span class="ck-name">Slayer</span><span class="ck-detail">Tier 8, Fire and Ice; recommended 490Qi Total Power <span class="ck-conf"><span class="lbl lbl-C" title="C: confirmed (tested twice, or legible on screen)">C</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="gang-9"> <span class="ck-name">Champion</span><span class="ck-detail">Tier 9, Volcano; recommended 60Sx Total Power <span class="ck-conf"><span class="lbl lbl-C" title="C: confirmed (tested twice, or legible on screen)">C</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="gang-10"> <span class="ck-name">Overlord</span><span class="ck-detail">Tier 10, Volcano; recommended 204Sp Total Power <span class="ck-conf"><span class="lbl lbl-R" title="R: reported by players, not yet tested by a second person">R</span></span></span></label></li>
+</ul>
+</section>
+<section class="ck-group" id="ck-legweights" aria-labelledby="ck-legweights-h">
+<h3 id="ck-legweights-h">Leg weights <span class="ck-count" data-group="legweights">0 of 9</span></h3>
+<p class="ck-src"><a href="index.html#tab-training--leg-weights-ms-and-jf">Where this list comes from</a></p>
+<ul class="ck-list">
+<li><label><input type="checkbox" data-id="legweight-100-lb"> <span class="ck-name">100 LB</span><span class="ck-detail">x2; needs 100 MS and 500 JF <span class="ck-conf"><span class="lbl lbl-C" title="C: confirmed (tested twice, or legible on screen)">C</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="legweight-1-ton"> <span class="ck-name">1 TON</span><span class="ck-detail">x5; needs 5K MS and 10K JF <span class="ck-conf"><span class="lbl lbl-P" title="P: partly tested (one tester)">P</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="legweight-10-ton"> <span class="ck-name">10 TON</span><span class="ck-detail">x10; needs 10K MS and 20K JF <span class="ck-conf"><span class="lbl lbl-P" title="P: partly tested (one tester)">P</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="legweight-100-ton"> <span class="ck-name">100 TON</span><span class="ck-detail">x20; needs 50K MS and 50K JF <span class="ck-conf"><span class="lbl lbl-P" title="P: partly tested (one tester)">P</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="legweight-1k-ton"> <span class="ck-name">1K TON</span><span class="ck-detail">x50; needs 250K MS and 250K JF <span class="ck-conf"><span class="lbl lbl-P" title="P: partly tested (one tester)">P</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="legweight-10k-ton"> <span class="ck-name">10K TON</span><span class="ck-detail">x100; needs 1M MS and 1M JF <span class="ck-conf"><span class="lbl lbl-P" title="P: partly tested (one tester)">P</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="legweight-100k-ton"> <span class="ck-name">100K TON</span><span class="ck-detail">x250; needs 5M MS and 5M JF <span class="ck-conf"><span class="lbl lbl-P" title="P: partly tested (one tester)">P</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="legweight-1m-ton"> <span class="ck-name">1M TON</span><span class="ck-detail">x500; needs 25M MS and 25M JF <span class="ck-conf"><span class="lbl lbl-P" title="P: partly tested (one tester)">P</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="legweight-10m-ton"> <span class="ck-name">10M TON</span><span class="ck-detail">x1,000; needs 100M MS and 100M JF <span class="ck-conf"><span class="lbl lbl-P" title="P: partly tested (one tester)">P</span></span></span></label></li>
+</ul>
+</section>
+<section class="ck-group" id="ck-dumbbells" aria-labelledby="ck-dumbbells-h">
+<h3 id="ck-dumbbells-h">Dumbbells <span class="ck-count" data-group="dumbbells">0 of 7</span></h3>
+<p class="ck-src"><a href="index.html#tab-training--dumbbells-fs">Where this list comes from</a></p>
+<ul class="ck-list">
+<li><label><input type="checkbox" data-id="dumbbell-weight-i"> <span class="ck-name">Weight I</span><span class="ck-detail">x35M; needs 250T FS <span class="ck-conf"><span class="lbl lbl-C" title="C: confirmed (tested twice, or legible on screen)">C</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="dumbbell-weight-ii"> <span class="ck-name">Weight II</span><span class="ck-detail">x700M; needs 30Qa FS <span class="ck-conf"><span class="lbl lbl-C" title="C: confirmed (tested twice, or legible on screen)">C</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="dumbbell-weight-iii"> <span class="ck-name">Weight III</span><span class="ck-detail">x13B; needs 3Qi FS <span class="ck-conf"><span class="lbl lbl-C" title="C: confirmed (tested twice, or legible on screen)">C</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="dumbbell-weight-iv"> <span class="ck-name">Weight IV</span><span class="ck-detail">x250B; needs 300Qi FS <span class="ck-conf"><span class="lbl lbl-C" title="C: confirmed (tested twice, or legible on screen)">C</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="dumbbell-weight-v"> <span class="ck-name">Weight V</span><span class="ck-detail">x5T; needs 35Sx FS <span class="ck-conf">requirement <span class="lbl lbl-C" title="C: confirmed (tested twice, or legible on screen)">C</span> / mult. <span class="lbl lbl-Rplus" title="R+: reported, and checked independently on a second site">R+</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="dumbbell-weight-vi"> <span class="ck-name">Weight VI</span><span class="ck-detail">x100T; needs 3.5Sp FS <span class="ck-conf">requirement <span class="lbl lbl-C" title="C: confirmed (tested twice, or legible on screen)">C</span> / mult. <span class="lbl lbl-Rplus" title="R+: reported, and checked independently on a second site">R+</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="dumbbell-weight-vii"> <span class="ck-name">Weight VII</span><span class="ck-detail">x1.8Qa; needs 400Sp FS <span class="ck-conf">requirement <span class="lbl lbl-C" title="C: confirmed (tested twice, or legible on screen)">C</span> / mult. <span class="lbl lbl-Rplus" title="R+: reported, and checked independently on a second site">R+</span></span></span></label></li>
+</ul>
+</section>
+<section class="ck-group" id="ck-chains" aria-labelledby="ck-chains-h">
+<h3 id="ck-chains-h">Chains <span class="ck-count" data-group="chains">0 of 4</span></h3>
+<p class="ck-src"><a href="index.html#tab-training--chains-bt">Where this list comes from</a></p>
+<ul class="ck-list">
+<li><label><input type="checkbox" data-id="chain-chain-i"> <span class="ck-name">Chain I</span><span class="ck-detail">~x300K; wear from 25T BT <span class="ck-conf"><span class="lbl lbl-C" title="C: confirmed (tested twice, or legible on screen)">C</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="chain-chain-ii"> <span class="ck-name">Chain II</span><span class="ck-detail">x80M; wear from 60Qa BT <span class="ck-conf"><span class="lbl lbl-Rplus" title="R+: reported, and checked independently on a second site">R+</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="chain-chain-iii"> <span class="ck-name">Chain III</span><span class="ck-detail">x20B; wear from 150Qi BT <span class="ck-conf"><span class="lbl lbl-C" title="C: confirmed (tested twice, or legible on screen)">C</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="chain-chain-iv"> <span class="ck-name">Chain IV</span><span class="ck-detail">x5T; wear from 400Sx BT <span class="ck-conf"><span class="lbl lbl-Rplus" title="R+: reported, and checked independently on a second site">R+</span></span></span></label></li>
+</ul>
+</section>
+<section class="ck-group" id="ck-wings" aria-labelledby="ck-wings-h">
+<h3 id="ck-wings-h">Wings (any rarity) <span class="ck-count" data-group="wings">0 of 10</span></h3>
+<p class="ck-src"><a href="index.html#tab-items--wings">Where this list comes from</a></p>
+<ul class="ck-list">
+<li><label><input type="checkbox" data-id="wings-demon"> <span class="ck-name">Demon</span><span class="ck-detail">Pack 1; +50 % to +150 % damage</span></label></li>
+<li><label><input type="checkbox" data-id="wings-obsidian"> <span class="ck-name">Obsidian</span><span class="ck-detail">Pack 2; +80 % to +200 % damage</span></label></li>
+<li><label><input type="checkbox" data-id="wings-frost-feather"> <span class="ck-name">Frost Feather</span><span class="ck-detail">Pack 3; +120 % to +270 % damage</span></label></li>
+<li><label><input type="checkbox" data-id="wings-phantom"> <span class="ck-name">Phantom</span><span class="ck-detail">Pack 4; +170 % to +350 % damage</span></label></li>
+<li><label><input type="checkbox" data-id="wings-sunblades"> <span class="ck-name">Sunblades</span><span class="ck-detail">Pack 5; +230 % to +440 % damage</span></label></li>
+<li><label><input type="checkbox" data-id="wings-loki"> <span class="ck-name">Loki</span><span class="ck-detail">Pack 6; +300 % to +540 % damage</span></label></li>
+<li><label><input type="checkbox" data-id="wings-phoenix"> <span class="ck-name">Phoenix</span><span class="ck-detail">Pack 7; +370 % to +650 % damage</span></label></li>
+<li><label><input type="checkbox" data-id="wings-valkyrie"> <span class="ck-name">Valkyrie</span><span class="ck-detail">Pack 8; +440 % to +740 % damage</span></label></li>
+<li><label><input type="checkbox" data-id="wings-venom-fang"> <span class="ck-name">Venom Fang</span><span class="ck-detail">Pack 9; +500 % to +820 % damage</span></label></li>
+<li><label><input type="checkbox" data-id="wings-archdemon"> <span class="ck-name">Archdemon</span><span class="ck-detail">Pack 10; +550 % to +900 % damage</span></label></li>
+</ul>
+</section>
+<section class="ck-group" id="ck-auras" aria-labelledby="ck-auras-h">
+<h3 id="ck-auras-h">Presence auras <span class="ck-count" data-group="auras">0 of 24</span></h3>
+<p class="ck-src"><a href="index.html#tab-items--presence-auras">Where this list comes from</a></p>
+<ul class="ck-list">
+<li><label><input type="checkbox" data-id="aura-eye-of-abyss"> <span class="ck-name">Eye of Abyss</span><span class="ck-detail">Pack 1; +5 % FS/BT/PP <span class="ck-conf"><span class="lbl lbl-C" title="C: confirmed (tested twice, or legible on screen)">C</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="aura-darkness"> <span class="ck-name">Darkness</span><span class="ck-detail">Pack 1; +10 % FS/BT/PP <span class="ck-conf"><span class="lbl lbl-C" title="C: confirmed (tested twice, or legible on screen)">C</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="aura-bubble"> <span class="ck-name">Bubble</span><span class="ck-detail">Pack 2; +15 % FS/BT/PP <span class="ck-conf"><span class="lbl lbl-Rplus" title="R+: reported, and checked independently on a second site">R+</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="aura-radiance"> <span class="ck-name">Radiance</span><span class="ck-detail">Pack 2; +20 % FS/BT/PP <span class="ck-conf"><span class="lbl lbl-Rplus" title="R+: reported, and checked independently on a second site">R+</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="aura-inner-burst"> <span class="ck-name">Inner Burst</span><span class="ck-detail">Pack 3; +25 % FS/BT/PP <span class="ck-conf"><span class="lbl lbl-Rplus" title="R+: reported, and checked independently on a second site">R+</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="aura-halo"> <span class="ck-name">Halo</span><span class="ck-detail">Pack 3; +35 % FS/BT/PP <span class="ck-conf"><span class="lbl lbl-Rplus" title="R+: reported, and checked independently on a second site">R+</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="aura-toxic-smog"> <span class="ck-name">Toxic Smog</span><span class="ck-detail">Pack 4; +45 % FS/BT/PP <span class="ck-conf"><span class="lbl lbl-Rplus" title="R+: reported, and checked independently on a second site">R+</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="aura-death-walker"> <span class="ck-name">Death Walker</span><span class="ck-detail">Pack 4; +60 % FS/BT/PP <span class="ck-conf"><span class="lbl lbl-Rplus" title="R+: reported, and checked independently on a second site">R+</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="aura-wraith"> <span class="ck-name">Wraith</span><span class="ck-detail">Pack 5; +85 % FS/BT/PP <span class="ck-conf"><span class="lbl lbl-Rplus" title="R+: reported, and checked independently on a second site">R+</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="aura-divine-pillar"> <span class="ck-name">Divine Pillar</span><span class="ck-detail">Pack 5; +115 % FS/BT/PP <span class="ck-conf"><span class="lbl lbl-Rplus" title="R+: reported, and checked independently on a second site">R+</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="aura-blue-and-red"> <span class="ck-name">Blue and Red</span><span class="ck-detail">Pack 6; +160 % FS/BT/PP <span class="ck-conf"><span class="lbl lbl-Rplus" title="R+: reported, and checked independently on a second site">R+</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="aura-tidal-surge"> <span class="ck-name">Tidal Surge</span><span class="ck-detail">Pack 6; +220 % FS/BT/PP <span class="ck-conf"><span class="lbl lbl-Rplus" title="R+: reported, and checked independently on a second site">R+</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="aura-thunder-god"> <span class="ck-name">Thunder God</span><span class="ck-detail">Pack 7; +300 % FS/BT/PP <span class="ck-conf"><span class="lbl lbl-Rplus" title="R+: reported, and checked independently on a second site">R+</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="aura-soul"> <span class="ck-name">Soul</span><span class="ck-detail">Pack 7; +410 % FS/BT/PP <span class="ck-conf"><span class="lbl lbl-Rplus" title="R+: reported, and checked independently on a second site">R+</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="aura-holy-beacon"> <span class="ck-name">Holy Beacon</span><span class="ck-detail">Pack 8; +560 % FS/BT/PP <span class="ck-conf"><span class="lbl lbl-Rplus" title="R+: reported, and checked independently on a second site">R+</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="aura-abyssal-tide"> <span class="ck-name">Abyssal Tide</span><span class="ck-detail">Pack 9; +770 % FS/BT/PP <span class="ck-conf"><span class="lbl lbl-C" title="C: confirmed (tested twice, or legible on screen)">C</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="aura-void"> <span class="ck-name">Void</span><span class="ck-detail">Pack 10; +1,000 % FS/BT/PP <span class="ck-conf"><span class="lbl lbl-Rplus" title="R+: reported, and checked independently on a second site">R+</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="aura-singularity"> <span class="ck-name">Singularity</span><span class="ck-detail">Exclusive Shop (Mythic); +150 % FS/BT/PP <span class="ck-conf"><span class="lbl lbl-R" title="R: reported by players, not yet tested by a second person">R</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="aura-storm-king"> <span class="ck-name">Storm King</span><span class="ck-detail">Exclusive Shop (Mythic); +250 % FS <span class="ck-conf"><span class="lbl lbl-R" title="R: reported by players, not yet tested by a second person">R</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="aura-magic"> <span class="ck-name">Magic</span><span class="ck-detail">Exclusive Shop (Mythic); +250 % PP <span class="ck-conf"><span class="lbl lbl-R" title="R: reported by players, not yet tested by a second person">R</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="aura-angel-light"> <span class="ck-name">Angel Light</span><span class="ck-detail">Exclusive Shop (Mythic); +250 % BT <span class="ck-conf"><span class="lbl lbl-R" title="R: reported by players, not yet tested by a second person">R</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="aura-hellfire"> <span class="ck-name">Hellfire</span><span class="ck-detail">Exclusive Shop (Legendary); +50 % FS/BT/PP <span class="ck-conf"><span class="lbl lbl-R" title="R: reported by players, not yet tested by a second person">R</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="aura-frost-wraith"> <span class="ck-name">Frost Wraith</span><span class="ck-detail">Exclusive Shop (Legendary); +50 % BT, MS, JF (only MS/JF aura) <span class="ck-conf"><span class="lbl lbl-R" title="R: reported by players, not yet tested by a second person">R</span></span></span></label></li>
+<li><label><input type="checkbox" data-id="aura-disciple-presence"> <span class="ck-name">Disciple Presence</span><span class="ck-detail">Main Quest Tier 19 (Legendary); +2 % FS/BT/PP; Collection item <span class="ck-conf"><span class="lbl lbl-R" title="R: reported by players, not yet tested by a second person">R</span> (source <span class="lbl lbl-C" title="C: confirmed (tested twice, or legible on screen)">C</span>)</span></span></label></li>
+</ul>
+</section>
+</section>
+
+<section class="tool" aria-labelledby="calculator">
+<h2 id="calculator">Token calculator</h2>
+<p>Each token multiplier you buy <strong>doubles</strong> one stat's multiplier, and each stat has
+its own 40 prices (<a href="index.html#tab-requirements--token-multiplier-prices">the price table</a>, all
+<span class="lbl lbl-C" title="C: confirmed (tested twice, or legible on screen)">C</span>). Pick
+how many you have bought for each stat and how many you want. Prices after the 40th are not
+confirmed, so 40 is as far as this goes. Which stats to spend on:
+<a href="index.html#ch12--3-spending-tokens">Chapter 12 §3</a>.</p>
+<div class="table-wrap"><table class="calc" id="mult-table">
+<thead><tr><th scope="col">Stat</th><th scope="col">Bought so far</th><th scope="col">Goal</th><th scope="col">Tokens to the goal</th><th scope="col">Passive time</th></tr></thead>
+<tbody>
+<tr><th scope="row">Fist Strength (FS)</th><td><select id="own-FS" aria-label="FS: multipliers bought so far"><option value="0">0 · x1</option><option value="1">1 · x2</option><option value="2">2 · x4</option><option value="3">3 · x8</option><option value="4">4 · x16</option><option value="5">5 · x32</option><option value="6">6 · x64</option><option value="7">7 · x128</option><option value="8">8 · x256</option><option value="9">9 · x512</option><option value="10">10 · x1,024</option><option value="11">11 · x2,048</option><option value="12">12 · x4,096</option><option value="13">13 · x8,192</option><option value="14">14 · x16,384</option><option value="15">15 · x32,768</option><option value="16">16 · x65,536</option><option value="17">17 · x131,072</option><option value="18">18 · x262,144</option><option value="19">19 · x524,288</option><option value="20">20 · x1,048,576</option><option value="21">21 · x2,097,152</option><option value="22">22 · x4,194,304</option><option value="23">23 · x8,388,608</option><option value="24">24 · x16,777,216</option><option value="25">25 · x33,554,432</option><option value="26">26 · x67,108,864</option><option value="27">27 · x134,217,728</option><option value="28">28 · x268,435,456</option><option value="29">29 · x536,870,912</option><option value="30">30 · x1,073,741,824</option><option value="31">31 · x2,147,483,648</option><option value="32">32 · x4,294,967,296</option><option value="33">33 · x8,589,934,592</option><option value="34">34 · x17,179,869,184</option><option value="35">35 · x34,359,738,368</option><option value="36">36 · x68,719,476,736</option><option value="37">37 · x137,438,953,472</option><option value="38">38 · x274,877,906,944</option><option value="39">39 · x549,755,813,888</option><option value="40">40 · x1,099,511,627,776</option></select></td><td><select id="goal-FS" aria-label="FS: goal"><option value="0">0 · x1</option><option value="1">1 · x2</option><option value="2">2 · x4</option><option value="3">3 · x8</option><option value="4">4 · x16</option><option value="5">5 · x32</option><option value="6">6 · x64</option><option value="7">7 · x128</option><option value="8">8 · x256</option><option value="9">9 · x512</option><option value="10">10 · x1,024</option><option value="11">11 · x2,048</option><option value="12">12 · x4,096</option><option value="13">13 · x8,192</option><option value="14">14 · x16,384</option><option value="15">15 · x32,768</option><option value="16">16 · x65,536</option><option value="17">17 · x131,072</option><option value="18">18 · x262,144</option><option value="19">19 · x524,288</option><option value="20">20 · x1,048,576</option><option value="21">21 · x2,097,152</option><option value="22">22 · x4,194,304</option><option value="23">23 · x8,388,608</option><option value="24">24 · x16,777,216</option><option value="25">25 · x33,554,432</option><option value="26">26 · x67,108,864</option><option value="27">27 · x134,217,728</option><option value="28">28 · x268,435,456</option><option value="29">29 · x536,870,912</option><option value="30">30 · x1,073,741,824</option><option value="31">31 · x2,147,483,648</option><option value="32">32 · x4,294,967,296</option><option value="33">33 · x8,589,934,592</option><option value="34">34 · x17,179,869,184</option><option value="35">35 · x34,359,738,368</option><option value="36">36 · x68,719,476,736</option><option value="37">37 · x137,438,953,472</option><option value="38">38 · x274,877,906,944</option><option value="39">39 · x549,755,813,888</option><option value="40">40 · x1,099,511,627,776</option></select></td><td class="num" id="cost-FS">—</td><td class="num" id="time-FS">—</td></tr>
+<tr><th scope="row">Body Toughness (BT)</th><td><select id="own-BT" aria-label="BT: multipliers bought so far"><option value="0">0 · x1</option><option value="1">1 · x2</option><option value="2">2 · x4</option><option value="3">3 · x8</option><option value="4">4 · x16</option><option value="5">5 · x32</option><option value="6">6 · x64</option><option value="7">7 · x128</option><option value="8">8 · x256</option><option value="9">9 · x512</option><option value="10">10 · x1,024</option><option value="11">11 · x2,048</option><option value="12">12 · x4,096</option><option value="13">13 · x8,192</option><option value="14">14 · x16,384</option><option value="15">15 · x32,768</option><option value="16">16 · x65,536</option><option value="17">17 · x131,072</option><option value="18">18 · x262,144</option><option value="19">19 · x524,288</option><option value="20">20 · x1,048,576</option><option value="21">21 · x2,097,152</option><option value="22">22 · x4,194,304</option><option value="23">23 · x8,388,608</option><option value="24">24 · x16,777,216</option><option value="25">25 · x33,554,432</option><option value="26">26 · x67,108,864</option><option value="27">27 · x134,217,728</option><option value="28">28 · x268,435,456</option><option value="29">29 · x536,870,912</option><option value="30">30 · x1,073,741,824</option><option value="31">31 · x2,147,483,648</option><option value="32">32 · x4,294,967,296</option><option value="33">33 · x8,589,934,592</option><option value="34">34 · x17,179,869,184</option><option value="35">35 · x34,359,738,368</option><option value="36">36 · x68,719,476,736</option><option value="37">37 · x137,438,953,472</option><option value="38">38 · x274,877,906,944</option><option value="39">39 · x549,755,813,888</option><option value="40">40 · x1,099,511,627,776</option></select></td><td><select id="goal-BT" aria-label="BT: goal"><option value="0">0 · x1</option><option value="1">1 · x2</option><option value="2">2 · x4</option><option value="3">3 · x8</option><option value="4">4 · x16</option><option value="5">5 · x32</option><option value="6">6 · x64</option><option value="7">7 · x128</option><option value="8">8 · x256</option><option value="9">9 · x512</option><option value="10">10 · x1,024</option><option value="11">11 · x2,048</option><option value="12">12 · x4,096</option><option value="13">13 · x8,192</option><option value="14">14 · x16,384</option><option value="15">15 · x32,768</option><option value="16">16 · x65,536</option><option value="17">17 · x131,072</option><option value="18">18 · x262,144</option><option value="19">19 · x524,288</option><option value="20">20 · x1,048,576</option><option value="21">21 · x2,097,152</option><option value="22">22 · x4,194,304</option><option value="23">23 · x8,388,608</option><option value="24">24 · x16,777,216</option><option value="25">25 · x33,554,432</option><option value="26">26 · x67,108,864</option><option value="27">27 · x134,217,728</option><option value="28">28 · x268,435,456</option><option value="29">29 · x536,870,912</option><option value="30">30 · x1,073,741,824</option><option value="31">31 · x2,147,483,648</option><option value="32">32 · x4,294,967,296</option><option value="33">33 · x8,589,934,592</option><option value="34">34 · x17,179,869,184</option><option value="35">35 · x34,359,738,368</option><option value="36">36 · x68,719,476,736</option><option value="37">37 · x137,438,953,472</option><option value="38">38 · x274,877,906,944</option><option value="39">39 · x549,755,813,888</option><option value="40">40 · x1,099,511,627,776</option></select></td><td class="num" id="cost-BT">—</td><td class="num" id="time-BT">—</td></tr>
+<tr><th scope="row">Movement Speed (MS)</th><td><select id="own-MS" aria-label="MS: multipliers bought so far"><option value="0">0 · x1</option><option value="1">1 · x2</option><option value="2">2 · x4</option><option value="3">3 · x8</option><option value="4">4 · x16</option><option value="5">5 · x32</option><option value="6">6 · x64</option><option value="7">7 · x128</option><option value="8">8 · x256</option><option value="9">9 · x512</option><option value="10">10 · x1,024</option><option value="11">11 · x2,048</option><option value="12">12 · x4,096</option><option value="13">13 · x8,192</option><option value="14">14 · x16,384</option><option value="15">15 · x32,768</option><option value="16">16 · x65,536</option><option value="17">17 · x131,072</option><option value="18">18 · x262,144</option><option value="19">19 · x524,288</option><option value="20">20 · x1,048,576</option><option value="21">21 · x2,097,152</option><option value="22">22 · x4,194,304</option><option value="23">23 · x8,388,608</option><option value="24">24 · x16,777,216</option><option value="25">25 · x33,554,432</option><option value="26">26 · x67,108,864</option><option value="27">27 · x134,217,728</option><option value="28">28 · x268,435,456</option><option value="29">29 · x536,870,912</option><option value="30">30 · x1,073,741,824</option><option value="31">31 · x2,147,483,648</option><option value="32">32 · x4,294,967,296</option><option value="33">33 · x8,589,934,592</option><option value="34">34 · x17,179,869,184</option><option value="35">35 · x34,359,738,368</option><option value="36">36 · x68,719,476,736</option><option value="37">37 · x137,438,953,472</option><option value="38">38 · x274,877,906,944</option><option value="39">39 · x549,755,813,888</option><option value="40">40 · x1,099,511,627,776</option></select></td><td><select id="goal-MS" aria-label="MS: goal"><option value="0">0 · x1</option><option value="1">1 · x2</option><option value="2">2 · x4</option><option value="3">3 · x8</option><option value="4">4 · x16</option><option value="5">5 · x32</option><option value="6">6 · x64</option><option value="7">7 · x128</option><option value="8">8 · x256</option><option value="9">9 · x512</option><option value="10">10 · x1,024</option><option value="11">11 · x2,048</option><option value="12">12 · x4,096</option><option value="13">13 · x8,192</option><option value="14">14 · x16,384</option><option value="15">15 · x32,768</option><option value="16">16 · x65,536</option><option value="17">17 · x131,072</option><option value="18">18 · x262,144</option><option value="19">19 · x524,288</option><option value="20">20 · x1,048,576</option><option value="21">21 · x2,097,152</option><option value="22">22 · x4,194,304</option><option value="23">23 · x8,388,608</option><option value="24">24 · x16,777,216</option><option value="25">25 · x33,554,432</option><option value="26">26 · x67,108,864</option><option value="27">27 · x134,217,728</option><option value="28">28 · x268,435,456</option><option value="29">29 · x536,870,912</option><option value="30">30 · x1,073,741,824</option><option value="31">31 · x2,147,483,648</option><option value="32">32 · x4,294,967,296</option><option value="33">33 · x8,589,934,592</option><option value="34">34 · x17,179,869,184</option><option value="35">35 · x34,359,738,368</option><option value="36">36 · x68,719,476,736</option><option value="37">37 · x137,438,953,472</option><option value="38">38 · x274,877,906,944</option><option value="39">39 · x549,755,813,888</option><option value="40">40 · x1,099,511,627,776</option></select></td><td class="num" id="cost-MS">—</td><td class="num" id="time-MS">—</td></tr>
+<tr><th scope="row">Jump Force (JF)</th><td><select id="own-JF" aria-label="JF: multipliers bought so far"><option value="0">0 · x1</option><option value="1">1 · x2</option><option value="2">2 · x4</option><option value="3">3 · x8</option><option value="4">4 · x16</option><option value="5">5 · x32</option><option value="6">6 · x64</option><option value="7">7 · x128</option><option value="8">8 · x256</option><option value="9">9 · x512</option><option value="10">10 · x1,024</option><option value="11">11 · x2,048</option><option value="12">12 · x4,096</option><option value="13">13 · x8,192</option><option value="14">14 · x16,384</option><option value="15">15 · x32,768</option><option value="16">16 · x65,536</option><option value="17">17 · x131,072</option><option value="18">18 · x262,144</option><option value="19">19 · x524,288</option><option value="20">20 · x1,048,576</option><option value="21">21 · x2,097,152</option><option value="22">22 · x4,194,304</option><option value="23">23 · x8,388,608</option><option value="24">24 · x16,777,216</option><option value="25">25 · x33,554,432</option><option value="26">26 · x67,108,864</option><option value="27">27 · x134,217,728</option><option value="28">28 · x268,435,456</option><option value="29">29 · x536,870,912</option><option value="30">30 · x1,073,741,824</option><option value="31">31 · x2,147,483,648</option><option value="32">32 · x4,294,967,296</option><option value="33">33 · x8,589,934,592</option><option value="34">34 · x17,179,869,184</option><option value="35">35 · x34,359,738,368</option><option value="36">36 · x68,719,476,736</option><option value="37">37 · x137,438,953,472</option><option value="38">38 · x274,877,906,944</option><option value="39">39 · x549,755,813,888</option><option value="40">40 · x1,099,511,627,776</option></select></td><td><select id="goal-JF" aria-label="JF: goal"><option value="0">0 · x1</option><option value="1">1 · x2</option><option value="2">2 · x4</option><option value="3">3 · x8</option><option value="4">4 · x16</option><option value="5">5 · x32</option><option value="6">6 · x64</option><option value="7">7 · x128</option><option value="8">8 · x256</option><option value="9">9 · x512</option><option value="10">10 · x1,024</option><option value="11">11 · x2,048</option><option value="12">12 · x4,096</option><option value="13">13 · x8,192</option><option value="14">14 · x16,384</option><option value="15">15 · x32,768</option><option value="16">16 · x65,536</option><option value="17">17 · x131,072</option><option value="18">18 · x262,144</option><option value="19">19 · x524,288</option><option value="20">20 · x1,048,576</option><option value="21">21 · x2,097,152</option><option value="22">22 · x4,194,304</option><option value="23">23 · x8,388,608</option><option value="24">24 · x16,777,216</option><option value="25">25 · x33,554,432</option><option value="26">26 · x67,108,864</option><option value="27">27 · x134,217,728</option><option value="28">28 · x268,435,456</option><option value="29">29 · x536,870,912</option><option value="30">30 · x1,073,741,824</option><option value="31">31 · x2,147,483,648</option><option value="32">32 · x4,294,967,296</option><option value="33">33 · x8,589,934,592</option><option value="34">34 · x17,179,869,184</option><option value="35">35 · x34,359,738,368</option><option value="36">36 · x68,719,476,736</option><option value="37">37 · x137,438,953,472</option><option value="38">38 · x274,877,906,944</option><option value="39">39 · x549,755,813,888</option><option value="40">40 · x1,099,511,627,776</option></select></td><td class="num" id="cost-JF">—</td><td class="num" id="time-JF">—</td></tr>
+<tr><th scope="row">Psychic Power (PP)</th><td><select id="own-PP" aria-label="PP: multipliers bought so far"><option value="0">0 · x1</option><option value="1">1 · x2</option><option value="2">2 · x4</option><option value="3">3 · x8</option><option value="4">4 · x16</option><option value="5">5 · x32</option><option value="6">6 · x64</option><option value="7">7 · x128</option><option value="8">8 · x256</option><option value="9">9 · x512</option><option value="10">10 · x1,024</option><option value="11">11 · x2,048</option><option value="12">12 · x4,096</option><option value="13">13 · x8,192</option><option value="14">14 · x16,384</option><option value="15">15 · x32,768</option><option value="16">16 · x65,536</option><option value="17">17 · x131,072</option><option value="18">18 · x262,144</option><option value="19">19 · x524,288</option><option value="20">20 · x1,048,576</option><option value="21">21 · x2,097,152</option><option value="22">22 · x4,194,304</option><option value="23">23 · x8,388,608</option><option value="24">24 · x16,777,216</option><option value="25">25 · x33,554,432</option><option value="26">26 · x67,108,864</option><option value="27">27 · x134,217,728</option><option value="28">28 · x268,435,456</option><option value="29">29 · x536,870,912</option><option value="30">30 · x1,073,741,824</option><option value="31">31 · x2,147,483,648</option><option value="32">32 · x4,294,967,296</option><option value="33">33 · x8,589,934,592</option><option value="34">34 · x17,179,869,184</option><option value="35">35 · x34,359,738,368</option><option value="36">36 · x68,719,476,736</option><option value="37">37 · x137,438,953,472</option><option value="38">38 · x274,877,906,944</option><option value="39">39 · x549,755,813,888</option><option value="40">40 · x1,099,511,627,776</option></select></td><td><select id="goal-PP" aria-label="PP: goal"><option value="0">0 · x1</option><option value="1">1 · x2</option><option value="2">2 · x4</option><option value="3">3 · x8</option><option value="4">4 · x16</option><option value="5">5 · x32</option><option value="6">6 · x64</option><option value="7">7 · x128</option><option value="8">8 · x256</option><option value="9">9 · x512</option><option value="10">10 · x1,024</option><option value="11">11 · x2,048</option><option value="12">12 · x4,096</option><option value="13">13 · x8,192</option><option value="14">14 · x16,384</option><option value="15">15 · x32,768</option><option value="16">16 · x65,536</option><option value="17">17 · x131,072</option><option value="18">18 · x262,144</option><option value="19">19 · x524,288</option><option value="20">20 · x1,048,576</option><option value="21">21 · x2,097,152</option><option value="22">22 · x4,194,304</option><option value="23">23 · x8,388,608</option><option value="24">24 · x16,777,216</option><option value="25">25 · x33,554,432</option><option value="26">26 · x67,108,864</option><option value="27">27 · x134,217,728</option><option value="28">28 · x268,435,456</option><option value="29">29 · x536,870,912</option><option value="30">30 · x1,073,741,824</option><option value="31">31 · x2,147,483,648</option><option value="32">32 · x4,294,967,296</option><option value="33">33 · x8,589,934,592</option><option value="34">34 · x17,179,869,184</option><option value="35">35 · x34,359,738,368</option><option value="36">36 · x68,719,476,736</option><option value="37">37 · x137,438,953,472</option><option value="38">38 · x274,877,906,944</option><option value="39">39 · x549,755,813,888</option><option value="40">40 · x1,099,511,627,776</option></select></td><td class="num" id="cost-PP">—</td><td class="num" id="time-PP">—</td></tr>
+</tbody>
+<tfoot><tr><th scope="row">All five</th><td></td><td></td><td class="num" id="mult-total">0</td><td class="num" id="mult-total-time">—</td></tr></tfoot>
+</table></div>
+<p class="field"><label for="have">Tokens you have now</label>
+<input id="have" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" placeholder="e.g. 250K or 1.5M" aria-describedby="have-read">
+<span id="have-read" class="field-note"></span></p>
+<div class="result-box" id="mult-result" aria-live="polite"></div>
+<p class="fine">Passive time is how long the tokens take at <strong>500 a minute</strong>,
+the rate outside the Safe Zone
+(<span class="lbl lbl-C">C</span>; tokens stop in the Safe Zone).
+Whether VIP doubles this rate is disputed (<a href="index.html#ch10--22-what-tokens-buy-token-multipliers">Chapter 10 §2</a>), so the
+calculator does not double it. Quest tokens come on top, and VIP does double those.</p>
+</section>
+
+<section class="tool" aria-labelledby="revenge">
+<h2 id="revenge">Bought revenges</h2>
+<p>Since 1.24 you can buy a revenge on a player who defeated you once the free ones are used.
+Each one on the same player costs 4× the one before; the price starts over when that player
+defeats you again, or after 7 days without buying one on them
+(<a href="index.html#ch10--23-bought-revenges-124">Chapter 10 §2.3</a>).</p>
+<p class="field"><label for="rev-n">Revenges to buy on one player</label>
+<select id="rev-n"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9</option><option value="10">10</option></select></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Revenge prices"><table class="calc" id="rev-table">
+<thead><tr><th scope="col">Revenge</th><th scope="col">Price</th><th scope="col">Running total</th><th scope="col">Passive time</th><th scope="col">Conf.</th></tr></thead>
+<tbody></tbody>
+</table></div>
+<p class="fine">The first 4 prices are confirmed; later ones follow the 4× rule
+from the patch notes and are marked
+<span class="lbl lbl-D" title="D: derived in this guide (formula and inputs shown)">D</span>.</p>
+</section>
+
+<section class="tool" aria-labelledby="move">
+<h2 id="move">Move your progress</h2>
+<p>Your ticks and numbers are saved in this browser only. To carry them to another device or
+browser, make a code here, copy it, paste it on the other one and load it.</p>
+<p class="field"><label for="code">Progress code</label>
+<textarea id="code" rows="3" spellcheck="false" autocomplete="off"></textarea></p>
+<p class="btn-row"><button class="btn" id="code-make" type="button">Make my code</button>
+<button class="btn" id="code-load" type="button">Load this code</button>
+<span id="code-msg" class="field-note" role="status"></span></p>
+</section>
+</article>
+<footer class="foot">
+<p>The Definitive Super Power Training Simulator Encyclopedia · guide v1.2 · research closed 10 December 2026 · documents game version 1.24. Generated from the Markdown sources by <code>tools/build_guide.py</code>.</p>
+<p>Also here: <a href="tools.html">player tools</a> (a progress checklist and a token calculator), <a href="map.html">a 3D world map</a> and <a href="https://evlhfn-code.github.io/SPTS-GUIDE/SPTS-Definitive-Guide/pdf/The-Definitive-SPTS-Encyclopedia.pdf">the PDF edition</a>.</p>
+<p>Text: CC BY-SA 4.0, much of it adapted from the Super Power Training Simulator Wiki. Unofficial fan guide, not affiliated with the game's developers or with Roblox.</p>
+</footer>
+</main>
+<script type="application/json" id="tool-data">{"passive":500,"passiveLabel":"C","prices":[100,200,500,1000,2000,5000,10000,15000,20000,50000,100000,200000,500000,1000000,2000000,5000000,10000000,20000000,50000000,100000000,200000000,500000000,1000000000,2000000000,5000000000,10000000000,20000000000,50000000000,100000000000,200000000000,500000000000,1000000000000,2000000000000,5000000000000,10000000000000,20000000000000,50000000000000,100000000000000,200000000000000,500000000000000],"revenge":[5000,20000,80000,320000],"revengeLabels":["C","C","C","C"],"quests":{"quest-1":20,"quest-2":20,"quest-3":50,"quest-4":100,"quest-5":100,"quest-6":200,"quest-7":100,"quest-8":250,"quest-9":500,"quest-10":500,"quest-11":500,"quest-12":6000,"quest-13":8500,"quest-14":10000,"quest-15":41000,"quest-16":43000,"quest-17":45000,"quest-18":93000,"quest-19":98000,"quest-20":170000,"quest-21":300000,"quest-22":330000,"quest-23":349950,"quest-24":390000,"quest-25":410000,"quest-26":430000,"quest-27":450000,"quest-28":579900,"quest-29":1000000,"quest-30":1299900},"stats":[["FS","Fist Strength"],["BT","Body Toughness"],["MS","Movement Speed"],["JF","Jump Force"],["PP","Psychic Power"]],"links":{"prices":"index.html#tab-requirements--token-multiplier-prices","revenge":"index.html#ch10--23-bought-revenges-124","tokens":"index.html#ch10--22-what-tokens-buy-token-multipliers","strategy":"index.html#ch12--3-spending-tokens"}}</script>
+<script>
+/* The Definitive SPTS Encyclopedia: player tools (checklist and token calculator). No libraries, works offline. */
+(function () {
+  'use strict';
+  const doc = document;
+  const root = doc.documentElement;
+  const $ = (s, r) => (r || doc).querySelector(s);
+  const $$ = (s, r) => Array.from((r || doc).querySelectorAll(s));
+  const DATA = JSON.parse($('#tool-data').textContent);
+
+  /* ---------- Theme (shared with the guide) ---------- */
+  let theme = root.getAttribute('data-theme') ||
+    (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  root.setAttribute('data-theme', theme);
+  $('#theme-btn').addEventListener('click', () => {
+    theme = theme === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', theme);
+    try { localStorage.setItem('spts-theme', theme); } catch (e) { /* storage blocked */ }
+  });
+
+  /* ---------- Saved state ---------- */
+  const KEY = 'spts-tools';
+  const MAX = DATA.prices.length;
+  const STATS = DATA.stats.map(s => s[0]);
+  const IDS = new Set($$('.ck-list input[type=checkbox]').map(b => b.dataset.id));
+  const clampInt = (v, lo, hi, dflt) => { const n = Math.floor(Number(v)); return Number.isFinite(n) ? Math.min(hi, Math.max(lo, n)) : dflt; };
+  function clean(s) {
+    const out = { v: 1, ticks: {}, own: {}, goal: {}, have: '', rev: 1 };
+    if (!s || typeof s !== 'object') s = {};
+    if (s.ticks && typeof s.ticks === 'object') Object.keys(s.ticks).forEach(k => { if (IDS.has(k) && s.ticks[k]) out.ticks[k] = 1; });
+    STATS.forEach(k => {
+      out.own[k] = clampInt(s.own && s.own[k], 0, MAX, 0);
+      out.goal[k] = Math.max(out.own[k], clampInt(s.goal && s.goal[k], 0, MAX, 0));
+    });
+    if (typeof s.have === 'string') out.have = s.have.slice(0, 40);
+    out.rev = clampInt(s.rev, 1, 10, 1);
+    return out;
+  }
+  let canSave = true;
+  function load() {
+    try { return clean(JSON.parse(localStorage.getItem(KEY) || 'null')); }
+    catch (e) { canSave = false; return clean(null); }
+  }
+  const state = load();
+  function save() {
+    try { localStorage.setItem(KEY, JSON.stringify(state)); }
+    catch (e) { canSave = false; }
+    $('#store-note').hidden = canSave;
+  }
+  $('#store-note').hidden = canSave;
+
+  /* ---------- Numbers ---------- */
+  const SUFFIX = [['No', 1e30], ['Oc', 1e27], ['Sp', 1e24], ['Sx', 1e21], ['Qi', 1e18], ['Qa', 1e15], ['T', 1e12], ['B', 1e9], ['M', 1e6], ['K', 1e3]];
+  const fmt = n => Math.round(n).toLocaleString('en-US');
+  const short = n => { for (const [s, v] of SUFFIX) if (n >= v) return Number((n / v).toPrecision(3)) + s; return fmt(n); };
+  const both = n => (n >= 1e4 ? fmt(n) + ' (' + short(n) + ')' : fmt(n));
+  function parse(text) {
+    const m = String(text).trim().replace(/,/g, '').match(/^(\d+(?:\.\d+)?)\s*([a-z]{0,2})$/i);
+    if (!m) return null;
+    if (!m[2]) return parseFloat(m[1]);
+    const hit = SUFFIX.find(([s]) => s.toLowerCase() === m[2].toLowerCase());
+    return hit ? parseFloat(m[1]) * hit[1] : null;
+  }
+  /* time to earn `tokens` at the passive rate, played outside the Safe Zone */
+  function passive(tokens) {
+    const min = tokens / DATA.passive;
+    if (tokens <= 0) return '—';
+    if (min < 1) return 'under 1 min';
+    if (min < 60) return Math.round(min) + ' min';
+    if (min < 24 * 60) { const t = Math.round(min); return Math.floor(t / 60) + ' h' + (t % 60 ? ' ' + (t % 60) + ' min' : ''); }
+    const days = min / 1440;
+    if (days < 365) return (days < 10 ? days.toFixed(1) : fmt(days)) + ' days';
+    const years = days / 365;
+    return (years < 10 ? years.toFixed(1) : fmt(years)) + ' years';
+  }
+
+  /* ---------- Checklist ---------- */
+  const boxes = $$('.ck-list input[type=checkbox]');
+  function counts() {
+    let all = 0;
+    let done = 0;
+    $$('.ck-group').forEach(g => {
+      const bs = $$('input[type=checkbox]', g);
+      const d = bs.filter(b => b.checked).length;
+      $('.ck-count', g).textContent = d + ' of ' + bs.length;
+      all += bs.length;
+      done += d;
+    });
+    $('#ck-total').textContent = done + ' of ' + all + ' ticked';
+  }
+  boxes.forEach(b => {
+    b.checked = !!state.ticks[b.dataset.id];
+    b.addEventListener('change', () => {
+      if (b.checked) state.ticks[b.dataset.id] = 1; else delete state.ticks[b.dataset.id];
+      save();
+      counts();
+      calc();
+    });
+  });
+  /* Clearing takes two clicks, so one stray click cannot wipe the list (no pop-up needed) */
+  const clearBtn = $('#ck-clear');
+  let armed = null;
+  clearBtn.addEventListener('click', () => {
+    if (!armed) {
+      clearBtn.textContent = 'Click again to clear every tick';
+      armed = setTimeout(() => { armed = null; clearBtn.textContent = 'Clear all ticks'; }, 5000);
+      return;
+    }
+    clearTimeout(armed);
+    armed = null;
+    clearBtn.textContent = 'Clear all ticks';
+    state.ticks = {};
+    boxes.forEach(b => { b.checked = false; });
+    save();
+    counts();
+    calc();
+  });
+
+  /* ---------- Token multipliers ---------- */
+  const cum = [0];
+  DATA.prices.forEach((p, i) => cum.push(cum[i] + p));
+  const have = $('#have');
+  function calc() {
+    let total = 0;
+    const lines = [];
+    STATS.forEach(k => {
+      const own = state.own[k];
+      const goal = state.goal[k];
+      const cost = goal > own ? cum[goal] - cum[own] : 0;
+      total += cost;
+      $('#cost-' + k).textContent = cost ? both(cost) : '—';
+      $('#time-' + k).textContent = passive(cost);
+      if (cost) lines.push(k + ' x' + fmt(2 ** own) + ' → x' + fmt(2 ** goal));
+    });
+    $('#mult-total').textContent = total ? both(total) : '—';
+    $('#mult-total-time').textContent = passive(total);
+    const h = have.value.trim() ? parse(have.value) : 0;
+    $('#have-read').textContent = have.value.trim() ? (h === null ? 'Not a number this page can read' : '= ' + fmt(h) + ' tokens') : '';
+    const left = Math.max(0, total - (h || 0));
+    let questLeft = 0;
+    Object.keys(DATA.quests).forEach(id => { if (!state.ticks[id]) questLeft += DATA.quests[id]; });
+    const out = [];
+    if (!total) {
+      out.push('Pick a goal above the number bought for at least one stat.');
+    } else {
+      out.push('<strong>' + both(total) + '</strong> tokens for ' + lines.join(', ') + '.');
+      if (h) out.push(left ? 'With the ' + fmt(h) + ' you have, <strong>' + both(left) + '</strong> are still to earn: about <strong>' + passive(left) + '</strong> of passive income.'
+        : 'The ' + fmt(h) + ' tokens you have cover it, with ' + both(h - total) + ' to spare.');
+      else out.push('That is about <strong>' + passive(total) + '</strong> of passive income.');
+    }
+    out.push('Sath\'s main quests you have not ticked still pay <strong>' + both(questLeft) + '</strong> tokens (' + both(2 * questLeft) + ' with VIP).');
+    $('#mult-result').innerHTML = out.map(s => '<p>' + s + ' <span class="lbl lbl-D" title="D: derived in this guide (formula and inputs shown)">D</span></p>').join('');
+  }
+  STATS.forEach(k => {
+    const own = $('#own-' + k);
+    const goal = $('#goal-' + k);
+    own.value = String(state.own[k]);
+    goal.value = String(state.goal[k]);
+    own.addEventListener('change', () => {
+      state.own[k] = clampInt(own.value, 0, MAX, 0);
+      if (state.goal[k] < state.own[k]) { state.goal[k] = state.own[k]; goal.value = String(state.goal[k]); }
+      save();
+      calc();
+    });
+    goal.addEventListener('change', () => { state.goal[k] = clampInt(goal.value, 0, MAX, 0); save(); calc(); });
+  });
+  have.value = state.have;
+  have.addEventListener('input', () => { state.have = have.value.slice(0, 40); save(); calc(); });
+
+  /* ---------- Bought revenges ---------- */
+  const R = DATA.revenge;
+  const revN = $('#rev-n');
+  function revenge() {
+    const n = state.rev;
+    let run = 0;
+    const rows = [];
+    for (let i = 0; i < n; i++) {
+      const price = i < R.length ? R[i] : R[R.length - 1] * 4 ** (i - R.length + 1);
+      run += price;
+      const lab = i < R.length ? DATA.revengeLabels[i] : 'D';
+      rows.push('<tr><th scope="row">' + (i + 1) + ordinal(i + 1) + '</th><td class="num">' + both(price) + '</td><td class="num">' + both(run) +
+        '</td><td class="num">' + passive(run) + '</td><td><span class="lbl lbl-' + lab.replace('+', 'plus') + '">' + lab + '</span></td></tr>');
+    }
+    $('#rev-table tbody').innerHTML = rows.join('');
+  }
+  const ordinal = n => (n % 100 >= 11 && n % 100 <= 13 ? 'th' : ({ 1: 'st', 2: 'nd', 3: 'rd' }[n % 10] || 'th'));
+  revN.value = String(state.rev);
+  revN.addEventListener('change', () => { state.rev = clampInt(revN.value, 1, 10, 1); save(); revenge(); });
+
+  /* ---------- Move your progress ---------- */
+  const code = $('#code');
+  const msg = t => { $('#code-msg').textContent = t; };
+  $('#code-make').addEventListener('click', () => {
+    const bytes = new TextEncoder().encode(JSON.stringify(state));
+    code.value = btoa(String.fromCharCode.apply(null, Array.from(bytes)));
+    code.focus();
+    code.select();
+    msg('Your code is in the box. Copy it, then load it on the other device.');
+  });
+  $('#code-load').addEventListener('click', () => {
+    let s;
+    try { s = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(code.value.trim()), c => c.charCodeAt(0)))); }
+    catch (e) { msg('That code could not be read. Copy the whole code and try again.'); return; }
+    if (!s || typeof s !== 'object' || !s.ticks) { msg('That is not a progress code from this page.'); return; }
+    Object.assign(state, clean(s));
+    save();
+    show();
+    msg('Loaded: ' + Object.keys(state.ticks).length + ' ticks and your calculator numbers.');
+  });
+
+  function show() {
+    boxes.forEach(b => { b.checked = !!state.ticks[b.dataset.id]; });
+    STATS.forEach(k => { $('#own-' + k).value = String(state.own[k]); $('#goal-' + k).value = String(state.goal[k]); });
+    have.value = state.have;
+    revN.value = String(state.rev);
+    counts();
+    calc();
+    revenge();
+  }
+  show();
+})();
+</script>
+</body>
+</html>

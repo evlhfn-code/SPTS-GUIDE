@@ -1,11 +1,11 @@
 # Part IX — Bosses and Enemies
 
-> **Applies to:** new SPTS (place 2202352383), v1.23, researched 2026-12-09.
+> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](01-introduction.md#15-how-to-read-this-guide-confidence-labels).
 
 The new SPTS's PvE content is **ten gangs of enemy NPCs**, from **Tier 1 Bully** to
 **Tier 10 Overlord**. They drop **Shards** (the currency for wings and presence auras) and
-**armor**. **There are no bosses, raids or world events** in v1.23: no source mentions one, and
+**armor**. **There are no bosses, raids or world events** in v1.24: no source mentions one, and
 the only Roblox "event" on the experience is a pre-relaunch Classic Halloween event. [S17, S09]
 
 **In this chapter**
@@ -49,7 +49,7 @@ the only Roblox "event" on the experience is a pre-relaunch Classic Halloween ev
 | Tier | Gang | Location | Rec. TP | Soul Attack PP | Enemy PP (D) | Enemies / group | Shards / drop | Armor set | Conf. |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | **Bully** | Diamond Motor, city island | 65M | 50M | 5M | 10 | 3 | Iron | R (loc. C) |
-| 2 | **Gangster** | Construction Site, far end of the city island | 12B | 40B | 4B | 8 | 8 | Dark | R (loc. C) |
+| 2 | **Gangster** | Construction Site, on the second island across the bridge | 12B | 40B | 4B | 8 | 8 | Dark | R (loc. C) |
 | 3 | **Crusher** | Campfire, small island just past the city | 1.03T | 300B | 30B | 6 | 15 | Warrior | R (loc. C) |
 | 4 | **Scarface** | Storm Island, near the Tornado | 7.8T | 8T | 800B | 5 | 40 | Berserker | R (loc. C) |
 | 5 | **The Bolt** | Old Runic, past the Tornado | 420T | 500T | 50T | 5 | 125 | Volt | R (loc. C) |
@@ -85,7 +85,7 @@ Each card: where, what you need, what you get, and how to approach it.
 
 | Field | Detail |
 |---|---|
-| Where | **Construction Site**, far end of the city island |
+| Where | **Construction Site**, on the second island across the bridge from the city ([Chapter 7](07-world-and-locations.md#3-region-a--city-island-spawn)) |
 | Group | 8 |
 | You need | Soul Attack **40B PP** (rec. 12B TP) |
 | Drops | 8 Shards (16); **Dark** set (+40 % HP, set bonus **+5 % damage**) |
@@ -278,7 +278,7 @@ The helmet alone needs 100 kills on average (50 with the pass). What duplicate p
 
 ## 8. Bosses, raids and events
 
-| Content | Status in v1.23 |
+| Content | Status in v1.24 |
 |---|---|
 | Boss fights | **None documented** |
 | Raids / dungeons | **None documented** |

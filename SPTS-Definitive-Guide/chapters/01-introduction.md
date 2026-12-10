@@ -2,8 +2,8 @@
 
 > **Applies to:** the new / reworked **Super Power Training Simulator** (Roblox place
 > [2202352383](https://www.roblox.com/games/2202352383/Super-Power-Training-Simulator)),
-> relaunched **25 November 2026**. Game version at research cut-off: **1.23 (8 Dec 2026)**.
-> Researched 2026-12-09. **Not** for SPTS Classic.
+> relaunched **25 November 2026**. Game version at research cut-off: **1.24 (9 Dec 2026)**.
+> Researched 2026-12-10. **Not** for SPTS Classic.
 
 **In this chapter**
 
