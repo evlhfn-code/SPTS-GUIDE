@@ -1,0 +1,58 @@
+/* Player tools page: added to style.css for html/tools.html only. */
+body.tools-page main { margin-left: 0; }
+.page-links { display: flex; gap: .2rem; margin-left: 1rem; }
+.page-links a { padding: .4rem .7rem; border-radius: 8px; color: var(--muted); font-weight: 600; font-size: .92rem; white-space: nowrap; }
+.page-links a:hover { background: var(--bg-soft); color: var(--fg); text-decoration: none; }
+.page-links a[aria-current="page"] { color: var(--accent); background: var(--accent-soft); }
+.tools-doc .lead { font-size: 1.05rem; }
+.tools-notes { color: var(--muted); font-size: .92rem; }
+.tools-toc { margin: 0 0 1rem; font-size: .92rem; color: var(--muted); }
+.tools-toc a { text-decoration: underline; text-underline-offset: .18em; }
+.tool { margin-top: 2rem; }
+.tool h2 { margin-top: 1.4rem; }
+
+/* Checklist */
+.ck-summary { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; margin: 0 0 1rem; }
+.ck-summary p { margin: 0; font-weight: 600; }
+.ck-group { border: 1px solid var(--border); border-radius: 10px; padding: .1rem 1rem .7rem; margin: 0 0 1rem; }
+.ck-group h3 { display: flex; align-items: baseline; flex-wrap: wrap; gap: .3rem .6rem; margin: .8rem 0 .15rem; }
+.ck-count { font: 600 .74rem/1 var(--mono); color: var(--muted); border: 1px solid var(--border); border-radius: 99px; padding: .25rem .5rem; white-space: nowrap; }
+.ck-src { margin: 0 0 .5rem; font-size: .85rem; }
+.ck-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: .1rem 1rem; }
+.tools-doc .ck-list li { max-width: none; }
+.ck-list label { display: grid; grid-template-columns: auto 1fr; column-gap: .6rem; padding: .4rem .35rem; border-radius: 6px; cursor: pointer; }
+.ck-list label:hover { background: var(--bg-soft); }
+.ck-list input { grid-row: span 2; width: 1.1rem; height: 1.1rem; margin: .15rem 0 0; accent-color: var(--accent); }
+.ck-name { font-weight: 600; }
+.ck-detail { grid-column: 2; font-size: .84rem; color: var(--muted); line-height: 1.45; }
+.ck-list input:checked ~ .ck-name { color: var(--muted); text-decoration: line-through; }
+.ck-conf { white-space: nowrap; }
+
+/* Calculator */
+.calc select, .field input, .field select, .field textarea {
+  font: inherit; font-size: .92rem; color: var(--fg); background: var(--bg);
+  border: 1px solid var(--border); border-radius: 7px; padding: .3rem .5rem;
+}
+.field input:focus, .field select:focus, .field textarea:focus, .calc select:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.calc td.num, .calc tfoot td { text-align: right; white-space: nowrap; }
+.calc tfoot th, .calc tfoot td { font-weight: 650; border-top: 2px solid var(--border); }
+.field { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; }
+.field label { font-weight: 600; }
+.field input { width: 12rem; }
+.field textarea { width: 100%; font-family: var(--mono); font-size: .8rem; }
+.field-note { color: var(--muted); font-size: .85rem; }
+.result-box { border-left: 4px solid var(--accent); background: var(--accent-soft); padding: .7rem 1rem .1rem; border-radius: 0 8px 8px 0; margin: 0 0 1rem; }
+.result-box p { margin: 0 0 .6rem; }
+.fine { font-size: .86rem; color: var(--muted); }
+.btn-row { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; }
+.btn { font: inherit; font-size: .9rem; font-weight: 600; padding: .42rem .85rem; border: 1px solid var(--border); border-radius: 8px; background: var(--bg-soft); color: var(--fg); cursor: pointer; }
+.btn:hover { border-color: var(--accent); color: var(--accent); }
+
+@media (max-width: 680px) {
+  .page-links { margin-left: .25rem; }
+  .page-links a { padding: .4rem .5rem; }
+  .ck-group { padding: .1rem .7rem .6rem; }
+}
+@media print {
+  .page-links, .btn, .store-note { display: none !important; }
+}

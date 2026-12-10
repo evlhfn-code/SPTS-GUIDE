@@ -2,7 +2,8 @@
 """Build the guide's combined editions from its Markdown files.
 
 Usage:
-    python3 tools/build_guide.py             # write MASTER-TOC.md, MASTER-GUIDE.md, html/index.html
+    python3 tools/build_guide.py             # write MASTER-TOC.md, MASTER-GUIDE.md, html/index.html,
+                                             # html/tools.html, html/map.html and ../sitemap.xml
     python3 tools/build_guide.py --check     # exit 1 if a generated file is out of date
     python3 tools/build_guide.py --no-html   # Markdown outputs only (pandoc not needed)
     python3 tools/build_guide.py --html-only --link-base relative --html-out PATH
@@ -11,7 +12,7 @@ Usage:
         # relative paths instead of GitHub URLs (REPO_URL, the default)
 
 Sources: README.md, the chapters, the reference tables, the research notes and
-CHANGELOG.md.  The three outputs are generated: edit the sources, not them.
+CHANGELOG.md.  The outputs are generated: edit the sources, not them.
 
 Outputs
   MASTER-TOC.md     every heading of every chapter and table, linked
@@ -19,6 +20,12 @@ Outputs
                     links rewritten to point inside it (GitHub anchor rules)
   html/index.html   one self-contained page: sidebar, search, collapsible
                     sections, sortable and filterable tables, diagrams inline
+  html/tools.html   player tools: a progress checklist and a token calculator,
+                    built from the reference tables (tools/player_tools.py)
+  html/map.html     an interactive 3D map of the world, built from Chapter 7's
+                    tables and the hand-traced layout in tools/world_map.py
+  ../sitemap.xml    the GitHub Pages addresses of the pages above and of the
+                    PDF edition (tools/build_pdf.py), for search engines
 
 Needs Python 3.9+, and pandoc 2.11 or later for the HTML edition.
 """
@@ -27,6 +34,8 @@ from __future__ import annotations
 import argparse
 import base64
 import html
+import json
+import os
 import posixpath
 import re
 import shutil
@@ -34,6 +43,7 @@ import subprocess
 import sys
 from dataclasses import dataclass, field
 from pathlib import Path
+from datetime import datetime
 from urllib.parse import urljoin
 
 TOOLS = Path(__file__).resolve().parent
@@ -42,11 +52,14 @@ sys.dont_write_bytecode = True
 sys.path.insert(0, str(TOOLS))
 from check_links import Slugger, plain_text  # noqa: E402  GitHub heading-anchor rules
 from render_diagrams import DIAGRAMS  # noqa: E402  chapter -> diagram name
+import player_tools  # noqa: E402  html/tools.html
+import world_map  # noqa: E402  html/map.html
 
 GUIDE = {
     "title": "The Definitive Super Power Training Simulator Encyclopedia",
     "short": "The Definitive SPTS Encyclopedia",
     "version": "1.2",
+    "first_published": "9 December 2026",
     "research_closed": "10 December 2026",
     "game_version": "1.24",
     # newest Roblox publish of the place that the guide has recorded (S01); read by
@@ -59,6 +72,10 @@ REPO_URL = "https://github.com/evlhfn-code/SPTS-GUIDE/blob/main/SPTS-Definitive-
 # Where GitHub Pages publishes the repository: the HTML edition's canonical address and its
 # link-preview image (assets/social-card.png, made from tools/html-template/social-card.html)
 SITE_URL = "https://evlhfn-code.github.io/SPTS-GUIDE/"
+# The PDF edition, made by tools/build_pdf.py from the HTML edition when a version is released
+PDF_PATH = "pdf/The-Definitive-SPTS-Encyclopedia.pdf"
+GAME = {"@type": "VideoGame", "name": "Super Power Training Simulator", "gamePlatform": "Roblox",
+        "url": "https://www.roblox.com/games/2202352383/Super-Power-Training-Simulator"}
 
 TABLES = ["stats", "training", "locations", "powers", "quests", "items", "requirements"]
 # Research files that are part of the master guide, with the title they get there.
@@ -71,7 +88,7 @@ DELIVERABLES = [
 # The other research notes appear only in the HTML edition, in this order.
 NOTES = [
     "research/game-identification.md", "research/stats.md", "research/training.md",
-    "research/locations.md", "research/quests.md", "research/powers.md", "research/combat.md",
+    "research/locations.md", "research/map-layout.md", "research/quests.md", "research/powers.md", "research/combat.md",
     "research/items.md", "research/progression.md", "research/sources-community.md",
     "research/sources-fansites.md", "research/sources-video.md",
 ]
@@ -426,28 +443,156 @@ def build_html(docs: dict[str, list[Doc]], link_base: str | None) -> str:
 
     template = (TOOLS / "html-template" / "template.html").read_text(encoding="utf-8")
     g = GUIDE
-    footer =(f"<p>{html.escape(g['title'])} · guide v{g['version']} · research closed "
-              f"{g['research_closed']} · documents game version {g['game_version']}. Generated from the "
-              "Markdown sources by <code>tools/build_guide.py</code>.</p>\n<p>Text: CC BY-SA 4.0, much of it "
-              "adapted from the Super Power Training Simulator Wiki. Unofficial fan guide, not affiliated with "
-              "the game's developers or with Roblox.</p>")
+    description = (f"Sourced guide to the rebuilt Super Power Training Simulator on Roblox (game version "
+                   f"{g['game_version']}): stats, training, quests, powers, combat, items and progression.")
     values = {
         "TITLE": html.escape(f"{g['title']} — v{g['version']}"),
-        "DESCRIPTION": html.escape(f"Sourced guide to the rebuilt Super Power Training Simulator on Roblox "
-                                   f"(game version {g['game_version']}): stats, training, quests, powers, "
-                                   "combat, items and progression."),
+        "DESCRIPTION": html.escape(description),
         "SHORT_TITLE": html.escape(g["short"]),
-        "PAGE_URL": SITE_URL + "SPTS-Definitive-Guide/html/index.html",
-        "IMAGE_URL": SITE_URL + "SPTS-Definitive-Guide/assets/social-card.png",
+        "PAGE_URL": page_url("html/index.html"),
+        "IMAGE_URL": page_url("assets/social-card.png"),
+        "JSONLD": player_tools.json_script(jsonld_guide(description)),
         "VERSION": html.escape(g["version"]),
         "HOME_ID": home.html_id(home.h1.local),
         "NAV": build_nav(docs),
         "CONTENT": "\n".join(articles),
-        "FOOTER": footer,
+        "FOOTER": footer_html(),
         "CSS": (TOOLS / "html-template" / "style.css").read_text(encoding="utf-8").strip(),
         "JS": (TOOLS / "html-template" / "app.js").read_text(encoding="utf-8").strip(),
     }
     return re.sub(r"\{\{([A-Z_]+)\}\}", lambda m: values[m.group(1)], template)
+
+
+def iso(day: str) -> str:
+    """'10 December 2026' -> '2026-12-10'"""
+    return datetime.strptime(day, "%d %B %Y").date().isoformat()
+
+
+def page_url(path: str) -> str:
+    """GitHub Pages address of a file in the guide folder."""
+    return SITE_URL + "SPTS-Definitive-Guide/" + path
+
+
+def footer_html() -> str:
+    g = GUIDE
+    return (f"<p>{html.escape(g['title'])} · guide v{g['version']} · research closed "
+            f"{g['research_closed']} · documents game version {g['game_version']}. Generated from the "
+            "Markdown sources by <code>tools/build_guide.py</code>.</p>\n"
+            '<p>Also here: <a href="tools.html">player tools</a> (a progress checklist and a token '
+            'calculator), <a href="map.html">a 3D world map</a> and '
+            f'<a href="{page_url(PDF_PATH)}">the PDF edition</a>.</p>\n'
+            "<p>Text: CC BY-SA 4.0, much of it adapted from the Super Power Training Simulator Wiki. "
+            "Unofficial fan guide, not affiliated with the game's developers or with Roblox.</p>")
+
+
+def jsonld_guide(description: str) -> dict:
+    """schema.org data for search engines: what the page is, which game it covers, how fresh it is."""
+    g = GUIDE
+    url = page_url("html/index.html")
+    return {
+        "@context": "https://schema.org", "@type": "Article", "@id": url + "#guide",
+        "headline": g["title"], "alternativeHeadline": g["short"], "description": description,
+        "url": url, "mainEntityOfPage": url, "image": page_url("assets/social-card.png"),
+        "inLanguage": "en", "isAccessibleForFree": True, "version": g["version"],
+        "datePublished": iso(g["first_published"]), "dateModified": iso(g["research_closed"]),
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "about": GAME,
+        "isBasedOn": {"@type": "WebSite", "name": "Super Power Training Simulator Wiki",
+                      "url": "https://superpowertrainingsimulator.wiki/"},
+    }
+
+
+def build_tools(docs: dict[str, list[Doc]]) -> str:
+    """html/tools.html: the progress checklist and the token calculator."""
+    groups, data = player_tools.gather(docs)
+    g = GUIDE
+    url = page_url("html/tools.html")
+    title = f"Player tools: progress checklist and token calculator — {g['short']}"
+    description = ("Tick off quests, ranks, gangs, gear, wings and auras in the rebuilt Super Power Training "
+                   "Simulator on Roblox, and work out what token multipliers and revenges cost "
+                   f"(game version {g['game_version']}).")
+    jsonld = {"@context": "https://schema.org", "@type": "WebPage", "name": title, "description": description,
+              "url": url, "inLanguage": "en", "isAccessibleForFree": True,
+              "dateModified": iso(g["research_closed"]), "about": GAME,
+              "isPartOf": {"@id": page_url("html/index.html") + "#guide"}}
+    options = "".join(f'<option value="{n}">{n} · x{2 ** n:,}</option>' for n in range(len(data["prices"]) + 1))
+    rows = "\n".join(
+        f'<tr><th scope="row">{html.escape(name)} ({k})</th>'
+        f'<td><select id="own-{k}" aria-label="{k}: multipliers bought so far">{options}</select></td>'
+        f'<td><select id="goal-{k}" aria-label="{k}: goal">{options}</select></td>'
+        f'<td class="num" id="cost-{k}">—</td><td class="num" id="time-{k}">—</td></tr>'
+        for k, name in data["stats"])
+    css = "\n".join((TOOLS / "html-template" / f).read_text(encoding="utf-8").strip() for f in ("style.css", "tools.css"))
+    values = {
+        "TITLE": html.escape(title), "DESCRIPTION": html.escape(description), "PAGE_URL": url,
+        "IMAGE_URL": page_url("assets/social-card.png"), "SHORT_TITLE": html.escape(g["short"]),
+        "VERSION": html.escape(g["version"]), "GAME_VERSION": html.escape(g["game_version"]),
+        "JSONLD": player_tools.json_script(jsonld),
+        "CHECKLIST": player_tools.checklist_html(groups),
+        "MULT_ROWS": rows,
+        "REV_OPTIONS": "".join(f'<option value="{n}">{n}</option>' for n in range(1, 11)),
+        "REV_CONFIRMED": str(len(data["revenge"])),
+        "PASSIVE": f"{data['passive']:,}", "PASSIVE_LABEL": html.escape(data["passiveLabel"]),
+        "LINK_PRICES": data["links"]["prices"], "LINK_STRATEGY": data["links"]["strategy"],
+        "LINK_TOKENS": data["links"]["tokens"], "LINK_REVENGE": data["links"]["revenge"],
+        "FOOTER": footer_html(),
+        "DATA": player_tools.json_script(data),
+        "CSS": css,
+        "JS": (TOOLS / "html-template" / "tools.js").read_text(encoding="utf-8").strip(),
+    }
+    return re.sub(r"\{\{([A-Z_]+)\}\}", lambda m: values[m.group(1)], template_text("tools.html"))
+
+
+def build_map(docs: dict[str, list[Doc]]) -> str:
+    """html/map.html: the interactive 3D world map (tools/world_map.py, tools/html-template/map.*)."""
+    data = world_map.gather(docs)
+    g = GUIDE
+    url = page_url("html/map.html")
+    title = f"World map: an approximate 3D map of the rebuilt SPTS — {g['short']}"
+    description = ("An approximate 3D map of the rebuilt Super Power Training Simulator on Roblox: every training "
+                   "area, gang camp and God Star with what it trains and how sure the guide is of it, in a top-down "
+                   f"view you can turn and tilt, and a street view (game version {g['game_version']}).")
+    jsonld = {"@context": "https://schema.org", "@type": "WebPage", "name": title, "description": description,
+              "url": url, "inLanguage": "en", "isAccessibleForFree": True,
+              "dateModified": iso(g["research_closed"]), "about": GAME,
+              "isPartOf": {"@id": page_url("html/index.html") + "#guide"}}
+    by_path = {d.path: d for group in docs.values() for d in group}
+    layout, home = by_path["research/map-layout.md"], by_path["README.md"]
+    fixes = next(h for h in home.headings if plain_text(h.text) == "Corrections")
+    svg = (ROOT / "assets" / "maps" / "world-schematic.svg").read_bytes()
+    css = "\n".join(template_text(f).strip() for f in ("style.css", "tools.css", "map.css"))
+    values = {
+        "TITLE": html.escape(title), "DESCRIPTION": html.escape(description), "PAGE_URL": url,
+        "IMAGE_URL": page_url("assets/social-card.png"), "SHORT_TITLE": html.escape(g["short"]),
+        "VERSION": html.escape(g["version"]), "GAME_VERSION": html.escape(g["game_version"]),
+        "JSONLD": player_tools.json_script(jsonld),
+        "VIEWPOINTS": world_map.viewpoint_options(data),
+        "SVG_SRC": "data:image/svg+xml;base64," + base64.b64encode(svg).decode("ascii"),
+        "PLACE_COUNT": f"{len(data['places'])} on the map · {len(data['unplaced'])} not placed",
+        "PLACES": world_map.places_html(data),
+        "CHAPTER_HREF": data["chapter"],
+        "LAYOUT_HREF": "index.html#" + layout.html_id(layout.h1.local),
+        "MAINT_HREF": "index.html#" + home.html_id(fixes.local),
+        "FOOTER": footer_html(),
+        "DATA": player_tools.json_script(data),
+        "CSS": css,
+        "JS": template_text("map.js").strip(),
+    }
+    return re.sub(r"\{\{([A-Z_]+)\}\}", lambda m: values[m.group(1)], template_text("map.html"))
+
+
+def template_text(name: str) -> str:
+    return (TOOLS / "html-template" / name).read_text(encoding="utf-8")
+
+
+def build_sitemap() -> str:
+    """sitemap.xml for the repository root, where GitHub Pages serves it."""
+    day = iso(GUIDE["research_closed"])
+    urls = [page_url("html/index.html"), page_url("html/tools.html"), page_url("html/map.html"), page_url(PDF_PATH)]
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+            + "".join(f"  <url><loc>{html.escape(u)}</loc><lastmod>{day}</lastmod></url>\n" for u in urls)
+            + "</urlset>\n")
 
 
 def replace_mermaid(lines: list[str], has_svg: bool) -> list[str]:
@@ -559,27 +704,29 @@ def write_or_check(path: Path, text: str, check: bool) -> bool:
     old = path.read_text(encoding="utf-8") if path.exists() else None
     if check:
         if old != text:
-            print(f"out of date: {path.relative_to(ROOT)}")
+            print(f"out of date: {os.path.relpath(path, ROOT)}")
             return False
         return True
     if old != text:
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(text, encoding="utf-8")
-        print(f"wrote {path.relative_to(ROOT)} ({len(text.encode('utf-8')):,} bytes)")
+        print(f"wrote {os.path.relpath(path, ROOT)} ({len(text.encode('utf-8')):,} bytes)")
     else:
-        print(f"unchanged {path.relative_to(ROOT)}")
+        print(f"unchanged {os.path.relpath(path, ROOT)}")
     return True
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description="Build MASTER-TOC.md, MASTER-GUIDE.md and html/index.html.")
+    ap = argparse.ArgumentParser(description="Build MASTER-TOC.md, MASTER-GUIDE.md, html/index.html, "
+                                             "html/tools.html, html/map.html and ../sitemap.xml.")
     ap.add_argument("--check", action="store_true", help="only report outputs that are out of date")
     ap.add_argument("--no-html", action="store_true", help="skip the HTML edition")
     ap.add_argument("--html-only", action="store_true", help="build only the HTML edition")
     ap.add_argument("--link-base", default=REPO_URL,
                     help="URL of the guide folder for links the HTML page cannot contain, or "
                          "'relative' for paths from html/ (default: the GitHub repository)")
-    ap.add_argument("--html-out", help="where to write the HTML edition (default html/index.html)")
+    ap.add_argument("--html-out", help="where to write the HTML edition (default html/index.html); "
+                                       "tools.html and map.html go in the same folder")
     args = ap.parse_args()
     if args.link_base == "relative":
         args.link_base = None
@@ -593,13 +740,17 @@ def main() -> int:
         ok &= write_or_check(ROOT / "MASTER-GUIDE.md", build_master(docs), args.check)
     if not args.no_html:
         out = Path(args.html_out).resolve() if args.html_out else ROOT / "html" / "index.html"
-        page = build_html(docs, args.link_base)
-        if out.is_relative_to(ROOT):
-            ok &= write_or_check(out, page, args.check)
-        else:
-            out.parent.mkdir(parents=True, exist_ok=True)
-            out.write_text(page, encoding="utf-8")
-            print(f"wrote {out} ({len(page.encode('utf-8')):,} bytes)")
+        pages = [(out, build_html(docs, args.link_base)), (out.parent / "tools.html", build_tools(docs)),
+                 (out.parent / "map.html", build_map(docs))]
+        for path, page in pages:
+            if path.is_relative_to(ROOT):
+                ok &= write_or_check(path, page, args.check)
+            else:
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_text(page, encoding="utf-8")
+                print(f"wrote {path} ({len(page.encode('utf-8')):,} bytes)")
+    if not args.html_out:
+        ok &= write_or_check(ROOT.parent / "sitemap.xml", build_sitemap(), args.check)
     for w in dict.fromkeys(WARNINGS):
         print(f"warning: {w}", file=sys.stderr)
     return 0 if ok else 1
