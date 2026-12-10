@@ -26,7 +26,9 @@ confidence label on every number.
 | Get stronger faster | [Part XII — Optimization and advanced strategies](chapters/12-advanced-strategies.md) |
 | Answer a specific question | [Part XIV — FAQ](chapters/14-faq.md) |
 | Check where a fact comes from | [Part XV — Sources, limitations and changelog](chapters/15-sources-and-changelog.md) |
-| Read everything on one page | [MASTER-GUIDE.md](MASTER-GUIDE.md) or the searchable [HTML edition](html/index.html) |
+| Read everything on one page | [MASTER-GUIDE.md](MASTER-GUIDE.md), the searchable [HTML edition](html/index.html) or the [PDF edition](pdf/The-Definitive-SPTS-Encyclopedia.pdf) |
+| See where things are | The [3D world map](https://evlhfn-code.github.io/SPTS-GUIDE/SPTS-Definitive-Guide/html/map.html): top-down, tilted or in street view |
+| Track your progress, plan token spending | The [player tools](https://evlhfn-code.github.io/SPTS-GUIDE/SPTS-Definitive-Guide/html/tools.html): a progress checklist and a token calculator |
 
 The [master table of contents](MASTER-TOC.md) links every section of every chapter. The folder
 also works as an Obsidian vault: open `SPTS-Definitive-Guide` with *Open folder as vault*. Every
@@ -119,7 +121,9 @@ Full details: [Limitations of this research](chapters/15-sources-and-changelog.m
 |---|---|
 | [`tools/strategy_math.py`](tools/strategy_math.py) | Recomputes every derived number in Part XII: `python3 tools/strategy_math.py` |
 | [`tools/check_links.py`](tools/check_links.py) | Checks every link and heading anchor in the guide: `python3 tools/check_links.py` |
-| [`tools/build_guide.py`](tools/build_guide.py) | Rebuilds the master table of contents, the one-page master guide and the HTML edition |
+| [`tools/build_guide.py`](tools/build_guide.py) | Rebuilds the master table of contents, the one-page master guide, the HTML edition, the player tools, the 3D map and the sitemap |
+| [`tools/build_pdf.py`](tools/build_pdf.py) | Prints the HTML edition to the PDF edition with headless Chrome |
+| [`tools/render_world_map.py`](tools/render_world_map.py) | Redraws Figure 7.1, the side view of the world |
 | [`tools/check_updates.py`](tools/check_updates.py) | Says whether the game has a patch the guide doesn't cover yet, and which wiki pages were edited since the snapshot: `python3 tools/check_updates.py` |
 | [`tools/snapshot_wiki.py`](tools/snapshot_wiki.py) | Fetches the wiki again and lists every page that changed since the snapshot in `research/raw` |
 
@@ -138,8 +142,9 @@ SPTS-Definitive-Guide/
 ├── tables/              seven reference tables
 ├── research/            research notes, source register, open questions, raw wiki snapshot
 ├── assets/              maps, diagrams, screenshots, link-preview image
-├── html/                searchable one-page HTML edition (generated)
-└── tools/               maths, link checker, build script, update checks
+├── html/                the HTML edition, player tools and 3D map (generated)
+├── pdf/                 the PDF edition (generated at each release)
+└── tools/               maths, link checker, build scripts, update checks
 ```
 
 ## Corrections

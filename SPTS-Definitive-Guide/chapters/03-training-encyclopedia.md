@@ -1,6 +1,6 @@
 # Part III — Complete Training Encyclopedia
 
-> **Applies to:** new SPTS (place 2202352383), v1.23, researched 2026-12-09.
+> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
 > Labels: **T1** official · **C** confirmed · **P** partly tested · **R** reported ·
 > **D** derived (calculated here) · **U** unverified.
 
@@ -334,7 +334,7 @@ patch notes use it for all four chains (T1-mirror) [S10].
 The store page advertises **"Auto Train and keep progressing with less effort"** and
 **"Auto Rejoin and jump straight back into training"**. [S01, T1]
 
-| Mechanic | How it behaves (v1.23) | Source |
+| Mechanic | How it behaves (v1.24) | Source |
 |---|---|---|
 | AFK in an area | You keep training while idle as long as you don't die; BT needs the AFK-safe level | S12 |
 | Put back on your spot | If you're nudged/pushed off while AFK, you're put back (1.18, 1.23) | S10 |

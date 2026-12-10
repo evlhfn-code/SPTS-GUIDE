@@ -470,7 +470,15 @@ nav.side a.active .nav-num { color: var(--accent); }
 </tr>
 <tr class="odd">
 <td>Read everything on one page</td>
-<td><a href="https://github.com/evlhfn-code/SPTS-GUIDE/blob/main/SPTS-Definitive-Guide/MASTER-GUIDE.md">MASTER-GUIDE.md</a> or the searchable <a href="#home--the-definitive-super-power-training-simulator-encyclopedia">HTML edition</a></td>
+<td><a href="https://github.com/evlhfn-code/SPTS-GUIDE/blob/main/SPTS-Definitive-Guide/MASTER-GUIDE.md">MASTER-GUIDE.md</a>, the searchable <a href="#home--the-definitive-super-power-training-simulator-encyclopedia">HTML edition</a> or the <a href="https://github.com/evlhfn-code/SPTS-GUIDE/blob/main/SPTS-Definitive-Guide/pdf/The-Definitive-SPTS-Encyclopedia.pdf">PDF edition</a></td>
+</tr>
+<tr class="even">
+<td>See where things are</td>
+<td>The <a href="https://evlhfn-code.github.io/SPTS-GUIDE/SPTS-Definitive-Guide/html/map.html">3D world map</a>: top-down, tilted or in street view</td>
+</tr>
+<tr class="odd">
+<td>Track your progress, plan token spending</td>
+<td>The <a href="https://evlhfn-code.github.io/SPTS-GUIDE/SPTS-Definitive-Guide/html/tools.html">player tools</a>: a progress checklist and a token calculator</td>
 </tr>
 </tbody>
 </table></div>
@@ -682,7 +690,15 @@ nav.side a.active .nav-num { color: var(--accent); }
 </tr>
 <tr class="odd">
 <td><a href="https://github.com/evlhfn-code/SPTS-GUIDE/blob/main/SPTS-Definitive-Guide/tools/build_guide.py"><code>tools/build_guide.py</code></a></td>
-<td>Rebuilds the master table of contents, the one-page master guide and the HTML edition</td>
+<td>Rebuilds the master table of contents, the one-page master guide, the HTML edition, the player tools, the 3D map and the sitemap</td>
+</tr>
+<tr class="even">
+<td><a href="https://github.com/evlhfn-code/SPTS-GUIDE/blob/main/SPTS-Definitive-Guide/tools/build_pdf.py"><code>tools/build_pdf.py</code></a></td>
+<td>Prints the HTML edition to the PDF edition with headless Chrome</td>
+</tr>
+<tr class="odd">
+<td><a href="https://github.com/evlhfn-code/SPTS-GUIDE/blob/main/SPTS-Definitive-Guide/tools/render_world_map.py"><code>tools/render_world_map.py</code></a></td>
+<td>Redraws Figure 7.1, the side view of the world</td>
 </tr>
 <tr class="even">
 <td><a href="https://github.com/evlhfn-code/SPTS-GUIDE/blob/main/SPTS-Definitive-Guide/tools/check_updates.py"><code>tools/check_updates.py</code></a></td>
@@ -707,8 +723,9 @@ nav.side a.active .nav-num { color: var(--accent); }
 ├── tables/              seven reference tables
 ├── research/            research notes, source register, open questions, raw wiki snapshot
 ├── assets/              maps, diagrams, screenshots, link-preview image
-├── html/                searchable one-page HTML edition (generated)
-└── tools/               maths, link checker, build script, update checks</code></pre>
+├── html/                the HTML edition, player tools and 3D map (generated)
+├── pdf/                 the PDF edition (generated at each release)
+└── tools/               maths, link checker, build scripts, update checks</code></pre>
 </div></section>
 <section class="sec"><h2 id="home--corrections">Corrections</h2><div class="sec-body">
 <p>Found a number that is wrong or out of date? Open an issue (there is a form for corrections) or a pull request with your evidence — ideally a screenshot that shows the game's version label (bottom-left corner of the screen). The guide records the source and confidence of every change in the <a href="#changelog--changelog">changelog</a>. Screenshots for the guide itself are welcome too: <a href="https://github.com/evlhfn-code/SPTS-GUIDE/blob/main/SPTS-Definitive-Guide/assets/screenshots/README.md">assets/screenshots</a> says what is needed and how to submit them.</p>
@@ -724,7 +741,7 @@ nav.side a.active .nav-num { color: var(--accent); }
 <article class="doc" id="doc-ch01" data-group="chapter" data-title="Part I — Game Introduction and Fundamentals">
 <h1 id="ch01--part-i--game-introduction-and-fundamentals">Part I — Game Introduction and Fundamentals</h1>
 <blockquote>
-<p><strong>Applies to:</strong> the new / reworked <strong>Super Power Training Simulator</strong> (Roblox place <a href="https://www.roblox.com/games/2202352383/Super-Power-Training-Simulator">2202352383</a>), relaunched <strong>25 November 2026</strong>. Game version at research cut-off: <strong>1.23 (8 Dec 2026)</strong>. Researched 2026-12-09. <strong>Not</strong> for SPTS Classic.</p>
+<p><strong>Applies to:</strong> the new / reworked <strong>Super Power Training Simulator</strong> (Roblox place <a href="https://www.roblox.com/games/2202352383/Super-Power-Training-Simulator">2202352383</a>), relaunched <strong>25 November 2026</strong>. Game version at research cut-off: <strong>1.24 (9 Dec 2026)</strong>. Researched 2026-12-10. <strong>Not</strong> for SPTS Classic.</p>
 </blockquote>
 <p><strong>In this chapter</strong></p>
 <ol type="1">
@@ -1345,7 +1362,7 @@ nav.side a.active .nav-num { color: var(--accent); }
 <article class="doc" id="doc-ch02" data-group="chapter" data-title="Part II — Complete Stat Encyclopedia">
 <h1 id="ch02--part-ii--complete-stat-encyclopedia">Part II — Complete Stat Encyclopedia</h1>
 <blockquote>
-<p><strong>Applies to:</strong> new SPTS (place 2202352383), v1.23, researched 2026-12-09. Confidence labels <strong>T1 / C / P / R / D / U</strong> are explained in <a href="#ch01--15-how-to-read-this-guide-confidence-labels">Chapter 1 §15</a>.</p>
+<p><strong>Applies to:</strong> new SPTS (place 2202352383), v1.24, researched 2026-12-10. Confidence labels <strong>T1 / C / P / R / D / U</strong> are explained in <a href="#ch01--15-how-to-read-this-guide-confidence-labels">Chapter 1 §15</a>.</p>
 </blockquote>
 <p>The new SPTS keeps the five stat <em>names</em> from Classic, but every number below is from the <strong>new</strong> game. The new game has exactly <strong>five trainable stats</strong>, plus several derived values.</p>
 <p><strong>In this chapter</strong></p>
@@ -1935,7 +1952,7 @@ nav.side a.active .nav-num { color: var(--accent); }
 <article class="doc" id="doc-ch03" data-group="chapter" data-title="Part III — Complete Training Encyclopedia">
 <h1 id="ch03--part-iii--complete-training-encyclopedia">Part III — Complete Training Encyclopedia</h1>
 <blockquote>
-<p><strong>Applies to:</strong> new SPTS (place 2202352383), v1.23, researched 2026-12-09. Labels: <strong>T1</strong> official · <strong>C</strong> confirmed · <strong>P</strong> partly tested · <strong>R</strong> reported · <strong>D</strong> derived (calculated here) · <strong>U</strong> unverified.</p>
+<p><strong>Applies to:</strong> new SPTS (place 2202352383), v1.24, researched 2026-12-10. Labels: <strong>T1</strong> official · <strong>C</strong> confirmed · <strong>P</strong> partly tested · <strong>R</strong> reported · <strong>D</strong> derived (calculated here) · <strong>U</strong> unverified.</p>
 </blockquote>
 <p>This chapter documents <strong>every training method</strong> in the new SPTS: 6 Fist Strength methods + 7 dumbbells, 9 Body Toughness methods + 4 chains, 12 Psychic Power methods, and the Movement Speed / Jump Force weight system with the Gym — plus AFK training, combinations, efficiency comparisons and the training rules that changed in patches.</p>
 <p><strong>In this chapter</strong></p>
@@ -2772,7 +2789,7 @@ nav.side a.active .nav-num { color: var(--accent); }
 <thead>
 <tr class="header">
 <th>Mechanic</th>
-<th>How it behaves (v1.23)</th>
+<th>How it behaves (v1.24)</th>
 <th>Source</th>
 </tr>
 </thead>
@@ -3263,7 +3280,7 @@ nav.side a.active .nav-num { color: var(--accent); }
 <article class="doc" id="doc-ch04" data-group="chapter" data-title="Part IV — Complete Progression Walkthrough">
 <h1 id="ch04--part-iv--complete-progression-walkthrough">Part IV — Complete Progression Walkthrough</h1>
 <blockquote>
-<p><strong>Applies to:</strong> new SPTS (place 2202352383), v1.23, researched 2026-12-09. Labels <strong>T1 C P R D U</strong> — see <a href="#ch01--15-how-to-read-this-guide-confidence-labels">Chapter 1 §15</a>. Time estimates are <strong>derived (D)</strong> from documented tick speeds and prices; your real times depend on your token multipliers, bonuses, deaths and server conditions.</p>
+<p><strong>Applies to:</strong> new SPTS (place 2202352383), v1.24, researched 2026-12-10. Labels <strong>T1 C P R D U</strong> — see <a href="#ch01--15-how-to-read-this-guide-confidence-labels">Chapter 1 §15</a>. Time estimates are <strong>derived (D)</strong> from documented tick speeds and prices; your real times depend on your token multipliers, bonuses, deaths and server conditions.</p>
 </blockquote>
 <p>This walkthrough takes a brand-new account to the end of Sath's quest chain and beyond. The stages are defined by <strong>real unlock gates</strong> in the game, not by arbitrary numbers.</p>
 <p><strong>Stage map</strong></p>
@@ -3792,7 +3809,7 @@ nav.side a.active .nav-num { color: var(--accent); }
 <article class="doc" id="doc-ch05" data-group="chapter" data-title="Part V — Powers, Abilities and Skills">
 <h1 id="ch05--part-v--powers-abilities-and-skills">Part V — Powers, Abilities and Skills</h1>
 <blockquote>
-<p><strong>Applies to:</strong> new SPTS (place 2202352383), v1.23, researched 2026-12-09. Labels <strong>T1 C P R D U</strong> — see <a href="#ch01--15-how-to-read-this-guide-confidence-labels">Chapter 1 §15</a>.</p>
+<p><strong>Applies to:</strong> new SPTS (place 2202352383), v1.24, researched 2026-12-10. Labels <strong>T1 C P R D U</strong> — see <a href="#ch01--15-how-to-read-this-guide-confidence-labels">Chapter 1 §15</a>.</p>
 </blockquote>
 <p>The new SPTS has <strong>15 skills</strong>. Thirteen are unlocked by <strong>Sath's main quests</strong>; Walk/Run and Punch are available from the start. Skills live in <strong>Menu → Skills</strong>, where you also see their level (LVL), default keys and controller buttons. Keys can be rebound after <strong>Main Quest Tier 5</strong>. [S14, S15]</p>
 <p><strong>In this chapter</strong></p>
@@ -4765,9 +4782,9 @@ nav.side a.active .nav-num { color: var(--accent); }
 <article class="doc" id="doc-ch06" data-group="chapter" data-title="Part VI — Quests and NPCs">
 <h1 id="ch06--part-vi--quests-and-npcs">Part VI — Quests and NPCs</h1>
 <blockquote>
-<p><strong>Applies to:</strong> new SPTS (place 2202352383), v1.23, researched 2026-12-09. Labels <strong>T1 C P R D U</strong> — see <a href="#ch01--15-how-to-read-this-guide-confidence-labels">Chapter 1 §15</a>.</p>
+<p><strong>Applies to:</strong> new SPTS (place 2202352383), v1.24, researched 2026-12-10. Labels <strong>T1 C P R D U</strong> — see <a href="#ch01--15-how-to-read-this-guide-confidence-labels">Chapter 1 §15</a>.</p>
 </blockquote>
-<p>The new SPTS has a <strong>small cast of NPCs</strong> and a <strong>linear quest story</strong> told by one quest giver, <strong>Sath</strong>. There are no branching storylines, no hidden quest givers and no special quests in v1.23. This chapter documents every NPC, all <strong>60 main quests</strong>, the <strong>8 daily</strong> and <strong>8 weekly</strong> quests, their dependencies and the fastest way through them.</p>
+<p>The new SPTS has a <strong>small cast of NPCs</strong> and a <strong>linear quest story</strong> told by one quest giver, <strong>Sath</strong>. There are no branching storylines, no hidden quest givers and no special quests in v1.24. This chapter documents every NPC, all <strong>60 main quests</strong>, the <strong>8 daily</strong> and <strong>8 weekly</strong> quests, their dependencies and the fastest way through them.</p>
 <p><strong>In this chapter</strong></p>
 <ol type="1">
 <li><a href="#ch06--1-quest-system-overview">Quest system overview</a></li>
@@ -5750,7 +5767,7 @@ nav.side a.active .nav-num { color: var(--accent); }
 <section class="sec"><h2 id="ch06--7-special-hidden-and-secret-quests">7. Special, hidden and secret quests</h2><div class="sec-body">
 <ul>
 <li><strong>Special quests: none.</strong> The wiki's Special Quests page reads "No Special Quests Currently Exist in the game" (27 Nov 2026). [S15]</li>
-<li><strong>Hidden quests: none documented</strong> in any source reviewed up to v1.23.</li>
+<li><strong>Hidden quests: none documented</strong> in any source reviewed up to v1.24.</li>
 <li>Classic's Grim Reaper (Soul Reap) and Ghost Rider (Hellfire) quests do <strong>not</strong> exist here.</li>
 <li>The launch post spoke of "31 quests"; the wiki documents 60 quests in 30 tiers. The "31" is unexplained (<strong>U</strong>) — perhaps 30 tiers plus a tutorial, or a pre-launch count.</li>
 </ul>
@@ -5953,9 +5970,14 @@ nav.side a.active .nav-num { color: var(--accent); }
 <td>Three small 2.5K weekly quests removed; weeklies now start at 25K</td>
 <td>T1-mirror</td>
 </tr>
+<tr class="odd">
+<td>1.24</td>
+<td>The quest and training guide arrows no longer disappear in first person</td>
+<td>T1-mirror</td>
+</tr>
 </tbody>
 </table></div>
-<p>"T1-mirror" = the developer's patch notes as copied onto the wiki's Game Updates page. [S10] No open quest bugs are documented for v1.23.</p>
+<p>"T1-mirror" = the developer's patch notes as copied onto the wiki's Game Updates page. [S10] No open quest bugs are documented for v1.24.</p>
 </div></section>
 <section class="sec"><h2 id="ch06--12-open-questions">12. Open questions</h2><div class="sec-body">
 <div class="table-wrap"><table>
@@ -6008,7 +6030,7 @@ nav.side a.active .nav-num { color: var(--accent); }
 <article class="doc" id="doc-ch07" data-group="chapter" data-title="Part VII — World and Locations">
 <h1 id="ch07--part-vii--world-and-locations">Part VII — World and Locations</h1>
 <blockquote>
-<p><strong>Applies to:</strong> new SPTS (place 2202352383), v1.23, researched 2026-12-09. Labels <strong>T1 C P R D U</strong> — see <a href="#ch01--15-how-to-read-this-guide-confidence-labels">Chapter 1 §15</a>.</p>
+<p><strong>Applies to:</strong> new SPTS (place 2202352383), v1.24, researched 2026-12-10. Labels <strong>T1 C P R D U</strong> — see <a href="#ch01--15-how-to-read-this-guide-confidence-labels">Chapter 1 §15</a>.</p>
 </blockquote>
 <p>The launch notes promise <strong>"a remastered city with a day and night cycle"</strong>, and the store page says <strong>"The world has expanded"</strong>. At first you can reach only a small part of the map. Water Run, Teleport and especially <strong>Fly</strong> open the rest, "including the clouds and space". [S01, S10, S19]</p>
 <div class="callout callout-important">
@@ -6942,7 +6964,7 @@ nav.side a.active .nav-num { color: var(--accent); }
 <article class="doc" id="doc-ch08" data-group="chapter" data-title="Part VIII — Combat and PvP">
 <h1 id="ch08--part-viii--combat-and-pvp">Part VIII — Combat and PvP</h1>
 <blockquote>
-<p><strong>Applies to:</strong> new SPTS (place 2202352383), v1.23, researched 2026-12-09. Labels <strong>T1 C P R D U</strong> — see <a href="#ch01--15-how-to-read-this-guide-confidence-labels">Chapter 1 §15</a>.</p>
+<p><strong>Applies to:</strong> new SPTS (place 2202352383), v1.24, researched 2026-12-10. Labels <strong>T1 C P R D U</strong> — see <a href="#ch01--15-how-to-read-this-guide-confidence-labels">Chapter 1 §15</a>.</p>
 </blockquote>
 <p>Combat in the new SPTS comes down to <strong>ratios between stats</strong>: your Fist Strength against their Body Toughness, your Psychic Power against theirs. The thresholds are known. The exact damage and health formulas are <strong>not published</strong>, so this chapter keeps the verified rules separate from estimates, and every calculation shows its inputs.</p>
 <div class="callout callout-warning">
@@ -7597,9 +7619,9 @@ nav.side a.active .nav-num { color: var(--accent); }
 <article class="doc" id="doc-ch09" data-group="chapter" data-title="Part IX — Bosses and Enemies">
 <h1 id="ch09--part-ix--bosses-and-enemies">Part IX — Bosses and Enemies</h1>
 <blockquote>
-<p><strong>Applies to:</strong> new SPTS (place 2202352383), v1.23, researched 2026-12-09. Labels <strong>T1 C P R D U</strong> — see <a href="#ch01--15-how-to-read-this-guide-confidence-labels">Chapter 1 §15</a>.</p>
+<p><strong>Applies to:</strong> new SPTS (place 2202352383), v1.24, researched 2026-12-10. Labels <strong>T1 C P R D U</strong> — see <a href="#ch01--15-how-to-read-this-guide-confidence-labels">Chapter 1 §15</a>.</p>
 </blockquote>
-<p>The new SPTS's PvE content is <strong>ten gangs of enemy NPCs</strong>, from <strong>Tier 1 Bully</strong> to <strong>Tier 10 Overlord</strong>. They drop <strong>Shards</strong> (the currency for wings and presence auras) and <strong>armor</strong>. <strong>There are no bosses, raids or world events</strong> in v1.23: no source mentions one, and the only Roblox "event" on the experience is a pre-relaunch Classic Halloween event. [S17, S09]</p>
+<p>The new SPTS's PvE content is <strong>ten gangs of enemy NPCs</strong>, from <strong>Tier 1 Bully</strong> to <strong>Tier 10 Overlord</strong>. They drop <strong>Shards</strong> (the currency for wings and presence auras) and <strong>armor</strong>. <strong>There are no bosses, raids or world events</strong> in v1.24: no source mentions one, and the only Roblox "event" on the experience is a pre-relaunch Classic Halloween event. [S17, S09]</p>
 <p><strong>In this chapter</strong></p>
 <ol type="1">
 <li><a href="#ch09--1-how-gangs-work">How gangs work</a></li>
@@ -8447,7 +8469,7 @@ nav.side a.active .nav-num { color: var(--accent); }
 <thead>
 <tr class="header">
 <th>Content</th>
-<th>Status in v1.23</th>
+<th>Status in v1.24</th>
 </tr>
 </thead>
 <tbody>
@@ -8563,7 +8585,7 @@ nav.side a.active .nav-num { color: var(--accent); }
 <article class="doc" id="doc-ch10" data-group="chapter" data-title="Part X — Currencies, Items, Equipment and Economy">
 <h1 id="ch10--part-x--currencies-items-equipment-and-economy">Part X — Currencies, Items, Equipment and Economy</h1>
 <blockquote>
-<p><strong>Applies to:</strong> new SPTS (place 2202352383), v1.23, researched 2026-12-09. Labels <strong>T1 C P R D U</strong> — see <a href="#ch01--15-how-to-read-this-guide-confidence-labels">Chapter 1 §15</a>.</p>
+<p><strong>Applies to:</strong> new SPTS (place 2202352383), v1.24, researched 2026-12-10. Labels <strong>T1 C P R D U</strong> — see <a href="#ch01--15-how-to-read-this-guide-confidence-labels">Chapter 1 §15</a>.</p>
 </blockquote>
 <div class="callout callout-important">
 <p class="callout-title">Important</p>
@@ -9976,7 +9998,7 @@ nav.side a.active .nav-num { color: var(--accent); }
 <article class="doc" id="doc-ch11" data-group="chapter" data-title="Part XI — Achievements, Badges, Ranks and Secrets">
 <h1 id="ch11--part-xi--achievements-badges-ranks-and-secrets">Part XI — Achievements, Badges, Ranks and Secrets</h1>
 <blockquote>
-<p><strong>Applies to:</strong> new SPTS (place 2202352383), v1.23, researched 2026-12-09. Labels <strong>T1 C P R D U</strong> — see <a href="#ch01--15-how-to-read-this-guide-confidence-labels">Chapter 1 §15</a>.</p>
+<p><strong>Applies to:</strong> new SPTS (place 2202352383), v1.24, researched 2026-12-10. Labels <strong>T1 C P R D U</strong> — see <a href="#ch01--15-how-to-read-this-guide-confidence-labels">Chapter 1 §15</a>.</p>
 </blockquote>
 <p>The new SPTS has <strong>no in-game achievement list</strong>. Its "achievements" are a <strong>Roblox badge</strong>, cosmetic <strong>ranks</strong>, <strong>reputation titles</strong>, <strong>aura tiers</strong>, <strong>collections</strong> and <strong>squad placements</strong>. This chapter lists all of them, then separates <strong>verified secrets</strong> from <strong>speculation</strong>.</p>
 <p><strong>In this chapter</strong></p>
@@ -10551,7 +10573,7 @@ nav.side a.active .nav-num { color: var(--accent); }
 <article class="doc" id="doc-ch12" data-group="chapter" data-title="Part XII — Optimization and Advanced Strategies">
 <h1 id="ch12--part-xii--optimization-and-advanced-strategies">Part XII — Optimization and Advanced Strategies</h1>
 <blockquote>
-<p><strong>Applies to:</strong> new SPTS (place 2202352383), v1.23, researched 2026-12-09. Labels <strong>T1 C P R D U</strong> — see <a href="#ch01--15-how-to-read-this-guide-confidence-labels">Chapter 1 §15</a>.</p>
+<p><strong>Applies to:</strong> new SPTS (place 2202352383), v1.24, researched 2026-12-10. Labels <strong>T1 C P R D U</strong> — see <a href="#ch01--15-how-to-read-this-guide-confidence-labels">Chapter 1 §15</a>.</p>
 </blockquote>
 <p>This chapter is for experienced players. It explains <strong>why</strong> each strategy works, with the maths. Almost every number here is <strong>D (derived)</strong>: worked out from documented values, not measured in game. The script <a href="https://github.com/evlhfn-code/SPTS-GUIDE/blob/main/SPTS-Definitive-Guide/tools/strategy_math.py"><code>tools/strategy_math.py</code></a> reproduces every derived table — run <code>python3 tools/strategy_math.py</code>.</p>
 <div class="callout callout-important">
@@ -11588,7 +11610,7 @@ work = Σ over each stretch:  (stat gained in that stretch) ÷ (area multiplier 
 <article class="doc" id="doc-ch13" data-group="chapter" data-title="Part XIII — Complete Reference Database">
 <h1 id="ch13--part-xiii--complete-reference-database">Part XIII — Complete Reference Database</h1>
 <blockquote>
-<p><strong>Applies to:</strong> new SPTS (place 2202352383), v1.23, researched 2026-12-09. Labels <strong>T1 C P R D U</strong> — see <a href="#ch01--15-how-to-read-this-guide-confidence-labels">Chapter 1 §15</a>.</p>
+<p><strong>Applies to:</strong> new SPTS (place 2202352383), v1.24, researched 2026-12-10. Labels <strong>T1 C P R D U</strong> — see <a href="#ch01--15-how-to-read-this-guide-confidence-labels">Chapter 1 §15</a>.</p>
 </blockquote>
 <p>This chapter is the <strong>index to every reference table</strong> in the guide, plus short lookup tables for the things that don't fit one topic: multipliers, NPCs, achievements, milestones, settings and the glossary. Every row links to the full explanation.</p>
 <div class="callout callout-tip">
@@ -12016,7 +12038,7 @@ work = Σ over each stretch:  (stat gained in that stretch) ÷ (area multiplier 
 </tr>
 </tbody>
 </table></div>
-<p>There are <strong>no bosses, raids or NPC shops</strong> beyond these (v1.23). [S17]</p>
+<p>There are <strong>no bosses, raids or NPC shops</strong> beyond these (v1.24). [S17]</p>
 <hr />
 </div></section>
 <section class="sec"><h2 id="ch13--7-quests-at-a-glance">7. Quests at a glance</h2><div class="sec-body">
@@ -12644,7 +12666,7 @@ work = Σ over each stretch:  (stat gained in that stretch) ÷ (area multiplier 
 <article class="doc" id="doc-ch14" data-group="chapter" data-title="Part XIV — Frequently Asked Questions">
 <h1 id="ch14--part-xiv--frequently-asked-questions">Part XIV — Frequently Asked Questions</h1>
 <blockquote>
-<p><strong>Applies to:</strong> new SPTS (place 2202352383), v1.23, researched 2026-12-09. Labels <strong>T1 C P R D U</strong> — see <a href="#ch01--15-how-to-read-this-guide-confidence-labels">Chapter 1 §15</a>.</p>
+<p><strong>Applies to:</strong> new SPTS (place 2202352383), v1.24, researched 2026-12-10. Labels <strong>T1 C P R D U</strong> — see <a href="#ch01--15-how-to-read-this-guide-confidence-labels">Chapter 1 §15</a>.</p>
 </blockquote>
 <p>Questions marked <strong>💬</strong> are real questions players asked; the line under each says where. The others are common questions this guide answers anyway. Every answer links to the full explanation.</p>
 <p><strong>Sections</strong></p>
@@ -12737,7 +12759,7 @@ work = Σ over each stretch:  (stat gained in that stretch) ÷ (area multiplier 
 <h3 id="ch14---when-do-daily-and-weekly-quests-reset">💬 When do daily and weekly quests reset?</h3>
 <p><em>Wiki FAQ. [S19]</em> At <strong>12:00 UTC</strong> (weekly reset weekday not documented). Unfinished daily progress is lost. [S15]</p>
 <h3 id="ch14--are-there-special-or-hidden-quests">Are there special or hidden quests?</h3>
-<p><strong>No</strong> special quests exist (wiki, 27 Nov 2026), and no hidden ones are documented up to v1.23. → <a href="#ch06--7-special-hidden-and-secret-quests">Chapter 6 §7</a></p>
+<p><strong>No</strong> special quests exist (wiki, 27 Nov 2026), and no hidden ones are documented up to v1.24. → <a href="#ch06--7-special-hidden-and-secret-quests">Chapter 6 §7</a></p>
 <h3 id="ch14--what-happens-after-tier-30">What happens after Tier 30?</h3>
 <p>You get the Roblox badge <strong>"Completed All Sath's Quests"</strong> and the main-quest list stays empty. → <a href="#ch11--1-roblox-badges">Chapter 11 §1</a></p>
 <h3 id="ch14--does-vip-double-quest-rewards">Does VIP double quest rewards?</h3>
@@ -12930,7 +12952,7 @@ work = Σ over each stretch:  (stat gained in that stretch) ÷ (area multiplier 
 <article class="doc" id="doc-ch15" data-group="chapter" data-title="Part XV — Source Directory, Limitations and Changelog">
 <h1 id="ch15--part-xv--source-directory-limitations-and-changelog">Part XV — Source Directory, Limitations and Changelog</h1>
 <blockquote>
-<p><strong>Guide version 1.2</strong> · research closed <strong>10 December 2026</strong> · game version documented: <strong>1.24</strong> (8 Dec 2026) of <em>Super Power Training Simulator</em>, place 2202352383.</p>
+<p><strong>Guide version 1.2</strong> · research closed <strong>10 December 2026</strong> · game version documented: <strong>1.24</strong> (9 Dec 2026) of <em>Super Power Training Simulator</em>, place 2202352383.</p>
 </blockquote>
 <p>Every source tag in this guide, such as <strong>[S10]</strong>, points to an entry in this chapter. Each entry gives the source's name, direct URL, type, reliability tier, date, what it told us, and which parts of the guide rely on it. The chapter also says what this research could <strong>not</strong> reach, and records what changed in the game and in the guide.</p>
 <p><strong>Contents</strong></p>
@@ -13052,7 +13074,7 @@ work = Σ over each stretch:  (stat gained in that stretch) ÷ (area multiplier 
 <td>Roblox experience record (Games API, store page)</td>
 <td>Official platform data</td>
 <td>1</td>
-<td>place updated 10 Dec 05:35</td>
+<td>place updated 10 Dec 06:52</td>
 <td>Ch 1, 3, 7, 10, 12, 14</td>
 </tr>
 <tr class="even">
@@ -13336,8 +13358,8 @@ work = Σ over each stretch:  (stat gained in that stretch) ÷ (area multiplier 
 <h3 id="ch15--s01--roblox-experience-record">S01 — Roblox experience record</h3>
 <ul>
 <li><strong>URL:</strong> <a href="https://www.roblox.com/games/2202352383/Super-Power-Training-Simulator">https://www.roblox.com/games/2202352383/Super-Power-Training-Simulator</a> · API <a href="https://games.roblox.com/v1/games?universeIds=767752328">https://games.roblox.com/v1/games?universeIds=767752328</a></li>
-<li><strong>Type:</strong> official platform data and store text · <strong>Tier 1</strong> · read 9 Dec 2026, 04:49, 05:31, 06:19, 14:15, 18:47, 20:44 and 20:52, and 10 Dec 05:34 and 05:44</li>
-<li><strong>Information:</strong> name "💥Super Power Training Simulator"; universe 767752328; owner group The State of Mind; created 2018-08-10; 30-player servers; private servers not allowed (<code>createVipServersAllowed: false</code>); 262,988,808 visits and 16,714 players at 05:31; 1,387,064 favourites. The store description names the official AFK features ("Auto Train", "Auto Rejoin"). On 9 Dec the record showed the place <strong>republished at 03:52, 05:09, 06:17, 09:21, 15:18, 20:41 and 20:50 UTC</strong>. It keeps only the latest publish, so any between two readings would not show. Patch 1.24 is dated 9 Dec in the wiki's update log [S10]; which of these publishes it was, no public source says. On 10 Dec it showed two more publishes, at <strong>05:31 and 05:35 UTC</strong>; at 05:44 the wiki's update log still ended at 1.24.</li>
+<li><strong>Type:</strong> official platform data and store text · <strong>Tier 1</strong> · read 9 Dec 2026, 04:49, 05:31, 06:19, 14:15, 18:47, 20:44 and 20:52, and 10 Dec 05:34, 05:44 and 08:30</li>
+<li><strong>Information:</strong> name "💥Super Power Training Simulator"; universe 767752328; owner group The State of Mind; created 2018-08-10; 30-player servers; private servers not allowed (<code>createVipServersAllowed: false</code>); 262,988,808 visits and 16,714 players at 05:31; 1,387,064 favourites. The store description names the official AFK features ("Auto Train", "Auto Rejoin"). On 9 Dec the record showed the place <strong>republished at 03:52, 05:09, 06:17, 09:21, 15:18, 20:41 and 20:50 UTC</strong>. It keeps only the latest publish, so any between two readings would not show. Patch 1.24 is dated 9 Dec in the wiki's update log [S10]; which of these publishes it was, no public source says. On 10 Dec it showed three more publishes, at <strong>05:31, 05:35 and 06:52 UTC</strong>; at 08:30 the wiki's update log still ended at 1.24.</li>
 <li><strong>Supports:</strong> Ch 1 §1–2 (identity, figures), Ch 3 (AFK features), Ch 7 (server size), Ch 10, Ch 12 §5, Ch 14 (private servers, "is SPTS dead?", server size).</li>
 </ul>
 <h3 id="ch15--s02--roblox-develop-api-places-in-the-universe">S02 — Roblox Develop API: places in the universe</h3>
@@ -13411,7 +13433,7 @@ work = Σ over each stretch:  (stat gained in that stretch) ÷ (area multiplier 
 <h3 id="ch15--s10--wiki-game-updates-patch-notes">S10 — Wiki: Game Updates (patch notes)</h3>
 <ul>
 <li><strong>URL:</strong> <a href="https://superpowertrainingsimulator.wiki/updates">https://superpowertrainingsimulator.wiki/updates</a></li>
-<li><strong>Type:</strong> community mirror of the developers' patch notes · <strong>Tier 3</strong> (the content is first-party, labelled <strong>T1</strong> in the chapters) · entries dated 25 Nov – 9 Dec 2026; re-checked 9 Dec 05:31, 14:15 and 18:47 (ending at 1.23), then 20:40, 20:49 and 20:57 (ending at 1.24; the 1.24 entry's warp and tag rules were revised between the 20:49 and 20:57 readings), and 10 Dec 05:34 and 05:44 (still ending at 1.24)</li>
+<li><strong>Type:</strong> community mirror of the developers' patch notes · <strong>Tier 3</strong> (the content is first-party, labelled <strong>T1</strong> in the chapters) · entries dated 25 Nov – 9 Dec 2026; re-checked 9 Dec 05:31, 14:15 and 18:47 (ending at 1.23), then 20:40, 20:49 and 20:57 (ending at 1.24; the 1.24 entry's warp and tag rules were revised between the 20:49 and 20:57 readings), and 10 Dec 05:34, 05:44 and 08:30 (still ending at 1.24)</li>
 <li><strong>Information:</strong> launch notes and patches 1.01–1.24 with dates; see the patch tables for <a href="#ch15--changes-to-documented-mechanics-game-patches-101123">1.01–1.23</a> and <a href="#ch15--changes-to-documented-mechanics-game-patch-124">1.24</a> below.</li>
 <li><strong>Checked against:</strong> a copy of the whole 1.24 announcement [S47], which matches the revised 1.24 entry sentence for sentence.</li>
 <li><strong>Supports:</strong> almost every chapter (133 tags), above all Ch 1, Ch 3, Ch 12 and Ch 14.</li>
@@ -13947,7 +13969,7 @@ work = Σ over each stretch:  (stat gained in that stretch) ÷ (area multiplier 
 <li><strong>Login walls.</strong> The developer's X timeline after 2018 (G4), Roblox group forums and social links (G3), and the developer's DevForum profile could not be read without logging in.</li>
 <li><strong>Two news sites blocked automated access</strong> (Pro Game Guides, Destructoid; HTTP 403). Only their search snippets were used, and only for the "no codes" question.</li>
 <li><strong>Videos could not be played.</strong> YouTube refused automated access and captions were unavailable, so only titles, descriptions, thumbnails and the three automatic stills of each video were examined. Anything only <em>said</em> in a video is not reflected. See <a href="#ch15--video-sources">Video sources</a>.</li>
-<li><strong>The game changes quickly.</strong> 25 releases in 15 days (launch plus 1.01–1.24). On 9 Dec 2026 alone the Roblox record showed seven publishes, from 03:52 to 20:50 UTC; the wiki dates 1.24 to that day without saying which publish it was. Two more followed on 10 Dec, at 05:31 and 05:35 UTC, with no new patch notes by 05:44. Anything after 1.24 is not covered. <code>tools/check_updates.py</code> says when a new patch appears; <a href="https://github.com/evlhfn-code/SPTS-GUIDE/blob/main/SPTS-Definitive-Guide/MAINTENANCE.md">MAINTENANCE.md</a> says how to update the guide.</li>
+<li><strong>The game changes quickly.</strong> 25 releases in 15 days (launch plus 1.01–1.24). On 9 Dec 2026 alone the Roblox record showed seven publishes, from 03:52 to 20:50 UTC; the wiki dates 1.24 to that day without saying which publish it was. Three more followed on 10 Dec, at 05:31, 05:35 and 06:52 UTC, with no new patch notes by 08:30. Anything after 1.24 is not covered. <code>tools/check_updates.py</code> says when a new patch appears; <a href="https://github.com/evlhfn-code/SPTS-GUIDE/blob/main/SPTS-Definitive-Guide/MAINTENANCE.md">MAINTENANCE.md</a> says how to update the guide.</li>
 <li><strong>Snapshot numbers drift.</strong> Player counts, visits, badge holders and Discord members are dated readings; the badge count rose from 473 to 477 within an hour of research.</li>
 <li><strong>Calculated values carry assumptions.</strong> Derived numbers (label <strong>D</strong>) assume continuous ticks with no downtime, the tick times stated in Ch 3, and the passive income of 500 Tokens per minute outside the Safe Zone. Each one shows its formula; the arithmetic is reproducible with <a href="https://github.com/evlhfn-code/SPTS-GUIDE/blob/main/SPTS-Definitive-Guide/tools/strategy_math.py"><code>tools/strategy_math.py</code></a>.</li>
 <li><strong>Free-to-play pacing is extrapolated.</strong> Time-to-goal estimates are calculations, not observed play times.</li>
@@ -13971,11 +13993,11 @@ work = Σ over each stretch:  (stat gained in that stretch) ÷ (area multiplier 
 </tr>
 <tr class="even">
 <td>Last research date</td>
-<td><strong>10 December 2026</strong>: the Roblox record and the wiki's update log re-read at 05:44 UTC, every wiki page at 05:34–05:36 UTC</td>
+<td><strong>10 December 2026</strong>: the Roblox record and the wiki's update log re-read at 08:30 UTC, every wiki page at 05:34–05:36 UTC (none edited since, by the wiki's page index at 08:30)</td>
 </tr>
 <tr class="odd">
 <td>Game version documented</td>
-<td><strong>1.24</strong> (9 Dec 2026). After the 09:21 publish recorded in version 1.1, the record showed publishes at 15:18, 20:41 and 20:50 UTC; the last two came after the 1.24 notes were on the wiki. Which publish is 1.24, no public source says. Two more followed on 10 Dec, at 05:31 and 05:35 UTC, with no new patch notes by 05:44 UTC</td>
+<td><strong>1.24</strong> (9 Dec 2026). After the 09:21 publish recorded in version 1.1, the record showed publishes at 15:18, 20:41 and 20:50 UTC; the last two came after the 1.24 notes were on the wiki. Which publish is 1.24, no public source says. Three more followed on 10 Dec, at 05:31, 05:35 and 06:52 UTC, with no new patch notes by 08:30 UTC</td>
 </tr>
 <tr class="even">
 <td>Scope</td>
@@ -14012,6 +14034,9 @@ work = Σ over each stretch:  (stat gained in that stretch) ÷ (area multiplier 
 <li><strong>Version lines:</strong> this part, <code>research/research-index.md</code> and <code>research/source-directory.md</code> still said guide version 1.0; they now say 1.2.</li>
 <li><strong>"As of 1.23":</strong> five statements (no bosses or raids, no hidden quests, the strongest enemy) were still dated 1.23. Patch 1.24 added none of these, so they now say 1.24 (Ch 7, 9 and 14, and two research notes).</li>
 <li><strong>When the 1.24 notes changed:</strong> Ch 8 said the wiki revised them "a few hours" after posting them. When they were posted is not known (between the 18:47 and 20:40 UTC readings), so it now says the same evening.</li>
+<li><strong>Construction Site:</strong> Ch 7, Ch 9 and <code>tables/locations.md</code> put the Tier 2 Gangster gang at the far end of the city island. The wiki's tier map labels Tier 2 on the second island across the bridge [S17, S19], and recordings show the gang's sign among that island's black steel beams [S30 #56, #57], so the guide and Figure 7.1 now put it there.</li>
+<li><strong>Version lines:</strong> the line at the top of every chapter and table still said game version 1.23 and research on 9 December, and nine more statements were dated 1.23 (no bosses or raids in Ch 9 and 13, no special or hidden quests in Ch 6 and 14 and <code>tables/quests.md</code>, no open quest bugs, the AFK rules in Ch 3). They now say 1.24 and 10 December; patch 1.24 changed none of them. The header of this part dated 1.24 to 8 December; it is 9 December.</li>
+<li><strong>Quest-related patches (Ch 6 §11)</strong> gain 1.24's fix: the quest and training guide arrows no longer disappear in first person [S10, S47].</li>
 </ul>
 <h4 id="ch15--new-in-version-12">New in version 1.2</h4>
 <ul>
@@ -14019,18 +14044,27 @@ work = Σ over each stretch:  (stat gained in that stretch) ÷ (area multiplier 
 <li><a href="#ch10--23-bought-revenges-124">Ch 10 §2.3</a>: revenge prices in Tokens and in playing time; <a href="#ch10--83-skin-slots-124">§8.3</a>: skin slots; <a href="#ch10--12-squads-and-squad-points">§12</a>: allies and enemies.</li>
 <li>Five glossary terms (Ch 13), a new FAQ answer on revenge and three updated ones (Ch 14), the new setting in the settings tables, and the menu's new tabs in Ch 1 §7.</li>
 <li>The wiki's macro page now offers a second version of the macro. The guide's view in <a href="#ch12--13-bugs-exploits-and-unintended-behaviour">Ch 12 §13</a> is unchanged: it neither recommends nor links the macro.</li>
-<li><code>tools/check_updates.py</code> also compares the wiki's page index with the snapshot, so the weekly check notices wiki edits that come without a patch. <a href="https://github.com/evlhfn-code/SPTS-GUIDE/blob/main/SPTS-Definitive-Guide/MAINTENANCE.md">MAINTENANCE.md</a> step 2 says when such edits need a release.</li>
+<li><code>tools/check_updates.py</code> also compares the wiki's page index with the snapshot, so the scheduled check notices wiki edits that come without a patch. Since 10 December the check runs every day (it ran weekly). <a href="https://github.com/evlhfn-code/SPTS-GUIDE/blob/main/SPTS-Definitive-Guide/MAINTENANCE.md">MAINTENANCE.md</a> step 2 says when such edits need a release.</li>
 <li>Shared links to the HTML edition show a preview card (<code>assets/social-card.png</code>).</li>
 <li><strong>The 1.24 announcement itself</strong> (<a href="#ch15--s47--update-124-announcement-supplied-copy">S47</a>), supplied on 10 December: word for word it matches the wiki's revised notes, apart from one word and a closing thank-you, so the warp and tag rules the guide follows are the announcement's.</li>
 <li><strong>Wiki edits of 9 December, 22:32 CET</strong>, both community info (R): Champion and Overlord are inside the Volcano, through a hole in its side (<a href="#ch09--tier-9--champion">Ch 9</a>), and Disciple Presence is a Legendary aura with +2 % FS, BT and PP (<a href="#ch10--73-from-a-quest">Ch 10 §7.3</a>). The new wiki check in <code>tools/check_updates.py</code> found both.</li>
+<li><strong>Where things are:</strong> <a href="#res-map-layout--map-layout-where-the-3d-maps-positions-come-from">research/map-layout.md</a> traces the world's layout by hand from the wiki's two map screenshots [S17, S19] and about twenty video stills [S30], and says how sure each part is. <a href="#ch07--2-schematic-maps">Ch 7 §2</a> gains a table of landmarks: the suspension bridge, the second island with its harbour, the sandbank with the Volcano at its near edge and Fire and Ice at its far end, and the sea's straight edges. No source gives coordinates (D3).</li>
+<li><strong>Fire and Ice:</strong> recordings show the Tier 7 Rogue sign on snow [S30 #76] and the Tier 8 Slayer sign by red trees [S30 #2], so Rogue holds the ice side and Slayer the fire side (R, D6).</li>
+<li><strong>A 3D world map</strong> (<a href="https://evlhfn-code.github.io/SPTS-GUIDE/SPTS-Definitive-Guide/html/map.html">html/map.html</a>): top-down, tilted and turned like an online map, with a street view at fixed spots; each place gives its confidence and the pictures behind its position. Built by <code>tools/build_guide.py</code> from Chapter 7's tables and the layout in <code>tools/world_map.py</code>. Without WebGL it shows Figure 7.1 and the list of places.</li>
+<li><strong>Player tools</strong> (<a href="https://evlhfn-code.github.io/SPTS-GUIDE/SPTS-Definitive-Guide/html/tools.html">html/tools.html</a>): a progress checklist (saved in the browser) and a token calculator, both read from the guide's tables at build time (<code>tools/player_tools.py</code>); the build stops if a table they read has moved.</li>
+<li><strong>A PDF edition</strong>, <code>pdf/The-Definitive-SPTS-Encyclopedia.pdf</code>, made by <code>tools/build_pdf.py</code> with headless Chrome: the start page, the chapters, the tables, the research deliverables and the changelog, with a cover, bookmarks and page numbers. The research notes stay out.</li>
+<li><strong>Figure 7.1</strong> is redrawn as a side view of the whole world by height, with every training area, gang and Zen Temple spot (<code>tools/render_world_map.py</code>).</li>
+<li><strong>Search engines:</strong> <code>sitemap.xml</code> at the site's root and structured data (JSON-LD) on every page.</li>
+<li><strong>Accessibility:</strong> every page was checked with axe-core against WCAG 2.1 A and AA, in light and dark themes, on a desktop and a phone screen, and the problems found were fixed.</li>
 </ul>
 <h4 id="ch15--fixes-to-the-html-edition">Fixes to the HTML edition</h4>
 <ul>
 <li><strong>Robux prices shown as a formula.</strong> Since version 1.0, 20 passages with two dollar signs in one paragraph (Robux prices such as "400 R$ … 800 R$") were typeset as a maths formula: italic letters, no spaces. Pandoc's dollar maths is now off, and the Markdown writes the sign as <code>\$</code>, so Obsidian and other viewers cannot misread it either. GitHub showed these passages correctly.</li>
 <li><strong>Pages scrolled sideways on phones.</strong> Long web addresses, file paths and headings did not wrap, so a 390-pixel-wide phone got a 590-pixel-wide page. They wrap now; checked on four phone and tablet sizes with every section open.</li>
+<li><strong>Figure 7.1 was too small to read on a phone.</strong> It now keeps a readable width and scrolls sideways in its own box, with a link to open it full size.</li>
 </ul>
 <h4 id="ch15--still-open-after-version-12">Still open after version 1.2</h4>
-<p>New: <strong>C8</strong>, what "completely hidden" hides that invisibility does not. <strong>C6</strong> now also asks what a revenge win pays. Resolved: <strong>F11</strong> ("Body Lock Chain"). The publishes of 10 December (05:31 and 05:35 UTC) came without patch notes; if they changed anything, the guide does not cover it. The rest is as listed under version 1.1 and 1.0 below.</p>
+<p>New: <strong>C8</strong>, what "completely hidden" hides that invisibility does not. <strong>C6</strong> now also asks what a revenge win pays. Resolved: <strong>F11</strong> ("Body Lock Chain"). Partly answered: <strong>D3</strong> (where things are; see research/map-layout.md) and <strong>D6</strong> (which side of Fire and Ice each gang holds). The publishes of 10 December (05:31, 05:35 and 06:52 UTC) came without patch notes; if they changed anything, the guide does not cover it. The rest is as listed under version 1.1 and 1.0 below.</p>
 <h3 id="ch15--version-11--9-december-2026">Version 1.1 — 9 December 2026</h3>
 <div class="table-wrap"><table>
 <thead>
@@ -14436,7 +14470,7 @@ work = Σ over each stretch:  (stat gained in that stretch) ÷ (area multiplier 
 <article class="doc" id="doc-tab-stats" data-group="table" data-title="Appendix A — Stats Reference">
 <h1 id="tab-stats--stats-reference">Appendix A — Stats Reference</h1>
 <blockquote>
-<p><strong>Applies to:</strong> new SPTS (place 2202352383), v1.23, researched 2026-12-09. Labels <strong>T1 C P R D U</strong> — see <a href="#ch01--15-how-to-read-this-guide-confidence-labels">Chapter 1 §15</a>. Part of the <a href="#ch13--part-xiii--complete-reference-database">reference database</a>. Full explanations: <a href="#ch02--part-ii--complete-stat-encyclopedia">Chapter 2</a>.</p>
+<p><strong>Applies to:</strong> new SPTS (place 2202352383), v1.24, researched 2026-12-10. Labels <strong>T1 C P R D U</strong> — see <a href="#ch01--15-how-to-read-this-guide-confidence-labels">Chapter 1 §15</a>. Part of the <a href="#ch13--part-xiii--complete-reference-database">reference database</a>. Full explanations: <a href="#ch02--part-ii--complete-stat-encyclopedia">Chapter 2</a>.</p>
 </blockquote>
 <p><strong>Contents</strong></p>
 <ul>
@@ -14957,7 +14991,7 @@ work = Σ over each stretch:  (stat gained in that stretch) ÷ (area multiplier 
 <article class="doc" id="doc-tab-training" data-group="table" data-title="Appendix B — Training Reference">
 <h1 id="tab-training--training-reference">Appendix B — Training Reference</h1>
 <blockquote>
-<p><strong>Applies to:</strong> new SPTS (place 2202352383), v1.23, researched 2026-12-09. Labels <strong>T1 C P R D U</strong> — see <a href="#ch01--15-how-to-read-this-guide-confidence-labels">Chapter 1 §15</a>. Part of the <a href="#ch13--part-xiii--complete-reference-database">reference database</a>. Full explanations: <a href="#ch03--part-iii--complete-training-encyclopedia">Chapter 3</a>; strategy: <a href="#ch12--part-xii--optimization-and-advanced-strategies">Chapter 12</a>.</p>
+<p><strong>Applies to:</strong> new SPTS (place 2202352383), v1.24, researched 2026-12-10. Labels <strong>T1 C P R D U</strong> — see <a href="#ch01--15-how-to-read-this-guide-confidence-labels">Chapter 1 §15</a>. Part of the <a href="#ch13--part-xiii--complete-reference-database">reference database</a>. Full explanations: <a href="#ch03--part-iii--complete-training-encyclopedia">Chapter 3</a>; strategy: <a href="#ch12--part-xii--optimization-and-advanced-strategies">Chapter 12</a>.</p>
 </blockquote>
 <p><code>gain = area or equipment multiplier × token multiplier × (1 + bonus %)</code> — bonus % applies to FS, BT and PP only. Token multiplier prices: <a href="#tab-requirements--token-multiplier-prices">requirements.md</a>. [S13]</p>
 <p><strong>Contents</strong></p>
@@ -15617,7 +15651,7 @@ work = Σ over each stretch:  (stat gained in that stretch) ÷ (area multiplier 
 <article class="doc" id="doc-tab-locations" data-group="table" data-title="Appendix C — Locations Reference">
 <h1 id="tab-locations--locations-reference">Appendix C — Locations Reference</h1>
 <blockquote>
-<p><strong>Applies to:</strong> new SPTS (place 2202352383), v1.23, researched 2026-12-09. Labels <strong>T1 C P R D U</strong> — see <a href="#ch01--15-how-to-read-this-guide-confidence-labels">Chapter 1 §15</a>. Part of the <a href="#ch13--part-xiii--complete-reference-database">reference database</a>. Full explanations and the map: <a href="#ch07--part-vii--world-and-locations">Chapter 7</a> · <a href="https://github.com/evlhfn-code/SPTS-GUIDE/blob/main/SPTS-Definitive-Guide/assets/maps/world-schematic.svg">schematic map</a> (not to scale).</p>
+<p><strong>Applies to:</strong> new SPTS (place 2202352383), v1.24, researched 2026-12-10. Labels <strong>T1 C P R D U</strong> — see <a href="#ch01--15-how-to-read-this-guide-confidence-labels">Chapter 1 §15</a>. Part of the <a href="#ch13--part-xiii--complete-reference-database">reference database</a>. Full explanations and the map: <a href="#ch07--part-vii--world-and-locations">Chapter 7</a> · <a href="https://github.com/evlhfn-code/SPTS-GUIDE/blob/main/SPTS-Definitive-Guide/assets/maps/world-schematic.svg">schematic map</a> (not to scale).</p>
 </blockquote>
 <p>The world has three layers: the <strong>City Island</strong> (spawn), the <strong>sea</strong> with its islands, and the <strong>sky</strong> (needs Fly). Positions come from text descriptions, not measured coordinates. [S19, S12, S17]</p>
 <p><strong>Contents</strong></p>
@@ -15958,7 +15992,7 @@ work = Σ over each stretch:  (stat gained in that stretch) ÷ (area multiplier 
 <article class="doc" id="doc-tab-powers" data-group="table" data-title="Appendix D — Powers and Abilities Reference">
 <h1 id="tab-powers--powers-and-abilities-reference">Appendix D — Powers and Abilities Reference</h1>
 <blockquote>
-<p><strong>Applies to:</strong> new SPTS (place 2202352383), v1.23, researched 2026-12-09. Labels <strong>T1 C P R D U</strong> — see <a href="#ch01--15-how-to-read-this-guide-confidence-labels">Chapter 1 §15</a>. Part of the <a href="#ch13--part-xiii--complete-reference-database">reference database</a>. Full skill cards: <a href="#ch05--part-v--powers-abilities-and-skills">Chapter 5</a>; combat use: <a href="#ch08--part-viii--combat-and-pvp">Chapter 8</a>.</p>
+<p><strong>Applies to:</strong> new SPTS (place 2202352383), v1.24, researched 2026-12-10. Labels <strong>T1 C P R D U</strong> — see <a href="#ch01--15-how-to-read-this-guide-confidence-labels">Chapter 1 §15</a>. Part of the <a href="#ch13--part-xiii--complete-reference-database">reference database</a>. Full skill cards: <a href="#ch05--part-v--powers-abilities-and-skills">Chapter 5</a>; combat use: <a href="#ch08--part-viii--combat-and-pvp">Chapter 8</a>.</p>
 </blockquote>
 <p>Thirteen skills come from <strong>Sath's main quests</strong> (unlocking a skill equips it); Walk/Run and Punch are available from the start, though how they unlock is not documented (U). Keys can be rebound after Tier 5 (Menu → Skills). [S14, S15]</p>
 <p><strong>Contents</strong></p>
@@ -16291,7 +16325,7 @@ work = Σ over each stretch:  (stat gained in that stretch) ÷ (area multiplier 
 <article class="doc" id="doc-tab-quests" data-group="table" data-title="Appendix E — Quests Reference">
 <h1 id="tab-quests--quests-reference">Appendix E — Quests Reference</h1>
 <blockquote>
-<p><strong>Applies to:</strong> new SPTS (place 2202352383), v1.23, researched 2026-12-09. Labels <strong>T1 C P R D U</strong> — see <a href="#ch01--15-how-to-read-this-guide-confidence-labels">Chapter 1 §15</a>. Part of the <a href="#ch13--part-xiii--complete-reference-database">reference database</a>. Walkthrough and strategy: <a href="#ch06--part-vi--quests-and-npcs">Chapter 6</a> · <a href="#ch12--8-quest-efficiency">Chapter 12 §8</a>.</p>
+<p><strong>Applies to:</strong> new SPTS (place 2202352383), v1.24, researched 2026-12-10. Labels <strong>T1 C P R D U</strong> — see <a href="#ch01--15-how-to-read-this-guide-confidence-labels">Chapter 1 §15</a>. Part of the <a href="#ch13--part-xiii--complete-reference-database">reference database</a>. Walkthrough and strategy: <a href="#ch06--part-vi--quests-and-npcs">Chapter 6</a> · <a href="#ch12--8-quest-efficiency">Chapter 12 §8</a>.</p>
 </blockquote>
 <p><strong>Contents</strong></p>
 <ul>
@@ -16693,7 +16727,7 @@ work = Σ over each stretch:  (stat gained in that stretch) ÷ (area multiplier 
 <thead>
 <tr class="header">
 <th>Type</th>
-<th>Status (v1.23)</th>
+<th>Status (v1.24)</th>
 <th>Conf.</th>
 </tr>
 </thead>
@@ -16768,7 +16802,7 @@ work = Σ over each stretch:  (stat gained in that stretch) ÷ (area multiplier 
 <article class="doc" id="doc-tab-items" data-group="table" data-title="Appendix F — Items and Economy Reference">
 <h1 id="tab-items--items-and-economy-reference">Appendix F — Items and Economy Reference</h1>
 <blockquote>
-<p><strong>Applies to:</strong> new SPTS (place 2202352383), v1.23, researched 2026-12-09. Labels <strong>T1 C P R D U</strong> — see <a href="#ch01--15-how-to-read-this-guide-confidence-labels">Chapter 1 §15</a>. Part of the <a href="#ch13--part-xiii--complete-reference-database">reference database</a>. Full explanations: <a href="#ch10--part-x--currencies-items-equipment-and-economy">Chapter 10</a> (economy) and <a href="#ch09--part-ix--bosses-and-enemies">Chapter 9</a> (drops).</p>
+<p><strong>Applies to:</strong> new SPTS (place 2202352383), v1.24, researched 2026-12-10. Labels <strong>T1 C P R D U</strong> — see <a href="#ch01--15-how-to-read-this-guide-confidence-labels">Chapter 1 §15</a>. Part of the <a href="#ch13--part-xiii--complete-reference-database">reference database</a>. Full explanations: <a href="#ch10--part-x--currencies-items-equipment-and-economy">Chapter 10</a> (economy) and <a href="#ch09--part-ix--bosses-and-enemies">Chapter 9</a> (drops).</p>
 </blockquote>
 <p><strong>Contents</strong></p>
 <ul>
@@ -17647,7 +17681,7 @@ work = Σ over each stretch:  (stat gained in that stretch) ÷ (area multiplier 
 <article class="doc" id="doc-tab-requirements" data-group="table" data-title="Appendix G — Requirements Reference">
 <h1 id="tab-requirements--requirements-reference">Appendix G — Requirements Reference</h1>
 <blockquote>
-<p><strong>Applies to:</strong> new SPTS (place 2202352383), v1.23, researched 2026-12-09. Labels <strong>T1 C P R D U</strong> — see <a href="#ch01--15-how-to-read-this-guide-confidence-labels">Chapter 1 §15</a>. Part of the <a href="#ch13--part-xiii--complete-reference-database">reference database</a>.</p>
+<p><strong>Applies to:</strong> new SPTS (place 2202352383), v1.24, researched 2026-12-10. Labels <strong>T1 C P R D U</strong> — see <a href="#ch01--15-how-to-read-this-guide-confidence-labels">Chapter 1 §15</a>. Part of the <a href="#ch13--part-xiii--complete-reference-database">reference database</a>.</p>
 </blockquote>
 <p>Every gate in the game in one place: what unlocks what, and what each rank, title and token upgrade needs.</p>
 <p><strong>Contents</strong></p>
@@ -20921,7 +20955,7 @@ work = Σ over each stretch:  (stat gained in that stretch) ÷ (area multiplier 
 </tr>
 <tr class="odd">
 <td>Last updated</td>
-<td>2026-12-10T05:35Z at the last check (10 Dec, 05:44 UTC). Readings on 10 Dec showed 05:31Z and 05:35Z; on 9 Dec 03:52Z, 05:09Z, 06:17Z, 09:21Z, 15:18Z, 20:41Z and 20:50Z; the API keeps only the latest</td>
+<td>2026-12-10T06:52Z at the last check (10 Dec, 08:30 UTC). Readings on 10 Dec showed 05:31Z, 05:35Z and 06:52Z; on 9 Dec 03:52Z, 05:09Z, 06:17Z, 09:21Z, 15:18Z, 20:41Z and 20:50Z; the API keeps only the latest</td>
 <td>Games API <code>updated</code></td>
 </tr>
 <tr class="even">
@@ -28378,11 +28412,11 @@ work = Σ over each stretch:  (stat gained in that stretch) ÷ (area multiplier 
 </tr>
 <tr class="even">
 <td>Last research date</td>
-<td><strong>10 December 2026</strong>: the game's update record and the wiki's update log re-read at 05:44 UTC, every wiki page at 05:34–05:36 UTC</td>
+<td><strong>10 December 2026</strong>: the game's update record and the wiki's update log re-read at 08:30 UTC, every wiki page at 05:34–05:36 UTC (none edited since, by the wiki's page index at 08:30)</td>
 </tr>
 <tr class="odd">
 <td>Game version documented</td>
-<td><strong>1.24</strong> (9 December 2026). The place was published again at 20:41 and 20:50 UTC, after the 1.24 notes were on the wiki, and on 10 December at 05:31 and 05:35 UTC, with no new patch notes by 05:44 UTC.</td>
+<td><strong>1.24</strong> (9 December 2026). The place was published again at 20:41 and 20:50 UTC, after the 1.24 notes were on the wiki, and on 10 December at 05:31, 05:35 and 06:52 UTC, with no new patch notes by 08:30 UTC.</td>
 </tr>
 <tr class="even">
 <td>Scope</td>
@@ -28407,6 +28441,8 @@ work = Σ over each stretch:  (stat gained in that stretch) ÷ (area multiplier 
 <li>The wiki's macro page offers a second version of the macro. The guide's view (<a href="#ch12--13-bugs-exploits-and-unintended-behaviour">Ch 12 §13</a>) is unchanged: it neither recommends nor links the macro.</li>
 <li>A copy of the whole 1.24 announcement, supplied on 10 December, matches the wiki's revised notes apart from one word and a closing thank-you. It is kept in <code>research/raw/supplied/</code> and cited as S47.</li>
 <li>Wiki edits of 9 December, 22:32 CET (community info): Champion and Overlord are inside the Volcano, through a hole in its side; Disciple Presence is a Legendary aura with +2 % FS, BT and PP.</li>
+<li><strong>Where things are.</strong> The world's layout, traced by hand from the wiki's two map screenshots and about twenty video stills (<a href="#res-map-layout--map-layout-where-the-3d-maps-positions-come-from">research/map-layout.md</a>): a suspension bridge joins the city to a second island with a harbour; the Volcano stands at the near edge of a large, flat sandbank, with Fire and Ice at its far end; seen from high up, the sea is a square with straight edges. No source gives coordinates, so distances and heights stay unknown (D3).</li>
+<li><strong>Fire and Ice:</strong> recordings show the Tier 7 Rogue sign on the snowy side and the Tier 8 Slayer sign by red trees (R; open question D6, partly answered).</li>
 </ul>
 <h3 id="changelog--corrected-inaccuracies">Corrected inaccuracies</h3>
 <ul>
@@ -28414,13 +28450,20 @@ work = Σ over each stretch:  (stat gained in that stretch) ÷ (area multiplier 
 <li>The HTML edition showed 20 passages with two Robux prices ("400 R$ … 800 R$") as a maths formula, since version 1.0. They read as written now; see <a href="#ch15--fixes-to-the-html-edition">Part XV</a>.</li>
 <li>Five statements were still dated game version 1.23 (no bosses or raids, no hidden quests, the strongest enemy); they now say 1.24, which added none of these.</li>
 <li>Ch 8 said the wiki revised the 1.24 notes "a few hours" after posting them. When they were posted is not known, so it now says the same evening.</li>
+<li><strong>Construction Site:</strong> the guide put the Tier 2 Gangster gang at the far end of the city island. The wiki's tier map labels Tier 2 on the second island across the bridge, and recordings show the gang's sign among that island's black steel beams, so Ch 7, Ch 9, <code>tables/locations.md</code> and Figure 7.1 now put it there.</li>
+<li><strong>Version lines:</strong> the line at the top of every chapter and table still said game version 1.23 and research on 9 December, and nine more statements were dated 1.23 (no bosses or raids, no special or hidden quests, no open quest bugs, the AFK rules). They now say 1.24 and 10 December; patch 1.24 changed none of them. Part XV dated 1.24 to 8 December; it is 9 December. Ch 6's list of quest-related patches gains 1.24's fix: the guide arrows no longer disappear in first person.</li>
 </ul>
 <h3 id="changelog--information-that-remains-unverified">Information that remains unverified</h3>
-<p>New open question: C8 (what "completely hidden" hides). C6 now also asks what a revenge win pays. The 10 December publishes (05:31 and 05:35 UTC) came without patch notes, and the two wiki edits above are community info (R). The full list is in <a href="#res-unresolved-questions--unresolved-questions-conflicts--research-gaps">research/unresolved-questions.md</a>.</p>
+<p>New open question: C8 (what "completely hidden" hides). C6 now also asks what a revenge win pays. D3 (where things are) and D6 (which side of Fire and Ice each gang holds) are partly answered. The 10 December publishes (05:31, 05:35 and 06:52 UTC) came without patch notes, and the two wiki edits above are community info (R). The full list is in <a href="#res-unresolved-questions--unresolved-questions-conflicts--research-gaps">research/unresolved-questions.md</a>.</p>
 <h3 id="changelog--added-in-this-release">Added in this release</h3>
 <ul>
-<li><code>tools/check_updates.py</code> also lists wiki pages edited since the snapshot, so the weekly check notices wiki edits that come without a patch.</li>
+<li><code>tools/check_updates.py</code> also lists wiki pages edited since the snapshot, so the scheduled check notices wiki edits that come without a patch. The check now runs every day (it ran weekly).</li>
 <li>The HTML edition fits phone screens (no sideways scrolling), and shared links show a preview card.</li>
+<li><strong>A 3D world map</strong> (<a href="https://evlhfn-code.github.io/SPTS-GUIDE/SPTS-Definitive-Guide/html/map.html">html/map.html</a>): look straight down, tilt and turn it like an online map, or walk a street view between fixed spots. Each place says how sure its position is and which pictures put it there. It is built from Chapter 7's tables and the traced layout in <code>tools/world_map.py</code>.</li>
+<li><strong>Player tools</strong> (<a href="https://evlhfn-code.github.io/SPTS-GUIDE/SPTS-Definitive-Guide/html/tools.html">html/tools.html</a>): a progress checklist and a token calculator, read from the guide's tables when the site is built.</li>
+<li><strong>A PDF edition</strong> (<a href="https://github.com/evlhfn-code/SPTS-GUIDE/blob/main/SPTS-Definitive-Guide/pdf/The-Definitive-SPTS-Encyclopedia.pdf">pdf/The-Definitive-SPTS-Encyclopedia.pdf</a>), made by <code>tools/build_pdf.py</code>: the start page, the chapters, the tables, the research deliverables and this changelog, with bookmarks and page numbers.</li>
+<li><strong>Figure 7.1 redrawn</strong> as a side view of the whole world by height (<code>tools/render_world_map.py</code>), and Chapter 7 gains a table of landmarks.</li>
+<li><strong>For search engines and assistive technology:</strong> <code>sitemap.xml</code> and structured data on every page, and every page passes axe-core's WCAG 2.1 A and AA checks, light and dark, on a desktop and a phone screen.</li>
 </ul>
 <hr />
 </div></section>

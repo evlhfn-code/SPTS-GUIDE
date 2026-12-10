@@ -1,6 +1,6 @@
 # Part XIV — Frequently Asked Questions
 
-> **Applies to:** new SPTS (place 2202352383), v1.23, researched 2026-12-09.
+> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](01-introduction.md#15-how-to-read-this-guide-confidence-labels).
 
 Questions marked **💬** are real questions players asked; the line under each says where.
@@ -181,7 +181,7 @@ still playable with the **SPTS CLASSIC** button. [S16, S19]
 At **12:00 UTC** (weekly reset weekday not documented). Unfinished daily progress is lost. [S15]
 
 ### Are there special or hidden quests?
-**No** special quests exist (wiki, 27 Nov 2026), and no hidden ones are documented up to v1.23.
+**No** special quests exist (wiki, 27 Nov 2026), and no hidden ones are documented up to v1.24.
 → [Chapter 6 §7](06-quests-and-npcs.md#7-special-hidden-and-secret-quests)
 
 ### What happens after Tier 30?

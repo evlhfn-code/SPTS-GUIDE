@@ -8,7 +8,7 @@ mechanical part; the judgement (what a change means, how sure we are) stays with
 [2. See what changed on the wiki](#2-see-what-changed-on-the-wiki) ·
 [3. Apply the patch notes](#3-apply-the-patch-notes) · [4. Apply wiki edits](#4-apply-wiki-edits) ·
 [5. Record the release](#5-record-the-release) · [6. Rebuild and check](#6-rebuild-and-check) ·
-[7. Publish](#7-publish) · [Weekly check](#weekly-check)
+[7. Publish](#7-publish) · [Daily check](#daily-check)
 
 ## Rules
 
@@ -119,15 +119,33 @@ and write the capture time into the snapshot's README.
 ## 6. Rebuild and check
 
 ```
-python3 tools/build_guide.py            # MASTER-TOC.md, MASTER-GUIDE.md, html/index.html
+python3 tools/build_guide.py            # MASTER-TOC.md, MASTER-GUIDE.md, html/index.html,
+                                        # html/tools.html, html/map.html and ../sitemap.xml
 python3 tools/check_links.py            # every link and heading anchor
 python3 tools/strategy_math.py          # when Part XII's inputs changed
 python3 tools/render_diagrams.py        # only when a Mermaid diagram changed (needs mermaid-cli)
+python3 tools/render_world_map.py       # when Figure 7.1's places or numbers changed
+python3 tools/build_pdf.py              # once per release, last (needs Chrome or Chromium)
 ```
 
 The HTML edition needs pandoc 2.11 or later (`--no-html` skips it). `python3 tools/build_guide.py
 --check` exits 1 when a generated file is out of date. Commit the sources and the generated files
 together.
+
+What follows the guide by itself, and what you change by hand:
+
+- **Player tools** (`html/tools.html`): the checklist and the calculator read their items and
+  numbers from the tables and Chapter 10 at build time. If a table they read moves or no longer
+  adds up, the build stops and says which; fix the table or `tools/player_tools.py`.
+- **3D world map** (`html/map.html`): what each place is, trains and holds comes from Chapter 7's
+  tables at build time. *Where* it is comes from `LAYOUT` in `tools/world_map.py`, traced by
+  hand ([research/map-layout.md](research/map-layout.md)). A new place in Chapter 7 is listed
+  as "not on the map" until you give it a position there.
+- **Figure 7.1** (`assets/maps/world-schematic.svg`): its names and numbers are copied into
+  `tools/render_world_map.py`. Change them there and run it; `--check` says whether the SVG
+  is current.
+- **PDF edition** (`pdf/`): a large binary file, so it is made once per release rather than on
+  every edit. With `pikepdf` installed it is compressed to about a third of its size.
 
 ## 7. Publish
 
@@ -144,10 +162,10 @@ together.
   in Discord or elsewhere shows the title, a description and `assets/social-card.png`. The image
   carries no version number; `tools/html-template/social-card.html` says how to redo it.
 
-## Weekly check
+## Daily check
 
-Since 9 December 2026 a scheduled Claude Code task runs every Monday at 20:37 UTC. It runs
-step 1. If the game has a patch the guide does not cover, or wiki edits change what the guide says
+A scheduled Claude Code task runs every day at 20:37 UTC (until 10 December 2026, every
+Monday). It runs step 1. If the game has a patch the guide does not cover, or wiki edits change what the guide says
 (step 2), it works through steps 2–6 on a new branch and opens a pull request for review; it never
 merges. When nothing is new, it changes nothing. Its runs arrive in a Claude Code session called "SPTS guide maintenance", which was
 started with this repository attached so that it can push; keep that session. The task can be

@@ -64,7 +64,7 @@ GUIDE = {
     "game_version": "1.24",
     # newest Roblox publish of the place that the guide has recorded (S01); read by
     # tools/check_updates.py, not shown in the outputs
-    "place_updated": "2026-12-10T05:35:47Z",
+    "place_updated": "2026-12-10T06:52:02Z",
 }
 # Where the HTML edition sends links to repository files it does not contain
 # (scripts, licence, raw snapshots). --link-base relative gives paths from html/.
