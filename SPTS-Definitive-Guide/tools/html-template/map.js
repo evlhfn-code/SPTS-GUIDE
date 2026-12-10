@@ -922,8 +922,21 @@ void main(){
     for (let i = shownBoxes.length - 1; i >= 0; i--) { const b = shownBoxes[i].box; if (x >= b[0] && x <= b[2] && y >= b[1] && y <= b[3]) return shownBoxes[i].id; }
     return null;
   }
+  // the buttons, notes and hints over the map: no name goes under them
+  let furn = null, furnT = 0;
+  function furniture() {
+    const cr = canvas.getBoundingClientRect(), out = [];
+    for (const el of doc.querySelectorAll('#ctrl, #map-hint, #map-note, .map-sel, #sv-exit, #sv-where, .sv-pick, #sv-mini')) {
+      if (el.hidden || !el.offsetParent) continue; // hidden itself, or inside the hidden street view controls
+      const r = el.getBoundingClientRect();
+      if (r.width && r.height) out.push([r.left - cr.left - 4, r.top - cr.top - 4, r.right - cr.left + 4, r.bottom - cr.top + 4]);
+    }
+    return out;
+  }
   function placeLabels() {
-    const boxes = [];
+    const now = performance.now();
+    if (!furn || now - furnT > 250) { furn = furniture(); furnT = now; }
+    const boxes = furn.slice();
     shownBoxes = [];
     const items = [];
     for (const L of labels) {
@@ -948,7 +961,8 @@ void main(){
       const { L, s } = it;
       const w = L.w, h = L.h;
       const box = [s[0] - w / 2, s[1] - h - 6, s[0] + w / 2, s[1] - 6];
-      if (!(it.sel && !L.sub) && boxes.some(b => box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1])) {
+      const cut = box[0] < 2 || box[2] > Wpx - 2 || box[1] < 2; // would be cut off at the edge
+      if (!(it.sel && !L.sub) && (cut || boxes.some(b => box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1]))) {
         if (L.shown) { L.el.style.display = 'none'; L.shown = false; }
         continue;
       }
@@ -1410,7 +1424,7 @@ void main(){
   hint.textContent = coarse ? 'Drag to move · pinch to zoom · two fingers to tilt'
     : 'Drag to move · scroll to zoom · right-drag to turn and tilt';
   hint.hidden = false;
-  ['pointerdown', 'wheel', 'keydown'].forEach(ev => canvas.addEventListener(ev, () => { hint.hidden = true; }, { once: true }));
+  ['pointerdown', 'wheel', 'keydown'].forEach(ev => canvas.addEventListener(ev, () => { hint.hidden = true; furn = null; dirty = true; }, { once: true }));
   const savedNight = store.get('spts-map-night');
   setNight(savedNight ? savedNight === '1' : theme === 'dark');
   const m = /^#place-([a-z0-9-]+)$/.exec(location.hash);

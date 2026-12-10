@@ -168,7 +168,7 @@ VIEWPOINTS = [
     ["park", "City park", [-892, 9, -1018], 175, ["spawn", "shop", "gym", "plaza", "bridge-n"]],
     ["gym", "Gym", [-1044, 9, -966], 125, ["park", "shop", "bridge-n"]],
     ["plaza", "Leaderboard plaza", [-728, 9, -918], 112, ["park", "bridge-n", "storm"]],
-    ["bridge-n", "Bridge, city end", [-921, 30, -878], 186, ["park", "gym", "plaza", "bridge-s"]],
+    ["bridge-n", "Bridge, city end", [-926, 30, -841], 186, ["park", "gym", "plaza", "bridge-s"]],
     ["bridge-s", "Bridge, island end", [-937, 30, -730], 186, ["bridge-n", "frame", "harbour"]],
     ["frame", "Construction Site", [-905, 9, -650], 150, ["bridge-s", "harbour", "campfire"]],
     ["harbour", "Harbour cranes", [-1126, 9, -627], 205, ["bridge-s", "frame"]],
