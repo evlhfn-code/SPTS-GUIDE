@@ -247,8 +247,8 @@ this guide, so it is rated carefully:
 - **Information:** launch notes and patches 1.01–1.24 with dates; see the patch tables for
   [1.01–1.23](#changes-to-documented-mechanics-game-patches-101123) and
   [1.24](#changes-to-documented-mechanics-game-patch-124) below.
-- **Checked against:** a copy of the 1.24 announcement [S47], which matches the revised 1.24
-  entry sentence for sentence in every section it covers.
+- **Checked against:** a copy of the whole 1.24 announcement [S47], which matches the revised
+  1.24 entry sentence for sentence.
 - **Supports:** almost every chapter (133 tags), above all Ch 1, Ch 3, Ch 12 and Ch 14.
 
 ### S11 — Wiki: Stats pages
@@ -509,18 +509,20 @@ about one request per second, TLS on, nothing executed. The full audit is in
 
 ### S47 — Update 1.24 announcement (supplied copy)
 
-- **URL:** none. The text was supplied to the guide on 10 Dec 2026 and is kept in
+- **URL:** none. The text was supplied to the guide in two parts on 10 Dec 2026 and is kept in
   `research/raw/supplied/update-1.24-announcement.txt`. Its markup (a role mention, bold and
   italic text, emoji headings) is a Discord message's, but the guide could not open the post
   itself (S40: the channels need membership), so where and when it was posted is not confirmed.
 - **Type:** copy of the developers' announcement · **Tier 1** as content, like the patch notes
   that S10 mirrors
-- **Information:** the introduction and four sections of patch 1.24: Defeat Log, Skin slots,
-  Squad Allies & Enemies, and Top Squads. Compared word by word, leaving out S10's links to its
-  own pages, they match S10's revised 1.24 entry except for one word ("never costs you your
-  reputation"; S10: "never costs you reputation"). The warp and tag rules are in their revised form. It ends after Top Squads, so
-  the chain, invisibility and phone changes rest on S10 alone.
-- **Supports:** Ch 8 §10.1 (the warp and tag rules it follows are the announcement's).
+- **Information:** the whole announcement of patch 1.24: the introduction; the Defeat Log, Skin
+  slots, Squad Allies & Enemies, Top Squads and "Fixes and small things" sections; and a closing
+  thank-you. Compared word by word, leaving out S10's links to its own pages, it matches S10's
+  revised 1.24 entry except for one word ("never costs you your reputation"; S10: "never costs
+  you reputation") and the thank-you line, which S10 leaves out. The warp and tag rules are in
+  their revised form.
+- **Supports:** Ch 8 §10.1 (the warp and tag rules it follows are the announcement's), and every
+  1.24 change the guide takes from S10.
 
 ---
 
@@ -632,7 +634,7 @@ research found:
 | superpowertrainingsimulator.org (S22) and S23 share wording (Halloween text, quest omissions) | They count as one source, and neither is used for values. |
 | superpowertrainingsimulator.com (S20) is the only site showing its own measurements | Where S20's "Checked in game" row agrees with a wiki row, the value is well supported. |
 | S20 and the wiki share some community data (chain requirements agree to 3–4 significant figures; reputation and pack tables are identical) | Where both rest on "Community" rows, they count as **one** source. |
-| The wiki's patch notes (S10) mirror the developers' own notes | Treated as first-party content reached through a mirror; the original posts sit in the Discord, which could not be read. A copy of the 1.24 announcement supplied on 10 Dec (S47) matches S10 in every section it covers. |
+| The wiki's patch notes (S10) mirror the developers' own notes | Treated as first-party content reached through a mirror; the original posts sit in the Discord, which could not be read. A copy of the whole 1.24 announcement, supplied on 10 Dec (S47), matches S10's 1.24 entry sentence for sentence. |
 
 ---
 
@@ -740,8 +742,8 @@ From the patch notes mirrored by the wiki [S10]; the wiki's pages add the confir
   says when such edits need a release.
 - Shared links to the HTML edition show a preview card (`assets/social-card.png`).
 - **The 1.24 announcement itself** ([S47](#s47--update-124-announcement-supplied-copy)),
-  supplied on 10 December: its Defeat Log, skin, squad and Top Squads sections match the wiki's
-  revised notes, so the warp and tag rules the guide follows are the announcement's.
+  supplied on 10 December: word for word it matches the wiki's revised notes, apart from one word
+  and a closing thank-you, so the warp and tag rules the guide follows are the announcement's.
 - **Wiki edits of 9 December, 22:32 CET**, both community info (R): Champion and Overlord are
   inside the Volcano, through a hole in its side
   ([Ch 9](09-bosses-and-enemies.md#tier-9--champion)), and Disciple Presence is a Legendary

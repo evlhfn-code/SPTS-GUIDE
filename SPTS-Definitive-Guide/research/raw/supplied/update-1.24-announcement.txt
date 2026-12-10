@@ -27,3 +27,17 @@
 • **Added:** the squad member list shows each member's **points this week** and **Total Power**.
 • **Changed:** the Top Squads page now lists the **top 100** squads on both boards (it was 20). *The lower rows fill in during a server's first minutes.*
 • **Changed:** no more 48-hour wait. You wear your squad's **Strongest** place right after you join it, and last week's **Most Active** place only needs your own 300+ points for that squad.
+
+🔧 **Fixes and small things**
+• **Changed (phones and tablets):** the menu is larger, and the Inventory has a layout of its own: a bigger item list, and a tap on an item opens it as a card with large buttons.
+• **Added:** tap a small rule text on the Top Squads, Defeat Log or Allies & Enemies page (or the **?** next to it) to read it in large letters. *Made for phones.*
+• **Changed:** on phones and tablets the Defeat Log rows are larger and its messages show in a large box.
+• **Added:** from **Y - Class** up, the light of your rank emblem also shows in Menu > Info: on the emblem and through your rank's name.
+• **Fixed:** players who join or rejoin a server no longer see invisible players for a moment.
+• **Fixed:** an invisible player's aura no longer stays visible for a few seconds after they vanish.
+• **Changed:** an invisible player with over 1,000 times your Psychic Power is now completely hidden from you. *Closer in power, nothing changes.*
+• **Fixed:** the quest and training guide arrows no longer disappear in first person.
+• **Fixed:** the menu's X is easier to hit on the Top Squads page. *The Back button moved away from it.*
+• **Changed:** a Body Lock Chain is now worn from the Body Toughness at which it trains: Chains I 25T, II 60Qa, III 150Qi, IV 400Sx. *Before, it could be worn from half of that and trained nothing.*
+
+*Thank you for the ideas and the reports!* 💛
