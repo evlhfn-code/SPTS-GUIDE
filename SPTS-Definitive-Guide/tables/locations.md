@@ -1,6 +1,6 @@
 # Locations Reference
 
-> **Applies to:** new SPTS (place 2202352383), v1.23, researched 2026-12-09.
+> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](../chapters/01-introduction.md#15-how-to-read-this-guide-confidence-labels).
 > Part of the [reference database](../chapters/13-reference-database.md). Full explanations and
 > the map: [Chapter 7](../chapters/07-world-and-locations.md) ·

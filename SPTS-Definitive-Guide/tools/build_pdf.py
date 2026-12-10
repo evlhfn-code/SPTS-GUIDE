@@ -57,6 +57,9 @@ PRINT_CSS = """
   .doc { break-before: page; padding-bottom: 0; margin-bottom: 0; border-bottom: 0; }
   .cover + .doc { break-before: page; }
   h1, h2, h3, h4 { break-after: avoid; }
+  /* Chrome builds the bookmarks from the headings and drops the space where a heading wraps
+     ("TrainingSimulator"); hanging the space at the line end keeps it */
+  h1, h2, h3, h4, h5, h6 { white-space: pre-wrap; }
   tr, figure, .callout, pre { break-inside: avoid; }
   table { font-size: .82rem; }
   th, td { padding: .3rem .45rem; }
@@ -65,7 +68,7 @@ PRINT_CSS = """
   figure.diagram svg, figure.diagram svg * { font-family: %(font)s !important; }
 }
 .cover { display: flex; flex-direction: column; justify-content: center; min-height: 250mm; break-after: page; }
-.cover h1 { border: 0; font-size: 2.6rem; line-height: 1.15; margin: 0 0 1rem; }
+.cover .title { font-size: 2.6rem; font-weight: 750; line-height: 1.15; margin: 0 0 1rem; color: var(--fg); }
 .cover .sub { font-size: 1.15rem; color: var(--muted); margin: 0 0 2.5rem; max-width: 36rem; }
 .cover dl { display: grid; grid-template-columns: max-content 1fr; gap: .35rem 1.2rem; margin: 0 0 2.5rem; }
 .cover dt { font-weight: 650; }
@@ -89,7 +92,8 @@ def print_page() -> str:
     g = bg.GUIDE
     cover = (
         '<section class="cover">\n'
-        f'<h1>{html.escape(g["title"])}</h1>\n'
+        # not a heading: the start page's own title follows, and two bookmarks with one name would be noise
+        f'<p class="title">{html.escape(g["title"])}</p>\n'
         '<p class="sub">An unofficial, sourced guide to the rebuilt Super Power Training Simulator on '
         'Roblox: stats, training, quests, powers, combat, items and progression.</p>\n<dl>'
         f'<dt>Guide version</dt><dd>{html.escape(g["version"])}</dd>'
@@ -97,6 +101,7 @@ def print_page() -> str:
         f'<dt>Game version</dt><dd>{html.escape(g["game_version"])}</dd>'
         f'<dt>Online edition</dt><dd><a href="{bg.page_url("html/index.html")}">{bg.page_url("html/index.html")}</a></dd>'
         f'<dt>Player tools</dt><dd><a href="{bg.page_url("html/tools.html")}">{bg.page_url("html/tools.html")}</a></dd>'
+        f'<dt>World map</dt><dd><a href="{bg.page_url("html/map.html")}">{bg.page_url("html/map.html")}</a></dd>'
         f'<dt>Sources</dt><dd><a href="{bg.REPO_URL}">{bg.REPO_URL}</a></dd></dl>\n'
         '<p class="note">Every value carries a label: T1 official, C confirmed, P partly tested, R reported, '
         'R+ reported and checked on a second site, D derived in this guide, U unverified. The research '

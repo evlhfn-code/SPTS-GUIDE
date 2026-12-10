@@ -1,6 +1,6 @@
 # Part XIII — Complete Reference Database
 
-> **Applies to:** new SPTS (place 2202352383), v1.23, researched 2026-12-09.
+> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](01-introduction.md#15-how-to-read-this-guide-confidence-labels).
 
 This chapter is the **index to every reference table** in the guide, plus short lookup tables
@@ -133,7 +133,7 @@ Keys, cooldowns and thresholds: [tables/powers.md](../tables/powers.md).
 | Rec. TP | 65M | 12B | 1.03T | 7.8T | 420T | 41.5Qa | 21.5Qi | 490Qi | 60Sx | 204Sp |
 | Soul Attack PP | 50M | 40B | 300B | 8T | 500T | 15Qa | 100Qi | 1.7Sx | 30Sx | 700Sx |
 
-There are **no bosses, raids or NPC shops** beyond these (v1.23). [S17]
+There are **no bosses, raids or NPC shops** beyond these (v1.24). [S17]
 
 ---
 

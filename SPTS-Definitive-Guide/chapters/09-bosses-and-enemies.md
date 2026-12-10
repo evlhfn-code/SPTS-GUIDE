@@ -1,11 +1,11 @@
 # Part IX — Bosses and Enemies
 
-> **Applies to:** new SPTS (place 2202352383), v1.23, researched 2026-12-09.
+> **Applies to:** new SPTS (place 2202352383), v1.24, researched 2026-12-10.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](01-introduction.md#15-how-to-read-this-guide-confidence-labels).
 
 The new SPTS's PvE content is **ten gangs of enemy NPCs**, from **Tier 1 Bully** to
 **Tier 10 Overlord**. They drop **Shards** (the currency for wings and presence auras) and
-**armor**. **There are no bosses, raids or world events** in v1.23: no source mentions one, and
+**armor**. **There are no bosses, raids or world events** in v1.24: no source mentions one, and
 the only Roblox "event" on the experience is a pre-relaunch Classic Halloween event. [S17, S09]
 
 **In this chapter**
@@ -278,7 +278,7 @@ The helmet alone needs 100 kills on average (50 with the pass). What duplicate p
 
 ## 8. Bosses, raids and events
 
-| Content | Status in v1.23 |
+| Content | Status in v1.24 |
 |---|---|
 | Boss fights | **None documented** |
 | Raids / dungeons | **None documented** |
