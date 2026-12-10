@@ -16,6 +16,7 @@ uncertain, and which chapters need more research. Source IDs are explained in
 | [stats.md](stats.md) | The five stats | Complete; aura ladder disputed (B12) |
 | [training.md](training.md) | Every training spot, leg weights, dumbbells, chains | Complete; some late multipliers single-tested |
 | [locations.md](locations.md) | The map, islands, sky, travel | Partial: relative positions only, no coordinates (D1–D4) |
+| [map-layout.md](map-layout.md) | Where the 3D world map puts each place, and the pictures behind each position | Arrangement checked against several pictures; distances and heights are not (D3) |
 | [powers.md](powers.md) | The 15 skills | Complete for unlocks; damage numbers and cooldowns mostly unknown (C2–C4) |
 | [quests.md](quests.md) | 60 main, 8 daily, 8 weekly quests; NPCs | Complete |
 | [combat.md](combat.md) | PvP rules, gangs, drops | Partial: damage and HP formulas unknown (C1) |
@@ -51,7 +52,7 @@ uncertain, and which chapters need more research. Source IDs are explained in
 | Currencies, packs, wings, auras, armor | S16, S17, S18, S30 | C | A4–A7, A9 | 10, `tables/items.md` |
 | Robux products and passes | S05, S08, S18 | T1 | A3, A8, A11, A12 | 10 |
 | Ranks, reputation, squads, trophy | S16, S10, S30 | C / R | C5, C6, E1, E3, E7, E9 | 10, 11 |
-| World and map | S12, S17, S19, S21 | C / R | D1–D4 | 7, `tables/locations.md` |
+| World and map | S12, S17, S19, S21, S30 | C / R | D1–D4, D6 | 7, `tables/locations.md`, the 3D map |
 | Servers and population | S01, S09, S44 | T1 | D5 | 1, 14 |
 | Codes | S25, S26, S46 | Tier 4 consensus: none exist | — | 14 |
 | Strategy mathematics | derived from the above | D | depends on B8, A1 | 12 (`tools/strategy_math.py`) |
@@ -73,7 +74,7 @@ consequential:
 | Chapter | What is missing | Why it could not be closed |
 |---|---|---|
 | [5 Powers](../chapters/05-powers-and-abilities.md) | Cooldowns, damage of Energy Sphere and Bullet Punch, Killing Intent range | Not documented by any source; needs in-game timing |
-| [7 World](../chapters/07-world-and-locations.md) | A full map with coordinates; which island is which | No source has one; needs exploration |
+| [7 World](../chapters/07-world-and-locations.md) | A full map with coordinates; which island is which | No source has one; an approximate layout is traced from pictures ([map-layout.md](map-layout.md)), but exact positions need exploration |
 | [8 Combat](../chapters/08-combat-and-pvp.md) | Base damage and HP formulas; reputation costs | Needs controlled duels |
 | [9 Enemies](../chapters/09-bosses-and-enemies.md) | Overlord armor set; dismantled-Shard rate | Single source or none |
 | [10 Items](../chapters/10-items-and-economy.md) | Shop-only presence aura prices; wing tier odds; Beginner Wings bonus | Single source or none |

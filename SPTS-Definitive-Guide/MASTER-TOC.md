@@ -150,6 +150,7 @@ Every section of every chapter and reference table, linked. To read the whole gu
 
 - [1. World structure](chapters/07-world-and-locations.md#1-world-structure)
 - [2. Schematic maps](chapters/07-world-and-locations.md#2-schematic-maps)
+  - [Landmarks seen in screenshots](chapters/07-world-and-locations.md#landmarks-seen-in-screenshots)
 - [3. Region A — City Island (spawn)](chapters/07-world-and-locations.md#3-region-a--city-island-spawn)
   - [City Port in detail](chapters/07-world-and-locations.md#city-port-in-detail)
   - [DST in detail](chapters/07-world-and-locations.md#dst-in-detail)
@@ -567,6 +568,7 @@ The evidence behind the chapters. Each note lists its sources and confidence lab
 - [Research Notes — Stats (new SPTS)](research/stats.md)
 - [Research Notes — Training (new SPTS)](research/training.md)
 - [Research Notes — World & Locations (new SPTS)](research/locations.md)
+- [Map layout: where the 3D map's positions come from](research/map-layout.md)
 - [Research Notes — Quests & NPCs (new SPTS)](research/quests.md)
 - [Research Notes — Skills / Powers (new SPTS)](research/powers.md)
 - [Research Notes — Combat, PvP & Enemies (new SPTS)](research/combat.md)
