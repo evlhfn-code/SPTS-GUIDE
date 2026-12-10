@@ -45,8 +45,9 @@ Patch 1.24 (9 December), from the patch notes mirrored by the wiki:
 - The wiki's macro page offers a second version of the macro. The guide's view
   ([Ch 12 §13](chapters/12-advanced-strategies.md#13-bugs-exploits-and-unintended-behaviour)) is
   unchanged: it neither recommends nor links the macro.
-- A copy of the 1.24 announcement, supplied on 10 December, matches the wiki's revised notes in
-  every section it covers. It is kept in `research/raw/supplied/` and cited as S47.
+- A copy of the whole 1.24 announcement, supplied on 10 December, matches the wiki's revised
+  notes apart from one word and a closing thank-you. It is kept in `research/raw/supplied/` and
+  cited as S47.
 - Wiki edits of 9 December, 22:32 CET (community info): Champion and Overlord are inside the
   Volcano, through a hole in its side; Disciple Presence is a Legendary aura with +2 % FS, BT
   and PP.
