@@ -70,6 +70,8 @@ This sketch is a **relationship diagram from text descriptions**, not a measured
 - City island holds Diamond Motor, Construction Site, the Shard Collector's park, the Exclusive
   Shop and the Gym (agrees with the wiki).
 - Champion/Overlord zone sign reads **"Volcano Cave"** (S20, "checked in game").
+- Since 9 Dec, 22:32 CET, the wiki's Armor page places both gangs **inside the Volcano, through a
+  hole in its side** (Community info).
 
 ## 3. Travel tips (documented)
 - Water Run (T6) lets you cross water before Fly. [C]

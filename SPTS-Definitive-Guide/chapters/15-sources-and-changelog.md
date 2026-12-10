@@ -1,6 +1,6 @@
 # Part XV — Source Directory, Limitations and Changelog
 
-> **Guide version 1.0** · research closed **9 December 2026** · game version documented: **1.23**
+> **Guide version 1.2** · research closed **10 December 2026** · game version documented: **1.24**
 > (8 Dec 2026) of *Super Power Training Simulator*, place 2202352383.
 
 Every source tag in this guide, such as **[S10]**, points to an entry in this chapter. Each entry
@@ -34,7 +34,7 @@ Tier 3 for rows it marks "Checked in game" and Tier 4 for rows it marks "Communi
 
 | Tier | Definition | Sources in this guide |
 |---|---|---|
-| **Tier 1** | Official developer and in-game information | Roblox platform records (S01–S09), the official Discord's public profile (S40), the developer's own posts (S41, S42) |
+| **Tier 1** | Official developer and in-game information | Roblox platform records (S01–S09), the official Discord's public profile (S40), the developer's own posts (S41, S42), a supplied copy of the 1.24 announcement (S47) |
 | **Tier 2** | Verified direct gameplay demonstrations and reproducible experiments | Gameplay videos where the value is legible on screen (see [Video sources](#video-sources)); this guide's own reproducible calculations rest on these inputs, never on its own play |
 | **Tier 3** | Established community documentation with supporting evidence | The community wiki (S10–S19); "Checked in game" rows of S20; RoWatcher statistics (S44) |
 | **Tier 4** | Individual player reports and discussions | "Community info" rows of the wiki and S20; spts.run (S21); codes pages (S25, S26, S46); Fandom threads (S43); Discord Bot List (S45); the Roblox API transcriptions of S22 |
@@ -65,7 +65,7 @@ were read on **9 December 2026** unless a different date is shown. Times are UTC
 
 | ID | Source | Type | Tier | Published / updated | Cited in |
 |---|---|---|---|---|---|
-| [S01](#s01--roblox-experience-record) | Roblox experience record (Games API, store page) | Official platform data | 1 | place updated 9 Dec 09:21 | Ch 1, 3, 7, 10, 12, 14 |
+| [S01](#s01--roblox-experience-record) | Roblox experience record (Games API, store page) | Official platform data | 1 | place updated 10 Dec 05:35 | Ch 1, 3, 7, 10, 12, 14 |
 | [S02](#s02--roblox-develop-api-places-in-the-universe) | Roblox Develop API: places in the universe | Official platform data | 1 | — | Ch 7 |
 | [S03](#s03--roblox-asset-details-api) | Roblox asset details API | Official platform data | 1 | Classic sub-place created 4 Nov | research only |
 | [S04](#s04--roblox-badges-api) | Roblox Badges API | Official platform data | 1 | badge created 6 Nov | Ch 1, 4, 6, 11, 14; T quests |
@@ -74,7 +74,7 @@ were read on **9 December 2026** unless a different date is shown. Times are UTC
 | [S07](#s07--roblox-votes-api) | Roblox Votes API | Official platform data | 1 | — | Ch 1 |
 | [S08](#s08--roblox-developer-products-api) | Roblox developer-products API | Official platform data | 1 | products created 5 Nov – 8 Dec | Ch 10, 12; T items |
 | [S09](#s09--roblox-events-and-public-server-apis) | Roblox virtual-events and public-server APIs | Official platform data | 1 | event 24 Oct – 15 Nov | Ch 1, 9, 14 |
-| [S10](#s10--wiki-game-updates-patch-notes) | Wiki: Game Updates (patch notes Launch – 1.23) | Community mirror of official notes | 3 (T1 content) | 25 Nov – 8 Dec | Ch 1–12, 14; all tables except items |
+| [S10](#s10--wiki-game-updates-patch-notes) | Wiki: Game Updates (patch notes Launch – 1.24) | Community mirror of official notes | 3 (T1 content) | 25 Nov – 9 Dec | Ch 1–12, 14; all tables except items |
 | [S11](#s11--wiki-stats-pages) | Wiki: Stats pages | Community wiki | 3 | 4–8 Dec | Ch 1–4, 8, 12, 14; T stats, training |
 | [S12](#s12--wiki-training-area-pages) | Wiki: Training-area pages | Community wiki | 3 | 28 Nov – 9 Dec | Ch 1–5, 7, 11, 12, 14; T locations, requirements, training |
 | [S13](#s13--wiki-multipliers-and-tokens) | Wiki: Multipliers, Tokens | Community wiki | 3 | 6–8 Dec | Ch 1–4, 10, 12–14; T requirements, stats, training |
@@ -99,6 +99,7 @@ were read on **9 December 2026** unless a different date is shown. Times are UTC
 | [S44](#s44--rowatcher) | RoWatcher player statistics | Third-party statistics | 3 | read 9 Dec | Ch 14 |
 | [S45](#s45--discord-bot-list) | Discord Bot List entry "SPTS" | Third-party directory | 4 | listed 2023-05-16 | Ch 14 |
 | [S46](#s46--earnaldo-codes-blog) | Earnaldo: codes blog post | Blog | 4 | 1 Dec | Ch 14 |
+| [S47](#s47--update-124-announcement-supplied-copy) | Update 1.24 announcement (supplied copy) | Official announcement, copy | 1 (content) | supplied 10 Dec | Ch 8 |
 
 ---
 
@@ -112,14 +113,17 @@ about how the game plays.
 
 - **URL:** <https://www.roblox.com/games/2202352383/Super-Power-Training-Simulator> · API
   <https://games.roblox.com/v1/games?universeIds=767752328>
-- **Type:** official platform data and store text · **Tier 1** · read 9 Dec 2026, 04:49, 05:31, 06:19 and 14:15
+- **Type:** official platform data and store text · **Tier 1** · read 9 Dec 2026, 04:49, 05:31, 06:19, 14:15,
+  18:47, 20:44 and 20:52, and 10 Dec 05:34 and 05:44
 - **Information:** name "💥Super Power Training Simulator"; universe 767752328; owner group
   The State of Mind; created 2018-08-10; 30-player servers; private servers not allowed
   (`createVipServersAllowed: false`); 262,988,808 visits and 16,714 players at 05:31;
   1,387,064 favourites. The store description names the official AFK features ("Auto Train",
-  "Auto Rejoin"). The place was **republished at 03:52, 05:09, 06:17 and 09:21 on 9 Dec**,
-  after patch 1.23. No notes for those publishes were public at the last check (14:15 UTC), and
-  the wiki's update log [S10] still ended at 1.23.
+  "Auto Rejoin"). On 9 Dec the record showed the place **republished at 03:52, 05:09, 06:17,
+  09:21, 15:18, 20:41 and 20:50 UTC**. It keeps only the latest publish, so any between two
+  readings would not show. Patch 1.24 is dated 9 Dec in the wiki's update log [S10]; which of
+  these publishes it was, no public source says. On 10 Dec it showed two more publishes,
+  at **05:31 and 05:35 UTC**; at 05:44 the wiki's update log still ended at 1.24.
 - **Supports:** Ch 1 §1–2 (identity, figures), Ch 3 (AFK features), Ch 7 (server size), Ch 10,
   Ch 12 §5, Ch 14 (private servers, "is SPTS dead?", server size).
 
@@ -156,8 +160,8 @@ about how the game plays.
 - **URL:** <https://apis.roblox.com/game-passes/v1/universes/767752328/game-passes?passView=Full&pageSize=100>
   · single pass: <https://apis.roblox.com/game-passes/v1/game-passes/5145588/product-info>
 - **Type:** official platform data and store text · **Tier 1** · read 9 Dec 2026
-- **Information:** three passes on sale — **X2 Shard Drop** (1,599 R$), **X2 Armor Drop Chance**
-  (799 R$), **Half Skill Cooldown** (799 R$) — with their official descriptions. The first two
+- **Information:** three passes on sale — **X2 Shard Drop** (1,599 R\$), **X2 Armor Drop Chance**
+  (799 R\$), **Half Skill Cooldown** (799 R\$) — with their official descriptions. The first two
   were created 2026-11-05. No "Aura Selector" pass exists, although patch 1.14 names one.
 - **Supports:** Ch 1, Ch 5 (cooldowns), Ch 8, Ch 9 (drop chances), Ch 10 §4.4, Ch 12 §9.2 and §12,
   Ch 14, `tables/items.md`, `tables/powers.md`.
@@ -188,8 +192,8 @@ about how the game plays.
 - **URL:** <https://apis.roblox.com/developer-products/v2/universes/767752328/developerproducts?limit=50>
 - **Type:** official platform data · **Tier 1** · read 9 Dec 2026
 - **Information:** 73 products with names, prices and creation dates: the new token packs
-  (24,000 to 3,600,000 Tokens, created 15 Nov), Starter Packs 1–3 (9 / 19 / 49 R$, created 1 Dec),
-  VIP products, "Exclusive Item Tier 1–5" (399–4,999 R$, created 5 Nov), gift products for the
+  (24,000 to 3,600,000 Tokens, created 15 Nov), Starter Packs 1–3 (9 / 19 / 49 R\$, created 1 Dec),
+  VIP products, "Exclusive Item Tier 1–5" (399–4,999 R\$, created 5 Nov), gift products for the
   three passes (6 Dec), and **"Demon Pact Contract"** (created 8 Dec, not for sale, purpose unknown).
 - **Supports:** Ch 1 §2 (timeline), Ch 10 §4 (Robux shop), §8.2 and §13, Ch 12 §8, `tables/items.md`.
 
@@ -224,8 +228,10 @@ this guide, so it is rated carefully:
   re-tested, which is one more reason this guide rates community info only **R**.
 - **Snapshot:** all 59 pages, the update log and the calculator were saved as text on
   9 Dec 2026 in [`research/raw/superpowertrainingsimulator.wiki/`](../research/raw/superpowertrainingsimulator.wiki/README.md),
-  and saved again at 14:29–14:31 UTC the same day (60 pages) with `tools/snapshot_wiki.py`.
-  The "updated" dates below are the wiki's own. Its clock runs on Central European Time, an hour
+  and saved again with `tools/snapshot_wiki.py` the same day, at 14:29–14:31 UTC and, after
+  patch 1.24, at 20:56–20:58 UTC (60 pages each time). On 10 Dec at 05:34–05:36 UTC every page
+  was fetched again and the three edited overnight were saved: the page index, Armor and
+  Presence Auras. The "updated" dates below are the wiki's own. Its clock runs on Central European Time, an hour
   ahead of UTC: a page fetched at 14:30 UTC said it was last updated at 15:29 (D).
 - **Licence:** CC BY-SA 4.0. This guide adapts its content under the same licence
   (see [Licence and attribution](#licence-and-attribution)).
@@ -234,10 +240,15 @@ this guide, so it is rated carefully:
 
 - **URL:** <https://superpowertrainingsimulator.wiki/updates>
 - **Type:** community mirror of the developers' patch notes · **Tier 3** (the content is
-  first-party, labelled **T1** in the chapters) · entries dated 25 Nov – 8 Dec 2026; re-checked
-  9 Dec 05:31 and 14:15, still ending at 1.23
-- **Information:** launch notes and patches 1.01–1.23 with dates; see the
-  [patch table](#changes-to-documented-mechanics-game-patches-101123) below.
+  first-party, labelled **T1** in the chapters) · entries dated 25 Nov – 9 Dec 2026; re-checked
+  9 Dec 05:31, 14:15 and 18:47 (ending at 1.23), then 20:40, 20:49 and 20:57 (ending at 1.24;
+  the 1.24 entry's warp and tag rules were revised between the 20:49 and 20:57 readings), and
+  10 Dec 05:34 and 05:44 (still ending at 1.24)
+- **Information:** launch notes and patches 1.01–1.24 with dates; see the patch tables for
+  [1.01–1.23](#changes-to-documented-mechanics-game-patches-101123) and
+  [1.24](#changes-to-documented-mechanics-game-patch-124) below.
+- **Checked against:** a copy of the 1.24 announcement [S47], which matches the revised 1.24
+  entry sentence for sentence in every section it covers.
 - **Supports:** almost every chapter (133 tags), above all Ch 1, Ch 3, Ch 12 and Ch 14.
 
 ### S11 — Wiki: Stats pages
@@ -258,7 +269,8 @@ this guide, so it is rated carefully:
   `/wiki/weights`, `/wiki/dumbbells-and-chains`, `/wiki/floating-zen-temple`,
   `/wiki/devils-secret-training-area`
 - **Type:** community wiki · **Tier 3** · updated 28 Nov (Zen Temple, Devil's Secret) to 9 Dec
-  (Dumbbells and Chains: the chain table "measured in the Ice Bath" and a new AFK test)
+  (Dumbbells and Chains: the chain table "measured in the Ice Bath", a new AFK test and, in the
+  evening, the 1.24 rule for wearing chains)
 - **Information:** every training spot, its requirement and multiplier; the 1/20 rule; leg
   weights; dumbbells and chains and their requirement grid.
 - **Supports:** Ch 2, Ch 3 (87 tags in all), Ch 4, Ch 7, Ch 12, `tables/training.md`,
@@ -281,8 +293,8 @@ this guide, so it is rated carefully:
   `/wiki/invisibility`, `/wiki/energy-sphere-punch`, `/wiki/damage-reflection`,
   `/wiki/bullet-punch`, `/wiki/soul-attack`, `/wiki/conceal-reveal-aura`, `/wiki/dash`,
   `/wiki/hammer-strike`, `/wiki/sword-array`, `/wiki/killing-intent`
-- **Type:** community wiki · **Tier 3** · updated 29 Nov – 9 Dec (Sword Array's 100× rule corrected
-  and Fly steering added on 9 Dec)
+- **Type:** community wiki · **Tier 3** · updated 29 Nov – 9 Dec (on 9 Dec: Sword Array's 100× rule
+  corrected, Fly steering added, and Invisibility's 1.24 changes)
 - **Information:** unlock tier, stat condition, keys, levels and behaviour of every skill.
 - **Supports:** Ch 5 (main source), Ch 2, Ch 4, Ch 6–8, Ch 10–12, Ch 14, `tables/powers.md`.
 
@@ -301,10 +313,12 @@ this guide, so it is rated carefully:
 - **URL:** `/wiki/ranks`, `/wiki/reputation`, `/wiki/auras`, `/wiki/presence-auras`,
   `/wiki/wings`, `/wiki/armor`, `/wiki/squads`, `/wiki/bloxy-trophy`, all on
   <https://superpowertrainingsimulator.wiki>
-- **Type:** community wiki · **Tier 3** · updated 6–9 Dec (Reputation on 9 Dec: the 60 s cooldown
-  and name colours)
-- **Information:** the 22 ranks and their alive-time rule; reputation titles; aura tiers;
-  presence auras and their bonuses; wings; gang armor and the Hunt Index; squads; Bloxy Trophy.
+- **Type:** community wiki · **Tier 3** · updated 6–9 Dec (on 9 Dec: Reputation's 60 s cooldown and
+  name colours; in the evening, for 1.24, the Defeat Log and revenge on Reputation, skin slots on
+  Armor, Allies & Enemies on Squads, and the Menu > Info light on Ranks)
+- **Information:** the 22 ranks and their alive-time rule; reputation titles, the Defeat Log and
+  revenge; aura tiers; presence auras and their bonuses; wings; gang armor, the Hunt Index and
+  skin slots; squads, their allies and enemies; Bloxy Trophy.
 - **Supports:** Ch 10 (main source for items), Ch 11, Ch 1, Ch 2, Ch 4–6, Ch 8, Ch 9, Ch 12,
   Ch 14, `tables/items.md`, `tables/requirements.md`, `tables/stats.md`, `tables/quests.md`.
 
@@ -330,7 +344,8 @@ this guide, so it is rated carefully:
 - **URL:** `/wiki/faq`, `/wiki/places`, `/wiki/glossary`, `/wiki/beginners-guide`,
   `/wiki/number-abbreviations`, `/wiki/statuses`, `/wiki/main-page`, `/wiki/spts-npc-macro`
   (from 9 Dec) and the calculator `/tools/calculator`, all on <https://superpowertrainingsimulator.wiki>
-- **Type:** community wiki · **Tier 3** · updated 27 Nov (Main Page) to 9 Dec (SPTS NPC Macro)
+- **Type:** community wiki · **Tier 3** · updated 27 Nov (Main Page) to 9 Dec (SPTS NPC Macro; a
+  second version of the macro was posted the same day)
 - **Information:** answers to common questions, the list of places, terms, number suffixes; since
   9 Dec, a page for a third-party macro (the guide's view is in Ch 12 §13; the download is not
   linked).
@@ -492,6 +507,21 @@ about one request per second, TLS on, nothing executed. The full audit is in
   not used.
 - **Supports:** Ch 14 ("Which SPTS is the real one?": Discord growth since the relaunch).
 
+### S47 — Update 1.24 announcement (supplied copy)
+
+- **URL:** none. The text was supplied to the guide on 10 Dec 2026 and is kept in
+  `research/raw/supplied/update-1.24-announcement.txt`. Its markup (a role mention, bold and
+  italic text, emoji headings) is a Discord message's, but the guide could not open the post
+  itself (S40: the channels need membership), so where and when it was posted is not confirmed.
+- **Type:** copy of the developers' announcement · **Tier 1** as content, like the patch notes
+  that S10 mirrors
+- **Information:** the introduction and four sections of patch 1.24: Defeat Log, Skin slots,
+  Squad Allies & Enemies, and Top Squads. Compared word by word, leaving out S10's links to its
+  own pages, they match S10's revised 1.24 entry except for one word ("never costs you your
+  reputation"; S10: "never costs you reputation"). The warp and tag rules are in their revised form. It ends after Top Squads, so
+  the chain, invisibility and phone changes rest on S10 alone.
+- **Supports:** Ch 8 §10.1 (the warp and tag rules it follows are the announcement's).
+
 ---
 
 ## Video sources
@@ -540,8 +570,8 @@ the x524,288 multiplier. **No video contradicts** any training-area value in thi
 sampled frame shows an area's multiplier itself.
 
 **Not used:** aura or place names that appear only in creators' titles or descriptions
-("Toxic Gas", "Snowballs", "Sky Orbs"); a thumbnail pricing the X2 Shard Drop pass at 1,280 R$
-(the Roblox listing says 1,599 R$, S05); and the macro or auto-clicker farming some videos show,
+("Toxic Gas", "Snowballs", "Sky Orbs"); a thumbnail pricing the X2 Shard Drop pass at 1,280 R\$
+(the Roblox listing says 1,599 R\$, S05); and the macro or auto-clicker farming some videos show,
 which is recorded only as unauthorized automation in
 [Ch 12 §13](12-advanced-strategies.md#13-bugs-exploits-and-unintended-behaviour).
 
@@ -602,7 +632,7 @@ research found:
 | superpowertrainingsimulator.org (S22) and S23 share wording (Halloween text, quest omissions) | They count as one source, and neither is used for values. |
 | superpowertrainingsimulator.com (S20) is the only site showing its own measurements | Where S20's "Checked in game" row agrees with a wiki row, the value is well supported. |
 | S20 and the wiki share some community data (chain requirements agree to 3–4 significant figures; reputation and pack tables are identical) | Where both rest on "Community" rows, they count as **one** source. |
-| The wiki's patch notes (S10) mirror the developers' own notes | Treated as first-party content reached through a mirror; the original posts sit in the Discord, which could not be read. |
+| The wiki's patch notes (S10) mirror the developers' own notes | Treated as first-party content reached through a mirror; the original posts sit in the Discord, which could not be read. A copy of the 1.24 announcement supplied on 10 Dec (S47) matches S10 in every section it covers. |
 
 ---
 
@@ -620,7 +650,8 @@ Read this before relying on any number in the guide.
    unnoticed.
 3. **The official Discord could not be read.** Patch announcements, bug reports and developer
    answers live in channels that need membership (gap G2). The patch notes used here are the
-   wiki's mirror.
+   wiki's mirror. A copy of the 1.24 announcement, supplied on 10 Dec (S47), matches it; the
+   guide still could not open that post or anything else in the Discord.
 4. **Reddit was unreachable** (HTTP 403 from the research network) and is not indexed by the
    search tool used (gap G1). Player discussions there are not reflected.
 5. **Login walls.** The developer's X timeline after 2018 (G4), Roblox group forums and social
@@ -631,11 +662,12 @@ Read this before relying on any number in the guide.
    unavailable, so only titles, descriptions, thumbnails and the three automatic stills of each
    video were examined. Anything only *said* in a video is not reflected. See
    [Video sources](#video-sources).
-8. **The game changes quickly.** 24 releases in 14 days (launch plus 1.01–1.23). The Roblox
-   record shows four more publishes on 9 Dec 2026 (03:52, 05:09, 06:17 and 09:21 UTC), with no
-   public notes at the last check (14:15 UTC). Anything after 1.23 is not covered, and the wiki
-   was still being edited when version 1.1 closed. `tools/check_updates.py` says when a new
-   patch appears; [MAINTENANCE.md](../MAINTENANCE.md) says how to update the guide.
+8. **The game changes quickly.** 25 releases in 15 days (launch plus 1.01–1.24). On 9 Dec 2026
+   alone the Roblox record showed seven publishes, from 03:52 to 20:50 UTC; the wiki dates 1.24
+   to that day without saying which publish it was. Two more followed on 10 Dec, at 05:31 and
+   05:35 UTC, with no new patch notes by 05:44. Anything after 1.24 is not covered.
+   `tools/check_updates.py` says when a new patch appears; [MAINTENANCE.md](../MAINTENANCE.md)
+   says how to update the guide.
 9. **Snapshot numbers drift.** Player counts, visits, badge holders and Discord members are
    dated readings; the badge count rose from 473 to 477 within an hour of research.
 10. **Calculated values carry assumptions.** Derived numbers (label **D**) assume continuous
@@ -650,6 +682,88 @@ Read this before relying on any number in the guide.
 ---
 
 ## Changelog
+
+### Version 1.2 — 10 December 2026
+
+| Field | Value |
+|---|---|
+| Guide version | **1.2** |
+| Last research date | **10 December 2026**: the Roblox record and the wiki's update log re-read at 05:44 UTC, every wiki page at 05:34–05:36 UTC |
+| Game version documented | **1.24** (9 Dec 2026). After the 09:21 publish recorded in version 1.1, the record showed publishes at 15:18, 20:41 and 20:50 UTC; the last two came after the 1.24 notes were on the wiki. Which publish is 1.24, no public source says. Two more followed on 10 Dec, at 05:31 and 05:35 UTC, with no new patch notes by 05:44 UTC |
+| Scope | Unchanged |
+
+#### Changes to documented mechanics (game patch 1.24)
+
+From the patch notes mirrored by the wiki [S10]; the wiki's pages add the confirmed tables
+[S12, S14, S16]. Fixes with no effect on play are left out.
+
+| Version | Date | Changes that affect play | Covered in |
+|---|---|---|---|
+| **1.24** | 9 Dec | **Defeat Log and revenge:** see who defeated you; a free revenge for 24 h (up to 3 on one player) that never costs reputation; bought revenges from 5,000 Tokens (×4 each); warp, Black List, squad alerts and tags. **Skin slots** next to every equipment slot. **Squad Allies & Enemies** and *Prevent Damage to Ally Squads*. Top Squads lists the top 100 (was 20), and the **48-hour wait to wear a place is gone**. **Chains are worn only from the BT at which they train** (II 60Qa, III 150Qi, IV 400Sx; was half). An invisible player with over 1,000× your PP is completely hidden from you; joining players no longer see invisible players for a moment. Larger menus on phones and tablets; the rank light also shows in Menu → Info. | Ch 1, 2, 3, 4, 5, 8, 10, 11, 12, 13, 14 |
+
+#### Changes to what the guide said
+
+- **Chains:** Chapters 3, 4 and 13, `tables/training.md` and `tables/requirements.md` said Chains
+  II–IV could be worn from half of their Ice Bath requirement (30Qa, 75Qi, 200Sx). That held
+  until 1.23; since 1.24 the chains are worn from 25T, 60Qa, 150Qi and 400Sx.
+- **Top Squads:** "300+ points and 48 h in the squad" to wear a place is now 300+ own points for
+  last week's Most Active place, and the Strongest place right after joining (Ch 10 §12, Ch 12,
+  `tables/requirements.md`).
+- **"Body Lock Chain":** the guide gave it as Chain II's name (R, one fan site). The 1.24 notes use
+  it for all four chains (resolved conflict **F11**).
+- **The 1.24 notes changed the same evening.** At 21:53 CET (20:53 UTC) the wiki revised them: a
+  warp jumps once to the player's *server* (the first text said you warp to them "while they are
+  in your server"), the REVENGE tag comes from a SHOW TAG button, and a squad can switch alliance
+  requests off. The guide follows the revised text.
+- **Version lines:** this part, `research/research-index.md` and `research/source-directory.md`
+  still said guide version 1.0; they now say 1.2.
+- **"As of 1.23":** five statements (no bosses or raids, no hidden quests, the strongest enemy)
+  were still dated 1.23. Patch 1.24 added none of these, so they now say 1.24 (Ch 7, 9 and 14,
+  and two research notes).
+- **When the 1.24 notes changed:** Ch 8 said the wiki revised them "a few hours" after posting
+  them. When they were posted is not known (between the 18:47 and 20:40 UTC readings), so it
+  now says the same evening.
+
+#### New in version 1.2
+
+- [Ch 8 §10.1](08-combat-and-pvp.md#101-defeat-log-and-revenge-124): the Defeat Log and revenge.
+- [Ch 10 §2.3](10-items-and-economy.md#23-bought-revenges-124): revenge prices in Tokens and in
+  playing time; [§8.3](10-items-and-economy.md#83-skin-slots-124): skin slots;
+  [§12](10-items-and-economy.md#12-squads-and-squad-points): allies and enemies.
+- Five glossary terms (Ch 13), a new FAQ answer on revenge and three updated ones (Ch 14), the
+  new setting in the settings tables, and the menu's new tabs in Ch 1 §7.
+- The wiki's macro page now offers a second version of the macro. The guide's view in
+  [Ch 12 §13](12-advanced-strategies.md#13-bugs-exploits-and-unintended-behaviour) is unchanged:
+  it neither recommends nor links the macro.
+- `tools/check_updates.py` also compares the wiki's page index with the snapshot, so the weekly
+  check notices wiki edits that come without a patch. [MAINTENANCE.md](../MAINTENANCE.md) step 2
+  says when such edits need a release.
+- Shared links to the HTML edition show a preview card (`assets/social-card.png`).
+- **The 1.24 announcement itself** ([S47](#s47--update-124-announcement-supplied-copy)),
+  supplied on 10 December: its Defeat Log, skin, squad and Top Squads sections match the wiki's
+  revised notes, so the warp and tag rules the guide follows are the announcement's.
+- **Wiki edits of 9 December, 22:32 CET**, both community info (R): Champion and Overlord are
+  inside the Volcano, through a hole in its side
+  ([Ch 9](09-bosses-and-enemies.md#tier-9--champion)), and Disciple Presence is a Legendary
+  aura with +2 % FS, BT and PP ([Ch 10 §7.3](10-items-and-economy.md#73-from-a-quest)). The new
+  wiki check in `tools/check_updates.py` found both.
+
+#### Fixes to the HTML edition
+
+- **Robux prices shown as a formula.** Since version 1.0, 20 passages with two dollar signs in one
+  paragraph (Robux prices such as "400 R\$ … 800 R\$") were typeset as a maths formula: italic
+  letters, no spaces. Pandoc's dollar maths is now off, and the Markdown writes the sign as `\$`,
+  so Obsidian and other viewers cannot misread it either. GitHub showed these passages correctly.
+- **Pages scrolled sideways on phones.** Long web addresses, file paths and headings did not wrap,
+  so a 390-pixel-wide phone got a 590-pixel-wide page. They wrap now; checked on four phone and
+  tablet sizes with every section open.
+
+#### Still open after version 1.2
+
+New: **C8**, what "completely hidden" hides that invisibility does not. **C6** now also asks what
+a revenge win pays. Resolved: **F11** ("Body Lock Chain"). The publishes of 10 December (05:31 and
+05:35 UTC) came without patch notes; if they changed anything, the guide does not cover it. The rest is as
+listed under version 1.1 and 1.0 below.
 
 ### Version 1.1 — 9 December 2026
 

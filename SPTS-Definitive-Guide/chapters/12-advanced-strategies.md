@@ -222,7 +222,7 @@ scripts are **not** part of this guide (§13).
 
 ### 5.3 Staying alive while AFK
 
-- **Invisibility** hides you from players with less PP, and it stays on after an auto rejoin (1.17) [S10]. High PP makes you invisible to most of a server.
+- **Invisibility** hides you from players with less PP, and it stays on after an auto rejoin (1.17) [S10]. High PP makes you invisible to most of a server. Since 1.24 you are completely hidden from players with under 1/1,000 of your PP, and players who join or rejoin the server no longer see you for a moment [S10].
 - The **10× rules** (§9): BT ≥ 10× an attacker's FS reflects all their damage (R), and a Soul Attack needs 10× **your** PP (C).
 - Monsters don't see invisible players with much more PP (1.19) [S10].
 - If you're **nudged** off your spot you are put back (1.18, 1.23); **auto rejoin** after 15 minutes idle (1.22) keeps you in the server; if you leave alive you return to the same spot (1.04, 1.22) [S10].
@@ -323,13 +323,13 @@ Hours of training for each wall (D). Late walls show **no bonus / +560 % bonus**
 |---|---|
 | **Early main quests are for unlocks, not tokens** | Tiers 1–14 pay 26,840 tokens in total — under 1 h of passive income (Ch6 §10) |
 | **Main-quest tokens are back-loaded** | Tiers 21–30 pay **5,539,750** of the 6,056,590 total |
-| **Time VIP to big payouts** | VIP doubles quest tokens [S18]. One VIP month (800 R$) that covers Tiers 21–30 adds +5.54M tokens ≈ **6,900 tokens per R$** — about 10× the best token pack (720/R$; Ch10 §4.1). It only pays if you actually finish those tiers while VIP is on |
+| **Time VIP to big payouts** | VIP doubles quest tokens [S18]. One VIP month (800 R\$) that covers Tiers 21–30 adds +5.54M tokens ≈ **6,900 tokens per R\$** — about 10× the best token pack (720/R\$; Ch10 §4.1). It only pays if you actually finish those tiers while VIP is on |
 | **Dailies and weeklies overlap your training** | 42,500/day + 425,000/week [S15]; "Train X" counts gains, so train the stat your main quest needs and they finish themselves |
 | **Don't lose a nearly finished daily** | Unfinished progress is lost at the 12:00 UTC reset [S15] |
-| **Squad Points come free** | 1/min alive (max 240/day), 15 per daily, 60 per weekly; 400/day cap; 300+ points and 48 h in the squad to wear a place [S16, T1-mirror] |
+| **Squad Points come free** | 1/min alive (max 240/day), 15 per daily, 60 per weekly; 400/day cap; 300+ own points to wear last week's Most Active place, with no 48-hour wait since 1.24 [S16, T1-mirror] |
 
 > [!NOTE]
-> Starter Packs 2 and 3 include 4 days and 1 week of VIP (19 R$ and 49 R$) [S08]. Timing
+> Starter Packs 2 and 3 include 4 days and 1 week of VIP (19 R\$ and 49 R\$) [S08]. Timing
 > them with a burst of big quest completions doubles those rewards too (D). They unlock in
 > order (C, on screen in a v1.18 recording [S30 #23]).
 
@@ -361,7 +361,7 @@ and a stronger gang farmer — all at once.
   (10× the enemies' PP) [S10, S17]. That is the only exact kill threshold the game publishes —
   the punching route depends on enemy BT, which is not published.
 - **Wings DMG bonus multiplies Soul Attack** (1.21) and punches [S10].
-- **Half Skill Cooldown** (799 R$) doubles attack speed — faster kills, **no training benefit**
+- **Half Skill Cooldown** (799 R\$) doubles attack speed — faster kills, **no training benefit**
   (official text) [S05].
 - Only farm zones labelled **Easy**; a hit under 1 % of a monster's HP shows "Too weak!" (1.22) [S10].
 - Expected kills for a full armor set: ≈ 144, or ≈ 72 with X2 Armor Drop Chance (Ch9 §6.2, D).
@@ -370,7 +370,7 @@ and a stronger gang farmer — all at once.
 
 | Ability | Advanced use | Source |
 |---|---|---|
-| Invisibility | AFK shield against lower-PP players; stays on after auto rejoin | S10 (1.17, 1.21) |
+| Invisibility | AFK shield against lower-PP players; stays on after auto rejoin; completely hidden from players with under 1/1,000 of your PP | S10 (1.17, 1.21, 1.24) |
 | Conceal Aura | Hides your aura so others can't judge your strength | S14 |
 | Teleport / Dash / Fly | Short walk-back after a death (death training, §6.2) | S14 |
 | Soul Attack | Kills BT tanks — psychic attacks ignore BT | S11, S14 |
@@ -387,6 +387,11 @@ and a stronger gang farmer — all at once.
 | **Robux** (optional) | VIP timed with Tiers 21–30 → token packs bought **with** VIP (2×) → X2 Shard Drop for heavy farmers | Packs without VIP; Half Skill Cooldown for training |
 | **Alive time** | AFK in a safe spot; rank-ups need unbroken streaks (up to 5 days) | Death training while chasing a rank |
 | **Squad Points** | Come free from alive minutes and quests | — |
+
+Since 1.24 Tokens also buy revenges ([Chapter 10 §2.3](10-items-and-economy.md#23-bought-revenges-124)).
+A revenge gives no stats: the first one on a player costs as much as token multiplier #6
+(5,000), and the fourth (320,000) more than multiplier #12 (200,000), so each one bought delays
+your next doubling (D).
 
 ---
 

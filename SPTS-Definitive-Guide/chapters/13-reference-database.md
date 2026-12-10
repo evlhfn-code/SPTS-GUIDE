@@ -209,7 +209,7 @@ The significant milestones in order, with the gate for each. "T" = main-quest ti
 | 20 | **Badge** | T30 (400Qi FS, 2Sx BT, 24.99Sx PP) | All main quests done |
 | 21 | Mind Moai | 250Sx PP | PP x60T |
 | 22 | Spirit Gate · Crescent Moon | 60Sp / 15Oc PP | Last PP spots |
-| 23 | Weight VII · Chain IV | 400Sp FS / 200Sx BT | Last equipment |
+| 23 | Weight VII · Chain IV | 400Sp FS / 400Sx BT | Last equipment |
 | 24 | Rank ΩΩΩΩ | 1No TP + 5 days alive | Last rank |
 
 Stage-by-stage route: [Chapter 4](04-progression-walkthrough.md).
@@ -224,9 +224,9 @@ Menu → **Settings**. The full list with unlocks is in
 | Group | Settings |
 |---|---|
 | Display | Short +Xp Text · Scientific Numbers · Hide Tutorial |
-| Hide your gear | Hide Equipment (T16) · Hide Wings (T18) · Hide Presence (T20) · Disable Presence (after T19, **U**) |
+| Hide your gear | Hide Equipment (T16) · Hide Wings (T18) · Hide Presence (T20) · Disable Presence (after T19, **U**). Since 1.24 they also hide skins |
 | Others' visuals | Hide Other Players' Auras (1.23) |
-| Combat | Prevent Damage to Squad Members · damage only villains |
+| Combat | Prevent Damage to Squad Members · Prevent Damage to Ally Squads (1.24, off by default) · damage only villains |
 | Squads and trophy | Hide My Most Active / Strongest Squad Rank (1.23) · Show Classic Rank Under Name |
 | Controls | Hide Touch Buttons (1.21); key rebinding in Menu → Skills (T5) |
 | Removed | Hide Rank Effects (added 1.22, removed 1.23) |
@@ -243,8 +243,10 @@ Terms as players use them in SPTS. Adapted in part from the fan wiki's glossary 
 | **AFK** | Away from keyboard — training while you don't play. Official "Auto Train" / "Auto Rejoin" features support it |
 | **AFK requirement** | The BT at which a pool stops hurting you: ~2–4× its requirement with armor, ~7.87× without (R) |
 | **Alive time** | Time since your last death, counted only outside the Safe Zone. Needed for ranks |
+| **Allies & Enemies** | A squad's lists (1.24): up to 3 allied squads, which must accept, and up to 5 enemy squads, which are not asked |
 | **Area** | A training spot with a multiplier (pool, star, lawn …). No area = x1 |
 | **Aura** | Cosmetic glow that shows a stat's tier (12 tiers). Not the same as a presence aura |
+| **Black List** | Up to 100 players saved from your Defeat Log; you are told when one is in your server (1.24) |
 | **Bloxy Trophy** | Cosmetic trophy for players with an SPTS Classic save; ranks Veteran → Strongest |
 | **Bonus %** | Extra FS/BT/PP gain from your presence aura, Hunt Index sets and Collection; shown in Inventory → Bonus Detail |
 | **BT** | Body Toughness |
@@ -253,6 +255,7 @@ Terms as players use them in SPTS. Adapted in part from the fan wiki's glossary 
 | **Collection** | Menu tab listing every wing family and presence aura you've owned; +1 % each |
 | **Conf. / labels** | T1 official · C confirmed · P partly tested · R reported · R+ reported and checked by a second site · D derived · U unverified |
 | **Death training** ("suicide farming") | Training in a pool that kills you, then going back. Slowed by 1.16 |
+| **Defeat Log** | Menu tab listing the players who defeated you (up to 100), how often and when (1.24) |
 | **Dismantled Shards** | Ground Shard item worth 2× a normal drop |
 | **DST** | Devil's Secret Training Area — the three strongest BT pools |
 | **Dumbbell** | FS equipment (Weight I–VII), from Tier 23 |
@@ -276,9 +279,11 @@ Terms as players use them in SPTS. Adapted in part from the fan wiki's glossary 
 | **Recommended TP** | The Total Power a gang sign suggests |
 | **Reputation** | Hero/villain score from PvP; gives titles |
 | **Requirement** | The stat a spot or item needs before it works |
+| **Revenge** | A hit on a player who defeated you that never costs reputation: free for 24 h (up to 3 on one player) or bought with Tokens (1.24) |
 | **Safe Zone** | Starter street at spawn; no damage, but no tokens, alive time or Squad Points |
 | **Sath** | The quest NPC, named after the creator Sathopian |
 | **Shards** | Currency from gang drops; spent at the Mystery Merchant and Exclusive Shop |
+| **Skin slot** | Inventory slot next to each equipment slot: wear the look of an item you own, with no stats (1.24) |
 | **Soul Attack PP** | The PP a zone sign says you need for Soul Attack there (10× the enemies' PP) |
 | **Squad** | Player group of up to 100; join at 1T TP, create at 1Qa TP |
 | **Squad Points** | Weekly squad score from alive minutes and quests |

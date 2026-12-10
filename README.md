@@ -2,8 +2,8 @@
 
 **[The Definitive Super Power Training Simulator Encyclopedia](SPTS-Definitive-Guide/README.md)**
 is an unofficial, sourced guide to the rebuilt *Super Power Training Simulator* on Roblox
-(place 2202352383, relaunched 25 November 2026). It covers game version 1.23, and research
-closed on 9 December 2026. It does not cover SPTS Classic.
+(place 2202352383, relaunched 25 November 2026). It covers game version 1.24, and research
+closed on 10 December 2026. It does not cover SPTS Classic.
 
 **Read it online:** <https://evlhfn-code.github.io/SPTS-GUIDE/>
 

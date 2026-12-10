@@ -126,7 +126,7 @@ Reachable by **Water Run** (Tier 6) before Fly; Fly (Tier 9) makes it quick. [S1
 | **Tornado** | Huge tornado on a **tall rock pillar** under a dark cloud | Water Run / Fly | — | **BT x50** (1M; from 50K) | — | The **Crystal** sits on the cloud above. | Developing | C |
 | **Storm Island** | Small island **near the Tornado** | Water Run / Fly | — | — | **Tier 4 Scarface** (5) | Rec. 7.8T TP; Soul Attack 8T PP. | Late | R |
 | **Old Runic** | Island **past the Tornado** | Water Run / Fly | — | — | **Tier 5 The Bolt** (5) | Rec. 420T TP; Soul Attack 500T PP. | Advanced | R |
-| **Volcano** | Dark volcano with red lava; enter through a **gap in the rocks** | Water Run / Fly | — | **BT x100** (10M; from 500K) | **Tier 9 Champion** (2), **Tier 10 Overlord** (2) "at the Volcano" — their zone sign reads **"Volcano Cave"** (R) | Champion rec. 60Sx TP; Overlord rec. 204Sp TP. | Mid (BT) / Endgame (gangs) | C (BT) / R (gangs) |
+| **Volcano** | Dark volcano with red lava; enter through a **gap in the rocks** | Water Run / Fly | — | **BT x100** (10M; from 500K) | **Tier 9 Champion** (2), **Tier 10 Overlord** (2) "at the Volcano", inside it through a hole in its side (R, S16) — their zone sign reads **"Volcano Cave"** (R) | Champion rec. 60Sx TP; Overlord rec. 204Sp TP. | Mid (BT) / Endgame (gangs) | C (BT) / R (gangs) |
 | **Fire and Ice** | Camp at the **edge of the sandbank**: a fire side and an ice side | Fly | — | — | **Tier 7 Rogue** (4), **Tier 8 Slayer** (3); which side each holds is not documented (U, open question D6) | Main Quest Tier 28 Rogue kills. Rogue Soul Attack 100Qi PP. | Endgame | C |
 | **NPC Island** | Snowy island (matte snow since 1.18); trees you can fly through (1.16) | Fly (probably) | — | — | U | Named only in patch notes; role **U** (D2). | — | T1-mirror |
 | **Monster islands** | "Coral Harbour, Stormwatch, Sunspire, Blighted Grove" (1.04) | — | — | — | Gangs | Which name belongs to which gang landmark is **U** (D1). A Tier 6 monster "no longer falls off its island" (1.21). | — | T1-mirror |
@@ -242,7 +242,7 @@ back). Since 1.23 a respawned player **must walk before attacking** players. [S1
 | **Walkable Red God Star** — you can stand on it | C |
 | **"Space"** — named on the wiki's Places page; anything beyond the God Stars is **U** (D4) | U |
 | **NPC Island** — exists in patch notes; purpose **U** | U |
-| Hidden quests, easter eggs | **None documented** as of v1.23 |
+| Hidden quests, easter eggs | **None documented** as of game version 1.24 |
 
 ---
 
@@ -271,6 +271,7 @@ back). Since 1.23 a respawned player **must walk before attacking** players. [S1
 - **S10** SPTS Wiki: Game Updates — <https://superpowertrainingsimulator.wiki/updates>
 - **S12** SPTS Wiki: Training-area pages — `/wiki/fist-strength-training-areas`, `/wiki/body-toughness-training-areas`, `/wiki/psychic-power-training-areas`, `/wiki/floating-zen-temple`, `/wiki/weights`
 - **S14** SPTS Wiki: Skills — <https://superpowertrainingsimulator.wiki/wiki/skills>
+- **S16** SPTS Wiki: Armor (where the Tier 9 and 10 gangs are) — `/wiki/armor`
 - **S17** SPTS Wiki: Gangs, Shard Collector, Shop Keeper, Sath — `/wiki/gangs`, `/wiki/shard-collector`, `/wiki/shop-keeper`, `/wiki/sath`
 - **S19** SPTS Wiki: Places, Beginner's Guide, FAQ — `/wiki/places`, `/wiki/beginners-guide`, `/wiki/faq`
 - **S20** superpowertrainingsimulator.com ("SPTS Tools") — Hunt Index page ("Volcano Cave") — <https://superpowertrainingsimulator.com/wiki/new/hunt-index>

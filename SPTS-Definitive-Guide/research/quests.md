@@ -118,6 +118,6 @@ Opening the Menu closes the Shard Collector and item shops (1.01). [S10]
 
 ## 6. Gaps
 
-- No hidden/secret quests documented for the new game as of 1.23 (Special Quests: none).
+- No hidden/secret quests documented for the new game as of 1.24 (Special Quests: none).
 - Weekly reset weekday unknown (Squad Points reset Saturday 11:00 UTC is a different timer).
 - Whether main-quest "Train X" counts gained or total stat.

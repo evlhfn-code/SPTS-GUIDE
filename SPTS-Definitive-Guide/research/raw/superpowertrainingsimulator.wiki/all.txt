@@ -1,183 +1,243 @@
 All pages
- 60 pages
- | | Page | Section | Updated 
+ 60 pages · click a column title to sort (click again to reverse)
+ | | Page ▼ | Section | Status | Updated 
  | Armor 
  | Progression 
- | 8 Dec 2026, 20:22 
+ | 3% confirmed 
+ | 9 Dec 2026, 22:32 
  | Auras 
  | Progression 
+ | 83% confirmed 
  | 8 Dec 2026, 20:22 
  | Beginner's Guide 
  | Guides 
+ | – 
  | 29 Nov 2026, 10:50 
  | Bloxy Trophy 
  | Progression 
+ | 0% confirmed 
  | 8 Dec 2026, 18:05 
  | Body Toughness 
  | Stats 
+ | 80% confirmed 
  | 7 Dec 2026, 19:07 
  | Body Toughness Areas 
  | Training Areas 
+ | 58% confirmed 
  | 7 Dec 2026, 19:07 
  | Bullet Punch 
  | Skills 
+ | 0% confirmed 
  | 4 Dec 2026, 19:06 
  | Conceal/Reveal Aura 
  | Skills 
+ | – 
  | 29 Nov 2026, 10:50 
  | Daily Quests 
  | Quests 
+ | 100% confirmed 
  | 4 Dec 2026, 19:24 
  | Damage Reflection 
  | Skills 
+ | 0% confirmed 
  | 4 Dec 2026, 19:06 
  | Dash 
  | Skills 
+ | – 
  | 29 Nov 2026, 10:50 
  | Devil's Secret Training Area 
  | 
+ | – 
  | 28 Nov 2026, 00:26 
  | Dumbbells and Chains 
  | Training Areas 
- | 9 Dec 2026, 09:04 
+ | 73% confirmed 
+ | 9 Dec 2026, 20:30 
  | Energy Sphere Punch 
  | Skills 
+ | 0% confirmed 
  | 4 Dec 2026, 19:06 
  | FAQ 
  | Guides 
+ | – 
  | 2 Dec 2026, 20:32 
  | Fist Strength 
  | Stats 
+ | 100% confirmed 
  | 4 Dec 2026, 19:14 
  | Fist Strength Areas 
  | Training Areas 
+ | 100% confirmed 
  | 4 Dec 2026, 19:14 
  | Floating Zen Temple 
  | 
+ | – 
  | 28 Nov 2026, 00:26 
  | Fly 
  | Skills 
+ | 0% confirmed 
  | 9 Dec 2026, 09:04 
  | Gangs 
  | NPCs 
+ | 65% confirmed 
  | 7 Dec 2026, 17:34 
  | Glossary 
  | Guides 
+ | – 
  | 6 Dec 2026, 11:12 
  | Hammer Strike 
  | Skills 
+ | 0% confirmed 
  | 6 Dec 2026, 18:44 
  | Invisibility 
  | Skills 
- | 6 Dec 2026, 15:24 
+ | – 
+ | 9 Dec 2026, 20:30 
  | Jump Force 
  | Stats 
+ | 0% confirmed 
  | 8 Dec 2026, 20:22 
  | Jump Force Areas 
  | Training Areas 
+ | 0% confirmed 
  | 8 Dec 2026, 20:22 
  | Killing Intent 
  | Skills 
+ | – 
  | 30 Nov 2026, 23:29 
  | Main Page 
  | 
+ | – 
  | 27 Nov 2026, 08:58 
  | Main Quests 
  | Quests 
+ | 100% confirmed 
  | 7 Dec 2026, 10:06 
  | Movement Speed 
  | Stats 
+ | 0% confirmed 
  | 8 Dec 2026, 20:22 
  | Movement Speed Areas 
  | Training Areas 
+ | 0% confirmed 
  | 8 Dec 2026, 20:22 
  | Multipliers 
  | Progression 
+ | 100% confirmed 
  | 8 Dec 2026, 09:37 
  | Number Abbreviations 
  | Guides 
+ | – 
  | 5 Dec 2026, 14:04 
  | Places 
  | 
+ | – 
  | 4 Dec 2026, 19:11 
  | Presence Auras 
  | Progression 
- | 8 Dec 2026, 20:22 
+ | 11% confirmed 
+ | 9 Dec 2026, 22:32 
  | Psychic Power 
  | Stats 
+ | 83% confirmed 
  | 7 Dec 2026, 19:07 
  | Psychic Power Areas 
  | Training Areas 
+ | 86% confirmed 
  | 7 Dec 2026, 19:07 
  | Punch 
  | Skills 
+ | – 
  | 2 Dec 2026, 10:31 
  | Quests 
  | Quests 
+ | – 
  | 4 Dec 2026, 19:11 
  | Ranks 
  | Progression 
- | 8 Dec 2026, 20:22 
+ | 59% confirmed 
+ | 9 Dec 2026, 20:30 
  | Reputation 
  | Progression 
- | 9 Dec 2026, 15:25 
+ | 23% confirmed 
+ | 9 Dec 2026, 21:53 
  | Robux Shop 
  | Shop 
+ | 100% confirmed 
  | 6 Dec 2026, 15:24 
  | Sath 
  | NPCs 
+ | – 
  | 30 Nov 2026, 23:30 
  | Shard Collector 
  | NPCs 
+ | 95% confirmed 
  | 7 Dec 2026, 17:34 
  | Shop Keeper 
  | NPCs 
+ | – 
  | 1 Dec 2026, 10:01 
  | Skills 
  | Skills 
+ | 100% confirmed 
  | 7 Dec 2026, 09:59 
  | Soul Attack 
  | Skills 
+ | 92% confirmed 
  | 8 Dec 2026, 20:22 
  | Special Quests 
  | Quests 
+ | – 
  | 27 Nov 2026, 10:01 
  | SPTS NPC Macro 
  | Guides 
- | 9 Dec 2026, 11:15 
+ | – 
+ | 9 Dec 2026, 18:11 
  | Squads 
  | Progression 
- | 8 Dec 2026, 19:33 
+ | 92% confirmed 
+ | 9 Dec 2026, 21:53 
  | Stats 
  | Stats 
+ | 67% confirmed 
  | 4 Dec 2026, 19:14 
  | Statuses 
  | Guides 
+ | 63% confirmed 
  | 8 Dec 2026, 20:22 
  | Sword Array 
  | Skills 
+ | 100% confirmed 
  | 9 Dec 2026, 10:13 
  | Teleport 
  | Skills 
+ | 0% confirmed 
  | 7 Dec 2026, 09:59 
  | Tokens 
  | Progression 
+ | – 
  | 6 Dec 2026, 15:24 
  | Training Areas 
  | Training Areas 
+ | – 
  | 4 Dec 2026, 19:11 
  | Walk/Run 
  | Skills 
+ | – 
  | 2 Dec 2026, 10:31 
  | Water Run 
  | Skills 
+ | – 
  | 2 Dec 2026, 10:31 
  | Weekly Quests 
  | Quests 
+ | 100% confirmed 
  | 6 Dec 2026, 15:24 
  | Weights 
  | Training Areas 
+ | 11% confirmed 
  | 8 Dec 2026, 18:05 
  | Wings 
  | Progression 
+ | 100% confirmed 
  | 6 Dec 2026, 15:24

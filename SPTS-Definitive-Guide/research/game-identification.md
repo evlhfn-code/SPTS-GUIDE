@@ -17,7 +17,7 @@
 | Group owner | **Sathopian** (display name "Sath", user ID 107288341, account created 2016-02-01) | `groups.roblox.com/v1/groups/4347428`, `users.roblox.com/v1/users/107288341` |
 | Group members | 422,106 (2026-12-09) | Groups API |
 | First created | 2018-08-10 | Games API `created` |
-| Last updated | 2026-12-09T09:21Z at the last check (14:15 UTC); 03:52Z at the first reading, then 05:09Z and 06:17Z | Games API `updated` |
+| Last updated | 2026-12-10T05:35Z at the last check (10 Dec, 05:44 UTC). Readings on 10 Dec showed 05:31Z and 05:35Z; on 9 Dec 03:52Z, 05:09Z, 06:17Z, 09:21Z, 15:18Z, 20:41Z and 20:50Z; the API keeps only the latest | Games API `updated` |
 | Genre (Roblox) | Fighting · Simulation › Incremental Simulator | Games API |
 | Server size | 30 players; busy public servers are filled to **~20** by matchmaking (139 of the 800 busiest servers had exactly 20, none more than 24) | Games API `maxPlayers`; public-server list sampled 2026-12-09 ~04:35 UTC [S09] |
 | Private servers | **Not allowed** (`createVipServersAllowed: false`) | Games API |
@@ -67,13 +67,13 @@ The section after "The world has expanded" is the official summary of what the r
 | 2026-10-24 → 2026-11-15 | "🎃 Halloween Event 🎃" (*"Grim Reaper's Quest & Ghost Rider Contract!"*) on place 2202352383 — **the old game before the rework**; the API still flags it "active" (stale) | Roblox virtual-events API [S09] | 1 |
 | 2026-11-04 | Sub-place "💥SPTS Classic" created; [Test] Place last updated | Roblox asset API `Created` | 1 |
 | 2026-11-05 | Game passes "X2 Shard Drop" and "X2 Armor Drop Chance" created | `apis.roblox.com/game-passes/v1/universes/767752328/game-passes` | 1 |
-| 2026-11-05 | Developer products "Exclusive Item Tier 1–5" (399–4,999 R$) created | Developer-products API [S08] | 1 |
+| 2026-11-05 | Developer products "Exclusive Item Tier 1–5" (399–4,999 R\$) created | Developer-products API [S08] | 1 |
 | 2026-11-06 | New badge "Completed All Sath's Quests" (ID 568470027249151) created; the 2018 badge renamed "… [Classic]" | `badges.roblox.com/v1/universes/767752328/badges` | 1 |
 | 2026-11-15 | New token packs created ("Buy 24,000 Tokens (x2 for VIP)" … "Buy 3,600,000 Tokens"), 120× the 2018 packs | Developer-products API [S08] | 1 |
 | **2026-11-25** | **Public launch of the new SPTS** ("Super Power Training Simulator has been rebuilt from the ground up. Same game, a lot more to do.") | Fan wiki update log "Launch — The new SPTS is live" (superpowertrainingsimulator.wiki/updates); also dated 25 Nov by spts.run | 3 |
 | 2026-11-25 10:37–18:30 | Two passes edited (10:37); legacy token packs edited (17:51); six **"(Classic)" VIP subscription** products created (18:30) — launch-day housekeeping | Game-pass and developer-products APIs [S05, S08] | 1 |
-| 2026-11-25 → 2026-12-08 | Patches 1.01 → 1.23 | Fan wiki update log | 3 |
-| 2026-12-01 | Developer products "Starter Pack 1–3" (9 / 19 / 49 R$) created | Developer-products API [S08] | 1 |
+| 2026-11-25 → 2026-12-09 | Patches 1.01 → 1.24 | Fan wiki update log | 3 |
+| 2026-12-01 | Developer products "Starter Pack 1–3" (9 / 19 / 49 R\$) created | Developer-products API [S08] | 1 |
 | 2026-12-06 | "Gift … Pass" products for all three passes created | Developer-products API [S08] | 1 |
 | 2026-12-08 | Developer product **"Demon Pact Contract"** created, **not for sale**, no description — purpose unknown; not speculated on here | Developer-products API [S08] | 1 |
 | 2026-11-29 | Drello: "The greatest Roblox game of all time has just been revived..." (YouTube; ~307K views by 7 Dec) | Cited by spts.run | 2–3 |
@@ -93,7 +93,7 @@ No official developer-dated post was publicly reachable (see §5).
 | Official Discord | **`discord.gg/spts`** — server "SPTS", guild 497299961688621056 (created 2018-10-04), self-described as *"The official Roblox community discord server for Super Power Training Simulator! Made by Sath!"*; ~43,000 members / ~6,100 online on 2026-12-09 | Discord invite API, re-checked by us 2026-12-09 04:49 UTC [S40]. **Channels were not read** (membership needed); nothing in this guide is quoted from inside the server |
 | Official patch notes | Posted by the developers (Discord / in-game); mirrored with dates by the fan wiki | We use the mirror, Tier 3 |
 | Roblox badges | 4 badges in the universe; 1 belongs to the new game | §6 |
-| Game passes (on sale) | X2 Shard Drop (1,599 R$), X2 Armor Drop Chance (799 R$), Half Skill Cooldown (799 R$) | Roblox Game Pass API (2026-12-09) |
+| Game passes (on sale) | X2 Shard Drop (1,599 R\$), X2 Armor Drop Chance (799 R\$), Half Skill Cooldown (799 R\$) | Roblox Game Pass API (2026-12-09) |
 
 ## 4. Every "SPTS" game and how it relates to this guide
 
@@ -173,4 +173,4 @@ pages and then rewritten. Where a value on such a page is not marked "Confirmed"
   The State of Mind, publicly relaunched 25 Nov 2026.
 - **Excluded:** SPTS Classic (sub-place 117251918330975) and all separate "SPTS: …"
   games and fan remakes.
-- The guide's research cut-off is **2026-12-09** (game version 1.23, 8 Dec 2026).
+- The guide's research cut-off is **2026-12-09** (game version 1.24, 9 Dec 2026).

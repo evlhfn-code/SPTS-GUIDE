@@ -202,6 +202,9 @@ falling far behind in PP is the most dangerous gap in PvP.
 6. **The Rock** next to spawn is the classic hunting ground for beginners — leave it once you fly.
 7. **Hide your strength:** *Conceal Aura* (Tier 12) hides your aura; others can hide yours on
    their own screen (1.23).
+8. **Take your revenge (1.24):** a player who defeats you gives you a free revenge on them for
+   24 hours, and each revenge lets you jump once to their server (you still have to find them).
+   A revenge never costs reputation, but they are told and can defend without a penalty (§10.1).
 
 ---
 
@@ -216,6 +219,7 @@ falling far behind in PP is the most dangerous gap in PvP.
 | Hero kills hero/innocent | Turns **villain immediately** | R |
 | Same victim again | **60 s** per victim: you can kill them again, but the kill gives no reputation until the 60 s are over (the wiki's earlier "~30 s" was an estimate) | C |
 | Mutual kill (same hit) | The player already down gets no reputation (1.21) | T1-mirror |
+| Revenge (1.24) | A revenge hit never costs reputation, and the win pays reputation for the other player's rank, on your own side (§10.1) | T1-mirror |
 | Protection setting | Only be able to damage villains | R |
 | Names | Name colour changes with reputation (T1-mirror). Each title colours your name tag and your chat name: **Protector (+1)** pale yellow tag; **Lightbringer (+200)** blue tag, bright green in chat (C). The other titles' colours are not documented yet | T1-mirror / C |
 
@@ -228,12 +232,43 @@ titles from **Lawbreaker (−1)** to **Harbinger of Doom (−100,000)**. Full li
 > not yet independently confirmed for the new game (R). Dying does **not** cost reputation
 > (a claim on one fan site is unsupported); dying resets alive time.
 
+### 10.1 Defeat Log and revenge (1.24)
+
+Update 1.24 added a way to answer a defeat. The rules come from the patch notes (T1-mirror), the
+token prices from the wiki's confirmed table (C). [S10, S16]
+
+| Feature | How it works | Conf. |
+|---|---|---|
+| **Defeat Log** | Menu → Defeat Log lists the players who defeated you (up to 100), how often and when. An entry leaves after 30 days without a new defeat | T1-mirror |
+| **Free revenge** | A player who defeats you gives you a free revenge on them for 24 hours, up to 3 on one player | T1-mirror |
+| **Reputation** | Hitting that player with a revenge never costs you reputation, and the win always pays you reputation for their rank, on your own side | T1-mirror |
+| **The other player** | Is told, and can defend themselves without a penalty | T1-mirror |
+| **Bought revenge** | With no free revenge left, buy one with Tokens: 5,000 for the first on a player, then 20,000, 80,000 and 320,000 (×4 each time). The price starts over when that player defeats you again, or after 7 days without buying one on them. A bought revenge stays until you use it | C (prices) / T1-mirror |
+| **Warp** | Each revenge lets you jump once to that player's server. You still have to find them yourself, and they are told you came. A failed warp costs nothing | T1-mirror |
+| **Black List** | Save up to 100 players from your Defeat Log. They never drop off, and you are told when one of them is in your server | T1-mirror |
+| **Squad alert** | When a squadmate is defeated by a player outside your squad, your squad in that server is told and can take revenge for them | T1-mirror |
+| **Tags** | **SHOW TAG** puts a REVENGE tag above that player in your server. Small tags also mark your SQUAD REVENGE and BLACK LIST targets. Only you see them | T1-mirror |
+
+The wiki revised the warp and tag rules at 21:53 CET (20:53 UTC) on 9 Dec, the same evening it
+first posted the 1.24 notes. This table follows the revised text, which is also the wording of a
+copy of the announcement itself [S47].
+
+On phones and tablets the Defeat Log rows are larger and its messages show in a large box. By the
+×4 rule a fifth bought revenge would cost 1,280,000 Tokens (D; the wiki's table stops at the
+fourth). What revenges cost in playing time: [Chapter 10 §2.3](10-items-and-economy.md#23-bought-revenges-124).
+How much reputation a revenge win pays for each rank is not documented (open question C6).
+
 ---
 
 ## 11. Squads and friendly fire
 
 - **Prevent Damage to Squad Members** (Settings; renamed from "Gang Members" in 1.22; a leftover old label was fixed in 1.23)
   stops you hurting squadmates. [S10]
+- **Prevent Damage to Ally Squads** (Settings, 1.24, off by default): turn it on and your attacks
+  no longer hurt members of allied squads. [S10]
+- **Allies & Enemies** (1.24): a squad can have up to 3 allied and 5 enemy squads. Their members
+  near you get a small ALLY or ENEMY tag that only your squad sees. Rules in
+  [Chapter 10 §12](10-items-and-economy.md#12-squads-and-squad-points). [S10, S16]
 - Squads need **1T TP to join, 1Qa TP to create**, hold up to 100 members. Full squad rules are
   in [Chapter 10](10-items-and-economy.md). [S16]
 
@@ -275,4 +310,5 @@ See [research/unresolved-questions.md](../research/unresolved-questions.md) §C.
 - **S17** SPTS Wiki: Gangs — <https://superpowertrainingsimulator.wiki/wiki/gangs>
 - **S19** SPTS Wiki: Places, FAQ — `/wiki/places`, `/wiki/faq`
 - **S20** superpowertrainingsimulator.com — Bonus Detail example — <https://superpowertrainingsimulator.com/wiki/new/training-gains>
+- **S47** Update 1.24 announcement (supplied copy) — `research/raw/supplied/update-1.24-announcement.txt`
 - Community audit (research/sources-community.md) — script-site listings noted, not opened

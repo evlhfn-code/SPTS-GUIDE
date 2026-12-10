@@ -98,7 +98,7 @@ Spots marked † need **Fly** (Tier 9). Full details: [tables/training.md](train
 |---|---|---|---|
 | Leg weights 100 LB → 10M TON | MS **and** JF: 100/500 … 100M/100M | x2 → x1,000 | C / P |
 | Dumbbells Weight I → VII | FS 250T, 30Qa, 3Qi, 300Qi, 35Sx, 3.5Sp, 400Sp | x35M → x1.8Qa | C / R+ |
-| Chains I → IV (equip) | BT 25T, 30Qa, 75Qi, 200Sx | x300K, x80M, x20B, x5T (Ice Bath) | C / P / R+ |
+| Chains I → IV (equip) | BT 25T, 60Qa, 150Qi, 400Sx since 1.24 (before: II–IV at half) | x300K, x80M, x20B, x5T (Ice Bath) | C / P / R+ |
 | Chains in an area | Each area has its own chain requirement (Chain I: Ice Bath 25T … Red Acid 22.94Qa) | area x5 → x640 × chain | C |
 
 ---
@@ -111,12 +111,16 @@ Spots marked † need **Fly** (Tier 9). Full details: [tables/training.md](train
 | Wear a presence aura | **1B PP** | C | [Ch10 §7](../chapters/10-items-and-economy.md#7-presence-auras) |
 | Join a squad | **1T Total Power**; invite in the same server | C | [Ch10 §12](../chapters/10-items-and-economy.md#12-squads-and-squad-points) |
 | Create a squad | **1Qa Total Power** | C | same |
-| Wear your squad's Top Squads place | 300+ own Squad Points and 48 h in the squad before reset | T1-mirror | same |
+| Wear your squad's Top Squads place | Strongest: right after you join. Last week's Most Active: 300+ own Squad Points for that squad. No 48-hour wait since 1.24 | T1-mirror / C | same |
+| Manage squad allies and enemies | Leader, Vice or Officer; up to 3 allies (they must accept) and 5 enemies; REQUESTS: OFF blocks alliance requests (1.24) | C / T1-mirror | same |
+| Take revenge on a player | They defeated you: free for 24 h, up to 3 on one player; or buy one with Tokens (5,000, then ×4 on the same player) (1.24) | T1-mirror / C | [Ch8 §10.1](../chapters/08-combat-and-pvp.md#101-defeat-log-and-revenge-124) |
+| Wear an item as a skin | Own the item and meet its equip requirement; a skin gives no stats (1.24) | T1-mirror | [Ch10 §8.3](../chapters/10-items-and-economy.md#83-skin-slots-124) |
 | Soul Attack works | Your PP ≥ **10×** the target's PP | C | [Ch8 §3](../chapters/08-combat-and-pvp.md#3-the-damage-rules) |
 | Hammer Strike works | Your FS ≥ **100×** the target's **FS** | R | same |
 | Sword Array does any damage | Your PP ≥ **100×** the target's PP (a minimum, not a one-shot) | C | same |
 | Killing Intent works | Target's PP ≤ your PP ÷ **1,000,000** | R | same |
 | Invisibility hides you | From players with **less PP** than you | C | [Ch5](../chapters/05-powers-and-abilities.md#invisibility) |
+| Invisibility hides you completely | From players with under 1/1,000 of your PP (1.24) | T1-mirror | same |
 | One-hit kill with punches | Your FS ≥ **10×** the target's BT | R | [Ch8](../chapters/08-combat-and-pvp.md) |
 | Full Damage Reflection | Your BT ≥ **10×** the attacker's FS | R | same |
 | Bloxy Trophy | An SPTS Classic save | C | [Ch10 §11](../chapters/10-items-and-economy.md#11-bloxy-trophy-and-og-status) |
@@ -299,12 +303,13 @@ Menu → **Settings**. [S10, S15, S16]
 | Short +Xp Text | 1.09 | Shows only the total gain |
 | Scientific Numbers | 1.05 | 1.25e15 style from 1e15; saved with your data |
 | Hide Tutorial | 1.05 | Hides tutorial tips and arrows |
-| Hide Equipment | Main Quest Tier 16 | — |
-| Hide Wings | Main Quest Tier 18 | Checked in game (not Tier 16/17) |
+| Hide Equipment | Main Quest Tier 16 | Also hides skins (1.24) |
+| Hide Wings | Main Quest Tier 18 | Checked in game (not Tier 16/17); also hides skins (1.24) |
 | Disable Presence | After Tier 19 (Presence Auras page) | Conflicts with the Main Quests page ("Tier 19 gives no setting") — **U** |
-| Hide Presence | Main Quest Tier 20 | — |
+| Hide Presence | Main Quest Tier 20 | Also hides skins (1.24) |
 | Show Classic Rank Under Name | Bloxy Trophy holders | Hides/shows your trophy rank |
 | Prevent Damage to Squad Members | Squads | Renamed in 1.22 (was "…Gang Members") |
+| Prevent Damage to Ally Squads | 1.24 | Off by default; your attacks no longer hurt members of allied squads |
 | Damage only villains | — | Avoids losing reputation by accident (Reputation page) |
 | Hide Touch Buttons | 1.21 | For touch-screen PCs played with a keyboard |
 | Hide Other Players' Auras | 1.23 | Your screen only |

@@ -79,6 +79,7 @@ switching servers; ranks above X were reset to X in 1.21. [S16, S10]
 - In game, ranks read "&lt;letter&gt; - Class" ("E-Class Rank Emblem", "A - Class", "S - Class") [S30].
 - The patch notes call the 2 d 6 h rank "X - Class"; a 1.21 screenshot shows it is X+. [S16]
 - Rank Y+ emblems shine (1.22); the shine is **always on** since 1.23 (*Hide Rank Effects* removed).
+  Since 1.24 the light also shows in Menu → Info, on the emblem and through your rank's name.
 - **Strategy (C):** get the Total Power first and the alive time last — dying resets the timer.
   Train somewhere you won't be killed (AFK-safe BT area, high PP against psychic attackers).
 - **Open (U):** whether the alive timer keeps running across rank-ups, so that 5 unbroken days

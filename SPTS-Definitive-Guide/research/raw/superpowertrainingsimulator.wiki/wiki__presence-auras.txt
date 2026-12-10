@@ -48,10 +48,12 @@ Home
  All bonuses come from the in-game tooltips at the Shard Collector . Every Presence aura boosts Fist Strength, Body Toughness and Psychic Power .
  Collection bonus
  Every presence aura you have ever gotten counts in the Collection tab of the menu, even if you don't wear it. Each one gives +1% FS, BT and PP , and this bonus is added to the aura you wear. With 8 auras collected the Collection tab shows FS: +8% PP: +8% BT: +8% .
- The Collection also has Disciple Presence , which is not in the packs or the shop. You get it from the Tier 19 main quest ( Train 100B PP ) Confirmed : a player sent in screenshots of the finished quest and the reward. The 500M Psychic Power quest in Tier 16 does not give it (a player finished it and didn't get it). Got it from Tier 19 too, or somewhere else? Send it in .
+ The Collection also has Disciple Presence , which is not in the packs or the shop. You get it from the Tier 19 main quest ( Train 100B PP ) Confirmed : a player sent in screenshots of the finished quest and the reward.
+ | | Presence aura | Rarity | Bonus | Where from | Image | Status 
+ | Disciple Presence | Legendary | +2% FS, BT and PP gain | Main quest Tier 19 | | Community info | The 500M Psychic Power quest in Tier 16 does not give it (a player finished it and didn't get it). Got it from Tier 19 too, or somewhere else? Send it in . 
  Turning it off
  You can turn your Presence aura off with Disable Presence in Settings. That setting unlocks after main quest Tier 19 (Train 100B Psychic Power).
- Last updated 8 Dec 2026, 20:22 by DeGamingLionNL.
+ Last updated 9 Dec 2026, 22:32 by DeGamingLionNL.
  Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
  More in Progression
  Tokens 

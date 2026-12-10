@@ -43,6 +43,10 @@ Exclusive Shop. [S14, S16]
   silent to others and monsters don't see you if your PP is much higher. 1.10/1.17/1.20/1.21:
   equipment, chains, wings, armor and hair fade with you. Raising the Bloxy Trophy or attacking
   ends invisibility (1.01). Training-location guide lines stay visible to you (1.08).
+- Since 1.24 an invisible player with over 1,000× your PP is completely hidden from you; closer in
+  power, nothing changes. 1.24 fixes: players who join or rejoin no longer see invisible players
+  for a moment, and the aura no longer stays visible for a few seconds after vanishing. What
+  "completely hidden" adds is open (C8). [S10, S14]
 
 ### Energy Sphere Punch (C unlock; tiers R)
 - Fires a ball that can hit several enemies; grows through **10 tiers** with FS: 1K, 10K, 100K,
@@ -90,7 +94,7 @@ Exclusive Shop. [S14, S16]
   slow-kill at 100×) are **U** for the new game.
 
 ## 3. Game pass interaction
-- **Half Skill Cooldown** (799 R$, pass ID 5145588, created 2018 — carried over from Classic):
+- **Half Skill Cooldown** (799 R\$, pass ID 5145588, created 2018 — carried over from Classic):
   skills recharge 2× faster; does not speed training. 1.19 fixed it for Classic buyers who had
   removed it before launch. [S05 T1, S18 C]
 

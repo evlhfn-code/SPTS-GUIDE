@@ -130,7 +130,7 @@ Chains **stack with BT areas** and restart the area ladder at the Ice Bath.
 
 | | Chain I | Chain II | Chain III | Chain IV | Conf. |
 |---|---|---|---|---|---|
-| Can equip at | 25T | 30Qa | 75Qi | 200Sx | C |
+| Can equip at (since 1.24) | 25T | 60Qa | 150Qi | 400Sx | C |
 | Ice Bath | 25T | 60Qa | 150Qi | 399.9Sx | C |
 | Fire Bath | 66.25T | 159Qa | 397.5Qi | 1.059Sp | C |
 | Iceberg | 175.5T | 421.3Qa | 1.053Sx | 2.808Sp | C |
@@ -152,10 +152,14 @@ Chains **stack with BT areas** and restart the area ladder at the Ice Bath.
   S20 worked check: Chain I in the Fire Bath at token x8,192 = 10 × 8,192 × 300,000 = 24.58B
   per gain before bonus (D ✓).
 - Chain II is named **"Body Lock Chain"** in game; the in-game tip says to equip it "when you
-  reach the arrow, and check your health before you do" (S20, single source → R).
+  reach the arrow, and check your health before you do" (S20, single source → R). The 1.24 patch
+  notes use "Body Lock Chain" for all four chains (S10, T1-mirror).
 - S20 reports in-game checks of all four chain multipliers (x300K, x80M, x20B, x5T) → Chain II
   and IV upgraded from P to **R+ (independent check)**.
-- Chain II–IV can be worn at half their Ice Bath requirement; Chain I from 25T (quest). [C]
+- Since 1.24 a chain can only be worn from its Ice Bath requirement (Chain I 25T, II 60Qa,
+  III 150Qi, IV 400Sx); before, Chains II–IV could be worn at half of it (30Qa, 75Qi, 200Sx) and
+  trained nothing. Chain I comes from the Tier 22 quest. The wiki gives 400Sx to wear Chain IV and
+  399.9Sx for its Ice Bath. [T1-mirror, C]
 - No death-training with chains (no gain below requirement). [C]
 - Chain III verified: x65,536 × Iceberg x20 × x20B × (1+10.19) = 293.3Qa per gain. [C]
 - Chain II's x80M came from the SPTS Calculator, not yet tested. [P]

@@ -6,6 +6,7 @@ Home
  Drop chance 
  Sets 
  From the Exclusive Shop 
+ Skin slots 
  Armor gives you extra health (HP) . Since update 1.21 that also lowers the damage you take from Soul Attack . You get it as a drop from the gang NPCs you defeat, or buy it at the Shop Keeper (Exclusive Shop).
  Every gang tier has its own armor set of 5 pieces : Helmet, Pauldron, Chest, Glove and Leg Guard. Stronger gangs drop better armor.
  Drop chance
@@ -23,8 +24,8 @@ Home
  | 6 | Primal | Lion | Sky Hideout | +225% HP | +1.5% FS, BT and PP | Community info 
  | 7 | Rogue | Titan | Fire and Ice | +325% HP | +1.5% FS, BT and PP | Community info 
  | 8 | Slayer | Demon | Fire and Ice | +450% HP | +2% FS, BT and PP | Community info 
- | 9 | Champion | Crystal | Unknown | +600% HP | +2% FS, BT and PP | Community info 
- | 10 | Overlord | Unknown | Unknown | +800% HP | +3% FS, BT and PP | Community info 
+ | 9 | Champion | Crystal | Inside the Volcano (hole in the side) | +600% HP | +2% FS, BT and PP | Community info 
+ | 10 | Overlord | Unknown | Inside the Volcano (hole in the side) | +800% HP | +3% FS, BT and PP | Community info 
  HP per piece. The first row is your chance to get that piece per defeated enemy (from the Hunt Index); the 5 chances add up to the 10% armor drop chance.
  | | Tier | Gang | Helmet | Pauldron | Chest | Glove | Leg Guard | Status 
  | | Chance | 1 in 100 | 1 in 50 | 1 in 67 | 1 in 33 | 1 in 40 | Community info 
@@ -113,7 +114,9 @@ Home
  | Infernal Core | Infernal | Chest | Legendary | +90% HP | 75K Shards or 640 R$ | | Community info 
  | Infernal Helm | Infernal | Helmet | Legendary | +100% HP | 85K Shards or 640 R$ | | Community info 
  The Infernal set is the only full set in the shop (all 5 pieces): together +360% HP for 325K Shards. The strongest single pieces are the Infernal Helm and the Frost Wraith Crown : +100% HP each.
- Last updated 8 Dec 2026, 20:22 by DeGamingLionNL.
+ Skin slots
+ Since update 1.24 every equipment slot in the Inventory has a skin slot next to it: keep the stats of one item and wear the look of another. Pick an item you own and press Use as Skin . A skin gives no stats , and it needs the same requirement as equipping the item. Hide Equipment / Wings / Presence hide the look, whichever slot it comes from.
+ Last updated 9 Dec 2026, 22:32 by DeGamingLionNL.
  Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
  More in Progression
  Tokens 

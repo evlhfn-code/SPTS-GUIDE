@@ -46,16 +46,19 @@ from render_diagrams import DIAGRAMS  # noqa: E402  chapter -> diagram name
 GUIDE = {
     "title": "The Definitive Super Power Training Simulator Encyclopedia",
     "short": "The Definitive SPTS Encyclopedia",
-    "version": "1.1",
-    "research_closed": "9 December 2026",
-    "game_version": "1.23",
+    "version": "1.2",
+    "research_closed": "10 December 2026",
+    "game_version": "1.24",
     # newest Roblox publish of the place that the guide has recorded (S01); read by
     # tools/check_updates.py, not shown in the outputs
-    "place_updated": "2026-12-09T09:21:52Z",
+    "place_updated": "2026-12-10T05:35:47Z",
 }
 # Where the HTML edition sends links to repository files it does not contain
 # (scripts, licence, raw snapshots). --link-base relative gives paths from html/.
 REPO_URL = "https://github.com/evlhfn-code/SPTS-GUIDE/blob/main/SPTS-Definitive-Guide/"
+# Where GitHub Pages publishes the repository: the HTML edition's canonical address and its
+# link-preview image (assets/social-card.png, made from tools/html-template/social-card.html)
+SITE_URL = "https://evlhfn-code.github.io/SPTS-GUIDE/"
 
 TABLES = ["stats", "training", "locations", "powers", "quests", "items", "requirements"]
 # Research files that are part of the master guide, with the title they get there.
@@ -409,8 +412,11 @@ def build_html(docs: dict[str, list[Doc]], link_base: str | None) -> str:
             else:
                 lines.append(rewrite_links(line, fn))
         md = "\n".join(convert_alerts(replace_mermaid(lines, d.path in svgs)))
+        # -tex_math_dollars: pandoc 3 reads "$...$" as maths, so two Robux prices ("400 R$ ...
+        # 800 R$") on one line came out as a formula. The guide has no maths.
         body = subprocess.run(
-            ["pandoc", "-f", "gfm+attributes", "-t", "html5", "--wrap=none", f"--id-prefix={d.prefix}--"],
+            ["pandoc", "-f", "gfm+attributes-tex_math_dollars", "-t", "html5", "--wrap=none",
+             f"--id-prefix={d.prefix}--"],
             input=md, capture_output=True, text=True, check=True).stdout
         body = post_process(body, svgs.get(d.path), outside)
         attrs = f' data-group="{d.group}" data-title="{html.escape(d.title)}"'
@@ -431,6 +437,8 @@ def build_html(docs: dict[str, list[Doc]], link_base: str | None) -> str:
                                    f"(game version {g['game_version']}): stats, training, quests, powers, "
                                    "combat, items and progression."),
         "SHORT_TITLE": html.escape(g["short"]),
+        "PAGE_URL": SITE_URL + "SPTS-Definitive-Guide/html/index.html",
+        "IMAGE_URL": SITE_URL + "SPTS-Definitive-Guide/assets/social-card.png",
         "VERSION": html.escape(g["version"]),
         "HOME_ID": home.html_id(home.h1.local),
         "NAV": build_nav(docs),

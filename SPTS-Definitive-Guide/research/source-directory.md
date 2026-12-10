@@ -1,6 +1,6 @@
 # Source Directory (research register)
 
-Research closed **2026-12-09** · game version 1.23 · guide version 1.0
+Research closed **2026-12-09** · game version 1.24 · guide version 1.2
 
 This is the master list of source IDs used in the research notes and the chapters. The full
 entry for each source (what it says, why it has its tier, which guide sections use it) is in
@@ -48,6 +48,7 @@ All sources were accessed on 2026-12-09 (UTC) unless a different date is shown.
 | S44 | RoWatcher | <https://rowatcher.com/games/767752328/super-power-training-simulator/dying> | Third-party statistics | 3 |
 | S45 | Discord Bot List | <https://discordbotlist.com/servers/spts> | Third-party directory | 4 |
 | S46 | Earnaldo codes blog | <https://earnaldo.com/blog/super-power-training-simulator-codes> | Blog | 4 |
+| S47 | Update 1.24 announcement (supplied copy) | none; kept in `raw/supplied/update-1.24-announcement.txt` | Official announcement, copy | 1 (content) |
 
 IDs S27–S29, S31–S39 and S47+ are unused.
 

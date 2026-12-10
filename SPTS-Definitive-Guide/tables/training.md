@@ -114,13 +114,15 @@ R+ = community value backed by an independent in-game check on a second site
 
 From Main Quest Tier 22. A chain **multiplies on top of a BT pool** and restarts the area ladder:
 with a chain each next pool gives **2×** the previous. Chains give **no gain below the
-requirement**. Chain II is called "Body Lock Chain" in game (R). [S12, S20]
+requirement**, and since 1.24 a chain can only be worn from its Ice Bath requirement (before,
+Chains II–IV could be worn at half of it). The 1.24 patch notes call the chains "Body Lock
+Chain"; a second site had reported that name for Chain II (R). [S10, S12, S20]
 
 **Requirement in each pool (BT needed)**
 
 | Pool (chained mult.) | Chain I | Chain II | Chain III | Chain IV |
 |---|---|---|---|---|
-| Can equip at | 25T | 30Qa | 75Qi | 200Sx |
+| Can equip at (since 1.24) | 25T | 60Qa | 150Qi | 400Sx |
 | Ice Bath (x5) | 25T | 60Qa | 150Qi | 399.9Sx |
 | Fire Bath (x10) | 66.25T | 159Qa | 397.5Qi | 1.059Sp |
 | Iceberg (x20) | 175.5T | 421.3Qa | 1.053Sx | 2.808Sp |
