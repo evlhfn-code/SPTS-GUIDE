@@ -1,6 +1,6 @@
 # Part X — Currencies, Items, Equipment and Economy
 
-> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.26, researched 2026-12-11.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](01-introduction.md#15-how-to-read-this-guide-confidence-labels).
 
 > [!IMPORTANT]
@@ -436,7 +436,7 @@ For players who had **SPTS Classic** saves. [S16]
 | **Bloxy Trophy** | Cosmetic hotbar item; 8 s cooldown. Raise it to make lower-ranked players near you shield their eyes (14 studs), fall over (18), kneel (22) or bow (30). |
 | Trophy rank | From tokens you spent on Classic multipliers: **Veteran 20K · Elite 200K · Finest 2M · Apex 5M · Strongest 10M** (Apex/Strongest lowered from 20M/200M in 1.23) |
 | Fails when | Target has an equal/higher trophy rank, attacked within 10 s, or has >1,000× your TP ("Trophy failed!") |
-| **OG** | Since 1.25: started Classic **before 2020** → "OG &lt;rank&gt;" title, engraved name + "Since &lt;year&gt;", minimum Veteran; other Classic players show as "Classic &lt;rank&gt;". Everyone kept their trophy. Before 1.25, OG went to everyone who played Classic before 25 Nov 2026 |
+| **OG** | Since 1.26: started Classic **in 2020 or earlier** (1.25 said before 2020) → "OG &lt;rank&gt;" title, engraved name + "Since &lt;year&gt;", minimum Veteran; other Classic players show as "Classic &lt;rank&gt;". Everyone kept their trophy; only the word and the year on the plate changed. Since 1.26 the plate shows the year you really started in Classic (fixed for players from 2018 and 2019 and for very old saves); it updates on your next join, after you respawn [S10, S16]. Before 1.25, OG went to everyone who played Classic before 25 Nov 2026 |
 | **Classic VIP** (1.25) | VIP held in Classic on 10 Dec 2026 is added once in this game, on your next visit before the end of 2026 ([§4.2](#42-vip-t1-prices)) |
 | Rank check | On every join; never goes down |
 

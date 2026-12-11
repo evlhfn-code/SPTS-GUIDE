@@ -1,6 +1,6 @@
 # The Definitive Super Power Training Simulator Encyclopedia
 
-**Guide v1.3** · research closed **10 December 2026** · documents game version **1.25** ·
+**Guide v1.4** · research closed **11 December 2026** · documents game version **1.26** ·
 unofficial fan guide
 
 A complete, sourced guide to the **rebuilt** *Super Power Training Simulator* on Roblox
@@ -108,7 +108,7 @@ Big numbers use the game's suffixes (K, M, B, T, Qa, Qi, Sx, Sp, Oc, No …); se
 - **Not readable:** the official Discord's channels (membership needed) and Reddit (blocked).
   YouTube videos could not be played, so only their titles, descriptions and automatic stills
   were used.
-- **The game changes fast:** 26 releases in its first 16 days. Anything after version 1.25
+- **The game changes fast:** 27 releases in its first 16 days. Anything after version 1.26
   (10 Dec 2026) is not covered; `tools/check_updates.py` says when a newer patch is out.
 - Every open question has a test any player can run:
   [research/unresolved-questions.md](research/unresolved-questions.md).

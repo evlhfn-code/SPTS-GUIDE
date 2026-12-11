@@ -1,6 +1,6 @@
 # Part XIII — Complete Reference Database
 
-> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.26, researched 2026-12-11.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](01-introduction.md#15-how-to-read-this-guide-confidence-labels).
 
 This chapter is the **index to every reference table** in the guide, plus short lookup tables
@@ -133,7 +133,7 @@ Keys, cooldowns and thresholds: [tables/powers.md](../tables/powers.md).
 | Rec. TP | 65M | 12B | 1.03T | 7.8T | 420T | 41.5Qa | 21.5Qi | 490Qi | 60Sx | 204Sp |
 | Soul Attack PP | 50M | 40B | 300B | 8T | 500T | 15Qa | 100Qi | 1.7Sx | 30Sx | 700Sx |
 
-There are **no bosses, raids or NPC shops** beyond these (v1.25). [S17]
+There are **no bosses, raids or NPC shops** beyond these (v1.26). [S17]
 
 ---
 
@@ -271,7 +271,7 @@ Terms as players use them in SPTS. Adapted in part from the fan wiki's glossary 
 | **MS** | Movement Speed |
 | **Multi** / **token multiplier** | The per-stat multiplier you buy with tokens |
 | **Mystery Merchant** | The Shard Collector's 10 Shard packs |
-| **OG** | Title for players who started SPTS Classic before 2020 (since 1.25; before, everyone who played Classic before 25 Nov 2026) |
+| **OG** | Title for players who started SPTS Classic in 2020 or earlier (since 1.26; 1.25 said before 2020; before that, everyone who played Classic before 25 Nov 2026) |
 | **Pack** | A Mystery Merchant pack; one roll = one item |
 | **PP** / **psy** | Psychic Power |
 | **Presence aura** | Item in the Presence slot that boosts FS/BT/PP gain; needs 1B PP to wear |

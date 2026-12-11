@@ -9,6 +9,50 @@ The complete record, with a row for every game patch the guide covers, is in
 
 ---
 
+## Version 1.4 — 11 December 2026
+
+| Field | Value |
+|---|---|
+| Guide version | **1.4** |
+| Last research date | **11 December 2026**: the game's update record, the wiki's update log and every wiki page re-read at 20:37–20:45 UTC |
+| Game version documented | **1.26** (10 December 2026), "OG fix, smarter monster guide and fixes". The place was published at 20:06 UTC on 10 December; which publish is 1.26, no public source says. It was published again at 20:20 UTC on 11 December, with no newer patch notes by 20:43 UTC. |
+| Scope | Unchanged. |
+
+### Changes to documented mechanics
+
+Patch 1.26 (10 December), from the patch notes mirrored by the wiki (S10):
+
+- **OG** now means started SPTS Classic in 2020 or earlier (1.25 said before 2020). Everyone
+  keeps their trophy; the plate shows the year you really started, which was wrong after 1.25
+  for some players from 2018 and 2019 and for very old saves.
+- **Monster guide:** also points to areas whose monsters you defeat in one hit with your punch
+  or a skill, warns in orange when those monsters can defeat you fast, and counts your gear's
+  damage bonus.
+- **Fixes:** reputation could reset to 0 because a death in SPTS Classic was counted here too;
+  a new Number Format now changes every number at once; a strip of the quest panel stayed on
+  screen; the rank-emblem shine now crosses the whole emblem.
+
+### Newly discovered information
+
+- The wiki marks **Chain IV's x5T Confirmed** (two players: 250× Chain III's gain).
+- The wiki gives the **tier 9 looks of the MS and JF auras**: purple and teal wind trails; a
+  bright red glow on the legs and a blue glow at the feet.
+- New open question **C12**: the 1.26 fix implies that a death in this game can reset your
+  reputation to 0.
+
+### Corrected inaccuracies
+
+- Ch 8 said dying does not cost reputation; the 1.26 notes imply it can, so this is now open
+  (C12).
+- `tables/requirements.md` still gave the OG rule from before 1.25; it now gives the 1.26 rule.
+
+### Information that remains unverified
+
+- Whether a death resets reputation (C12), and Chain II's x80M (B5).
+- Which Roblox publish carried 1.26.
+
+---
+
 ## Version 1.3 — 10 December 2026
 
 | Field | Value |

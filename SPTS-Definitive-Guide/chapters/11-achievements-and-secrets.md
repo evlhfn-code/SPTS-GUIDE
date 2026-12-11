@@ -1,6 +1,6 @@
 # Part XI — Achievements, Badges, Ranks and Secrets
 
-> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.26, researched 2026-12-11.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](01-introduction.md#15-how-to-read-this-guide-confidence-labels).
 
 The new SPTS has **no in-game achievement list**. Its "achievements" are a **Roblox badge**,
@@ -80,6 +80,7 @@ switching servers; ranks above X were reset to X in 1.21. [S16, S10]
 - The patch notes call the 2 d 6 h rank "X - Class"; a 1.21 screenshot shows it is X+. [S16]
 - Rank Y+ emblems shine (1.22); the shine is **always on** since 1.23 (*Hide Rank Effects* removed).
   Since 1.24 the light also shows in Menu → Info, on the emblem and through your rank's name.
+  Since 1.26 the shine crosses the whole emblem, down to its tip. [S10]
 - **Strategy (C):** get the Total Power first and the alive time last — dying resets the timer.
   Train somewhere you won't be killed (AFK-safe BT area, high PP against psychic attackers).
 - **Open (U):** whether the alive timer keeps running across rank-ups, so that 5 unbroken days
@@ -110,8 +111,8 @@ Combined** shows them together. [S16]
 |---|---|---|---|
 | FS | 12 (C) | Tier 12: red glow on the hands | A second site lists an extra 2.5M tier and the yellow/orange tier at 1Qi — unresolved (B12) |
 | BT | 12 (C) | Tier 12: black, very hard to see | — |
-| MS | 8 of 12 (C) | Tier 8: teal wind trails | Tiers 9–12 "coming soon" |
-| JF | 8 of 12 (C) | Tier 8: cyan glow at the feet + red | Tiers 9–12 "coming soon" |
+| MS | 9 of 12 (C) | Tier 9: purple and teal wind trails | Tiers 10–12 "coming soon" |
+| JF | 9 of 12 (C) | Tier 9: bright red glow on the legs + blue glow at the feet | Tiers 10–12 "coming soon" |
 | PP | 12 (C) | Tier 12: purple flaming eye | — |
 | All combined | 8 of 12 (C) | Tier 8: purple eye + cyan glow on hands and feet | — |
 
@@ -139,9 +140,10 @@ Combined** shows them together. [S16]
 ## 6. Classic-veteran titles
 
 Players with an SPTS Classic save get the **Bloxy Trophy** and a title: **OG &lt;rank&gt;** (since
-1.25 for players who started Classic before 2020; before, for everyone who played Classic before
-25 Nov 2026; engraved name + "Since &lt;year&gt;", minimum Veteran) or **Classic &lt;rank&gt;**.
-Everyone kept their trophy when 1.25 changed the rule [S10]. Trophy ranks: Veteran, Elite, Finest, Apex, Strongest (by tokens spent on Classic
+1.26 for players who started Classic in 2020 or earlier; 1.25 said before 2020, and before that it
+went to everyone who played Classic before 25 Nov 2026; engraved name + "Since &lt;year&gt;", which
+since 1.26 shows the year you really started; minimum Veteran) or **Classic &lt;rank&gt;**.
+Everyone kept their trophy when 1.25 and 1.26 changed the rule [S10]. Trophy ranks: Veteran, Elite, Finest, Apex, Strongest (by tokens spent on Classic
 multipliers). Both "OG Veteran" and "OG Elite" are visible above players in recordings
 [S30 #37, #84]. Details: [Chapter 10 §11](10-items-and-economy.md#11-bloxy-trophy-and-og-status). [S16]
 

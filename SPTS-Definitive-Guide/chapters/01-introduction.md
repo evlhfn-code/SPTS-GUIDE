@@ -165,7 +165,7 @@ The following elements are documented in patch notes and the fan wiki. [S10, S13
 | **+Xp text** | above you while training | e.g. `+464.5Qa (52.42Qa+412.0Qa)`: total (base + bonus part). |
 | **World signs** | at areas and gangs | Area requirements; gang tier, difficulty, recommended TP, Soul Attack PP, drop rates. |
 | **Training guide lines / tutorial arrows** | in the world | Point to the next training spot; can be hidden with *Hide Tutorial*. Since 1.24 they no longer disappear in first person. |
-| **Guide buttons** | on screen | The training guide buttons (they work with a controller since 1.21). Since 1.25 the row also has a **Monster guide** button, a red skull, that points you to the strongest monsters you can beat comfortably ([Chapter 9 §1](09-bosses-and-enemies.md#1-how-gangs-work)), and an arrow next to the buttons puts the row away. |
+| **Guide buttons** | on screen | The training guide buttons (they work with a controller since 1.21). Since 1.25 the row also has a **Monster guide** button, a red skull, that points you to the strongest monsters you can beat comfortably ([Chapter 9 §1](09-bosses-and-enemies.md#1-how-gangs-work)), and an arrow next to the buttons puts the row away. Since 1.26 the monster guide also counts one-hit kills with your skills and your gear's damage bonus, warns in orange when those monsters can defeat you fast, and has a new button picture. |
 | **Tokens and Shards** | on screen | Your Tokens; since 1.25 your Shards show next to them all the time. |
 | **Low health warning** | screen edges | Since 1.25 the edges glow red under 20 % health and blink faster under 10 %. |
 
@@ -270,7 +270,7 @@ Details: [Chapter 10](10-items-and-economy.md).
 | Presence aura | Equippable aura that boosts FS/BT/PP training |
 | Hunt Index | Menu tab tracking gang drops and armor sets |
 | Collection | Menu tab counting every wing/presence aura you've obtained |
-| OG | Player who started SPTS Classic before 2020 (since 1.25; before, anyone who played Classic before 25 Nov 2026) |
+| OG | Player who started SPTS Classic in 2020 or earlier (since 1.26; 1.25 said before 2020; before that, anyone who played Classic before 25 Nov 2026) |
 | K, M, B, T, Qa, Qi, Sx, Sp, Oc, No | 10³, 10⁶, 10⁹, 10¹², 10¹⁵, 10¹⁸, 10²¹, 10²⁴, 10²⁷, 10³⁰ |
 
 Full glossary: [Chapter 13 §Glossary](13-reference-database.md#glossary).

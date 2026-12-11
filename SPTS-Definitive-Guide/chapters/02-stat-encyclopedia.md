@@ -1,6 +1,6 @@
 # Part II — Complete Stat Encyclopedia
 
-> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.26, researched 2026-12-11.
 > Confidence labels **T1 / C / P / R / D / U** are explained in
 > [Chapter 1 §15](01-introduction.md#15-how-to-read-this-guide-confidence-labels).
 

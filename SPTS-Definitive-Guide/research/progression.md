@@ -35,7 +35,8 @@ for every rank; alive time paused in the Safe Zone; ranks above X were reset to 
 
 - Patch notes call the 2 d 6 h rank "X - Class"; in game it is the rank after X (X+). [S16]
 - Rank Y+ emblem shine (1.22); always on since 1.23; since 1.24 also shown in Menu > Info (on the
-  emblem and through the rank's name). New pictures for ranks 17 & 22 (1.18).
+  emblem and through the rank's name); since 1.26 the shine crosses the whole emblem, down to its
+  tip. New pictures for ranks 17 & 22 (1.18).
 - Alive time survives leaving/switching servers; resets on death. Whether the timer keeps
   running past a rank-up (so 5 days unbroken reaches ΩΩΩΩ) is **U**.
 - Wiki tip about "empty private server" is invalid (no private servers) → excluded.
@@ -49,6 +50,9 @@ for every rank; alive time paused in the Safe Zone; ranks above X were reset to 
 - Setting: only damage villains. **Update 2026-12-10 (1.25):** three switches, Damage Heroes, Damage Villains and Damage
   Innocents (all on by default; an old choice is kept), replace the two old damage settings [S10].
   1.21: mutual same-hit kills give the downed player no rep.
+- **Update 2026-12-11 (1.26):** fixed: reputation could reset to 0 after a death in SPTS Classic,
+  with no death in this game; each game now counts only its own deaths [S10, T1-mirror]. This
+  implies a death here can reset reputation (D; open question C12).
 - Name colours change with reputation (1.21 fix: Innocent names no longer see-through). Each
   title colours the name tag and the chat name: Protector (+1) pale yellow tag (chat unknown);
   Lightbringer (+200) blue tag, bright green chat (C, 9 Dec).

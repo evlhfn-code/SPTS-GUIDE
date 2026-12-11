@@ -2,7 +2,7 @@
 
 # The Definitive Super Power Training Simulator Encyclopedia — Master Guide
 
-**Guide v1.3** · research closed **10 December 2026** · documents game version **1.25** ·
+**Guide v1.4** · research closed **11 December 2026** · documents game version **1.26** ·
 unofficial fan guide
 
 A complete, sourced guide to the **rebuilt** *Super Power Training Simulator* on Roblox
@@ -483,7 +483,7 @@ The following elements are documented in patch notes and the fan wiki. [S10, S13
 | **+Xp text** | above you while training | e.g. `+464.5Qa (52.42Qa+412.0Qa)`: total (base + bonus part). |
 | **World signs** | at areas and gangs | Area requirements; gang tier, difficulty, recommended TP, Soul Attack PP, drop rates. |
 | **Training guide lines / tutorial arrows** | in the world | Point to the next training spot; can be hidden with *Hide Tutorial*. Since 1.24 they no longer disappear in first person. |
-| **Guide buttons** | on screen | The training guide buttons (they work with a controller since 1.21). Since 1.25 the row also has a **Monster guide** button, a red skull, that points you to the strongest monsters you can beat comfortably ([Chapter 9 §1](#1-how-gangs-work)), and an arrow next to the buttons puts the row away. |
+| **Guide buttons** | on screen | The training guide buttons (they work with a controller since 1.21). Since 1.25 the row also has a **Monster guide** button, a red skull, that points you to the strongest monsters you can beat comfortably ([Chapter 9 §1](#1-how-gangs-work)), and an arrow next to the buttons puts the row away. Since 1.26 the monster guide also counts one-hit kills with your skills and your gear's damage bonus, warns in orange when those monsters can defeat you fast, and has a new button picture. |
 | **Tokens and Shards** | on screen | Your Tokens; since 1.25 your Shards show next to them all the time. |
 | **Low health warning** | screen edges | Since 1.25 the edges glow red under 20 % health and blink faster under 10 %. |
 
@@ -588,7 +588,7 @@ Details: [Chapter 10](#part-x--currencies-items-equipment-and-economy).
 | Presence aura | Equippable aura that boosts FS/BT/PP training |
 | Hunt Index | Menu tab tracking gang drops and armor sets |
 | Collection | Menu tab counting every wing/presence aura you've obtained |
-| OG | Player who started SPTS Classic before 2020 (since 1.25; before, anyone who played Classic before 25 Nov 2026) |
+| OG | Player who started SPTS Classic in 2020 or earlier (since 1.26; 1.25 said before 2020; before that, anyone who played Classic before 25 Nov 2026) |
 | K, M, B, T, Qa, Qi, Sx, Sp, Oc, No | 10³, 10⁶, 10⁹, 10¹², 10¹⁵, 10¹⁸, 10²¹, 10²⁴, 10²⁷, 10³⁰ |
 
 Full glossary: [Chapter 13 §Glossary](#glossary).
@@ -649,7 +649,7 @@ The author of this guide did **not** play-test in game; see
 
 # Part II — Complete Stat Encyclopedia
 
-> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.26, researched 2026-12-11.
 > Confidence labels **T1 / C / P / R / D / U** are explained in
 > [Chapter 1 §15](#15-how-to-read-this-guide-confidence-labels).
 
@@ -867,7 +867,7 @@ Sources: S11, S12, S13.
 
 # Part III — Complete Training Encyclopedia
 
-> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.26, researched 2026-12-11.
 > Labels: **T1** official · **C** confirmed · **P** partly tested · **R** reported ·
 > **D** derived (calculated here) · **U** unverified.
 
@@ -1160,14 +1160,16 @@ even the Ice Bath beats the Red Acid Pool without one. [S12]
 | Hell Fire Pit | 3.267Qa | 7.841Qi | 19.60Sx | 52.27Sp |
 | Green Acid Pool | 8.657Qa | 20.77Qi | 51.94Sx | 138.5Sp |
 | Red Acid Pool | 22.94Qa | 55.06Qi | 137.6Sx | 367.0Sp |
-| **Chain multiplier** | ≈x300K (C) | x80M (P → R+) | x20B (C) | x5T (P → R+) |
+| **Chain multiplier** | ≈x300K (C) | x80M (P → R+) | x20B (C) | x5T (C) |
 
 Rules (C): with a chain **each next area gives 2× the previous** (instead of up to 20×) and
 needs ≈2.65× more BT; **no death-training with chains**. Since **1.24** a chain can only be worn
 from the BT at which it trains, its Ice Bath requirement: Chain I 25T, II 60Qa, III 150Qi,
 IV 400Sx (T1-mirror, C). Before 1.24, Chains II–IV could be worn from half of that (30Qa, 75Qi,
 200Sx) but trained nothing until you reached it. For Chain IV the wiki gives 400Sx to wear it and
-399.9Sx for the Ice Bath; both are kept as given. [S10, S12]
+399.9Sx for the Ice Bath; both are kept as given. [S10, S12] Chain IV's x5T is **Confirmed** on
+the wiki since 11 Dec (was Stage 1): two players saw the gain go from 6.553Qa with Chain III to
+1.638Qi with Chain IV at the same multiplier, exactly 250×, and x20B × 250 = x5T. [S12]
 
 Verification (C): x65,536 multiplier × Iceberg x20 × Chain III x20B × (1 + 10.19 bonus) =
 **293.3Qa per gain**, matching the game.
@@ -1201,7 +1203,7 @@ patch notes use it for all four chains (T1-mirror) [S10].
 The store page advertises **"Auto Train and keep progressing with less effort"** and
 **"Auto Rejoin and jump straight back into training"**. [S01, T1]
 
-| Mechanic | How it behaves (v1.25) | Source |
+| Mechanic | How it behaves (v1.26) | Source |
 |---|---|---|
 | AFK in an area | You keep training while idle as long as you don't die; BT needs the AFK-safe level | S12 |
 | Put back on your spot | If you're nudged/pushed off while AFK, you're put back (1.18, 1.23) | S10 |
@@ -1396,7 +1398,7 @@ Source: S10.
 
 # Part IV — Complete Progression Walkthrough
 
-> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.26, researched 2026-12-11.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](#15-how-to-read-this-guide-confidence-labels).
 > Time estimates are **derived (D)** from documented tick speeds and prices; your real times
 > depend on your token multipliers, bonuses, deaths and server conditions.
@@ -1724,7 +1726,7 @@ Life Tree (1Sx, x800B) is where all of this is earned; the Mind Moai (250Sx) onl
 
 # Part V — Powers, Abilities and Skills
 
-> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.26, researched 2026-12-11.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](#15-how-to-read-this-guide-confidence-labels).
 
 The new SPTS has **15 skills**. Thirteen are unlocked by **Sath's main quests**; Walk/Run and
@@ -2028,12 +2030,12 @@ information (R, unverified — open question [B13](#appendix-j--unresolved-quest
 
 # Part VI — Quests and NPCs
 
-> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.26, researched 2026-12-11.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](#15-how-to-read-this-guide-confidence-labels).
 
 The new SPTS has a **small cast of NPCs** and a **linear quest story** told by one quest giver,
 **Sath**. There are no branching storylines, no hidden quest givers and no special quests in
-v1.25. This chapter documents every NPC, all **60 main quests**, the **8 daily** and **8 weekly**
+v1.26. This chapter documents every NPC, all **60 main quests**, the **8 daily** and **8 weekly**
 quests, their dependencies and the fastest way through them.
 
 **In this chapter**
@@ -2339,7 +2341,7 @@ Sources: S15.
 
 - **Special quests: none.** The wiki's Special Quests page reads "No Special Quests Currently
   Exist in the game" (27 Nov 2026). [S15]
-- **Hidden quests: none documented** in any source reviewed up to v1.25.
+- **Hidden quests: none documented** in any source reviewed up to v1.26.
 - Classic's Grim Reaper (Soul Reap) and Ghost Rider (Hellfire) quests do **not** exist here.
 - The launch post spoke of "31 quests"; the wiki documents 60 quests in 30 tiers. The "31" is
   unexplained (**U**) — perhaps 30 tiers plus a tutorial, or a pre-launch count.
@@ -2456,9 +2458,10 @@ income — worth doing once you can finish them.
 | 1.21 | Three small 2.5K weekly quests removed; weeklies now start at 25K | T1-mirror |
 | 1.24 | The quest and training guide arrows no longer disappear in first person | T1-mirror |
 | 1.25 | The quest panel titles say **VIP x2** for VIP players, and the Token amounts on them already include the VIP bonus. A **Monster guide** button (red skull) joins the guide buttons, and an arrow puts the row away | T1-mirror |
+| 1.26 | Quest progress switches to a new Number Format at once; a thin strip of the quest panel no longer stays at the edge of the screen after you close it | T1-mirror |
 
 "T1-mirror" = the developer's patch notes as copied onto the wiki's Game Updates page. [S10]
-No open quest bugs are documented for v1.25.
+No open quest bugs are documented for v1.26.
 
 ## 12. Open questions
 
@@ -2489,7 +2492,7 @@ See also [research/unresolved-questions.md](#appendix-j--unresolved-questions-co
 
 # Part VII — World and Locations
 
-> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.26, researched 2026-12-11.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](#15-how-to-read-this-guide-confidence-labels).
 
 The launch notes promise **"a remastered city with a day and night cycle"**, and the store page
@@ -2702,7 +2705,7 @@ Sources: S01, S02.
 | **Teleport** | Tier 8 | Short hop where you look; **longer with more MS**, **shorter with weights** (R) |
 | **Fly** | Tier 9 | Everything; speed from **Jump Force** (capped). Double-jump to start |
 | **Dash** | Tier 14 | Quick burst for combat or escapes |
-| **Training location guide** | Start | Guide lines/arrows point to training spots; the "three training guide buttons" also work with a controller (1.21). Visible to you even while invisible (1.08). Since 1.25 a **Monster guide** button (red skull) points to monsters you can beat ([Chapter 9 §1](#1-how-gangs-work)) |
+| **Training location guide** | Start | Guide lines/arrows point to training spots; the "three training guide buttons" also work with a controller (1.21). Visible to you even while invisible (1.08). Since 1.25 a **Monster guide** button (red skull) points to monsters you can beat; since 1.26 it also counts one-hit kills with your skills and warns in orange when they can defeat you fast ([Chapter 9 §1](#1-how-gangs-work)) |
 
 Practical tips (sources S10, S12, S19):
 
@@ -2710,7 +2713,8 @@ Practical tips (sources S10, S12, S19):
 - Aim **up**: the fog thins with altitude (1.05).
 - Signs show the requirement of each training area and the recommended power of each monster
   zone, in your chosen number format (1.05; since 1.25 Settings → Number Format offers Suffix,
-  Scientific or Letters).
+  Scientific or Letters, and since 1.26 a new choice changes every number at once; before, a number
+  kept the old format until its value changed).
 - **The world has an edge (1.25):** you can no longer fly far away from the map or sit under it.
   The notes don't say where the edge runs. [S10]
 - If you're killed, you respawn in the **city** — since 1.16 you are not put back on your AFK
@@ -2758,7 +2762,7 @@ back). Since 1.23 a respawned player **must walk before attacking** players. [S1
 | **Walkable Red God Star** — you can stand on it | C |
 | **"Space"** — named on the wiki's Places page; anything beyond the God Stars is **U** (D4) | U |
 | **NPC Island** — exists in patch notes; purpose **U** | U |
-| Hidden quests, easter eggs | **None documented** as of game version 1.25 |
+| Hidden quests, easter eggs | **None documented** as of game version 1.26 |
 
 ---
 
@@ -2799,7 +2803,7 @@ back). Since 1.23 a respawned player **must walk before attacking** players. [S1
 
 # Part VIII — Combat and PvP
 
-> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.26, researched 2026-12-11.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](#15-how-to-read-this-guide-confidence-labels).
 
 Combat in the new SPTS comes down to **ratios between stats**: your Fist Strength against
@@ -3023,6 +3027,7 @@ falling far behind in PP is the most dangerous gap in PvP.
 | Hero kills hero/innocent | Turns **villain immediately** | R |
 | Same victim again | **60 s** per victim: you can kill them again, but the kill gives no reputation until the 60 s are over (the wiki's earlier "~30 s" was an estimate) | C |
 | Mutual kill (same hit) | The player already down gets no reputation (1.21) | T1-mirror |
+| Deaths in SPTS Classic (1.26) | Fixed: your reputation could reset to **0** with no death in this game, because a death in SPTS Classic was counted here too. Each game now counts only its own deaths. The wording implies that a death in this game can reset reputation to 0 (D, from the note's wording; open question C12) | T1-mirror / D |
 | Revenge | Since 1.25 a revenge changes none of these rules: hitting a good-side player under a revenge makes you a Lawbreaker like any other hit, and a revenge win pays what any other win pays. In 1.24 a revenge hit never cost reputation (§10.1) | T1-mirror |
 | Damage settings (1.25) | Three switches replace the two old damage settings: **Damage Heroes**, **Damage Villains** and **Damage Innocents**. All are on by default, and an old choice is kept. The notes don't name the old two; the wiki still describes an option to only be able to damage villains (R), which with the new switches means Damage Villains alone (D, from their names) | T1-mirror / R / D |
 | Names | Name colour changes with reputation (T1-mirror). Each title colours your name tag and your chat name: **Protector (+1)** pale yellow tag; **Lightbringer (+200)** blue tag, bright green in chat (C). The other titles' colours are not documented yet | T1-mirror / C |
@@ -3033,8 +3038,10 @@ titles from **Lawbreaker (−1)** to **Harbinger of Doom (−100,000)**. Full li
 
 > [!CAUTION]
 > The reputation rules and titles are "Community info" **adapted from the Classic wiki** and
-> not yet independently confirmed for the new game (R). Dying does **not** cost reputation
-> (a claim on one fan site is unsupported); dying resets alive time.
+> not yet independently confirmed for the new game (R). Dying resets alive time. Whether dying
+> costs reputation is **open (C12)**: no rule says so, but the 1.26 fix for reputation that "could
+> reset to 0 with no death in this game" implies that a death here can reset it (D). Until 1.26
+> this box said dying does not cost reputation.
 
 ### 10.1 Defeat Log and revenge (1.24)
 
@@ -3107,6 +3114,7 @@ them under a revenge and was defeated by their own reflected damage. [S10]
 | C9 | Is the landed share = FS ÷ BT? | On a gang marked Hard, compare damage per punch at two FS values |
 | C10 | Hits-to-kill at FS = 2×, 5× BT | Count punches on a training partner |
 | C11 | Armor vs FS damage (only Soul Attack is documented) | Same attacker, defender with and without a full armor set |
+| C12 | Does a death reset your reputation to 0? (implied by the 1.26 notes) | Note your reputation, die once, and read it again |
 
 See [research/unresolved-questions.md](#appendix-j--unresolved-questions-conflicts-and-research-gaps) §C.
 
@@ -3130,12 +3138,12 @@ See [research/unresolved-questions.md](#appendix-j--unresolved-questions-conflic
 
 # Part IX — Bosses and Enemies
 
-> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.26, researched 2026-12-11.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](#15-how-to-read-this-guide-confidence-labels).
 
 The new SPTS's PvE content is **ten gangs of enemy NPCs**, from **Tier 1 Bully** to
 **Tier 10 Overlord**. They drop **Shards** (the currency for wings and presence auras) and
-**armor**. **There are no bosses, raids or world events** in v1.25: no source mentions one, and
+**armor**. **There are no bosses, raids or world events** in v1.26: no source mentions one, and
 the only Roblox "event" on the experience is a pre-relaunch Classic Halloween event. [S17, S09]
 
 **In this chapter**
@@ -3170,6 +3178,11 @@ the only Roblox "event" on the experience is a pre-relaunch Classic Halloween ev
 - "**Too weak!**" appears when your hit does less than 1 % of a monster's HP (1.22). [S10]
 - **Monster guide (1.25):** a button in the guide row, the red skull, points you to the strongest
   monsters you can beat comfortably. With no easy monsters yet, it shows the weakest ones. [S10]
+  Since **1.26** it also points to an area whose monsters one hit defeats, with your punch, Sphere
+  Punch, Hammer Strike, Soul Attack, Killing Intent or Sword Array (whichever you have unlocked),
+  and an **orange warning** says when those monsters can defeat you fast, for example "Your punch
+  defeats them in one hit, but about 3 hits defeat you. Dying resets Alive Time!" Your damage
+  bonus from gear now counts in its advice. [S10]
 - The **recommended TP** is a guideline only; the label reads your real stats. A high-BT,
   low-FS player used to see "Easy" and still couldn't hurt anything — that's why 1.15 changed
   it. [S10]
@@ -3297,7 +3310,7 @@ Each card: where, what you need, what you get, and how to approach it.
 | Group | 2 |
 | You need | Soul Attack **700Sx PP** (rec. **204Sp** TP) |
 | Drops | **50,000 Shards** (100,000) — community info; set name **Unknown** in the Hunt Index (one site says "Overlord set"); **+910 % HP** since 1.25 (+800 % before, T1-mirror), **+3 %** FS/BT/PP |
-| Note | The strongest enemy in the game as of game version 1.25 (1.25 added no enemies). |
+| Note | The strongest enemy in the game as of game version 1.26 (1.25 and 1.26 added no enemies). |
 
 Sources: S17 (gangs, shard collector), S16 (armor).
 
@@ -3413,7 +3426,7 @@ The helmet alone needs 100 kills on average (50 with the pass). What duplicate p
 
 ## 8. Bosses, raids and events
 
-| Content | Status in v1.25 |
+| Content | Status in v1.26 |
 |---|---|
 | Boss fights | **None documented** |
 | Raids / dungeons | **None documented** |
@@ -3463,7 +3476,7 @@ requirements, not bosses.
 
 # Part X — Currencies, Items, Equipment and Economy
 
-> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.26, researched 2026-12-11.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](#15-how-to-read-this-guide-confidence-labels).
 
 > [!IMPORTANT]
@@ -3899,7 +3912,7 @@ For players who had **SPTS Classic** saves. [S16]
 | **Bloxy Trophy** | Cosmetic hotbar item; 8 s cooldown. Raise it to make lower-ranked players near you shield their eyes (14 studs), fall over (18), kneel (22) or bow (30). |
 | Trophy rank | From tokens you spent on Classic multipliers: **Veteran 20K · Elite 200K · Finest 2M · Apex 5M · Strongest 10M** (Apex/Strongest lowered from 20M/200M in 1.23) |
 | Fails when | Target has an equal/higher trophy rank, attacked within 10 s, or has >1,000× your TP ("Trophy failed!") |
-| **OG** | Since 1.25: started Classic **before 2020** → "OG &lt;rank&gt;" title, engraved name + "Since &lt;year&gt;", minimum Veteran; other Classic players show as "Classic &lt;rank&gt;". Everyone kept their trophy. Before 1.25, OG went to everyone who played Classic before 25 Nov 2026 |
+| **OG** | Since 1.26: started Classic **in 2020 or earlier** (1.25 said before 2020) → "OG &lt;rank&gt;" title, engraved name + "Since &lt;year&gt;", minimum Veteran; other Classic players show as "Classic &lt;rank&gt;". Everyone kept their trophy; only the word and the year on the plate changed. Since 1.26 the plate shows the year you really started in Classic (fixed for players from 2018 and 2019 and for very old saves); it updates on your next join, after you respawn [S10, S16]. Before 1.25, OG went to everyone who played Classic before 25 Nov 2026 |
 | **Classic VIP** (1.25) | VIP held in Classic on 10 Dec 2026 is added once in this game, on your next visit before the end of 2026 ([§4.2](#42-vip-t1-prices)) |
 | Rank check | On every join; never goes down |
 
@@ -4027,7 +4040,7 @@ Details and tests: [research/unresolved-questions.md](#appendix-j--unresolved-qu
 
 # Part XI — Achievements, Badges, Ranks and Secrets
 
-> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.26, researched 2026-12-11.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](#15-how-to-read-this-guide-confidence-labels).
 
 The new SPTS has **no in-game achievement list**. Its "achievements" are a **Roblox badge**,
@@ -4107,6 +4120,7 @@ switching servers; ranks above X were reset to X in 1.21. [S16, S10]
 - The patch notes call the 2 d 6 h rank "X - Class"; a 1.21 screenshot shows it is X+. [S16]
 - Rank Y+ emblems shine (1.22); the shine is **always on** since 1.23 (*Hide Rank Effects* removed).
   Since 1.24 the light also shows in Menu → Info, on the emblem and through your rank's name.
+  Since 1.26 the shine crosses the whole emblem, down to its tip. [S10]
 - **Strategy (C):** get the Total Power first and the alive time last — dying resets the timer.
   Train somewhere you won't be killed (AFK-safe BT area, high PP against psychic attackers).
 - **Open (U):** whether the alive timer keeps running across rank-ups, so that 5 unbroken days
@@ -4137,8 +4151,8 @@ Combined** shows them together. [S16]
 |---|---|---|---|
 | FS | 12 (C) | Tier 12: red glow on the hands | A second site lists an extra 2.5M tier and the yellow/orange tier at 1Qi — unresolved (B12) |
 | BT | 12 (C) | Tier 12: black, very hard to see | — |
-| MS | 8 of 12 (C) | Tier 8: teal wind trails | Tiers 9–12 "coming soon" |
-| JF | 8 of 12 (C) | Tier 8: cyan glow at the feet + red | Tiers 9–12 "coming soon" |
+| MS | 9 of 12 (C) | Tier 9: purple and teal wind trails | Tiers 10–12 "coming soon" |
+| JF | 9 of 12 (C) | Tier 9: bright red glow on the legs + blue glow at the feet | Tiers 10–12 "coming soon" |
 | PP | 12 (C) | Tier 12: purple flaming eye | — |
 | All combined | 8 of 12 (C) | Tier 8: purple eye + cyan glow on hands and feet | — |
 
@@ -4166,9 +4180,10 @@ Combined** shows them together. [S16]
 ## 6. Classic-veteran titles
 
 Players with an SPTS Classic save get the **Bloxy Trophy** and a title: **OG &lt;rank&gt;** (since
-1.25 for players who started Classic before 2020; before, for everyone who played Classic before
-25 Nov 2026; engraved name + "Since &lt;year&gt;", minimum Veteran) or **Classic &lt;rank&gt;**.
-Everyone kept their trophy when 1.25 changed the rule [S10]. Trophy ranks: Veteran, Elite, Finest, Apex, Strongest (by tokens spent on Classic
+1.26 for players who started Classic in 2020 or earlier; 1.25 said before 2020, and before that it
+went to everyone who played Classic before 25 Nov 2026; engraved name + "Since &lt;year&gt;", which
+since 1.26 shows the year you really started; minimum Veteran) or **Classic &lt;rank&gt;**.
+Everyone kept their trophy when 1.25 and 1.26 changed the rule [S10]. Trophy ranks: Veteran, Elite, Finest, Apex, Strongest (by tokens spent on Classic
 multipliers). Both "OG Veteran" and "OG Elite" are visible above players in recordings
 [S30 #37, #84]. Details: [Chapter 10 §11](#11-bloxy-trophy-and-og-status). [S16]
 
@@ -4242,7 +4257,7 @@ Clearly **not** verified; listed so you know what is open.
 
 # Part XII — Optimization and Advanced Strategies
 
-> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.26, researched 2026-12-11.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](#15-how-to-read-this-guide-confidence-labels).
 
 This chapter is for experienced players. It explains **why** each strategy works, with the
@@ -4735,7 +4750,7 @@ toward several rank-ups is not confirmed (Ch11 §2).
 
 # Part XIII — Complete Reference Database
 
-> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.26, researched 2026-12-11.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](#15-how-to-read-this-guide-confidence-labels).
 
 This chapter is the **index to every reference table** in the guide, plus short lookup tables
@@ -4868,7 +4883,7 @@ Keys, cooldowns and thresholds: [tables/powers.md](#appendix-d--powers-and-abili
 | Rec. TP | 65M | 12B | 1.03T | 7.8T | 420T | 41.5Qa | 21.5Qi | 490Qi | 60Sx | 204Sp |
 | Soul Attack PP | 50M | 40B | 300B | 8T | 500T | 15Qa | 100Qi | 1.7Sx | 30Sx | 700Sx |
 
-There are **no bosses, raids or NPC shops** beyond these (v1.25). [S17]
+There are **no bosses, raids or NPC shops** beyond these (v1.26). [S17]
 
 ---
 
@@ -5006,7 +5021,7 @@ Terms as players use them in SPTS. Adapted in part from the fan wiki's glossary 
 | **MS** | Movement Speed |
 | **Multi** / **token multiplier** | The per-stat multiplier you buy with tokens |
 | **Mystery Merchant** | The Shard Collector's 10 Shard packs |
-| **OG** | Title for players who started SPTS Classic before 2020 (since 1.25; before, everyone who played Classic before 25 Nov 2026) |
+| **OG** | Title for players who started SPTS Classic in 2020 or earlier (since 1.26; 1.25 said before 2020; before that, everyone who played Classic before 25 Nov 2026) |
 | **Pack** | A Mystery Merchant pack; one roll = one item |
 | **PP** / **psy** | Psychic Power |
 | **Presence aura** | Item in the Presence slot that boosts FS/BT/PP gain; needs 1B PP to wear |
@@ -5044,7 +5059,7 @@ This chapter indexes the tables; each table lists its own sources. Directly cite
 
 # Part XIV — Frequently Asked Questions
 
-> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.26, researched 2026-12-11.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](#15-how-to-read-this-guide-confidence-labels).
 
 Questions marked **💬** are real questions players asked; the line under each says where.
@@ -5213,9 +5228,9 @@ Soul Attack them. Tier 15 asks you to defeat 10. → [Chapter 9](#part-ix--bosse
 ### 💬 Does my Classic progress carry over?
 *Asked in a fan site's FAQ, 7 Dec 2026. [S22]*
 **Your stats don't.** A Classic save gives you the **Bloxy Trophy** (rank by tokens you spent on
-Classic multipliers) and, if you started Classic before 2020, the **OG** title; other Classic
-players show as "Classic" with their rank (since 1.25; before, OG went to everyone who played
-Classic before 25 Nov 2026). **VIP** you held in Classic on 10 Dec 2026 also counts here: what is
+Classic multipliers) and, if you started Classic in 2020 or earlier, the **OG** title; other Classic
+players show as "Classic" with their rank (since 1.26; 1.25 said before 2020, and before that OG
+went to everyone who played Classic before 25 Nov 2026). **VIP** you held in Classic on 10 Dec 2026 also counts here: what is
 left of it is added once, on your next visit before the end of 2026 (1.25). Classic itself is
 still playable with the **SPTS CLASSIC** button. [S16, S19, S10]
 
@@ -5228,7 +5243,7 @@ still playable with the **SPTS CLASSIC** button. [S16, S19, S10]
 At **12:00 UTC** (weekly reset weekday not documented). Unfinished daily progress is lost. [S15]
 
 ### Are there special or hidden quests?
-**No** special quests exist (wiki, 27 Nov 2026), and no hidden ones are documented up to v1.25.
+**No** special quests exist (wiki, 27 Nov 2026), and no hidden ones are documented up to v1.26.
 → [Chapter 6 §7](#7-special-hidden-and-secret-quests)
 
 ### What happens after Tier 30?
@@ -5358,7 +5373,7 @@ VII, Chain IV), rare presence auras and Top Squads. → [Chapter 12 §11](#11-lo
 **No.** 40 upgrades are confirmed (to x1,099,511,627,776), and "there is no maximum". [S13]
 
 ### Are there bosses, raids or events?
-**No bosses or raids** as of game version 1.25. The Halloween 2026 event ran **before** the relaunch, in the
+**No bosses or raids** as of game version 1.26. The Halloween 2026 event ran **before** the relaunch, in the
 old game. → [Chapter 9 §8](#8-bosses-raids-and-events)
 
 ---
@@ -5546,7 +5561,7 @@ about how the game plays.
 - **URL:** <https://www.roblox.com/games/2202352383/Super-Power-Training-Simulator> · API
   <https://games.roblox.com/v1/games?universeIds=767752328>
 - **Type:** official platform data and store text · **Tier 1** · read 9 Dec 2026, 04:49, 05:31, 06:19, 14:15,
-  18:47, 20:44 and 20:52, and 10 Dec 05:34, 05:44, 08:30, 14:16 and 17:04
+  18:47, 20:44 and 20:52, and 10 Dec 05:34, 05:44, 08:30, 14:16, 17:04 and 20:37, and 11 Dec 20:37 and 20:43
 - **Information:** name "💥Super Power Training Simulator"; universe 767752328; owner group
   The State of Mind; created 2018-08-10; 30-player servers; private servers not allowed
   (`createVipServersAllowed: false`); 262,988,808 visits and 16,714 players at 05:31;
@@ -5560,7 +5575,11 @@ about how the game plays.
   says either. 13:14 is the only one seen between the 08:30 reading and the 14:16 one, and the
   wiki's 1.25 page edits followed at 13:51 UTC; that fits, but it is an inference (D), and a
   publish between two readings would not show. At 17:04 the update log still ended at 1.25, so
-  the 16:17 publish has no patch notes so far.
+  the 16:17 publish has no patch notes so far. At 20:37 UTC on 10 Dec the record showed a publish
+  at **20:06 UTC**, and the update log still ended at 1.25; the log's 1.26 entry, also dated
+  10 Dec, was read on 11 Dec, and the wiki's Bloxy Trophy and FAQ pages were edited for it at
+  20:46 UTC on 10 Dec. So 20:06 fits 1.26, but that is an inference (D). On 11 Dec at 20:37 the
+  record showed the place **published again at 20:20 UTC** (11 Dec), with no newer patch notes.
 - **Supports:** Ch 1 §1–2 (identity, figures), Ch 3 (AFK features), Ch 7 (server size), Ch 10,
   Ch 12 §5, Ch 14 (private servers, "is SPTS dead?", server size).
 
@@ -5683,11 +5702,12 @@ this guide, so it is rated carefully:
   9 Dec 05:31, 14:15 and 18:47 (ending at 1.23), then 20:40, 20:49 and 20:57 (ending at 1.24;
   the 1.24 entry's warp and tag rules were revised between the 20:49 and 20:57 readings),
   10 Dec 05:34, 05:44 and 08:30 (still ending at 1.24), 10 Dec 14:16 and 14:26 (ending at
-  1.25), and 17:04 (still ending at 1.25)
-- **Information:** launch notes and patches 1.01–1.25 with dates; see the patch tables for
+  1.25), 17:04 and 20:37 (still ending at 1.25), and 11 Dec 20:37 and 20:43 (ending at 1.26)
+- **Information:** launch notes and patches 1.01–1.26 with dates; see the patch tables for
   [1.01–1.23](#changes-to-documented-mechanics-game-patches-101123),
   [1.24](#changes-to-documented-mechanics-game-patch-124) and
-  [1.25](#changes-to-documented-mechanics-game-patch-125) below. The 1.25 entry calls itself
+  [1.25](#changes-to-documented-mechanics-game-patch-125) and
+  [1.26](#changes-to-documented-mechanics-game-patch-126) below. The 1.25 entry calls itself
   "a quick hot-patch update".
 - **Checked against:** copies of the whole 1.24 and 1.25 announcements [S47, S48], which match
   the revised 1.24 entry and the 1.25 entry sentence for sentence.
@@ -5712,7 +5732,8 @@ this guide, so it is rated carefully:
   `/wiki/devils-secret-training-area`
 - **Type:** community wiki · **Tier 3** · updated 28 Nov (Zen Temple, Devil's Secret) to 9 Dec
   (Dumbbells and Chains: the chain table "measured in the Ice Bath", a new AFK test and, in the
-  evening, the 1.24 rule for wearing chains)
+  evening, the 1.24 rule for wearing chains; on 11 Dec at 13:35 CET, Chain IV's x5T marked
+  Confirmed)
 - **Information:** every training spot, its requirement and multiplier; the 1/20 rule; leg
   weights; dumbbells and chains and their requirement grid.
 - **Supports:** Ch 2, Ch 3 (87 tags in all), Ch 4, Ch 7, Ch 12, `tables/training.md`,
@@ -5759,7 +5780,9 @@ this guide, so it is rated carefully:
   name colours; in the evening, for 1.24, the Defeat Log and revenge on Reputation, skin slots on
   Armor, Allies & Enemies on Squads, and the Menu > Info light on Ranks; on 10 Dec at 14:51 CET,
   for 1.25, the revenge rule on Reputation, the 10 / 20 limits on Squads, Overlord's +910 % on
-  Armor, and "OG" and "Classic" on Bloxy Trophy)
+  Armor, and "OG" and "Classic" on Bloxy Trophy; at 21:46 CET, for 1.26, OG "in 2020 or
+  earlier" and the plate's year on Bloxy Trophy; on 11 Dec at 13:35 CET, the tier 9 looks of
+  the MS and JF auras)
 - **Information:** the 22 ranks and their alive-time rule; reputation titles, the Defeat Log and
   revenge; aura tiers; presence auras and their bonuses; wings; gang armor, the Hunt Index and
   skin slots; squads, their allies and enemies; Bloxy Trophy.
@@ -5789,7 +5812,7 @@ this guide, so it is rated carefully:
   `/wiki/number-abbreviations`, `/wiki/statuses`, `/wiki/main-page`, `/wiki/spts-npc-macro`
   (from 9 Dec) and the calculator `/tools/calculator`, all on <https://superpowertrainingsimulator.wiki>
 - **Type:** community wiki · **Tier 3** · updated 27 Nov (Main Page) to 10 Dec (FAQ, at 14:51 CET,
-  for 1.25); on 9 Dec the SPTS NPC Macro page, with a second version of the macro the same day.
+  for 1.25, and at 21:46 CET, for 1.26); on 9 Dec the SPTS NPC Macro page, with a second version of the macro the same day.
   By 14:26 UTC on 10 Dec the calculator had a "Quick mode" that takes the gain per tick shown in
   game
 - **Information:** answers to common questions, the list of places, terms, number suffixes; since
@@ -6128,7 +6151,7 @@ Read this before relying on any number in the guide.
    unavailable, so only titles, descriptions, thumbnails and the three automatic stills of each
    video were examined. Anything only *said* in a video is not reflected. See
    [Video sources](#video-sources).
-8. **The game changes quickly.** 26 releases in 16 days (launch plus 1.01–1.25). On 9 Dec 2026
+8. **The game changes quickly.** 27 releases in 16 days (launch plus 1.01–1.26). On 9 Dec 2026
    alone the Roblox record showed seven publishes, from 03:52 to 20:50 UTC; the wiki dates 1.24
    to that day without saying which publish it was. Five more followed on 10 Dec, at 05:31,
    05:35, 06:52, 13:14 and 16:17 UTC; patch 1.25, a "quick hot-patch", is dated that day, again
@@ -6151,6 +6174,67 @@ Read this before relying on any number in the guide.
 ---
 
 ## Changelog
+
+### Version 1.4 — 11 December 2026
+
+| Field | Value |
+|---|---|
+| Guide version | **1.4** |
+| Last research date | **11 December 2026**: the Roblox record, the wiki's update log and its page list re-read at 20:37 UTC, every wiki page at 20:37–20:39 UTC and again at 20:43–20:45 UTC (the snapshot), and the record and the update log once more at 20:43 UTC |
+| Game version documented | **1.26** (10 Dec 2026), "OG fix, smarter monster guide and fixes". The Roblox record showed a publish at 20:06 UTC on 10 Dec, read at 20:37 UTC, when the update log still ended at 1.25; which publish is 1.26, no public source says. The place was published again at 20:20 UTC on 11 Dec, with no newer patch notes by 20:43 UTC |
+| Scope | Unchanged |
+
+#### Changes to documented mechanics (game patch 1.26)
+
+From the patch notes mirrored by the wiki [S10]; the wiki's Bloxy Trophy and FAQ pages were
+edited for it at 21:46 CET on 10 Dec [S16, S19]. No copy of the announcement was supplied this
+time, so the mirror is the only source for the notes.
+
+| Version | Date | Changes that affect play | Covered in |
+|---|---|---|---|
+| **1.26** | 10 Dec | **OG:** now means started SPTS Classic **in 2020 or earlier** (1.25 said before 2020); everyone keeps their trophy, and only the word and the year on the plate change. Fixed: after 1.25 some players who started Classic in 2018 or 2019 showed as "Classic" with the wrong year; the game counts from the real start date, and very old Classic saves are read correctly. The change comes on the next join; the plate updates after a respawn. **Monster guide:** also points to an area whose monsters one hit defeats, with your punch, Sphere Punch, Hammer Strike, Soul Attack, Killing Intent or Sword Array; an orange warning when those monsters can defeat you fast; your gear's damage bonus counts; a new button picture. **Fixes:** reputation could reset to 0 with no death in this game, because a death in SPTS Classic was counted here too (each game now counts only its own deaths); a new Number Format changes every number at once (the Info page, quest progress, Craft and Item Shop prices); a strip of the quest panel stayed on screen after closing it; the shine on rank emblems (Y - Class and up) crosses the whole emblem. | Ch 1, 6, 7, 8, 9, 10, 11, 13, 14 |
+
+#### Changes to what the guide said
+
+- **OG:** Ch 1, Ch 10 §11, Ch 11, Ch 13 and Ch 14 said "OG" means started Classic before 2020.
+  Since 1.26 it means **in 2020 or earlier**, and the plate shows the year you really started.
+  The 1.25 rule stays in each place as history.
+- **`tables/requirements.md` still gave the rule from before 1.25** ("played Classic before
+  25 Nov 2026"); version 1.3 missed that row. It now gives the 1.26 rule and both older ones.
+- **Dying and reputation:** Ch 8 §10 said dying does **not** cost reputation, and called a fan
+  site's claim that it does unsupported. The 1.26 fix for reputation that "could reset to 0 with
+  no death in this game" implies that a death here can reset it. The box now says this is open,
+  and **C12** asks for a test; the comparison in `research/sources-fansites.md` notes that the
+  other site may be right.
+- **Chain IV:** the wiki now marks its x5T **Confirmed** (two players: 250× Chain III's gain at
+  the same multiplier), so Ch 3, `tables/training.md` and `research/training.md` label it **C**
+  (was P → R+). B5 now asks only about Chain II.
+- **Auras:** Ch 11 §4 and `tables/stats.md` listed MS and JF tiers 9–12 as "coming soon". The
+  wiki now gives tier 9 (MS: purple and teal wind trails; JF: bright red glow on the legs and
+  blue glow at the feet), Confirmed; tiers 10–12 are still "coming soon".
+- **Version lines:** the line at the top of every chapter and table said game version 1.25.
+  Twelve statements dated 1.25 (no bosses or raids in Ch 9, 13 and 14, no special or hidden
+  quests in Ch 6, 7 and 14 and `tables/quests.md`, no open quest bugs, the strongest enemy, the
+  status table in Ch 9, the AFK rules in Ch 3) now say 1.26; patch 1.26 changed none of them.
+
+#### New in version 1.4
+
+- **Patch 1.26 in the chapters:** the monster guide's new advice and warning in
+  [Ch 9 §1](#1-how-gangs-work), Ch 1 §7 and Ch 7; the Classic-deaths fix
+  in [Ch 8 §10](#10-reputation-hero-or-villain); the Number Format fix in
+  Ch 7 and `research/mechanics.md`; the quest-panel fixes in the patch table of
+  [Ch 6](#part-vi--quests-and-npcs); the emblem shine in
+  [Ch 11 §2](#2-ranks).
+- **New open question C12:** does a death reset your reputation to 0?
+- **The wiki snapshot** was fetched again after the patch: 7 of 75 pages changed.
+
+#### Still open after version 1.4
+
+- **C12** (deaths and reputation) and **B5** (Chain II's x80M) above; the rest of
+  [research/unresolved-questions.md](#appendix-j--unresolved-questions-conflicts-and-research-gaps) is unchanged.
+- Which Roblox publish carried 1.26 is not documented; the 20:20 UTC publish on 11 Dec has no
+  patch notes so far.
+- The guide's diagrams did not change, so they were not re-rendered.
 
 ### Version 1.3 — 10 December 2026
 
@@ -6604,7 +6688,7 @@ date, game version, mechanics changes, new information, corrections, and what is
 
 # Appendix A — Stats Reference
 
-> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.26, researched 2026-12-11.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](#15-how-to-read-this-guide-confidence-labels).
 > Part of the [reference database](#part-xiii--complete-reference-database). Full explanations:
 > [Chapter 2](#part-ii--complete-stat-encyclopedia).
@@ -6687,13 +6771,13 @@ stat reaches a tier, **All Auras Combined** shows. [S16]
 | 6 | 10M | Blue | Blue flame behind the back + red glow | Red trails | Blue flames | Grey eye with white glow | Grey eye + blue flames on hands and feet + pink glow |
 | 7 | 100M | Orange flames | Blue lightning + dark red glow | Gold trails | Orange flames | Gold eye | Gold eye + orange flames + red glow |
 | 8 | 10B | Cyan + red glow | Blue lightning + pink-red glow | Teal trails | Cyan glow + red glow | Purple eye | Purple eye + cyan glow on hands and feet + red glow |
-| 9 | 1T | Bright red + blue glow | Purple glow + red lightning | *coming soon* | *coming soon* | Red eye | *coming soon* |
+| 9 | 1T | Bright red + blue glow | Purple glow + red lightning | Purple and teal trails | Bright red glow on the legs + blue glow at the feet | Red eye | *coming soon* |
 | 10 | 1Qa | Green + purple glow | Pink lightning + blue glow | *coming soon* | *coming soon* | Blue flaming eye | *coming soon* |
 | 11 | 100Qa | Yellow + orange-red glow | Big red glow + dark smoke | *coming soon* | *coming soon* | Orange flaming eye | *coming soon* |
 | 12 | 10Qi | Red glow | Black, very hard to see | *coming soon* | *coming soon* | Purple flaming eye | *coming soon* |
 
-- FS, BT and PP rows: **Confirmed** on the wiki. MS, JF and Combined tiers 9–12: "coming soon"
-  (community info) — not yet documented.
+- FS, BT and PP rows: **Confirmed** on the wiki, and MS and JF tier 9 since 11 Dec. MS and JF
+  tiers 10–12 and Combined tiers 9–12: "coming soon" (community info) — not yet documented.
 - **Conflict (B12):** a second site lists an extra FS tier at **2.5M** ("orange glow") and puts
   the yellow/orange FS tier at **1Qi** instead of 100Qa [S20]. Unresolved — see
   [research/unresolved-questions.md](#appendix-j--unresolved-questions-conflicts-and-research-gaps).
@@ -6753,7 +6837,7 @@ signs and leaderboards. [S19, S10]
 
 # Appendix B — Training Reference
 
-> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.26, researched 2026-12-11.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](#15-how-to-read-this-guide-confidence-labels).
 > Part of the [reference database](#part-xiii--complete-reference-database). Full explanations:
 > [Chapter 3](#part-iii--complete-training-encyclopedia); strategy: [Chapter 12](#part-xii--optimization-and-advanced-strategies).
@@ -6885,7 +6969,7 @@ Chain"; a second site had reported that name for Chain II (R). [S10, S12, S20]
 | Green Acid Pool (x320) | 8.657Qa | 20.77Qi | 51.94Sx | 138.5Sp |
 | Red Acid Pool (x640) | 22.94Qa | 55.06Qi | 137.6Sx | 367.0Sp |
 | **Chain multiplier** | ~x300K | x80M | x20B | x5T |
-| Conf. | C | P → R+ | C | P → R+ |
+| Conf. | C | P → R+ | C | C (since 11 Dec) |
 
 Total per gain = chained pool mult. × chain mult. × token mult. × (1 + bonus). The chain
 multipliers are Ice Bath figures, each against the Ice Bath without a chain; in later areas a
@@ -6943,7 +7027,7 @@ Token multiplier x1, no bonus (D) = multiplier × gains per minute. [S12, S13]
 
 # Appendix C — Locations Reference
 
-> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.26, researched 2026-12-11.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](#15-how-to-read-this-guide-confidence-labels).
 > Part of the [reference database](#part-xiii--complete-reference-database). Full explanations and
 > the map: [Chapter 7](#part-vii--world-and-locations) ·
@@ -7042,7 +7126,7 @@ All need **Fly** (Tier 9).
 
 # Appendix D — Powers and Abilities Reference
 
-> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.26, researched 2026-12-11.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](#15-how-to-read-this-guide-confidence-labels).
 > Part of the [reference database](#part-xiii--complete-reference-database). Full skill cards:
 > [Chapter 5](#part-v--powers-abilities-and-skills); combat use: [Chapter 8](#part-viii--combat-and-pvp).
@@ -7142,7 +7226,7 @@ you can lower a level in the menu and it stays there (1.15). Thresholds:
 
 # Appendix E — Quests Reference
 
-> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.26, researched 2026-12-11.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](#15-how-to-read-this-guide-confidence-labels).
 > Part of the [reference database](#part-xiii--complete-reference-database). Walkthrough and
 > strategy: [Chapter 6](#part-vi--quests-and-npcs) · [Chapter 12 §8](#8-quest-efficiency).
@@ -7244,7 +7328,7 @@ tokens per day** (D).
 
 ## Special and hidden quests
 
-| Type | Status (v1.25) | Conf. |
+| Type | Status (v1.26) | Conf. |
 |---|---|---|
 | Special quests | **None** — the wiki page reads "No Special Quests Currently Exist in the game" | C |
 | Hidden quests | None documented in any source reviewed | R (absence) |
@@ -7276,7 +7360,7 @@ Daily and weekly quests have no giver: they live in the menu. [S17]
 
 # Appendix F — Items and Economy Reference
 
-> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.26, researched 2026-12-11.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](#15-how-to-read-this-guide-confidence-labels).
 > Part of the [reference database](#part-xiii--complete-reference-database). Full explanations:
 > [Chapter 10](#part-x--currencies-items-equipment-and-economy) (economy) and [Chapter 9](#part-ix--bosses-and-enemies) (drops).
@@ -7502,7 +7586,7 @@ See [Chapter 10 §15](#15-items-that-are-not-in-the-new-game).
 
 # Appendix G — Requirements Reference
 
-> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.26, researched 2026-12-11.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](#15-how-to-read-this-guide-confidence-labels).
 > Part of the [reference database](#part-xiii--complete-reference-database).
 
@@ -7626,7 +7710,7 @@ Spots marked † need **Fly** (Tier 9). Full details: [tables/training.md](#appe
 | One-hit kill with punches | Your FS ≥ **10×** the target's BT | R | [Ch8](#part-viii--combat-and-pvp) |
 | Full Damage Reflection | Your BT ≥ **10×** the attacker's FS | R | same |
 | Bloxy Trophy | An SPTS Classic save | C | [Ch10 §11](#11-bloxy-trophy-and-og-status) |
-| "OG" title | Played Classic **before 25 Nov 2026** | C | same |
+| "OG" title | Started Classic **in 2020 or earlier** (since 1.26; 1.25: before 2020; before 1.25: played Classic before 25 Nov 2026) | T1-mirror / C | same |
 | Trophy works on a player | Lower trophy rank, hasn't attacked anyone in the last 10 s, and ≤ 1,000× your TP | C | same |
 | Send Gifts | Recipient in your server | T1-mirror | [Ch10 §13](#13-trading-and-gifting) |
 | Starter Packs | Once per account; reportedly in order 1 → 2 → 3 | T1-mirror / R | [Ch10 §4.3](#43-starter-packs-added-118) |
@@ -8023,7 +8107,10 @@ damage in the new game (wiki quotes Classic 2.4–3.6× and 1.6–2.4× FS — C
 
 Suffixes K, M, B, T, Qa (10¹⁵), Qi (10¹⁸), Sx (10²¹), Sp (10²⁴), Oc (10²⁷), No (10³⁰).
 Optional *Scientific Numbers* setting (1.05) shows ≥1e15 as 1.25e15 etc., also on world
-signs and leaderboards. [S19, S10]
+signs and leaderboards. [S19, S10] Since 1.25 Settings → Number Format offers Suffix (1.5Qi),
+Scientific (1.5e18) or Letters (1.5f). **Update 2026-12-11 (1.26):** a new choice changes every
+number right away (the Info page, quest progress, Craft and Item Shop prices); before, a number
+kept the old format until its value changed [S10].
 
 ## 10. Settings known to exist (from patch notes and wiki)
 
@@ -8044,7 +8131,7 @@ disables the bonus) — **unresolved**.
 
 # Appendix I — Research Index
 
-Research closed **2026-12-10** · game version 1.25 · guide version 1.3
+Research closed **2026-12-11** · game version 1.26 · guide version 1.4
 
 This index tracks what was researched, which sources support each mechanic, what is still
 uncertain, and which chapters need more research. Source IDs are explained in
@@ -8150,7 +8237,7 @@ consequential:
 
 # Appendix J — Unresolved Questions, Conflicts and Research Gaps
 
-Research cut-off 2026-12-10 (game v1.25). Each item lists what is known, what conflicts, and a
+Research cut-off 2026-12-11 (game v1.26). Each item lists what is known, what conflicts, and a
 **reproducible test** a player could run to settle it. Nothing here has been tested in game by
 the author of this guide — the author had no in-game access (see Chapter 15 §Limitations).
 
@@ -8182,7 +8269,7 @@ Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for histor
 | B2 | Exact AFK-safe BT ratio per area (2×–4× with armor, ~7.87× without) | 🟡 | Several conflicting player tests; a video test (wiki, 9 Dec): Chain I in the Ice Bath 7.4× without armor, 4.8× with the Warrior set | Stand in each area with known BT, Max HP %, and record whether HP falls |
 | B3 | Spirit Gate x5Qa and Crescent Moon x400Qa multipliers | 🟡 | Spirit Gate tested by one player; Crescent Moon untested | Meditate at each spot, compare +gain with a plain meditation at the same multiplier |
 | B4 | Weight V–VII dumbbell multipliers (x5T, x100T, x1.8Qa) | 🟡 | Community values; S20 one-punch measurements agree (e.g. Weight VII: 3.774Sx at x2,097,152 → x1.8Qa) | Same method as B1 |
-| B5 | Chain II (x80M) and Chain IV (x5T) multipliers | 🟡 | Calculator / Stage 1; S20 reports in-game checks of all four chain multipliers | Ice Bath push-up comparison |
+| B5 | Chain II (x80M) multiplier (Chain IV answered) | 🟡 | Calculator / Stage 1; S20 reports in-game checks of all four chain multipliers. **Chain IV's x5T is Confirmed** on the wiki since 11 Dec (two players: 250× Chain III's gain) | Ice Bath push-up comparison |
 | B6 | What exactly **"Speed while AFK"** (Main Quest T7) does | 🔴 | Name only | Compare AFK MS/JF gains before/after T7 on a fresh account |
 | B7 | Can you **meditate while flying over a BT area** to train PP (x10) and BT at once? | 🔴 | Flying over BT areas trains BT; flying meditation is x10 | Try it; watch both stat counters |
 | B8 | Jump Force tick: 1.03 s vs 1.15 s | 🔴 | Wiki: 1.033 s screen-recorded on a Gym trampoline; 1.15 s on the wiki Multipliers page and on S20 ("checked in game"). 11 % gap; MS ≈ 1.5 s agreed | Record 60 s of jumping on a Gym trampoline and outdoors; count gains |
@@ -8207,6 +8294,7 @@ Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for histor
 | C9 | Is the share of a punch that lands = FS ÷ BT? | 🔴 | Only the ratio rules are documented: 10× one-shots, and reflection of 10 % per × of BT over FS (Ch 8 §3) | On a gang marked Hard, compare damage per punch at two FS values |
 | C10 | How many punches kill at FS = 2× and 5× the defender's BT | 🔴 | Not documented | Count punches on a willing training partner |
 | C11 | Does armor reduce punch (FS) damage? | 🔴 | Only Soul Attack against armor is discussed, as a hypothesis (Ch 8 §6) | Same attacker; a defender with and without a full armor set |
+| C12 | Does a **death** reset your reputation to 0? | 🔴 | The 1.26 notes fixed reputation that "could reset to 0 with no death in this game: a death in SPTS Classic was counted here too. Each game now counts only its own deaths" [S10]. That implies a death here resets it (D), but no rule says so, and the wiki's Reputation page doesn't mention deaths. Until 1.26 the guide said dying does not cost reputation | Note your reputation, die once to a monster or a player, and read it again |
 
 ## D. World
 
@@ -8264,7 +8352,7 @@ Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for histor
 
 # Appendix K — Source Register
 
-Research closed **2026-12-10** · game version 1.25 · guide version 1.3
+Research closed **2026-12-11** · game version 1.26 · guide version 1.4
 
 This is the master list of source IDs used in the research notes and the chapters. The full
 entry for each source (what it says, why it has its tier, which guide sections use it) is in

@@ -230,7 +230,10 @@ Game passes (Roblox API, 2026-12-09) [T1]:
   minimum Veteran. Display bug fixed 1.07. Others get "Classic &lt;rank&gt;". **Update 2026-12-10 (1.25):** OG is for
   players who started Classic before 2020; everyone keeps their trophy, and other Classic players
   show as "Classic" with their rank. VIP held in Classic on 10 Dec 2026 is added once in the new
-  game, on the next visit before the end of 2026 [S10, S16].
+  game, on the next visit before the end of 2026 [S10, S16]. **Update 2026-12-11 (1.26):** OG is
+  for players who started Classic in 2020 or earlier; the plate shows the year you really started
+  (fixed for 2018 and 2019 starters and very old saves) and updates on the next join, after a
+  respawn [S10, S16].
 - Rank re-checked on every join; never goes down.
 
 ## 10. Trading

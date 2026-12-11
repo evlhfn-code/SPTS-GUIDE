@@ -1,6 +1,6 @@
 # Requirements Reference
 
-> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.26, researched 2026-12-11.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](../chapters/01-introduction.md#15-how-to-read-this-guide-confidence-labels).
 > Part of the [reference database](../chapters/13-reference-database.md).
 
@@ -124,7 +124,7 @@ Spots marked † need **Fly** (Tier 9). Full details: [tables/training.md](train
 | One-hit kill with punches | Your FS ≥ **10×** the target's BT | R | [Ch8](../chapters/08-combat-and-pvp.md) |
 | Full Damage Reflection | Your BT ≥ **10×** the attacker's FS | R | same |
 | Bloxy Trophy | An SPTS Classic save | C | [Ch10 §11](../chapters/10-items-and-economy.md#11-bloxy-trophy-and-og-status) |
-| "OG" title | Played Classic **before 25 Nov 2026** | C | same |
+| "OG" title | Started Classic **in 2020 or earlier** (since 1.26; 1.25: before 2020; before 1.25: played Classic before 25 Nov 2026) | T1-mirror / C | same |
 | Trophy works on a player | Lower trophy rank, hasn't attacked anyone in the last 10 s, and ≤ 1,000× your TP | C | same |
 | Send Gifts | Recipient in your server | T1-mirror | [Ch10 §13](../chapters/10-items-and-economy.md#13-trading-and-gifting) |
 | Starter Packs | Once per account; reportedly in order 1 → 2 → 3 | T1-mirror / R | [Ch10 §4.3](../chapters/10-items-and-economy.md#43-starter-packs-added-118) |

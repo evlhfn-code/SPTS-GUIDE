@@ -32,13 +32,13 @@ Home
  Classic VIP
  Since update 1.25 : VIP you held in SPTS Classic on 10 December 2026 also counts in SPTS. What is left of it is added once , on your next visit before the end of 2026 . Your VIP in Classic stays as it is. VIP bought in Classic after 10 December is not added.
  OG players
- Since update 1.25 you are an OG if you started SPTS Classic before 2020 (before, it was everyone who played Classic before the new SPTS launched on 25 November 2026). Everyone keeps their trophy; other Classic players show as Classic with their rank.
+ Since update 1.26 you are an OG if you started SPTS Classic in 2020 or earlier ( update 1.25 said before 2020; before that, it was everyone who played Classic before the new SPTS launched on 25 November 2026). The plate on your trophy shows the year you really started (fixed in 1.26 for players from 2018 and 2019 and for very old saves); it updates on your next join, after you respawn. Everyone keeps their trophy; other Classic players show as Classic with their rank.
  Your rank reads "OG Veteran", "OG Strongest" and so on. Players who start Classic later get "Classic Veteran" etc.
  Your trophy is engraved with your name and the year you started.
  Every OG gets at least Veteran , even with fewer than 20,000 Tokens spent.
  Once an OG, always an OG.
  OG can't be earned anymore
- OG status only belongs to players who started Classic before 2020. Anyone can still climb to Classic Strongest, but never to OG.
+ OG status only belongs to players who started Classic in 2020 or earlier. Anyone can still climb to Classic Strongest, but never to OG.
  How to use it
  Equip the Bloxy Trophy from your hotbar and click or tap to raise it. You can raise it once every 8 seconds .
  On phones the tool bar only has room for 3 tools. If your trophy is not on it, it is in your backpack : since update 1.19 the game tells you this. On emulators this hint no longer shows (since update 1.23).
@@ -53,7 +53,7 @@ Home
  You can go back to Classic at any time with the SPTS CLASSIC button at the top of the screen.
  Title under your name
  Your trophy rank is shown under your name. You can hide it in Settings > "Show Classic Rank Under Name" .
- Last updated 10 Dec 2026, 14:51 by DeGamingLionNL.
+ Last updated 10 Dec 2026, 21:46 by DeGamingLionNL.
  Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
  More in Progression
  Tokens 

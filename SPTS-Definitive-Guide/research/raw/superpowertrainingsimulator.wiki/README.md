@@ -10,7 +10,10 @@ overnight (`all.txt`, `wiki__armor.txt`, `wiki__presence-auras.txt`) were replac
 rest had not changed. After game patch 1.25, on **2026-12-10 at 14:26–14:28 UTC**, all 75 pages
 were fetched again: the eight edited that afternoon (`all.txt`, `tools__calculator.txt`,
 `updates.txt`, `wiki__armor.txt`, `wiki__bloxy-trophy.txt`, `wiki__faq.txt`,
-`wiki__reputation.txt`, `wiki__squads.txt`) were replaced, and the rest had not changed. The wiki's "Last updated" times run on Central European Time (UTC+1). Navigation menus and footers were stripped; page text is
+`wiki__reputation.txt`, `wiki__squads.txt`) were replaced, and the rest had not changed. After
+game patch 1.26, on **2026-12-11 at 20:43–20:45 UTC**, all 75 pages were fetched again: the seven
+edited since (`all.txt`, `index.txt`, `updates.txt`, `wiki__auras.txt`, `wiki__bloxy-trophy.txt`,
+`wiki__dumbbells-and-chains.txt`, `wiki__faq.txt`) were replaced, and the rest had not changed. The wiki's "Last updated" times run on Central European Time (UTC+1). Navigation menus and footers were stripped; page text is
 otherwise unchanged.
 
 - **Source:** Super Power Training Simulator Wiki (fan wiki for the *new* SPTS,

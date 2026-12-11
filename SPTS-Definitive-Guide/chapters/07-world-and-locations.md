@@ -1,6 +1,6 @@
 # Part VII — World and Locations
 
-> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.26, researched 2026-12-11.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](01-introduction.md#15-how-to-read-this-guide-confidence-labels).
 
 The launch notes promise **"a remastered city with a day and night cycle"**, and the store page
@@ -213,7 +213,7 @@ Sources: S01, S02.
 | **Teleport** | Tier 8 | Short hop where you look; **longer with more MS**, **shorter with weights** (R) |
 | **Fly** | Tier 9 | Everything; speed from **Jump Force** (capped). Double-jump to start |
 | **Dash** | Tier 14 | Quick burst for combat or escapes |
-| **Training location guide** | Start | Guide lines/arrows point to training spots; the "three training guide buttons" also work with a controller (1.21). Visible to you even while invisible (1.08). Since 1.25 a **Monster guide** button (red skull) points to monsters you can beat ([Chapter 9 §1](09-bosses-and-enemies.md#1-how-gangs-work)) |
+| **Training location guide** | Start | Guide lines/arrows point to training spots; the "three training guide buttons" also work with a controller (1.21). Visible to you even while invisible (1.08). Since 1.25 a **Monster guide** button (red skull) points to monsters you can beat; since 1.26 it also counts one-hit kills with your skills and warns in orange when they can defeat you fast ([Chapter 9 §1](09-bosses-and-enemies.md#1-how-gangs-work)) |
 
 Practical tips (sources S10, S12, S19):
 
@@ -221,7 +221,8 @@ Practical tips (sources S10, S12, S19):
 - Aim **up**: the fog thins with altitude (1.05).
 - Signs show the requirement of each training area and the recommended power of each monster
   zone, in your chosen number format (1.05; since 1.25 Settings → Number Format offers Suffix,
-  Scientific or Letters).
+  Scientific or Letters, and since 1.26 a new choice changes every number at once; before, a number
+  kept the old format until its value changed).
 - **The world has an edge (1.25):** you can no longer fly far away from the map or sit under it.
   The notes don't say where the edge runs. [S10]
 - If you're killed, you respawn in the **city** — since 1.16 you are not put back on your AFK
@@ -269,7 +270,7 @@ back). Since 1.23 a respawned player **must walk before attacking** players. [S1
 | **Walkable Red God Star** — you can stand on it | C |
 | **"Space"** — named on the wiki's Places page; anything beyond the God Stars is **U** (D4) | U |
 | **NPC Island** — exists in patch notes; purpose **U** | U |
-| Hidden quests, easter eggs | **None documented** as of game version 1.25 |
+| Hidden quests, easter eggs | **None documented** as of game version 1.26 |
 
 ---
 

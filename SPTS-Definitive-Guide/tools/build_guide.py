@@ -58,13 +58,13 @@ import world_map  # noqa: E402  html/map.html
 GUIDE = {
     "title": "The Definitive Super Power Training Simulator Encyclopedia",
     "short": "The Definitive SPTS Encyclopedia",
-    "version": "1.3",
+    "version": "1.4",
     "first_published": "9 December 2026",
-    "research_closed": "10 December 2026",
-    "game_version": "1.25",
+    "research_closed": "11 December 2026",
+    "game_version": "1.26",
     # newest Roblox publish of the place that the guide has recorded (S01); read by
     # tools/check_updates.py, not shown in the outputs
-    "place_updated": "2026-12-10T16:17:43Z",
+    "place_updated": "2026-12-11T20:20:24Z",
 }
 # Where the HTML edition sends links to repository files it does not contain
 # (scripts, licence, raw snapshots). --link-base relative gives paths from html/.
