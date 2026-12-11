@@ -1,6 +1,6 @@
 # Part VIII — Combat and PvP
 
-> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.26, researched 2026-12-11.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](01-introduction.md#15-how-to-read-this-guide-confidence-labels).
 
 Combat in the new SPTS comes down to **ratios between stats**: your Fist Strength against
@@ -224,6 +224,7 @@ falling far behind in PP is the most dangerous gap in PvP.
 | Hero kills hero/innocent | Turns **villain immediately** | R |
 | Same victim again | **60 s** per victim: you can kill them again, but the kill gives no reputation until the 60 s are over (the wiki's earlier "~30 s" was an estimate) | C |
 | Mutual kill (same hit) | The player already down gets no reputation (1.21) | T1-mirror |
+| Deaths in SPTS Classic (1.26) | Fixed: your reputation could reset to **0** with no death in this game, because a death in SPTS Classic was counted here too. Each game now counts only its own deaths. The wording implies that a death in this game can reset reputation to 0 (D, from the note's wording; open question C12) | T1-mirror / D |
 | Revenge | Since 1.25 a revenge changes none of these rules: hitting a good-side player under a revenge makes you a Lawbreaker like any other hit, and a revenge win pays what any other win pays. In 1.24 a revenge hit never cost reputation (§10.1) | T1-mirror |
 | Damage settings (1.25) | Three switches replace the two old damage settings: **Damage Heroes**, **Damage Villains** and **Damage Innocents**. All are on by default, and an old choice is kept. The notes don't name the old two; the wiki still describes an option to only be able to damage villains (R), which with the new switches means Damage Villains alone (D, from their names) | T1-mirror / R / D |
 | Names | Name colour changes with reputation (T1-mirror). Each title colours your name tag and your chat name: **Protector (+1)** pale yellow tag; **Lightbringer (+200)** blue tag, bright green in chat (C). The other titles' colours are not documented yet | T1-mirror / C |
@@ -234,8 +235,10 @@ titles from **Lawbreaker (−1)** to **Harbinger of Doom (−100,000)**. Full li
 
 > [!CAUTION]
 > The reputation rules and titles are "Community info" **adapted from the Classic wiki** and
-> not yet independently confirmed for the new game (R). Dying does **not** cost reputation
-> (a claim on one fan site is unsupported); dying resets alive time.
+> not yet independently confirmed for the new game (R). Dying resets alive time. Whether dying
+> costs reputation is **open (C12)**: no rule says so, but the 1.26 fix for reputation that "could
+> reset to 0 with no death in this game" implies that a death here can reset it (D). Until 1.26
+> this box said dying does not cost reputation.
 
 ### 10.1 Defeat Log and revenge (1.24)
 
@@ -308,6 +311,7 @@ them under a revenge and was defeated by their own reflected damage. [S10]
 | C9 | Is the landed share = FS ÷ BT? | On a gang marked Hard, compare damage per punch at two FS values |
 | C10 | Hits-to-kill at FS = 2×, 5× BT | Count punches on a training partner |
 | C11 | Armor vs FS damage (only Soul Attack is documented) | Same attacker, defender with and without a full armor set |
+| C12 | Does a death reset your reputation to 0? (implied by the 1.26 notes) | Note your reputation, die once, and read it again |
 
 See [research/unresolved-questions.md](../research/unresolved-questions.md) §C.
 

@@ -1,6 +1,6 @@
 # Part III — Complete Training Encyclopedia
 
-> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.26, researched 2026-12-11.
 > Labels: **T1** official · **C** confirmed · **P** partly tested · **R** reported ·
 > **D** derived (calculated here) · **U** unverified.
 
@@ -293,14 +293,16 @@ even the Ice Bath beats the Red Acid Pool without one. [S12]
 | Hell Fire Pit | 3.267Qa | 7.841Qi | 19.60Sx | 52.27Sp |
 | Green Acid Pool | 8.657Qa | 20.77Qi | 51.94Sx | 138.5Sp |
 | Red Acid Pool | 22.94Qa | 55.06Qi | 137.6Sx | 367.0Sp |
-| **Chain multiplier** | ≈x300K (C) | x80M (P → R+) | x20B (C) | x5T (P → R+) |
+| **Chain multiplier** | ≈x300K (C) | x80M (P → R+) | x20B (C) | x5T (C) |
 
 Rules (C): with a chain **each next area gives 2× the previous** (instead of up to 20×) and
 needs ≈2.65× more BT; **no death-training with chains**. Since **1.24** a chain can only be worn
 from the BT at which it trains, its Ice Bath requirement: Chain I 25T, II 60Qa, III 150Qi,
 IV 400Sx (T1-mirror, C). Before 1.24, Chains II–IV could be worn from half of that (30Qa, 75Qi,
 200Sx) but trained nothing until you reached it. For Chain IV the wiki gives 400Sx to wear it and
-399.9Sx for the Ice Bath; both are kept as given. [S10, S12]
+399.9Sx for the Ice Bath; both are kept as given. [S10, S12] Chain IV's x5T is **Confirmed** on
+the wiki since 11 Dec (was Stage 1): two players saw the gain go from 6.553Qa with Chain III to
+1.638Qi with Chain IV at the same multiplier, exactly 250×, and x20B × 250 = x5T. [S12]
 
 Verification (C): x65,536 multiplier × Iceberg x20 × Chain III x20B × (1 + 10.19 bonus) =
 **293.3Qa per gain**, matching the game.
@@ -334,7 +336,7 @@ patch notes use it for all four chains (T1-mirror) [S10].
 The store page advertises **"Auto Train and keep progressing with less effort"** and
 **"Auto Rejoin and jump straight back into training"**. [S01, T1]
 
-| Mechanic | How it behaves (v1.25) | Source |
+| Mechanic | How it behaves (v1.26) | Source |
 |---|---|---|
 | AFK in an area | You keep training while idle as long as you don't die; BT needs the AFK-safe level | S12 |
 | Put back on your spot | If you're nudged/pushed off while AFK, you're put back (1.18, 1.23) | S10 |

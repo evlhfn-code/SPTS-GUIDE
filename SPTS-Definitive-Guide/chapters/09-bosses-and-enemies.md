@@ -1,11 +1,11 @@
 # Part IX — Bosses and Enemies
 
-> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.26, researched 2026-12-11.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](01-introduction.md#15-how-to-read-this-guide-confidence-labels).
 
 The new SPTS's PvE content is **ten gangs of enemy NPCs**, from **Tier 1 Bully** to
 **Tier 10 Overlord**. They drop **Shards** (the currency for wings and presence auras) and
-**armor**. **There are no bosses, raids or world events** in v1.25: no source mentions one, and
+**armor**. **There are no bosses, raids or world events** in v1.26: no source mentions one, and
 the only Roblox "event" on the experience is a pre-relaunch Classic Halloween event. [S17, S09]
 
 **In this chapter**
@@ -40,6 +40,11 @@ the only Roblox "event" on the experience is a pre-relaunch Classic Halloween ev
 - "**Too weak!**" appears when your hit does less than 1 % of a monster's HP (1.22). [S10]
 - **Monster guide (1.25):** a button in the guide row, the red skull, points you to the strongest
   monsters you can beat comfortably. With no easy monsters yet, it shows the weakest ones. [S10]
+  Since **1.26** it also points to an area whose monsters one hit defeats, with your punch, Sphere
+  Punch, Hammer Strike, Soul Attack, Killing Intent or Sword Array (whichever you have unlocked),
+  and an **orange warning** says when those monsters can defeat you fast, for example "Your punch
+  defeats them in one hit, but about 3 hits defeat you. Dying resets Alive Time!" Your damage
+  bonus from gear now counts in its advice. [S10]
 - The **recommended TP** is a guideline only; the label reads your real stats. A high-BT,
   low-FS player used to see "Easy" and still couldn't hurt anything — that's why 1.15 changed
   it. [S10]
@@ -167,7 +172,7 @@ Each card: where, what you need, what you get, and how to approach it.
 | Group | 2 |
 | You need | Soul Attack **700Sx PP** (rec. **204Sp** TP) |
 | Drops | **50,000 Shards** (100,000) — community info; set name **Unknown** in the Hunt Index (one site says "Overlord set"); **+910 % HP** since 1.25 (+800 % before, T1-mirror), **+3 %** FS/BT/PP |
-| Note | The strongest enemy in the game as of game version 1.25 (1.25 added no enemies). |
+| Note | The strongest enemy in the game as of game version 1.26 (1.25 and 1.26 added no enemies). |
 
 Sources: S17 (gangs, shard collector), S16 (armor).
 
@@ -283,7 +288,7 @@ The helmet alone needs 100 kills on average (50 with the pass). What duplicate p
 
 ## 8. Bosses, raids and events
 
-| Content | Status in v1.25 |
+| Content | Status in v1.26 |
 |---|---|
 | Boss fights | **None documented** |
 | Raids / dungeons | **None documented** |

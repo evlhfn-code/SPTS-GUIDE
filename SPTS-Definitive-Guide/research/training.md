@@ -139,7 +139,7 @@ Chains **stack with BT areas** and restart the area ladder at the Ice Bath.
 | Hell Fire Pit | 3.267Qa | 7.841Qi | 19.60Sx | 52.27Sp | C |
 | Green Acid Pool | 8.657Qa | 20.77Qi | 51.94Sx | 138.5Sp | C |
 | Red Acid Pool | 22.94Qa | 55.06Qi | 137.6Sx | 367.0Sp | C |
-| Chain multiplier | ~x300K | x80M | x20B | x5T | C / P / C / P |
+| Chain multiplier | ~x300K | x80M | x20B | x5T | C / P / C / C |
 
 - With a chain, **each next area = 2× the previous** (tested), requirement ≈ 2.65× the previous. [C]
 - The chain multipliers are Ice Bath figures: the wiki's table has said "measured in the Ice Bath"
@@ -155,7 +155,9 @@ Chains **stack with BT areas** and restart the area ladder at the Ice Bath.
   reach the arrow, and check your health before you do" (S20, single source → R). The 1.24 patch
   notes use "Body Lock Chain" for all four chains (S10, T1-mirror).
 - S20 reports in-game checks of all four chain multipliers (x300K, x80M, x20B, x5T) → Chain II
-  and IV upgraded from P to **R+ (independent check)**.
+  and IV upgraded from P to **R+ (independent check)**. **Update 2026-12-11:** the wiki marks
+  Chain IV **Confirmed** (two players: 6.553Qa with Chain III → 1.638Qi with Chain IV at the same
+  multiplier, 250×; x20B × 250 = x5T) → **C** [S12].
 - Since 1.24 a chain can only be worn from its Ice Bath requirement (Chain I 25T, II 60Qa,
   III 150Qi, IV 400Sx); before, Chains II–IV could be worn at half of it (30Qa, 75Qi, 200Sx) and
   trained nothing. Chain I comes from the Tier 22 quest. The wiki gives 400Sx to wear Chain IV and

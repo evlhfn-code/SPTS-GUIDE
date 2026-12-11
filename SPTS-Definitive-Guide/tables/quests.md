@@ -1,6 +1,6 @@
 # Quests Reference
 
-> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.26, researched 2026-12-11.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](../chapters/01-introduction.md#15-how-to-read-this-guide-confidence-labels).
 > Part of the [reference database](../chapters/13-reference-database.md). Walkthrough and
 > strategy: [Chapter 6](../chapters/06-quests-and-npcs.md) · [Chapter 12 §8](../chapters/12-advanced-strategies.md#8-quest-efficiency).
@@ -102,7 +102,7 @@ tokens per day** (D).
 
 ## Special and hidden quests
 
-| Type | Status (v1.25) | Conf. |
+| Type | Status (v1.26) | Conf. |
 |---|---|---|
 | Special quests | **None** — the wiki page reads "No Special Quests Currently Exist in the game" | C |
 | Hidden quests | None documented in any source reviewed | R (absence) |

@@ -188,7 +188,10 @@ damage in the new game (wiki quotes Classic 2.4–3.6× and 1.6–2.4× FS — C
 
 Suffixes K, M, B, T, Qa (10¹⁵), Qi (10¹⁸), Sx (10²¹), Sp (10²⁴), Oc (10²⁷), No (10³⁰).
 Optional *Scientific Numbers* setting (1.05) shows ≥1e15 as 1.25e15 etc., also on world
-signs and leaderboards. [S19, S10]
+signs and leaderboards. [S19, S10] Since 1.25 Settings → Number Format offers Suffix (1.5Qi),
+Scientific (1.5e18) or Letters (1.5f). **Update 2026-12-11 (1.26):** a new choice changes every
+number right away (the Info page, quest progress, Craft and Item Shop prices); before, a number
+kept the old format until its value changed [S10].
 
 ## 10. Settings known to exist (from patch notes and wiki)
 

@@ -42,7 +42,7 @@ Home
  | 6 | 10M | Red wind trails | | Confirmed 
  | 7 | 100M | Gold wind trails | | Confirmed 
  | 8 | 10B | Teal wind trails | | Confirmed 
- | 9 | 1T | Coming soon | Coming soon | Community info 
+ | 9 | 1T | Purple and teal wind trails | | Confirmed 
  | 10 | 1Qa | Coming soon | Coming soon | Community info 
  | 11 | 100Qa | Coming soon | Coming soon | Community info 
  | 12 | 10Qi | Coming soon | Coming soon | Community info 
@@ -56,7 +56,7 @@ Home
  | 6 | 10M | Blue flames at the feet | | Confirmed 
  | 7 | 100M | Orange flames at the feet | | Confirmed 
  | 8 | 10B | Cyan glow at the feet + red glow | | Confirmed 
- | 9 | 1T | Coming soon | Coming soon | Community info 
+ | 9 | 1T | Bright red glow on the legs + blue glow at the feet | | Confirmed 
  | 10 | 1Qa | Coming soon | Coming soon | Community info 
  | 11 | 100Qa | Coming soon | Coming soon | Community info 
  | 12 | 10Qi | Coming soon | Coming soon | Community info 
@@ -95,7 +95,7 @@ Home
  After a community poll (85% voted yes), update V1.82 lowered the two top Fist Strength and Body Toughness aura requirements from 1Qi / 1Sx to 100Qa / 10Qi . That is what the tables above use for tier 11 and 12. Psychic Power tier 12 was also reached at about 10Qi PP. For Movement Speed and Jump Force, tier 11 and 12 are not confirmed yet.
  Use Conceal/Reveal Aura to hide yours.
  Big auras slowing your device down? Since update 1.23 you can turn on Settings > Hide Other Players' Auras . It hides other players' auras on your own screen only : your own aura stays, and everybody else still sees theirs.
- Last updated 8 Dec 2026, 20:22 by DeGamingLionNL.
+ Last updated 11 Dec 2026, 13:35 by DeGamingLionNL.
  Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
  Parts of this page are adapted from Aura (Roblox Super Power Training Simulator Wiki, authors ) on Fandom, licensed CC BY-SA 3.0 . We rewrote and updated it for the new SPTS (numbers checked in game where marked) and share it under CC BY-SA 4.0 .
  More in Progression

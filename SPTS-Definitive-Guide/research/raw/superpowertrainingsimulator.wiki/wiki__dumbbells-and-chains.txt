@@ -72,12 +72,13 @@ Home
  | Chain I | about x300K | Confirmed 
  | Chain II | x80M | Stage 1 · Wiki Tester 
  | Chain III | x20B | Confirmed 
- | Chain IV | x5T | Stage 1 · Wiki Tester 
+ | Chain IV | x5T | Confirmed 
  Not the same in every area
+ Chain IV was confirmed by two players: with the same multiplier the gain went from 6.553Qa with Chain III to 1.638Qi with Chain IV (before bonus), exactly 250× , so x20B × 250 = x5T .
  These numbers compare a chain with the same area without a chain , in the Ice Bath . They don't stay the same in later areas: with a chain every next area only gives 2× , but without a chain the steps between areas are much bigger (up to 20×). Example: Chain I in the Ice Bath gives about 300,000× more than the Ice Bath alone, but in the Hell Fire Pit only about 24,000× more than the Hell Fire Pit alone (1.5M × 2⁵ = 48M against x2,000). So use this table for the Ice Bath only, and the SPTS Calculator for other areas.
  Chain III was checked with a real gain: a x65,536 multiplier in the Iceberg (x20) with Chain III and +1019% bonus gave exactly +293.3Qa per gain (65,536 × 20 × 20B = 26.2Qa, × 11.19). Chain II's x80M comes from the SPTS Calculator and is not tested yet. With these numbers a higher chain always beats a lower chain in a higher area: Chain III in the Ice Bath (x5) already gives more than Chain II in the Red Acid Pool (x640). The chains are the reward of main quest Tier 22 : Train 1T FS, 25T BT and 5T PP . Tier 21 (100B FS, 6T BT, 500B PP) comes right before it. Know them? Send it in .
  Don't mix these up with the Weights for Movement Speed and Jump Force (100 LB up to 10M TON).
- Last updated 9 Dec 2026, 20:30 by DeGamingLionNL.
+ Last updated 11 Dec 2026, 13:35 by DeGamingLionNL.
  Game info can change with updates. Spotted something wrong or outdated? Suggest an edit .
  More in Training Areas
  Training Areas 

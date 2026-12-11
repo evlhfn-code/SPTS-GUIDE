@@ -115,7 +115,7 @@ about how the game plays.
 - **URL:** <https://www.roblox.com/games/2202352383/Super-Power-Training-Simulator> · API
   <https://games.roblox.com/v1/games?universeIds=767752328>
 - **Type:** official platform data and store text · **Tier 1** · read 9 Dec 2026, 04:49, 05:31, 06:19, 14:15,
-  18:47, 20:44 and 20:52, and 10 Dec 05:34, 05:44, 08:30, 14:16 and 17:04
+  18:47, 20:44 and 20:52, and 10 Dec 05:34, 05:44, 08:30, 14:16, 17:04 and 20:37, and 11 Dec 20:37 and 20:43
 - **Information:** name "💥Super Power Training Simulator"; universe 767752328; owner group
   The State of Mind; created 2018-08-10; 30-player servers; private servers not allowed
   (`createVipServersAllowed: false`); 262,988,808 visits and 16,714 players at 05:31;
@@ -129,7 +129,11 @@ about how the game plays.
   says either. 13:14 is the only one seen between the 08:30 reading and the 14:16 one, and the
   wiki's 1.25 page edits followed at 13:51 UTC; that fits, but it is an inference (D), and a
   publish between two readings would not show. At 17:04 the update log still ended at 1.25, so
-  the 16:17 publish has no patch notes so far.
+  the 16:17 publish has no patch notes so far. At 20:37 UTC on 10 Dec the record showed a publish
+  at **20:06 UTC**, and the update log still ended at 1.25; the log's 1.26 entry, also dated
+  10 Dec, was read on 11 Dec, and the wiki's Bloxy Trophy and FAQ pages were edited for it at
+  20:46 UTC on 10 Dec. So 20:06 fits 1.26, but that is an inference (D). On 11 Dec at 20:37 the
+  record showed the place **published again at 20:20 UTC** (11 Dec), with no newer patch notes.
 - **Supports:** Ch 1 §1–2 (identity, figures), Ch 3 (AFK features), Ch 7 (server size), Ch 10,
   Ch 12 §5, Ch 14 (private servers, "is SPTS dead?", server size).
 
@@ -252,11 +256,12 @@ this guide, so it is rated carefully:
   9 Dec 05:31, 14:15 and 18:47 (ending at 1.23), then 20:40, 20:49 and 20:57 (ending at 1.24;
   the 1.24 entry's warp and tag rules were revised between the 20:49 and 20:57 readings),
   10 Dec 05:34, 05:44 and 08:30 (still ending at 1.24), 10 Dec 14:16 and 14:26 (ending at
-  1.25), and 17:04 (still ending at 1.25)
-- **Information:** launch notes and patches 1.01–1.25 with dates; see the patch tables for
+  1.25), 17:04 and 20:37 (still ending at 1.25), and 11 Dec 20:37 and 20:43 (ending at 1.26)
+- **Information:** launch notes and patches 1.01–1.26 with dates; see the patch tables for
   [1.01–1.23](#changes-to-documented-mechanics-game-patches-101123),
   [1.24](#changes-to-documented-mechanics-game-patch-124) and
-  [1.25](#changes-to-documented-mechanics-game-patch-125) below. The 1.25 entry calls itself
+  [1.25](#changes-to-documented-mechanics-game-patch-125) and
+  [1.26](#changes-to-documented-mechanics-game-patch-126) below. The 1.25 entry calls itself
   "a quick hot-patch update".
 - **Checked against:** copies of the whole 1.24 and 1.25 announcements [S47, S48], which match
   the revised 1.24 entry and the 1.25 entry sentence for sentence.
@@ -281,7 +286,8 @@ this guide, so it is rated carefully:
   `/wiki/devils-secret-training-area`
 - **Type:** community wiki · **Tier 3** · updated 28 Nov (Zen Temple, Devil's Secret) to 9 Dec
   (Dumbbells and Chains: the chain table "measured in the Ice Bath", a new AFK test and, in the
-  evening, the 1.24 rule for wearing chains)
+  evening, the 1.24 rule for wearing chains; on 11 Dec at 13:35 CET, Chain IV's x5T marked
+  Confirmed)
 - **Information:** every training spot, its requirement and multiplier; the 1/20 rule; leg
   weights; dumbbells and chains and their requirement grid.
 - **Supports:** Ch 2, Ch 3 (87 tags in all), Ch 4, Ch 7, Ch 12, `tables/training.md`,
@@ -328,7 +334,9 @@ this guide, so it is rated carefully:
   name colours; in the evening, for 1.24, the Defeat Log and revenge on Reputation, skin slots on
   Armor, Allies & Enemies on Squads, and the Menu > Info light on Ranks; on 10 Dec at 14:51 CET,
   for 1.25, the revenge rule on Reputation, the 10 / 20 limits on Squads, Overlord's +910 % on
-  Armor, and "OG" and "Classic" on Bloxy Trophy)
+  Armor, and "OG" and "Classic" on Bloxy Trophy; at 21:46 CET, for 1.26, OG "in 2020 or
+  earlier" and the plate's year on Bloxy Trophy; on 11 Dec at 13:35 CET, the tier 9 looks of
+  the MS and JF auras)
 - **Information:** the 22 ranks and their alive-time rule; reputation titles, the Defeat Log and
   revenge; aura tiers; presence auras and their bonuses; wings; gang armor, the Hunt Index and
   skin slots; squads, their allies and enemies; Bloxy Trophy.
@@ -358,7 +366,7 @@ this guide, so it is rated carefully:
   `/wiki/number-abbreviations`, `/wiki/statuses`, `/wiki/main-page`, `/wiki/spts-npc-macro`
   (from 9 Dec) and the calculator `/tools/calculator`, all on <https://superpowertrainingsimulator.wiki>
 - **Type:** community wiki · **Tier 3** · updated 27 Nov (Main Page) to 10 Dec (FAQ, at 14:51 CET,
-  for 1.25); on 9 Dec the SPTS NPC Macro page, with a second version of the macro the same day.
+  for 1.25, and at 21:46 CET, for 1.26); on 9 Dec the SPTS NPC Macro page, with a second version of the macro the same day.
   By 14:26 UTC on 10 Dec the calculator had a "Quick mode" that takes the gain per tick shown in
   game
 - **Information:** answers to common questions, the list of places, terms, number suffixes; since
@@ -697,7 +705,7 @@ Read this before relying on any number in the guide.
    unavailable, so only titles, descriptions, thumbnails and the three automatic stills of each
    video were examined. Anything only *said* in a video is not reflected. See
    [Video sources](#video-sources).
-8. **The game changes quickly.** 26 releases in 16 days (launch plus 1.01–1.25). On 9 Dec 2026
+8. **The game changes quickly.** 27 releases in 16 days (launch plus 1.01–1.26). On 9 Dec 2026
    alone the Roblox record showed seven publishes, from 03:52 to 20:50 UTC; the wiki dates 1.24
    to that day without saying which publish it was. Five more followed on 10 Dec, at 05:31,
    05:35, 06:52, 13:14 and 16:17 UTC; patch 1.25, a "quick hot-patch", is dated that day, again
@@ -720,6 +728,67 @@ Read this before relying on any number in the guide.
 ---
 
 ## Changelog
+
+### Version 1.4 — 11 December 2026
+
+| Field | Value |
+|---|---|
+| Guide version | **1.4** |
+| Last research date | **11 December 2026**: the Roblox record, the wiki's update log and its page list re-read at 20:37 UTC, every wiki page at 20:37–20:39 UTC and again at 20:43–20:45 UTC (the snapshot), and the record and the update log once more at 20:43 UTC |
+| Game version documented | **1.26** (10 Dec 2026), "OG fix, smarter monster guide and fixes". The Roblox record showed a publish at 20:06 UTC on 10 Dec, read at 20:37 UTC, when the update log still ended at 1.25; which publish is 1.26, no public source says. The place was published again at 20:20 UTC on 11 Dec, with no newer patch notes by 20:43 UTC |
+| Scope | Unchanged |
+
+#### Changes to documented mechanics (game patch 1.26)
+
+From the patch notes mirrored by the wiki [S10]; the wiki's Bloxy Trophy and FAQ pages were
+edited for it at 21:46 CET on 10 Dec [S16, S19]. No copy of the announcement was supplied this
+time, so the mirror is the only source for the notes.
+
+| Version | Date | Changes that affect play | Covered in |
+|---|---|---|---|
+| **1.26** | 10 Dec | **OG:** now means started SPTS Classic **in 2020 or earlier** (1.25 said before 2020); everyone keeps their trophy, and only the word and the year on the plate change. Fixed: after 1.25 some players who started Classic in 2018 or 2019 showed as "Classic" with the wrong year; the game counts from the real start date, and very old Classic saves are read correctly. The change comes on the next join; the plate updates after a respawn. **Monster guide:** also points to an area whose monsters one hit defeats, with your punch, Sphere Punch, Hammer Strike, Soul Attack, Killing Intent or Sword Array; an orange warning when those monsters can defeat you fast; your gear's damage bonus counts; a new button picture. **Fixes:** reputation could reset to 0 with no death in this game, because a death in SPTS Classic was counted here too (each game now counts only its own deaths); a new Number Format changes every number at once (the Info page, quest progress, Craft and Item Shop prices); a strip of the quest panel stayed on screen after closing it; the shine on rank emblems (Y - Class and up) crosses the whole emblem. | Ch 1, 6, 7, 8, 9, 10, 11, 13, 14 |
+
+#### Changes to what the guide said
+
+- **OG:** Ch 1, Ch 10 §11, Ch 11, Ch 13 and Ch 14 said "OG" means started Classic before 2020.
+  Since 1.26 it means **in 2020 or earlier**, and the plate shows the year you really started.
+  The 1.25 rule stays in each place as history.
+- **`tables/requirements.md` still gave the rule from before 1.25** ("played Classic before
+  25 Nov 2026"); version 1.3 missed that row. It now gives the 1.26 rule and both older ones.
+- **Dying and reputation:** Ch 8 §10 said dying does **not** cost reputation, and called a fan
+  site's claim that it does unsupported. The 1.26 fix for reputation that "could reset to 0 with
+  no death in this game" implies that a death here can reset it. The box now says this is open,
+  and **C12** asks for a test; the comparison in `research/sources-fansites.md` notes that the
+  other site may be right.
+- **Chain IV:** the wiki now marks its x5T **Confirmed** (two players: 250× Chain III's gain at
+  the same multiplier), so Ch 3, `tables/training.md` and `research/training.md` label it **C**
+  (was P → R+). B5 now asks only about Chain II.
+- **Auras:** Ch 11 §4 and `tables/stats.md` listed MS and JF tiers 9–12 as "coming soon". The
+  wiki now gives tier 9 (MS: purple and teal wind trails; JF: bright red glow on the legs and
+  blue glow at the feet), Confirmed; tiers 10–12 are still "coming soon".
+- **Version lines:** the line at the top of every chapter and table said game version 1.25.
+  Twelve statements dated 1.25 (no bosses or raids in Ch 9, 13 and 14, no special or hidden
+  quests in Ch 6, 7 and 14 and `tables/quests.md`, no open quest bugs, the strongest enemy, the
+  status table in Ch 9, the AFK rules in Ch 3) now say 1.26; patch 1.26 changed none of them.
+
+#### New in version 1.4
+
+- **Patch 1.26 in the chapters:** the monster guide's new advice and warning in
+  [Ch 9 §1](09-bosses-and-enemies.md#1-how-gangs-work), Ch 1 §7 and Ch 7; the Classic-deaths fix
+  in [Ch 8 §10](08-combat-and-pvp.md#10-reputation-hero-or-villain); the Number Format fix in
+  Ch 7 and `research/mechanics.md`; the quest-panel fixes in the patch table of
+  [Ch 6](06-quests-and-npcs.md); the emblem shine in
+  [Ch 11 §2](11-achievements-and-secrets.md#2-ranks).
+- **New open question C12:** does a death reset your reputation to 0?
+- **The wiki snapshot** was fetched again after the patch: 7 of 75 pages changed.
+
+#### Still open after version 1.4
+
+- **C12** (deaths and reputation) and **B5** (Chain II's x80M) above; the rest of
+  [research/unresolved-questions.md](../research/unresolved-questions.md) is unchanged.
+- Which Roblox publish carried 1.26 is not documented; the 20:20 UTC publish on 11 Dec has no
+  patch notes so far.
+- The guide's diagrams did not change, so they were not re-rendered.
 
 ### Version 1.3 — 10 December 2026
 

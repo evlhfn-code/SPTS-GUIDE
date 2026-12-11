@@ -1,6 +1,7 @@
 Home 
  Game Updates
  Every Super Power Training Simulator update we know about, newest first: what was added, changed and fixed.
+ 1.26 Dec 2026 
  1.25 Dec 2026 
  1.24 Dec 2026 
  1.23 Dec 2026 
@@ -27,8 +28,26 @@ Home
  1.02 Nov 2026 
  1.01 Nov 2026 
  Launch Nov 2026 
- 1.25 Reputation fix, monster guide, number format and more
+ 1.26 OG fix, smarter monster guide and fixes
  Latest 10 December 2026 
+ OG names are back where they belong, the monster guide got smarter, and three more player reports are fixed.
+ OG & Bloxy Trophy
+ Fixed: after 1.25 some players who started SPTS Classic in 2018 or 2019 were shown as "Classic" with the wrong year. The game now counts from your real start date in Classic.
+ Changed: OG now means you started SPTS Classic in 2020 or earlier (1.25 said before 2020). Everyone keeps their trophy: only the word and the year on the plate change (see OG players ).
+ Fixed: very old Classic saves are read correctly now, so the plate shows your real first year.
+ You get the change on your next join. The plate on the trophy updates when you respawn.
+ Monster guide
+ Changed: the guide also points to an area when one hit defeats its monsters: your punch, Sphere Punch , Hammer Strike , Soul Attack , Killing Intent or Sword Array , whichever you have unlocked.
+ Added: an orange warning when those monsters can defeat you fast, for example "Your punch defeats them in one hit, but about 3 hits defeat you. Dying resets Alive Time!"
+ Changed: your damage bonus from gear counts in the guide.
+ Added: a new picture for the monster guide button, in the style of the other three.
+ Fixes
+ Fixed: your reputation could reset to 0 with no death in this game: a death in SPTS Classic was counted here too. Each game now counts only its own deaths (see Reputation ).
+ Fixed: picking a Number Format in Settings now changes every number right away: the Info page, quest progress, Craft and Item Shop prices. Before, a number kept the old format until it changed (see Number Abbreviations ).
+ Fixed: a thin strip of the quest panel stayed at the edge of the screen after you closed it.
+ Fixed: the shine on rank emblems (Y - Class and up) now crosses the whole emblem, down to its tip (see Ranks ).
+ 1.25 Reputation fix, monster guide, number format and more
+ 10 December 2026 
  A reputation fix, a quick hot-patch update.
  Reputation & Revenge
  Fixed: a player could turn Lawbreaker and get "Innocents Killed" when someone attacked them under a revenge and was defeated by their own reflected damage.

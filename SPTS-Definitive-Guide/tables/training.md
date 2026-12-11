@@ -1,6 +1,6 @@
 # Training Reference
 
-> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.26, researched 2026-12-11.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](../chapters/01-introduction.md#15-how-to-read-this-guide-confidence-labels).
 > Part of the [reference database](../chapters/13-reference-database.md). Full explanations:
 > [Chapter 3](../chapters/03-training-encyclopedia.md); strategy: [Chapter 12](../chapters/12-advanced-strategies.md).
@@ -132,7 +132,7 @@ Chain"; a second site had reported that name for Chain II (R). [S10, S12, S20]
 | Green Acid Pool (x320) | 8.657Qa | 20.77Qi | 51.94Sx | 138.5Sp |
 | Red Acid Pool (x640) | 22.94Qa | 55.06Qi | 137.6Sx | 367.0Sp |
 | **Chain multiplier** | ~x300K | x80M | x20B | x5T |
-| Conf. | C | P → R+ | C | P → R+ |
+| Conf. | C | P → R+ | C | C (since 11 Dec) |
 
 Total per gain = chained pool mult. × chain mult. × token mult. × (1 + bonus). The chain
 multipliers are Ice Bath figures, each against the Ice Bath without a chain; in later areas a

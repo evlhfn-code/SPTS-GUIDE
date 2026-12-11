@@ -1,6 +1,6 @@
 # Stats Reference
 
-> **Applies to:** new SPTS (place 2202352383), v1.25, researched 2026-12-10.
+> **Applies to:** new SPTS (place 2202352383), v1.26, researched 2026-12-11.
 > Labels **T1 C P R D U** — see [Chapter 1 §15](../chapters/01-introduction.md#15-how-to-read-this-guide-confidence-labels).
 > Part of the [reference database](../chapters/13-reference-database.md). Full explanations:
 > [Chapter 2](../chapters/02-stat-encyclopedia.md).
@@ -83,13 +83,13 @@ stat reaches a tier, **All Auras Combined** shows. [S16]
 | 6 | 10M | Blue | Blue flame behind the back + red glow | Red trails | Blue flames | Grey eye with white glow | Grey eye + blue flames on hands and feet + pink glow |
 | 7 | 100M | Orange flames | Blue lightning + dark red glow | Gold trails | Orange flames | Gold eye | Gold eye + orange flames + red glow |
 | 8 | 10B | Cyan + red glow | Blue lightning + pink-red glow | Teal trails | Cyan glow + red glow | Purple eye | Purple eye + cyan glow on hands and feet + red glow |
-| 9 | 1T | Bright red + blue glow | Purple glow + red lightning | *coming soon* | *coming soon* | Red eye | *coming soon* |
+| 9 | 1T | Bright red + blue glow | Purple glow + red lightning | Purple and teal trails | Bright red glow on the legs + blue glow at the feet | Red eye | *coming soon* |
 | 10 | 1Qa | Green + purple glow | Pink lightning + blue glow | *coming soon* | *coming soon* | Blue flaming eye | *coming soon* |
 | 11 | 100Qa | Yellow + orange-red glow | Big red glow + dark smoke | *coming soon* | *coming soon* | Orange flaming eye | *coming soon* |
 | 12 | 10Qi | Red glow | Black, very hard to see | *coming soon* | *coming soon* | Purple flaming eye | *coming soon* |
 
-- FS, BT and PP rows: **Confirmed** on the wiki. MS, JF and Combined tiers 9–12: "coming soon"
-  (community info) — not yet documented.
+- FS, BT and PP rows: **Confirmed** on the wiki, and MS and JF tier 9 since 11 Dec. MS and JF
+  tiers 10–12 and Combined tiers 9–12: "coming soon" (community info) — not yet documented.
 - **Conflict (B12):** a second site lists an extra FS tier at **2.5M** ("orange glow") and puts
   the yellow/orange FS tier at **1Qi** instead of 100Qa [S20]. Unresolved — see
   [research/unresolved-questions.md](../research/unresolved-questions.md).

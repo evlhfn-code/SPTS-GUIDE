@@ -1,6 +1,6 @@
 # Unresolved Questions, Conflicts & Research Gaps
 
-Research cut-off 2026-12-10 (game v1.25). Each item lists what is known, what conflicts, and a
+Research cut-off 2026-12-11 (game v1.26). Each item lists what is known, what conflicts, and a
 **reproducible test** a player could run to settle it. Nothing here has been tested in game by
 the author of this guide — the author had no in-game access (see Chapter 15 §Limitations).
 
@@ -32,7 +32,7 @@ Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for histor
 | B2 | Exact AFK-safe BT ratio per area (2×–4× with armor, ~7.87× without) | 🟡 | Several conflicting player tests; a video test (wiki, 9 Dec): Chain I in the Ice Bath 7.4× without armor, 4.8× with the Warrior set | Stand in each area with known BT, Max HP %, and record whether HP falls |
 | B3 | Spirit Gate x5Qa and Crescent Moon x400Qa multipliers | 🟡 | Spirit Gate tested by one player; Crescent Moon untested | Meditate at each spot, compare +gain with a plain meditation at the same multiplier |
 | B4 | Weight V–VII dumbbell multipliers (x5T, x100T, x1.8Qa) | 🟡 | Community values; S20 one-punch measurements agree (e.g. Weight VII: 3.774Sx at x2,097,152 → x1.8Qa) | Same method as B1 |
-| B5 | Chain II (x80M) and Chain IV (x5T) multipliers | 🟡 | Calculator / Stage 1; S20 reports in-game checks of all four chain multipliers | Ice Bath push-up comparison |
+| B5 | Chain II (x80M) multiplier (Chain IV answered) | 🟡 | Calculator / Stage 1; S20 reports in-game checks of all four chain multipliers. **Chain IV's x5T is Confirmed** on the wiki since 11 Dec (two players: 250× Chain III's gain) | Ice Bath push-up comparison |
 | B6 | What exactly **"Speed while AFK"** (Main Quest T7) does | 🔴 | Name only | Compare AFK MS/JF gains before/after T7 on a fresh account |
 | B7 | Can you **meditate while flying over a BT area** to train PP (x10) and BT at once? | 🔴 | Flying over BT areas trains BT; flying meditation is x10 | Try it; watch both stat counters |
 | B8 | Jump Force tick: 1.03 s vs 1.15 s | 🔴 | Wiki: 1.033 s screen-recorded on a Gym trampoline; 1.15 s on the wiki Multipliers page and on S20 ("checked in game"). 11 % gap; MS ≈ 1.5 s agreed | Record 60 s of jumping on a Gym trampoline and outdoors; count gains |
@@ -57,6 +57,7 @@ Status keys: 🔴 open · 🟡 partly answered · 🟢 resolved (kept for histor
 | C9 | Is the share of a punch that lands = FS ÷ BT? | 🔴 | Only the ratio rules are documented: 10× one-shots, and reflection of 10 % per × of BT over FS (Ch 8 §3) | On a gang marked Hard, compare damage per punch at two FS values |
 | C10 | How many punches kill at FS = 2× and 5× the defender's BT | 🔴 | Not documented | Count punches on a willing training partner |
 | C11 | Does armor reduce punch (FS) damage? | 🔴 | Only Soul Attack against armor is discussed, as a hypothesis (Ch 8 §6) | Same attacker; a defender with and without a full armor set |
+| C12 | Does a **death** reset your reputation to 0? | 🔴 | The 1.26 notes fixed reputation that "could reset to 0 with no death in this game: a death in SPTS Classic was counted here too. Each game now counts only its own deaths" [S10]. That implies a death here resets it (D), but no rule says so, and the wiki's Reputation page doesn't mention deaths. Until 1.26 the guide said dying does not cost reputation | Note your reputation, die once to a monster or a player, and read it again |
 
 ## D. World
 

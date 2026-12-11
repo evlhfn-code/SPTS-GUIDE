@@ -1,6 +1,6 @@
 # Research Index
 
-Research closed **2026-12-10** · game version 1.25 · guide version 1.3
+Research closed **2026-12-11** · game version 1.26 · guide version 1.4
 
 This index tracks what was researched, which sources support each mechanic, what is still
 uncertain, and which chapters need more research. Source IDs are explained in
